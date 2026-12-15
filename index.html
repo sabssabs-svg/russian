@@ -268,7 +268,9 @@
   function buildSettings() {
     $('setMenu').innerHTML = SETTINGS.map(([k, label]) => k === '#' ? `<div class="head">${label}</div>` :
       `<label><input type="checkbox" data-k="${k}"${SET[k] ? ' checked' : ''}>${label}</label>`).join('') +
-      '<div class="note">Tap any line to show all three layers for it and hear it. Drag the dashed corner to resize the keys.</div>';
+      '<div class="note">Tap any line to show all three layers for it and hear it. Drag the dashed corner to resize the keys.</div>' +
+      '<label id="chkLink" style="border-top:1px solid #ccc;margin-top:4px">🔧 Sound & microphone check</label>';
+    $('chkLink').addEventListener('click', () => { $('setMenu').classList.add('hide'); state.mode = 'check'; renderCheck(); });
     $('setMenu').querySelectorAll('input').forEach(i => i.addEventListener('change', () => {
       SET[i.dataset.k] = i.checked; store.set('settings', SET); applySettings();
       if (['stress', 'translit', 'alphaDone'].includes(i.dataset.k)) render();
@@ -386,6 +388,9 @@
     device(lines, onLine, my) {
       return new Promise(res => {
         if (!window.speechSynthesis) { setMsgOnce('No voice is available on this device.'); return res(); }
+        if (!this.ruVoice) this.findVoice();
+        if (STANDALONE && !this.ruVoice && speechSynthesis.getVoices().length) setMsgOnce('This phone has no Russian voice installed, so nothing can be read aloud. See ⚙ → Sound & microphone check.');
+        try { speechSynthesis.resume(); } catch (e) {}
         const was = speechSynthesis.speaking || speechSynthesis.pending;
         try { speechSynthesis.cancel(); } catch (e) {}
         let i = 0;
@@ -394,7 +399,10 @@
           const u = new SpeechSynthesisUtterance(lines[i]);
           u.lang = 'ru-RU'; try { if (this.ruVoice) u.voice = this.ruVoice; } catch (e) {} u.rate = this.rate();
           onLine && onLine(i);
-          u.onend = () => { i++; next(); }; u.onerror = () => res();
+          u.onstart = () => Diag.log('tts start: ' + lines[i].slice(0, 30));
+          u.onend = () => { Diag.log('tts end'); i++; next(); };
+          u.onerror = e => { Diag.log('tts error: ' + (e && e.error)); if (e && e.error && e.error !== 'interrupted' && e.error !== 'canceled') fb('The phone voice failed (' + e.error + '). See ⚙ → Sound & microphone check.', 'bad'); res(); };
+          Diag.log('tts speak (voice: ' + (this.ruVoice ? this.ruVoice.name + ' / ' + this.ruVoice.lang : 'none, lang ru-RU') + ')');
           this.keep = u;                                                  // stops Chrome dropping the utterance early
           speechSynthesis.speak(u);
         };
@@ -405,6 +413,40 @@
   };
   let msgShown = false;
   function setMsgOnce(t) { if (!msgShown) { msgShown = true; fb(t, 'bad'); } }
+
+  /* ---------- Diagnostics ---------- */
+  const Diag = {
+    lines: [],
+    log(t) { const d = new Date(); this.lines.push(d.toTimeString().slice(0, 8) + '.' + String(d.getMilliseconds()).padStart(3, '0') + '  ' + t); if (this.lines.length > 80) this.lines.shift(); const el = $('diagLog'); if (el) el.textContent = this.lines.join('\n'); }
+  };
+  function renderCheck() {
+    showKeyboard(false); tools([]); ctx([]); counter(''); fb('');
+    const st = $('stage'); st.innerHTML = '';
+    let vs = []; try { vs = speechSynthesis.getVoices(); } catch (e) {}
+    const ru = vs.filter(v => /^ru/i.test(v.lang));
+    const info = [
+      ['Running as', STANDALONE ? (matchMedia('(display-mode: standalone)').matches ? 'installed app' : 'website') : 'inside Claude'],
+      ['Phone voices', vs.length ? vs.length + ' in total' : 'none reported yet'],
+      ['Russian voices', ru.length ? ru.map(v => v.name + ' (' + v.lang + (v.localService ? ', on device' : ', online') + ')').join('; ') : 'NONE'],
+      ['Voice used', Voice.useClaude() ? 'Claude voice' : (Voice.ruVoice ? Voice.ruVoice.name : 'none')],
+      ['Speech recognition', Ear.dict ? 'Claude dictation' : (Ear.SR ? 'Chrome recogniser' : 'not available')],
+      ['Browser', navigator.userAgent.replace(/^Mozilla\/5\.0 /, '')]
+    ];
+    const box = document.createElement('div'); box.className = 'notes';
+    box.innerHTML = '<h2>Sound & microphone check</h2><table class="t">' + info.map(([k, v]) => `<tr><th>${esc(k)}</th><td>${esc(v)}</td></tr>`).join('') + '</table>' +
+      '<ul>' +
+      (STANDALONE && !ru.length ? '<li><b>No Russian voice.</b> Phone Settings → General management → Text-to-speech → Preferred engine: <b>Speech Services by Google</b> → ⚙ → Install voice data → <b>Russian</b>. Then close and reopen this app.</li>' : '') +
+      '<li>Silent? Turn up the <b>media</b> volume (press a volume key, then the ⋯ or ▾ on the volume bar). Silent mode does not mute media, but media volume at zero does.</li>' +
+      '<li>“Nothing heard”? Phone Settings → Apps → <b>Google</b> → Permissions → allow <b>Microphone</b>. Chrome’s recogniser runs through the Google app.</li>' +
+      '</ul><div class="row" id="chkBtns"></div><div class="meta">Event log (screenshot this if something fails):</div><pre id="diagLog" style="font-size:12px;white-space:pre-wrap;border:1px solid #000;padding:6px;min-height:120px;text-align:left"></pre>';
+    st.appendChild(box);
+    const b = $('chkBtns');
+    b.appendChild(btn(ICON.spk + ' Test Russian voice', 'Say a Russian phrase', () => { Diag.log('— test voice'); Voice.lastKey = ''; Voice.say('Привет! Как дела?'); }));
+    b.appendChild(btn(ICON.spk + ' Test English voice', 'Checks that any sound comes out', () => { Diag.log('— test English voice'); try { speechSynthesis.cancel(); speechSynthesis.resume(); const u = new SpeechSynthesisUtterance('Testing, one, two, three.'); u.lang = 'en-AU'; u.onstart = () => Diag.log('tts start (English)'); u.onend = () => Diag.log('tts end (English)'); u.onerror = e => Diag.log('tts error (English): ' + e.error); speechSynthesis.speak(u); } catch (e) { Diag.log('tts exception: ' + e.message); } }));
+    if (Ear.available()) { const m = btn(ICON.mic + ' Test microphone', 'Say “привет”', () => { Diag.log('— test mic: say “привет”'); Ear.start({ state: () => fb('Listening… say “привет”.'), partial: t => fb('… ' + t), final: a => fb('Heard: ' + a.join(' / '), 'good'), end: e => { if (e) fb(earMsg(e), 'bad'); } }); }); m.className = 'micb'; b.appendChild(m); }
+    Diag.log('voices: ' + vs.length + ', Russian: ' + ru.length);
+    actions([{ label: 'Back', on: () => setMode('today') }]);
+  }
 
   /* ---------- Speech in (voice recognition) ---------- */
   const Ear = {
@@ -422,19 +464,25 @@
         try {
           const r = new this.SR(); this.rec = r;
           r.lang = 'ru-RU'; r.interimResults = true; r.maxAlternatives = 4; r.continuous = false;
-          let finals = null, failed = false;
+          let finals = null, failed = false, lastAlts = null;
           r.onresult = e => {
             const res = e.results[e.results.length - 1];
-            const alts = Array.from(res).map(a => a.transcript);
+            const alts = Array.from(res).map(a => a.transcript).filter(Boolean);
+            if (!alts.length) return;
+            lastAlts = alts;
             if (res.isFinal) finals = alts; else cb.partial(alts[0]);
+            Diag.log('rec result' + (res.isFinal ? ' (final)' : '') + ': ' + alts[0]);
           };
+          ['start', 'audiostart', 'soundstart', 'speechstart', 'speechend', 'audioend', 'nomatch'].forEach(ev => r.addEventListener(ev, () => Diag.log('rec ' + ev)));
           r.onerror = e => {
+            Diag.log('rec error: ' + e.error + (e.message ? ' — ' + e.message : ''));
+            if (e.error === 'no-speech' && lastAlts) return;
             if ((e.error === 'not-allowed' || e.error === 'service-not-allowed') && this.dict) { this.useDict = true; this.on = false; cb.end('switch'); return; }
             if (e.error === 'not-allowed' || e.error === 'service-not-allowed' || e.error === 'audio-capture') this.blocked = true;
             failed = true; this.on = false; cb.end(e.error);
           };
-          r.onend = () => { this.on = false; if (failed) return; if (finals) cb.final(finals); cb.end(finals ? null : 'no-speech'); };
-          r.start(); this.on = true; cb.state(true);
+          r.onend = () => { Diag.log('rec end'); this.on = false; if (failed) return; finals = finals || lastAlts; if (finals) cb.final(finals); cb.end(finals ? null : 'no-speech'); };
+          r.start(); this.on = true; cb.state(true); Diag.log('rec start requested (ru-RU)');
           return;
         } catch (e) { if (!this.dict) { cb.end('unavailable'); return; } this.useDict = true; }
       }
@@ -1249,11 +1297,13 @@
         if (err === 'switch') return fb('Tap the microphone again.');
         if (result) fb(`Heard “${result.heard}” — ${result.score}%` + (result.score === 100 ? '. Good.' : result.score >= 70 ? '. Close.' : '. Listen and try again.'), result.score >= 70 ? 'good' : 'bad');
         else if (Ear.blocked) { fb('The microphone is not available here.', 'bad'); render(); return; }
-        else fb('Nothing heard. Tap the microphone and try again.', 'bad');
+        else fb(earMsg(err || 'no-speech'), 'bad');
         done && done(result);
       }
     });
   }
+  const EAR_MSG = { 'no-speech': 'Nothing heard.', 'audio-capture': 'No microphone found.', 'not-allowed': 'Microphone permission is blocked for this site.', 'service-not-allowed': 'Speech recognition is turned off on this phone.', network: 'Speech recognition needs an internet connection.', 'language-not-supported': 'Russian speech recognition is not installed on this phone.' };
+  const earMsg = e => (EAR_MSG[e] || ('Speech recognition error: ' + e + '.')) + ' See ⚙ → Sound & microphone check.';
   const sayAction = ru => (Ear.available() ? [{ html: ICON.mic + ' Say it', cls: 'micb', title: 'Say it aloud and have it checked', on: () => sayCheck(ru) }] : []);
   function spkListen() {
     const s = state.spk, ln = s.lines[s.idx]; if (!ln) return;
@@ -1265,8 +1315,7 @@
       end: err => {
         s.partial = '';
         if (err === 'switch') { fb('Switched to Claude dictation. Tap Speak again.'); return spkDraw(); }
-        if (err && err !== 'no-speech' && !s.result) { spkDraw(); fb(Ear.blocked ? 'The microphone is not available here. Listen, repeat aloud, and mark yourself.' : 'Microphone not available: ' + err + '.', 'bad'); return; }
-        else if (err === 'no-speech' && !s.result) fb('Nothing heard. Tap Speak and try again.', 'bad');
+        if (err && !s.result) { spkDraw(); fb(earMsg(err), 'bad'); return; }
         else if (s.result) fb(s.result.score === 100 ? 'Perfect.' : s.result.score >= 70 ? 'Close. Red words were missed.' : 'Try again. Tap Listen first.', s.result.score >= 70 ? 'good' : 'bad');
         spkDraw();
       }
@@ -1288,6 +1337,7 @@
   }
   function render() {
     Voice.stop(); clearTimeout(state.alpha.timer);
+    if (state.mode === 'check') { $('modeName').textContent = 'Check'; return renderCheck(); }
     $('modeName').textContent = MODES.find(m => m[0] === state.mode)[1];
     fb(''); setInput(''); state.inputLocked = false;
     if (state.mode !== 'listening') tools([]);
