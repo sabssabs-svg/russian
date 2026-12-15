@@ -35,8 +35,6 @@ Upload the new files over the old ones (Add file → Upload files → Commit). T
 
 ## Credits and licences
 
-- Audio: recorded clips in `data/audio` were generated with Piper TTS (MIT) using the "irina" Russian voice (trained on RHVoice data, GPLv2). Lines without a clip fall back to the phone's own voice.
-
 - Words, stress and glosses: OpenRussian.org dictionary data (github.com/Badestrand/russian-dictionary); ranking from the OpenSubtitles 2018 frequency list (github.com/hermitdave/FrequencyWords). Both CC BY-SA 4.0, so `data/vocab.json` is shared under CC BY-SA 4.0.
 - Listening: dialogues and graded stories written for this app; three Chekhov stories (public domain) from the RusLit corpus (github.com/d0rj/RusLit); English translations original.
 - Grammar units follow the topic order of three textbooks (Szczepanska; Potapova; Fourman); the explanations and drills are original.
