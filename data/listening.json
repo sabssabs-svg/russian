@@ -1,0 +1,3984 @@
+{
+ "items": [
+  {
+   "id": "l001",
+   "title": "Hello and goodbye",
+   "level": "A1",
+   "kind": "dialogue",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Здра́вствуйте!",
+     "en": "Hello!",
+     "who": "A"
+    },
+    {
+     "ru": "Здра́вствуйте! Как ва́ши дела́?",
+     "en": "Hello! How are you?",
+     "who": "B"
+    },
+    {
+     "ru": "Спаси́бо, хорошо́. А ва́ши?",
+     "en": "Fine, thanks. And you?",
+     "who": "A"
+    },
+    {
+     "ru": "То́же хорошо́, спаси́бо.",
+     "en": "Also fine, thank you.",
+     "who": "B"
+    },
+    {
+     "ru": "Приве́т, Ма́ша!",
+     "en": "Hi, Masha!",
+     "who": "A"
+    },
+    {
+     "ru": "Приве́т, Са́ша! Как дела́?",
+     "en": "Hi, Sasha! How's it going?",
+     "who": "B"
+    },
+    {
+     "ru": "Норма́льно. А у тебя́?",
+     "en": "All right. And you?",
+     "who": "A"
+    },
+    {
+     "ru": "Отли́чно!",
+     "en": "Great!",
+     "who": "B"
+    },
+    {
+     "ru": "Ну, пока́!",
+     "en": "Well, bye!",
+     "who": "A"
+    },
+    {
+     "ru": "До за́втра!",
+     "en": "See you tomorrow!",
+     "who": "B"
+    }
+   ]
+  },
+  {
+   "id": "l002",
+   "title": "What's your name?",
+   "level": "A1",
+   "kind": "dialogue",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Как вас зову́т?",
+     "en": "What is your name?",
+     "who": "A"
+    },
+    {
+     "ru": "Меня́ зову́т Ива́н. А вас?",
+     "en": "My name is Ivan. And yours?",
+     "who": "B"
+    },
+    {
+     "ru": "Меня́ зову́т О́льга.",
+     "en": "My name is Olga.",
+     "who": "A"
+    },
+    {
+     "ru": "О́чень прия́тно, О́льга.",
+     "en": "Very nice to meet you, Olga.",
+     "who": "B"
+    },
+    {
+     "ru": "Мне то́же о́чень прия́тно.",
+     "en": "Nice to meet you too.",
+     "who": "A"
+    },
+    {
+     "ru": "Вы студе́нтка?",
+     "en": "Are you a student?",
+     "who": "B"
+    },
+    {
+     "ru": "Да, я студе́нтка. А вы?",
+     "en": "Yes, I'm a student. And you?",
+     "who": "A"
+    },
+    {
+     "ru": "Нет, я не студе́нт. Я инжене́р.",
+     "en": "No, I'm not a student. I'm an engineer.",
+     "who": "B"
+    }
+   ]
+  },
+  {
+   "id": "l003",
+   "title": "What is this? Who is this?",
+   "level": "A1",
+   "kind": "sentences",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Что э́то?",
+     "en": "What is this?",
+     "who": null
+    },
+    {
+     "ru": "Э́то стол.",
+     "en": "This is a table.",
+     "who": null
+    },
+    {
+     "ru": "А э́то стул.",
+     "en": "And this is a chair.",
+     "who": null
+    },
+    {
+     "ru": "Э́то окно́, а э́то дверь.",
+     "en": "This is a window, and this is a door.",
+     "who": null
+    },
+    {
+     "ru": "Кто э́то?",
+     "en": "Who is this?",
+     "who": null
+    },
+    {
+     "ru": "Э́то мой брат.",
+     "en": "This is my brother.",
+     "who": null
+    },
+    {
+     "ru": "Э́то моя́ сестра́.",
+     "en": "This is my sister.",
+     "who": null
+    },
+    {
+     "ru": "Э́то наш дом.",
+     "en": "This is our house.",
+     "who": null
+    },
+    {
+     "ru": "Э́то не ко́шка, э́то соба́ка.",
+     "en": "This isn't a cat, it's a dog.",
+     "who": null
+    },
+    {
+     "ru": "Э́то кни́га? — Нет, э́то журна́л.",
+     "en": "Is this a book? — No, it's a magazine.",
+     "who": null
+    }
+   ]
+  },
+  {
+   "id": "l004",
+   "title": "My family",
+   "level": "A1",
+   "kind": "sentences",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Э́то моя́ семья́.",
+     "en": "This is my family.",
+     "who": null
+    },
+    {
+     "ru": "Мою́ ма́му зову́т Еле́на.",
+     "en": "My mum's name is Elena.",
+     "who": null
+    },
+    {
+     "ru": "Моего́ па́пу зову́т Андре́й.",
+     "en": "My dad's name is Andrey.",
+     "who": null
+    },
+    {
+     "ru": "У меня́ есть брат и сестра́.",
+     "en": "I have a brother and a sister.",
+     "who": null
+    },
+    {
+     "ru": "Мой брат ста́рше меня́.",
+     "en": "My brother is older than me.",
+     "who": null
+    },
+    {
+     "ru": "Моя́ сестра́ ещё в шко́ле.",
+     "en": "My sister is still at school.",
+     "who": null
+    },
+    {
+     "ru": "Мой де́душка живёт в дере́вне.",
+     "en": "My grandfather lives in a village.",
+     "who": null
+    },
+    {
+     "ru": "Моя́ ба́бушка о́чень до́брая.",
+     "en": "My grandmother is very kind.",
+     "who": null
+    },
+    {
+     "ru": "У нас есть соба́ка.",
+     "en": "We have a dog.",
+     "who": null
+    },
+    {
+     "ru": "Я люблю́ свою́ семью́.",
+     "en": "I love my family.",
+     "who": null
+    }
+   ]
+  },
+  {
+   "id": "l005",
+   "title": "Numbers and age",
+   "level": "A1",
+   "kind": "dialogue",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Ско́лько тебе́ лет?",
+     "en": "How old are you?",
+     "who": "A"
+    },
+    {
+     "ru": "Мне два́дцать пять лет. А тебе́?",
+     "en": "I'm twenty-five. And you?",
+     "who": "B"
+    },
+    {
+     "ru": "Мне три́дцать.",
+     "en": "I'm thirty.",
+     "who": "A"
+    },
+    {
+     "ru": "А ско́лько лет твоему́ бра́ту?",
+     "en": "And how old is your brother?",
+     "who": "B"
+    },
+    {
+     "ru": "Ему́ восемна́дцать.",
+     "en": "He's eighteen.",
+     "who": "A"
+    },
+    {
+     "ru": "А сестре́?",
+     "en": "And your sister?",
+     "who": "B"
+    },
+    {
+     "ru": "Ей двена́дцать лет.",
+     "en": "She's twelve.",
+     "who": "A"
+    },
+    {
+     "ru": "Како́й у тебя́ но́мер телефо́на?",
+     "en": "What's your phone number?",
+     "who": "B"
+    },
+    {
+     "ru": "Пять, три, ноль, семь, два, де́вять.",
+     "en": "Five, three, zero, seven, two, nine.",
+     "who": "A"
+    },
+    {
+     "ru": "Спаси́бо!",
+     "en": "Thanks!",
+     "who": "B"
+    }
+   ]
+  },
+  {
+   "id": "l006",
+   "title": "Where is it?",
+   "level": "A1",
+   "kind": "dialogue",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Извини́те, где здесь метро́?",
+     "en": "Excuse me, where is the metro?",
+     "who": "A"
+    },
+    {
+     "ru": "Метро́ там, напра́во.",
+     "en": "The metro is over there, to the right.",
+     "who": "B"
+    },
+    {
+     "ru": "А где банк?",
+     "en": "And where is the bank?",
+     "who": "A"
+    },
+    {
+     "ru": "Банк то́же напра́во, ря́дом с метро́.",
+     "en": "The bank is also on the right, next to the metro.",
+     "who": "B"
+    },
+    {
+     "ru": "А по́чта?",
+     "en": "And the post office?",
+     "who": "A"
+    },
+    {
+     "ru": "По́чта нале́во.",
+     "en": "The post office is on the left.",
+     "who": "B"
+    },
+    {
+     "ru": "Э́то далеко́?",
+     "en": "Is it far?",
+     "who": "A"
+    },
+    {
+     "ru": "Нет, недалеко́. Пять мину́т пешко́м.",
+     "en": "No, not far. Five minutes on foot.",
+     "who": "B"
+    },
+    {
+     "ru": "Большо́е спаси́бо!",
+     "en": "Thank you very much!",
+     "who": "A"
+    },
+    {
+     "ru": "Пожа́луйста.",
+     "en": "You're welcome.",
+     "who": "B"
+    }
+   ]
+  },
+  {
+   "id": "l007",
+   "title": "Languages and countries",
+   "level": "A1",
+   "kind": "dialogue",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Отку́да вы?",
+     "en": "Where are you from?",
+     "who": "A"
+    },
+    {
+     "ru": "Я из Австра́лии. А вы?",
+     "en": "I'm from Australia. And you?",
+     "who": "B"
+    },
+    {
+     "ru": "Я из Росси́и, из Москвы́.",
+     "en": "I'm from Russia, from Moscow.",
+     "who": "A"
+    },
+    {
+     "ru": "Вы говори́те по-англи́йски?",
+     "en": "Do you speak English?",
+     "who": "B"
+    },
+    {
+     "ru": "Да, немно́го. А вы говори́те по-ру́сски?",
+     "en": "Yes, a little. And do you speak Russian?",
+     "who": "A"
+    },
+    {
+     "ru": "Я то́лько учу́ ру́сский язы́к.",
+     "en": "I'm only just learning Russian.",
+     "who": "B"
+    },
+    {
+     "ru": "Вы говори́те о́чень хорошо́!",
+     "en": "You speak very well!",
+     "who": "A"
+    },
+    {
+     "ru": "Спаси́бо, но я говорю́ ме́дленно.",
+     "en": "Thanks, but I speak slowly.",
+     "who": "B"
+    },
+    {
+     "ru": "Ничего́. Э́то тру́дный язы́к.",
+     "en": "That's all right. It's a difficult language.",
+     "who": "A"
+    }
+   ]
+  },
+  {
+   "id": "l008",
+   "title": "Jobs",
+   "level": "A1",
+   "kind": "sentences",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Кем вы рабо́таете?",
+     "en": "What do you do for a living?",
+     "who": null
+    },
+    {
+     "ru": "Я рабо́таю в больни́це.",
+     "en": "I work in a hospital.",
+     "who": null
+    },
+    {
+     "ru": "Моя́ ма́ма врач.",
+     "en": "My mum is a doctor.",
+     "who": null
+    },
+    {
+     "ru": "Мой па́па води́тель.",
+     "en": "My dad is a driver.",
+     "who": null
+    },
+    {
+     "ru": "Моя́ подру́га учи́тельница.",
+     "en": "My friend is a teacher.",
+     "who": null
+    },
+    {
+     "ru": "Она́ рабо́тает в шко́ле.",
+     "en": "She works at a school.",
+     "who": null
+    },
+    {
+     "ru": "Мой друг программи́ст.",
+     "en": "My friend is a programmer.",
+     "who": null
+    },
+    {
+     "ru": "Он рабо́тает до́ма.",
+     "en": "He works from home.",
+     "who": null
+    },
+    {
+     "ru": "Где вы рабо́таете?",
+     "en": "Where do you work?",
+     "who": null
+    },
+    {
+     "ru": "Я рабо́таю в о́фисе в це́нтре го́рода.",
+     "en": "I work in an office in the city centre.",
+     "who": null
+    }
+   ]
+  },
+  {
+   "id": "l009",
+   "title": "My flat",
+   "level": "A1",
+   "kind": "sentences",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Я живу́ в кварти́ре.",
+     "en": "I live in a flat.",
+     "who": null
+    },
+    {
+     "ru": "Кварти́ра небольша́я, но удо́бная.",
+     "en": "The flat is small but comfortable.",
+     "who": null
+    },
+    {
+     "ru": "Здесь ку́хня, а там спа́льня.",
+     "en": "Here is the kitchen, and there is the bedroom.",
+     "who": null
+    },
+    {
+     "ru": "В ко́мнате есть дива́н и стол.",
+     "en": "In the room there is a sofa and a table.",
+     "who": null
+    },
+    {
+     "ru": "На столе́ лежи́т кни́га.",
+     "en": "There is a book lying on the table.",
+     "who": null
+    },
+    {
+     "ru": "На стене́ виси́т карти́на.",
+     "en": "There is a picture hanging on the wall.",
+     "who": null
+    },
+    {
+     "ru": "Окно́ выхо́дит во двор.",
+     "en": "The window looks out onto the courtyard.",
+     "who": null
+    },
+    {
+     "ru": "В ва́нной есть душ.",
+     "en": "There is a shower in the bathroom.",
+     "who": null
+    },
+    {
+     "ru": "Мой дом недалеко́ от па́рка.",
+     "en": "My building is not far from the park.",
+     "who": null
+    },
+    {
+     "ru": "Мне нра́вится моя́ кварти́ра.",
+     "en": "I like my flat.",
+     "who": null
+    }
+   ]
+  },
+  {
+   "id": "l010",
+   "title": "Food I like",
+   "level": "A1",
+   "kind": "dialogue",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Что ты лю́бишь есть?",
+     "en": "What do you like to eat?",
+     "who": "A"
+    },
+    {
+     "ru": "Я люблю́ ры́бу и о́вощи.",
+     "en": "I like fish and vegetables.",
+     "who": "B"
+    },
+    {
+     "ru": "А мя́со?",
+     "en": "And meat?",
+     "who": "A"
+    },
+    {
+     "ru": "Нет, я не ем мя́со.",
+     "en": "No, I don't eat meat.",
+     "who": "B"
+    },
+    {
+     "ru": "Ты лю́бишь суп?",
+     "en": "Do you like soup?",
+     "who": "A"
+    },
+    {
+     "ru": "Да, осо́бенно борщ.",
+     "en": "Yes, especially borscht.",
+     "who": "B"
+    },
+    {
+     "ru": "А что ты пьёшь у́тром?",
+     "en": "And what do you drink in the morning?",
+     "who": "A"
+    },
+    {
+     "ru": "У́тром я пью ко́фе с молоко́м.",
+     "en": "In the morning I drink coffee with milk.",
+     "who": "B"
+    },
+    {
+     "ru": "А я пью чай.",
+     "en": "And I drink tea.",
+     "who": "A"
+    },
+    {
+     "ru": "С са́харом?",
+     "en": "With sugar?",
+     "who": "B"
+    },
+    {
+     "ru": "Нет, с лимо́ном.",
+     "en": "No, with lemon.",
+     "who": "A"
+    }
+   ]
+  },
+  {
+   "id": "l011",
+   "title": "In a café",
+   "level": "A1",
+   "kind": "dialogue",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "До́брый день! Что вы хоти́те?",
+     "en": "Good afternoon! What would you like?",
+     "who": "A"
+    },
+    {
+     "ru": "Оди́н чёрный ко́фе, пожа́луйста.",
+     "en": "One black coffee, please.",
+     "who": "B"
+    },
+    {
+     "ru": "Что-нибудь ещё?",
+     "en": "Anything else?",
+     "who": "A"
+    },
+    {
+     "ru": "Да, и кусо́к то́рта.",
+     "en": "Yes, and a piece of cake.",
+     "who": "B"
+    },
+    {
+     "ru": "Како́й торт? Шокола́дный и́ли медо́вый?",
+     "en": "Which cake? Chocolate or honey?",
+     "who": "A"
+    },
+    {
+     "ru": "Медо́вый, пожа́луйста.",
+     "en": "Honey, please.",
+     "who": "B"
+    },
+    {
+     "ru": "Здесь и́ли с собо́й?",
+     "en": "For here or to take away?",
+     "who": "A"
+    },
+    {
+     "ru": "Здесь.",
+     "en": "For here.",
+     "who": "B"
+    },
+    {
+     "ru": "С вас четы́реста рубле́й.",
+     "en": "That's four hundred roubles.",
+     "who": "A"
+    },
+    {
+     "ru": "Мо́жно ка́ртой?",
+     "en": "Can I pay by card?",
+     "who": "B"
+    },
+    {
+     "ru": "Коне́чно.",
+     "en": "Of course.",
+     "who": "A"
+    }
+   ]
+  },
+  {
+   "id": "l012",
+   "title": "Days of the week",
+   "level": "A1",
+   "kind": "sentences",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Сего́дня понеде́льник.",
+     "en": "Today is Monday.",
+     "who": null
+    },
+    {
+     "ru": "В понеде́льник я рабо́таю.",
+     "en": "On Monday I work.",
+     "who": null
+    },
+    {
+     "ru": "Во вто́рник и в четве́рг у меня́ ру́сский язы́к.",
+     "en": "On Tuesday and Thursday I have Russian.",
+     "who": null
+    },
+    {
+     "ru": "В сре́ду я хожу́ в бассе́йн.",
+     "en": "On Wednesday I go to the swimming pool.",
+     "who": null
+    },
+    {
+     "ru": "В пя́тницу ве́чером я отдыха́ю.",
+     "en": "On Friday evening I relax.",
+     "who": null
+    },
+    {
+     "ru": "В суббо́ту мы е́дем к ба́бушке.",
+     "en": "On Saturday we go to Grandma's.",
+     "who": null
+    },
+    {
+     "ru": "В воскресе́нье я до́лго сплю.",
+     "en": "On Sunday I sleep in.",
+     "who": null
+    },
+    {
+     "ru": "Како́й сего́дня день?",
+     "en": "What day is it today?",
+     "who": null
+    },
+    {
+     "ru": "Сего́дня среда́.",
+     "en": "Today is Wednesday.",
+     "who": null
+    },
+    {
+     "ru": "За́втра бу́дет четве́рг.",
+     "en": "Tomorrow will be Thursday.",
+     "who": null
+    }
+   ]
+  },
+  {
+   "id": "l013",
+   "title": "What time is it?",
+   "level": "A1",
+   "kind": "dialogue",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Скажи́те, пожа́луйста, кото́рый час?",
+     "en": "Excuse me, what time is it?",
+     "who": "A"
+    },
+    {
+     "ru": "Сейча́с три часа́.",
+     "en": "It's three o'clock now.",
+     "who": "B"
+    },
+    {
+     "ru": "Спаси́бо. Когда́ открыва́ется магази́н?",
+     "en": "Thanks. When does the shop open?",
+     "who": "A"
+    },
+    {
+     "ru": "В де́вять часо́в утра́.",
+     "en": "At nine in the morning.",
+     "who": "B"
+    },
+    {
+     "ru": "А когда́ закрыва́ется?",
+     "en": "And when does it close?",
+     "who": "A"
+    },
+    {
+     "ru": "В во́семь ве́чера.",
+     "en": "At eight in the evening.",
+     "who": "B"
+    },
+    {
+     "ru": "Во ско́лько начина́ется фильм?",
+     "en": "What time does the film start?",
+     "who": "A"
+    },
+    {
+     "ru": "В полови́не седьмо́го.",
+     "en": "At half past six.",
+     "who": "B"
+    },
+    {
+     "ru": "Мы не опа́здываем?",
+     "en": "Aren't we late?",
+     "who": "A"
+    },
+    {
+     "ru": "Нет, у нас ещё есть вре́мя.",
+     "en": "No, we still have time.",
+     "who": "B"
+    }
+   ]
+  },
+  {
+   "id": "l014",
+   "title": "The weather today",
+   "level": "A1",
+   "kind": "sentences",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Кака́я сего́дня пого́да?",
+     "en": "What's the weather like today?",
+     "who": null
+    },
+    {
+     "ru": "Сего́дня тепло́ и со́лнечно.",
+     "en": "Today it's warm and sunny.",
+     "who": null
+    },
+    {
+     "ru": "Вчера́ бы́ло хо́лодно.",
+     "en": "Yesterday it was cold.",
+     "who": null
+    },
+    {
+     "ru": "Идёт дождь.",
+     "en": "It's raining.",
+     "who": null
+    },
+    {
+     "ru": "Идёт снег.",
+     "en": "It's snowing.",
+     "who": null
+    },
+    {
+     "ru": "Ду́ет си́льный ве́тер.",
+     "en": "A strong wind is blowing.",
+     "who": null
+    },
+    {
+     "ru": "Сейча́с плюс два́дцать гра́дусов.",
+     "en": "It's twenty degrees now.",
+     "who": null
+    },
+    {
+     "ru": "Зимо́й здесь ми́нус де́сять.",
+     "en": "In winter it's minus ten here.",
+     "who": null
+    },
+    {
+     "ru": "Возьми́ зонт, бу́дет дождь.",
+     "en": "Take an umbrella, it's going to rain.",
+     "who": null
+    },
+    {
+     "ru": "Я люблю́, когда́ идёт снег.",
+     "en": "I love it when it snows.",
+     "who": null
+    }
+   ]
+  },
+  {
+   "id": "l015",
+   "title": "Colours and clothes",
+   "level": "A1",
+   "kind": "sentences",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "У меня́ но́вая ку́ртка.",
+     "en": "I have a new jacket.",
+     "who": null
+    },
+    {
+     "ru": "Ку́ртка си́няя.",
+     "en": "The jacket is blue.",
+     "who": null
+    },
+    {
+     "ru": "Мне нра́вится кра́сный цвет.",
+     "en": "I like the colour red.",
+     "who": null
+    },
+    {
+     "ru": "Э́то бе́лая руба́шка.",
+     "en": "This is a white shirt.",
+     "who": null
+    },
+    {
+     "ru": "Где мои́ чёрные брю́ки?",
+     "en": "Where are my black trousers?",
+     "who": null
+    },
+    {
+     "ru": "Её пла́тье зелёное.",
+     "en": "Her dress is green.",
+     "who": null
+    },
+    {
+     "ru": "Зимо́й я ношу́ тёплую ша́пку.",
+     "en": "In winter I wear a warm hat.",
+     "who": null
+    },
+    {
+     "ru": "Ле́том я ношу́ шо́рты и футбо́лку.",
+     "en": "In summer I wear shorts and a T-shirt.",
+     "who": null
+    },
+    {
+     "ru": "Э́ти боти́нки сли́шком больши́е.",
+     "en": "These boots are too big.",
+     "who": null
+    },
+    {
+     "ru": "Како́й твой люби́мый цвет?",
+     "en": "What's your favourite colour?",
+     "who": null
+    }
+   ]
+  },
+  {
+   "id": "l016",
+   "title": "How much is it?",
+   "level": "A1",
+   "kind": "dialogue",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Скажи́те, пожа́луйста, ско́лько сто́ит э́тот хлеб?",
+     "en": "Excuse me, how much is this bread?",
+     "who": "A"
+    },
+    {
+     "ru": "Пятьдеся́т рубле́й.",
+     "en": "Fifty roubles.",
+     "who": "B"
+    },
+    {
+     "ru": "А молоко́?",
+     "en": "And the milk?",
+     "who": "A"
+    },
+    {
+     "ru": "Молоко́ сто́ит девяно́сто рубле́й.",
+     "en": "The milk is ninety roubles.",
+     "who": "B"
+    },
+    {
+     "ru": "Да́йте, пожа́луйста, хлеб и молоко́.",
+     "en": "Bread and milk, please.",
+     "who": "A"
+    },
+    {
+     "ru": "Что-нибудь ещё?",
+     "en": "Anything else?",
+     "who": "B"
+    },
+    {
+     "ru": "Да, килогра́мм я́блок.",
+     "en": "Yes, a kilo of apples.",
+     "who": "A"
+    },
+    {
+     "ru": "Вот, пожа́луйста. Всё вме́сте две́сти рубле́й.",
+     "en": "Here you are. Two hundred roubles altogether.",
+     "who": "B"
+    },
+    {
+     "ru": "Вот де́ньги.",
+     "en": "Here's the money.",
+     "who": "A"
+    },
+    {
+     "ru": "Спаси́бо. Ва́ша сда́ча.",
+     "en": "Thank you. Your change.",
+     "who": "B"
+    }
+   ]
+  },
+  {
+   "id": "l017",
+   "title": "Asking the way",
+   "level": "A1",
+   "kind": "dialogue",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Прости́те, как пройти́ к музе́ю?",
+     "en": "Sorry, how do I get to the museum?",
+     "who": "A"
+    },
+    {
+     "ru": "Иди́те пря́мо, пото́м нале́во.",
+     "en": "Go straight, then left.",
+     "who": "B"
+    },
+    {
+     "ru": "Э́то далеко́ отсю́да?",
+     "en": "Is it far from here?",
+     "who": "A"
+    },
+    {
+     "ru": "Нет, мину́т де́сять.",
+     "en": "No, about ten minutes.",
+     "who": "B"
+    },
+    {
+     "ru": "А где остано́вка авто́буса?",
+     "en": "And where is the bus stop?",
+     "who": "A"
+    },
+    {
+     "ru": "Вон там, напро́тив апте́ки.",
+     "en": "Over there, opposite the pharmacy.",
+     "who": "B"
+    },
+    {
+     "ru": "Како́й авто́бус идёт в центр?",
+     "en": "Which bus goes to the centre?",
+     "who": "A"
+    },
+    {
+     "ru": "Но́мер семь.",
+     "en": "Number seven.",
+     "who": "B"
+    },
+    {
+     "ru": "Спаси́бо большо́е!",
+     "en": "Thanks a lot!",
+     "who": "A"
+    },
+    {
+     "ru": "Не за что.",
+     "en": "Don't mention it.",
+     "who": "B"
+    }
+   ]
+  },
+  {
+   "id": "l018",
+   "title": "Getting around",
+   "level": "A1",
+   "kind": "sentences",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Я е́зжу на рабо́ту на метро́.",
+     "en": "I go to work by metro.",
+     "who": null
+    },
+    {
+     "ru": "Мой брат е́здит на маши́не.",
+     "en": "My brother goes by car.",
+     "who": null
+    },
+    {
+     "ru": "Ма́ма хо́дит на рабо́ту пешко́м.",
+     "en": "Mum walks to work.",
+     "who": null
+    },
+    {
+     "ru": "Авто́бус идёт о́чень ме́дленно.",
+     "en": "The bus is going very slowly.",
+     "who": null
+    },
+    {
+     "ru": "Я жду трамва́й.",
+     "en": "I'm waiting for the tram.",
+     "who": null
+    },
+    {
+     "ru": "Где мо́жно купи́ть биле́т?",
+     "en": "Where can I buy a ticket?",
+     "who": null
+    },
+    {
+     "ru": "Биле́т сто́ит шестьдеся́т рубле́й.",
+     "en": "A ticket costs sixty roubles.",
+     "who": null
+    },
+    {
+     "ru": "Сле́дующая ста́нция — «Парк культу́ры».",
+     "en": "The next station is Park Kultury.",
+     "who": null
+    },
+    {
+     "ru": "Мне ну́жно выходи́ть здесь.",
+     "en": "I need to get off here.",
+     "who": null
+    },
+    {
+     "ru": "Я люблю́ е́здить на велосипе́де.",
+     "en": "I love riding a bike.",
+     "who": null
+    }
+   ]
+  },
+  {
+   "id": "l019",
+   "title": "My day",
+   "level": "A1",
+   "kind": "sentences",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Я встаю́ в семь часо́в.",
+     "en": "I get up at seven.",
+     "who": null
+    },
+    {
+     "ru": "Я умыва́юсь и одева́юсь.",
+     "en": "I wash and get dressed.",
+     "who": null
+    },
+    {
+     "ru": "Пото́м я за́втракаю.",
+     "en": "Then I have breakfast.",
+     "who": null
+    },
+    {
+     "ru": "В во́семь я иду́ на рабо́ту.",
+     "en": "At eight I go to work.",
+     "who": null
+    },
+    {
+     "ru": "Я обе́даю в час.",
+     "en": "I have lunch at one.",
+     "who": null
+    },
+    {
+     "ru": "Я рабо́таю до пяти́.",
+     "en": "I work until five.",
+     "who": null
+    },
+    {
+     "ru": "Ве́чером я гото́влю у́жин.",
+     "en": "In the evening I cook dinner.",
+     "who": null
+    },
+    {
+     "ru": "Пото́м я чита́ю и́ли смотрю́ телеви́зор.",
+     "en": "Then I read or watch TV.",
+     "who": null
+    },
+    {
+     "ru": "Я ложу́сь спать в оди́ннадцать.",
+     "en": "I go to bed at eleven.",
+     "who": null
+    },
+    {
+     "ru": "Я всегда́ устаю́ к ве́черу.",
+     "en": "I'm always tired by the evening.",
+     "who": null
+    }
+   ]
+  },
+  {
+   "id": "l020",
+   "title": "Free time",
+   "level": "A1",
+   "kind": "dialogue",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Что ты де́лаешь в свобо́дное вре́мя?",
+     "en": "What do you do in your free time?",
+     "who": "A"
+    },
+    {
+     "ru": "Я игра́ю на гита́ре.",
+     "en": "I play the guitar.",
+     "who": "B"
+    },
+    {
+     "ru": "Здо́рово! А я игра́ю в футбо́л.",
+     "en": "Great! And I play football.",
+     "who": "A"
+    },
+    {
+     "ru": "Ты лю́бишь чита́ть?",
+     "en": "Do you like reading?",
+     "who": "B"
+    },
+    {
+     "ru": "Да, я мно́го чита́ю.",
+     "en": "Yes, I read a lot.",
+     "who": "A"
+    },
+    {
+     "ru": "Каки́е кни́ги ты лю́бишь?",
+     "en": "What kind of books do you like?",
+     "who": "B"
+    },
+    {
+     "ru": "Детекти́вы и фанта́стику.",
+     "en": "Detective stories and science fiction.",
+     "who": "A"
+    },
+    {
+     "ru": "А я люблю́ гуля́ть в па́рке.",
+     "en": "And I like walking in the park.",
+     "who": "B"
+    },
+    {
+     "ru": "Пойдём гуля́ть в суббо́ту?",
+     "en": "Shall we go for a walk on Saturday?",
+     "who": "A"
+    },
+    {
+     "ru": "Дава́й!",
+     "en": "Let's!",
+     "who": "B"
+    }
+   ]
+  },
+  {
+   "id": "l021",
+   "title": "On the phone",
+   "level": "A1",
+   "kind": "dialogue",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Алло́!",
+     "en": "Hello?",
+     "who": "A"
+    },
+    {
+     "ru": "Алло́, э́то Ната́ша? Э́то Ди́ма.",
+     "en": "Hello, is that Natasha? It's Dima.",
+     "who": "B"
+    },
+    {
+     "ru": "Приве́т, Ди́ма!",
+     "en": "Hi, Dima!",
+     "who": "A"
+    },
+    {
+     "ru": "Что ты де́лаешь?",
+     "en": "What are you doing?",
+     "who": "B"
+    },
+    {
+     "ru": "Ничего́, смотрю́ фильм.",
+     "en": "Nothing, watching a film.",
+     "who": "A"
+    },
+    {
+     "ru": "Хо́чешь пойти́ в кафе́?",
+     "en": "Do you want to go to a café?",
+     "who": "B"
+    },
+    {
+     "ru": "Когда́?",
+     "en": "When?",
+     "who": "A"
+    },
+    {
+     "ru": "Че́рез час.",
+     "en": "In an hour.",
+     "who": "B"
+    },
+    {
+     "ru": "Хорошо́, дава́й.",
+     "en": "OK, let's.",
+     "who": "A"
+    },
+    {
+     "ru": "Тогда́ до встре́чи!",
+     "en": "See you then!",
+     "who": "B"
+    }
+   ]
+  },
+  {
+   "id": "l022",
+   "title": "At the hotel",
+   "level": "A1",
+   "kind": "dialogue",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "До́брый ве́чер. У меня́ заброни́рован но́мер.",
+     "en": "Good evening. I have a room booked.",
+     "who": "A"
+    },
+    {
+     "ru": "Ва́ша фами́лия?",
+     "en": "Your surname?",
+     "who": "B"
+    },
+    {
+     "ru": "Смит. Джон Смит.",
+     "en": "Smith. John Smith.",
+     "who": "A"
+    },
+    {
+     "ru": "Да, есть. Но́мер на две но́чи.",
+     "en": "Yes, here it is. A room for two nights.",
+     "who": "B"
+    },
+    {
+     "ru": "За́втрак включён?",
+     "en": "Is breakfast included?",
+     "who": "A"
+    },
+    {
+     "ru": "Да, за́втрак с семи́ до десяти́.",
+     "en": "Yes, breakfast is from seven to ten.",
+     "who": "B"
+    },
+    {
+     "ru": "Здесь есть вайфа́й?",
+     "en": "Is there wifi here?",
+     "who": "A"
+    },
+    {
+     "ru": "Да, паро́ль на ка́рточке.",
+     "en": "Yes, the password is on the card.",
+     "who": "B"
+    },
+    {
+     "ru": "Вот ваш ключ. Ко́мната три́ста пять.",
+     "en": "Here's your key. Room three hundred and five.",
+     "who": "B"
+    },
+    {
+     "ru": "Спаси́бо!",
+     "en": "Thank you!",
+     "who": "A"
+    }
+   ]
+  },
+  {
+   "id": "l023",
+   "title": "Weekend plans",
+   "level": "A1",
+   "kind": "dialogue",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Что ты бу́дешь де́лать в выходны́е?",
+     "en": "What will you do at the weekend?",
+     "who": "A"
+    },
+    {
+     "ru": "В суббо́ту я бу́ду рабо́тать.",
+     "en": "On Saturday I'll be working.",
+     "who": "B"
+    },
+    {
+     "ru": "А в воскресе́нье?",
+     "en": "And on Sunday?",
+     "who": "A"
+    },
+    {
+     "ru": "В воскресе́нье я свобо́ден.",
+     "en": "On Sunday I'm free.",
+     "who": "B"
+    },
+    {
+     "ru": "Пойдём в кино́?",
+     "en": "Shall we go to the cinema?",
+     "who": "A"
+    },
+    {
+     "ru": "Хоро́шая иде́я. Како́й фильм?",
+     "en": "Good idea. Which film?",
+     "who": "B"
+    },
+    {
+     "ru": "Но́вую коме́дию.",
+     "en": "The new comedy.",
+     "who": "A"
+    },
+    {
+     "ru": "Во ско́лько?",
+     "en": "What time?",
+     "who": "B"
+    },
+    {
+     "ru": "В шесть ве́чера.",
+     "en": "At six in the evening.",
+     "who": "A"
+    },
+    {
+     "ru": "Отли́чно, договори́лись.",
+     "en": "Great, it's a deal.",
+     "who": "B"
+    }
+   ]
+  },
+  {
+   "id": "l024",
+   "title": "At the doctor's",
+   "level": "A1",
+   "kind": "dialogue",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Здра́вствуйте, до́ктор.",
+     "en": "Hello, doctor.",
+     "who": "A"
+    },
+    {
+     "ru": "Здра́вствуйте. Что у вас боли́т?",
+     "en": "Hello. What's hurting?",
+     "who": "B"
+    },
+    {
+     "ru": "У меня́ боли́т голова́.",
+     "en": "I have a headache.",
+     "who": "A"
+    },
+    {
+     "ru": "А го́рло боли́т?",
+     "en": "Does your throat hurt?",
+     "who": "B"
+    },
+    {
+     "ru": "Да, немно́го.",
+     "en": "Yes, a little.",
+     "who": "A"
+    },
+    {
+     "ru": "У вас есть температу́ра?",
+     "en": "Do you have a temperature?",
+     "who": "B"
+    },
+    {
+     "ru": "Да, три́дцать во́семь.",
+     "en": "Yes, thirty-eight.",
+     "who": "A"
+    },
+    {
+     "ru": "Э́то просту́да. Пе́йте мно́го ча́я.",
+     "en": "It's a cold. Drink lots of tea.",
+     "who": "B"
+    },
+    {
+     "ru": "И отдыха́йте три дня.",
+     "en": "And rest for three days.",
+     "who": "B"
+    },
+    {
+     "ru": "Спаси́бо, до́ктор.",
+     "en": "Thank you, doctor.",
+     "who": "A"
+    }
+   ]
+  },
+  {
+   "id": "l025",
+   "title": "Seasons",
+   "level": "A1",
+   "kind": "sentences",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "В году́ четы́ре вре́мени го́да.",
+     "en": "There are four seasons in a year.",
+     "who": null
+    },
+    {
+     "ru": "Зимо́й хо́лодно и идёт снег.",
+     "en": "In winter it's cold and it snows.",
+     "who": null
+    },
+    {
+     "ru": "Весно́й тепло́, и всё зелене́ет.",
+     "en": "In spring it's warm and everything turns green.",
+     "who": null
+    },
+    {
+     "ru": "Ле́том жа́рко.",
+     "en": "In summer it's hot.",
+     "who": null
+    },
+    {
+     "ru": "О́сенью ча́сто идёт дождь.",
+     "en": "In autumn it often rains.",
+     "who": null
+    },
+    {
+     "ru": "О́сенью ли́стья жёлтые и кра́сные.",
+     "en": "In autumn the leaves are yellow and red.",
+     "who": null
+    },
+    {
+     "ru": "Ле́том мы е́здим на мо́ре.",
+     "en": "In summer we go to the seaside.",
+     "who": null
+    },
+    {
+     "ru": "Зимо́й де́ти ката́ются на лы́жах.",
+     "en": "In winter children go skiing.",
+     "who": null
+    },
+    {
+     "ru": "Моё люби́мое вре́мя го́да — весна́.",
+     "en": "My favourite season is spring.",
+     "who": null
+    },
+    {
+     "ru": "А како́е твоё люби́мое вре́мя го́да?",
+     "en": "And what's your favourite season?",
+     "who": null
+    }
+   ]
+  },
+  {
+   "id": "l026",
+   "title": "Murka the cat",
+   "level": "A1",
+   "kind": "story",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "У нас до́ма живёт ко́шка.",
+     "en": "A cat lives in our home.",
+     "who": null
+    },
+    {
+     "ru": "Её зову́т Му́рка.",
+     "en": "Her name is Murka.",
+     "who": null
+    },
+    {
+     "ru": "Му́рка се́рая, а ла́пы у неё бе́лые.",
+     "en": "Murka is grey, but her paws are white.",
+     "who": null
+    },
+    {
+     "ru": "Днём она́ спит на дива́не.",
+     "en": "In the daytime she sleeps on the sofa.",
+     "who": null
+    },
+    {
+     "ru": "Ве́чером она́ игра́ет с мя́чиком.",
+     "en": "In the evening she plays with a little ball.",
+     "who": null
+    },
+    {
+     "ru": "Му́рка лю́бит молоко́ и ры́бу.",
+     "en": "Murka loves milk and fish.",
+     "who": null
+    },
+    {
+     "ru": "Она́ не лю́бит соба́к.",
+     "en": "She doesn't like dogs.",
+     "who": null
+    },
+    {
+     "ru": "Когда́ идёт дождь, Му́рка сиди́т у окна́.",
+     "en": "When it rains, Murka sits by the window.",
+     "who": null
+    },
+    {
+     "ru": "Она́ смо́трит на у́лицу и молчи́т.",
+     "en": "She looks out at the street and is silent.",
+     "who": null
+    },
+    {
+     "ru": "Но́чью она́ спит со мной.",
+     "en": "At night she sleeps with me.",
+     "who": null
+    },
+    {
+     "ru": "Я о́чень люблю́ мою́ Му́рку.",
+     "en": "I love my Murka very much.",
+     "who": null
+    }
+   ]
+  },
+  {
+   "id": "l027",
+   "title": "Anna's morning",
+   "level": "A1",
+   "kind": "story",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "А́нна живёт в большо́м го́роде.",
+     "en": "Anna lives in a big city.",
+     "who": null
+    },
+    {
+     "ru": "Ка́ждое у́тро она́ встаёт в шесть часо́в.",
+     "en": "Every morning she gets up at six o'clock.",
+     "who": null
+    },
+    {
+     "ru": "Она́ пьёт ко́фе и ест бутербро́д.",
+     "en": "She drinks coffee and eats a sandwich.",
+     "who": null
+    },
+    {
+     "ru": "Пото́м она́ слу́шает но́вости по ра́дио.",
+     "en": "Then she listens to the news on the radio.",
+     "who": null
+    },
+    {
+     "ru": "В семь часо́в А́нна выхо́дит из до́ма.",
+     "en": "At seven o'clock Anna leaves the house.",
+     "who": null
+    },
+    {
+     "ru": "Она́ идёт на остано́вку.",
+     "en": "She walks to the bus stop.",
+     "who": null
+    },
+    {
+     "ru": "Авто́бус прихо́дит че́рез пять мину́т.",
+     "en": "The bus comes five minutes later.",
+     "who": null
+    },
+    {
+     "ru": "В авто́бусе А́нна чита́ет кни́гу.",
+     "en": "On the bus Anna reads a book.",
+     "who": null
+    },
+    {
+     "ru": "Сего́дня кни́га о́чень интере́сная.",
+     "en": "Today the book is very interesting.",
+     "who": null
+    },
+    {
+     "ru": "А́нна чита́ет и забыва́ет вы́йти!",
+     "en": "Anna reads and forgets to get off!",
+     "who": null
+    },
+    {
+     "ru": "Она́ опа́здывает на рабо́ту на два́дцать мину́т.",
+     "en": "She is twenty minutes late for work.",
+     "who": null
+    }
+   ]
+  },
+  {
+   "id": "l028",
+   "title": "At the market",
+   "level": "A1",
+   "kind": "story",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "В суббо́ту мы с ма́мой идём на ры́нок.",
+     "en": "On Saturday Mum and I go to the market.",
+     "who": null
+    },
+    {
+     "ru": "На ры́нке мно́го люде́й.",
+     "en": "There are a lot of people at the market.",
+     "who": null
+    },
+    {
+     "ru": "Там продаю́т о́вощи, фру́кты, мя́со и ры́бу.",
+     "en": "They sell vegetables, fruit, meat and fish there.",
+     "who": null
+    },
+    {
+     "ru": "Ма́ма покупа́ет карто́шку и морко́вь.",
+     "en": "Mum buys potatoes and carrots.",
+     "who": null
+    },
+    {
+     "ru": "Я выбира́ю я́блоки.",
+     "en": "I choose apples.",
+     "who": null
+    },
+    {
+     "ru": "Я́блоки кра́сные и сла́дкие.",
+     "en": "The apples are red and sweet.",
+     "who": null
+    },
+    {
+     "ru": "Продаве́ц даёт мне одно́ я́блоко беспла́тно.",
+     "en": "The seller gives me one apple for free.",
+     "who": null
+    },
+    {
+     "ru": "Я говорю́ ему́: «Спаси́бо!»",
+     "en": "I say to him, 'Thank you!'",
+     "who": null
+    },
+    {
+     "ru": "Пото́м мы покупа́ем све́жий хлеб.",
+     "en": "Then we buy fresh bread.",
+     "who": null
+    },
+    {
+     "ru": "Су́мки о́чень тяжёлые.",
+     "en": "The bags are very heavy.",
+     "who": null
+    },
+    {
+     "ru": "Домо́й мы е́дем на такси́.",
+     "en": "We take a taxi home.",
+     "who": null
+    }
+   ]
+  },
+  {
+   "id": "l029",
+   "title": "What I did yesterday",
+   "level": "A2",
+   "kind": "sentences",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Вчера́ я встал ра́но.",
+     "en": "Yesterday I got up early.",
+     "who": null
+    },
+    {
+     "ru": "У́тром я ходи́л в спортза́л.",
+     "en": "In the morning I went to the gym.",
+     "who": null
+    },
+    {
+     "ru": "Пото́м я поза́втракал в кафе́.",
+     "en": "Then I had breakfast in a café.",
+     "who": null
+    },
+    {
+     "ru": "Днём я рабо́тал до́ма.",
+     "en": "In the afternoon I worked from home.",
+     "who": null
+    },
+    {
+     "ru": "Я написа́л три письма́.",
+     "en": "I wrote three letters.",
+     "who": null
+    },
+    {
+     "ru": "Ве́чером ко мне пришли́ друзья́.",
+     "en": "In the evening some friends came round.",
+     "who": null
+    },
+    {
+     "ru": "Мы вме́сте пригото́вили у́жин.",
+     "en": "We cooked dinner together.",
+     "who": null
+    },
+    {
+     "ru": "Мы до́лго разгова́ривали и смея́лись.",
+     "en": "We talked and laughed for a long time.",
+     "who": null
+    },
+    {
+     "ru": "Друзья́ ушли́ в по́лночь.",
+     "en": "My friends left at midnight.",
+     "who": null
+    },
+    {
+     "ru": "Э́то был хоро́ший день.",
+     "en": "It was a good day.",
+     "who": null
+    }
+   ]
+  },
+  {
+   "id": "l030",
+   "title": "A summer holiday",
+   "level": "A2",
+   "kind": "sentences",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Про́шлым ле́том мы е́здили на юг.",
+     "en": "Last summer we went down south.",
+     "who": null
+    },
+    {
+     "ru": "Мы жи́ли в ма́ленькой гости́нице у мо́ря.",
+     "en": "We stayed in a small hotel by the sea.",
+     "who": null
+    },
+    {
+     "ru": "Ка́ждый день мы пла́вали и загора́ли.",
+     "en": "Every day we swam and sunbathed.",
+     "who": null
+    },
+    {
+     "ru": "Вода́ была́ тёплая и чи́стая.",
+     "en": "The water was warm and clean.",
+     "who": null
+    },
+    {
+     "ru": "Одна́жды мы подняли́сь на го́ру.",
+     "en": "One day we climbed a mountain.",
+     "who": null
+    },
+    {
+     "ru": "Отту́да был прекра́сный вид.",
+     "en": "There was a wonderful view from there.",
+     "who": null
+    },
+    {
+     "ru": "Ве́чером мы у́жинали в рестора́не.",
+     "en": "In the evening we had dinner in a restaurant.",
+     "who": null
+    },
+    {
+     "ru": "Там гото́вили о́чень вку́сную ры́бу.",
+     "en": "They cooked very tasty fish there.",
+     "who": null
+    },
+    {
+     "ru": "Мы отдыха́ли две неде́ли.",
+     "en": "We were on holiday for two weeks.",
+     "who": null
+    },
+    {
+     "ru": "Я хочу́ пое́хать туда́ сно́ва.",
+     "en": "I want to go there again.",
+     "who": null
+    }
+   ]
+  },
+  {
+   "id": "l031",
+   "title": "In a restaurant",
+   "level": "A2",
+   "kind": "dialogue",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "До́брый ве́чер! У вас есть свобо́дный сто́лик?",
+     "en": "Good evening! Do you have a free table?",
+     "who": "A"
+    },
+    {
+     "ru": "Да, проходи́те, пожа́луйста. Вот меню́.",
+     "en": "Yes, come in please. Here is the menu.",
+     "who": "B"
+    },
+    {
+     "ru": "Что вы нам посове́туете?",
+     "en": "What would you recommend?",
+     "who": "A"
+    },
+    {
+     "ru": "Попро́буйте на́ши пельме́ни, они́ дома́шние.",
+     "en": "Try our pelmeni, they're homemade.",
+     "who": "B"
+    },
+    {
+     "ru": "Хорошо́. И сала́т из помидо́ров.",
+     "en": "All right. And a tomato salad.",
+     "who": "A"
+    },
+    {
+     "ru": "Что бу́дете пить?",
+     "en": "What will you have to drink?",
+     "who": "B"
+    },
+    {
+     "ru": "Во́ду без га́за, пожа́луйста.",
+     "en": "Still water, please.",
+     "who": "A"
+    },
+    {
+     "ru": "Извини́те, суп совсе́м холо́дный.",
+     "en": "Excuse me, the soup is quite cold.",
+     "who": "A"
+    },
+    {
+     "ru": "Прости́те! Сейча́с принесу́ горя́чий.",
+     "en": "I'm sorry! I'll bring a hot one right away.",
+     "who": "B"
+    },
+    {
+     "ru": "Принеси́те, пожа́луйста, счёт.",
+     "en": "Could you bring the bill, please?",
+     "who": "A"
+    }
+   ]
+  },
+  {
+   "id": "l032",
+   "title": "A birthday",
+   "level": "A2",
+   "kind": "dialogue",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "С днём рожде́ния! Э́то тебе́.",
+     "en": "Happy birthday! This is for you.",
+     "who": "A"
+    },
+    {
+     "ru": "Спаси́бо! Како́й краси́вый пода́рок!",
+     "en": "Thank you! What a lovely present!",
+     "who": "B"
+    },
+    {
+     "ru": "Ско́лько тебе́ испо́лнилось?",
+     "en": "How old are you now?",
+     "who": "A"
+    },
+    {
+     "ru": "Три́дцать. Да́же не ве́рится!",
+     "en": "Thirty. I can hardly believe it!",
+     "who": "B"
+    },
+    {
+     "ru": "Кого́ ты пригласи́ла?",
+     "en": "Who did you invite?",
+     "who": "A"
+    },
+    {
+     "ru": "Всех друзе́й с рабо́ты и сосе́дей.",
+     "en": "All my friends from work and the neighbours.",
+     "who": "B"
+    },
+    {
+     "ru": "А торт ты сама́ испекла́?",
+     "en": "Did you bake the cake yourself?",
+     "who": "A"
+    },
+    {
+     "ru": "Нет, его́ испекла́ моя́ ма́ма.",
+     "en": "No, my mum baked it.",
+     "who": "B"
+    },
+    {
+     "ru": "Жела́ю тебе́ сча́стья и здоро́вья!",
+     "en": "I wish you happiness and good health!",
+     "who": "A"
+    },
+    {
+     "ru": "Спаси́бо, что пришёл!",
+     "en": "Thanks for coming!",
+     "who": "B"
+    }
+   ]
+  },
+  {
+   "id": "l033",
+   "title": "At the railway station",
+   "level": "A2",
+   "kind": "dialogue",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Мне ну́жен биле́т до Санкт-Петербу́рга.",
+     "en": "I need a ticket to St Petersburg.",
+     "who": "A"
+    },
+    {
+     "ru": "На како́е число́?",
+     "en": "For what date?",
+     "who": "B"
+    },
+    {
+     "ru": "На пя́тницу, на у́тро.",
+     "en": "For Friday morning.",
+     "who": "A"
+    },
+    {
+     "ru": "Есть по́езд в семь со́рок.",
+     "en": "There is a train at seven forty.",
+     "who": "B"
+    },
+    {
+     "ru": "Ско́лько вре́мени он идёт?",
+     "en": "How long does it take?",
+     "who": "A"
+    },
+    {
+     "ru": "Четы́ре часа́.",
+     "en": "Four hours.",
+     "who": "B"
+    },
+    {
+     "ru": "Хорошо́. Оди́н биле́т, пожа́луйста.",
+     "en": "Good. One ticket, please.",
+     "who": "A"
+    },
+    {
+     "ru": "Вам ме́сто у окна́?",
+     "en": "Would you like a window seat?",
+     "who": "B"
+    },
+    {
+     "ru": "Да, е́сли мо́жно.",
+     "en": "Yes, if possible.",
+     "who": "A"
+    },
+    {
+     "ru": "По́езд отправля́ется с тре́тьей платфо́рмы.",
+     "en": "The train leaves from platform three.",
+     "who": "B"
+    }
+   ]
+  },
+  {
+   "id": "l034",
+   "title": "Renting a flat",
+   "level": "A2",
+   "kind": "dialogue",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Здра́вствуйте, я звоню́ по объявле́нию.",
+     "en": "Hello, I'm calling about the advert.",
+     "who": "A"
+    },
+    {
+     "ru": "Да, кварти́ра ещё свобо́дна.",
+     "en": "Yes, the flat is still available.",
+     "who": "B"
+    },
+    {
+     "ru": "Ско́лько в ней ко́мнат?",
+     "en": "How many rooms does it have?",
+     "who": "A"
+    },
+    {
+     "ru": "Две ко́мнаты и больша́я ку́хня.",
+     "en": "Two rooms and a big kitchen.",
+     "who": "B"
+    },
+    {
+     "ru": "На како́м этаже́?",
+     "en": "Which floor is it on?",
+     "who": "A"
+    },
+    {
+     "ru": "На пя́том. В до́ме есть лифт.",
+     "en": "The fifth. The building has a lift.",
+     "who": "B"
+    },
+    {
+     "ru": "Ско́лько сто́ит в ме́сяц?",
+     "en": "How much is it per month?",
+     "who": "A"
+    },
+    {
+     "ru": "Со́рок ты́сяч плюс электри́чество.",
+     "en": "Forty thousand plus electricity.",
+     "who": "B"
+    },
+    {
+     "ru": "Мо́жно посмотре́ть её за́втра?",
+     "en": "Can I see it tomorrow?",
+     "who": "A"
+    },
+    {
+     "ru": "Да, приходи́те в шесть часо́в.",
+     "en": "Yes, come at six o'clock.",
+     "who": "B"
+    }
+   ]
+  },
+  {
+   "id": "l035",
+   "title": "Studying at university",
+   "level": "A2",
+   "kind": "sentences",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Я учу́сь в университе́те на второ́м ку́рсе.",
+     "en": "I'm a second-year student at university.",
+     "who": null
+    },
+    {
+     "ru": "Я изуча́ю психоло́гию.",
+     "en": "I study psychology.",
+     "who": null
+    },
+    {
+     "ru": "Ле́кции начина́ются в де́вять утра́.",
+     "en": "Lectures start at nine in the morning.",
+     "who": null
+    },
+    {
+     "ru": "Бо́льше всего́ мне нра́вится социа́льная психоло́гия.",
+     "en": "I like social psychology most of all.",
+     "who": null
+    },
+    {
+     "ru": "Я ча́сто занима́юсь в библиоте́ке.",
+     "en": "I often study in the library.",
+     "who": null
+    },
+    {
+     "ru": "Ско́ро у нас бу́дет экза́мен.",
+     "en": "We'll have an exam soon.",
+     "who": null
+    },
+    {
+     "ru": "Я до́лжен прочита́ть мно́го стате́й.",
+     "en": "I have to read a lot of articles.",
+     "who": null
+    },
+    {
+     "ru": "Иногда́ я пишу́ эссе́ всю ночь.",
+     "en": "Sometimes I write essays all night.",
+     "who": null
+    },
+    {
+     "ru": "Наш преподава́тель объясня́ет о́чень поня́тно.",
+     "en": "Our lecturer explains things very clearly.",
+     "who": null
+    },
+    {
+     "ru": "По́сле учёбы я хочу́ рабо́тать в больни́це.",
+     "en": "After my studies I want to work in a hospital.",
+     "who": null
+    }
+   ]
+  },
+  {
+   "id": "l036",
+   "title": "A working day",
+   "level": "A2",
+   "kind": "sentences",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Мой рабо́чий день начина́ется в во́семь.",
+     "en": "My working day starts at eight.",
+     "who": null
+    },
+    {
+     "ru": "Снача́ла я проверя́ю по́чту.",
+     "en": "First I check my email.",
+     "who": null
+    },
+    {
+     "ru": "Пото́м я отвеча́ю на звонки́.",
+     "en": "Then I answer phone calls.",
+     "who": null
+    },
+    {
+     "ru": "В де́сять у нас совеща́ние.",
+     "en": "At ten we have a meeting.",
+     "who": null
+    },
+    {
+     "ru": "Я запи́сываю пацие́нтов на приём.",
+     "en": "I book patients in for appointments.",
+     "who": null
+    },
+    {
+     "ru": "Иногда́ быва́ет о́чень мно́го рабо́ты.",
+     "en": "Sometimes there's a lot of work.",
+     "who": null
+    },
+    {
+     "ru": "В обе́д я ем бутербро́д за столо́м.",
+     "en": "At lunchtime I eat a sandwich at my desk.",
+     "who": null
+    },
+    {
+     "ru": "Мои́ колле́ги о́чень дру́жные.",
+     "en": "My colleagues get on very well.",
+     "who": null
+    },
+    {
+     "ru": "Я зака́нчиваю рабо́ту в полови́не пя́того.",
+     "en": "I finish work at half past four.",
+     "who": null
+    },
+    {
+     "ru": "Домо́й я е́ду на по́езде.",
+     "en": "I go home by train.",
+     "who": null
+    }
+   ]
+  },
+  {
+   "id": "l037",
+   "title": "Sport",
+   "level": "A2",
+   "kind": "dialogue",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Ты занима́ешься спо́ртом?",
+     "en": "Do you do any sport?",
+     "who": "A"
+    },
+    {
+     "ru": "Да, три ра́за в неде́лю я хожу́ в спортза́л.",
+     "en": "Yes, I go to the gym three times a week.",
+     "who": "B"
+    },
+    {
+     "ru": "А что ты там де́лаешь?",
+     "en": "And what do you do there?",
+     "who": "A"
+    },
+    {
+     "ru": "Поднима́ю шта́нгу и бе́гаю.",
+     "en": "I lift weights and run.",
+     "who": "B"
+    },
+    {
+     "ru": "А я ра́ньше пла́вал, но бро́сил.",
+     "en": "I used to swim, but I gave it up.",
+     "who": "A"
+    },
+    {
+     "ru": "Почему́?",
+     "en": "Why?",
+     "who": "B"
+    },
+    {
+     "ru": "Не бы́ло вре́мени.",
+     "en": "I didn't have time.",
+     "who": "A"
+    },
+    {
+     "ru": "Дава́й бе́гать вме́сте по утра́м!",
+     "en": "Let's go running together in the mornings!",
+     "who": "B"
+    },
+    {
+     "ru": "Во ско́лько?",
+     "en": "What time?",
+     "who": "A"
+    },
+    {
+     "ru": "В шесть. Э́то не сли́шком ра́но?",
+     "en": "At six. That's not too early, is it?",
+     "who": "B"
+    },
+    {
+     "ru": "Для меня́ ра́но, но я попро́бую.",
+     "en": "It's early for me, but I'll try.",
+     "who": "A"
+    }
+   ]
+  },
+  {
+   "id": "l038",
+   "title": "Cooking blini",
+   "level": "A2",
+   "kind": "sentences",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Сего́дня я гото́влю блины́.",
+     "en": "Today I'm making blini.",
+     "who": null
+    },
+    {
+     "ru": "Мне нужны́ молоко́, я́йца, мука́ и са́хар.",
+     "en": "I need milk, eggs, flour and sugar.",
+     "who": null
+    },
+    {
+     "ru": "Снача́ла я сме́шиваю я́йца с са́харом.",
+     "en": "First I mix the eggs with the sugar.",
+     "who": null
+    },
+    {
+     "ru": "Пото́м добавля́ю молоко́ и муку́.",
+     "en": "Then I add the milk and the flour.",
+     "who": null
+    },
+    {
+     "ru": "Те́сто должно́ быть жи́дким.",
+     "en": "The batter should be runny.",
+     "who": null
+    },
+    {
+     "ru": "Я нагрева́ю сковоро́дку и налива́ю немно́го ма́сла.",
+     "en": "I heat the frying pan and pour in a little oil.",
+     "who": null
+    },
+    {
+     "ru": "Ка́ждый блин я жа́рю одну́ мину́ту с ка́ждой стороны́.",
+     "en": "I fry each blin for one minute on each side.",
+     "who": null
+    },
+    {
+     "ru": "Пе́рвый блин обы́чно получа́ется ко́мом.",
+     "en": "The first blin usually comes out lumpy.",
+     "who": null
+    },
+    {
+     "ru": "Блины́ едя́т со смета́ной и́ли с варе́ньем.",
+     "en": "Blini are eaten with sour cream or with jam.",
+     "who": null
+    },
+    {
+     "ru": "Приходи́те в го́сти, бу́дем пить чай с блина́ми!",
+     "en": "Come round, we'll have tea with blini!",
+     "who": null
+    }
+   ]
+  },
+  {
+   "id": "l039",
+   "title": "A lost bag",
+   "level": "A2",
+   "kind": "dialogue",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Помоги́те, пожа́луйста! Я потеря́л су́мку.",
+     "en": "Please help! I've lost my bag.",
+     "who": "A"
+    },
+    {
+     "ru": "Где вы её потеря́ли?",
+     "en": "Where did you lose it?",
+     "who": "B"
+    },
+    {
+     "ru": "Наве́рное, в авто́бусе.",
+     "en": "Probably on the bus.",
+     "who": "A"
+    },
+    {
+     "ru": "Кака́я у вас су́мка?",
+     "en": "What does your bag look like?",
+     "who": "B"
+    },
+    {
+     "ru": "Чёрная, ко́жаная, не о́чень больша́я.",
+     "en": "Black, leather, not very big.",
+     "who": "A"
+    },
+    {
+     "ru": "Что бы́ло в су́мке?",
+     "en": "What was in the bag?",
+     "who": "B"
+    },
+    {
+     "ru": "Кошелёк, па́спорт и ключи́.",
+     "en": "My wallet, passport and keys.",
+     "who": "A"
+    },
+    {
+     "ru": "Подожди́те мину́ту, я позвоню́ в бюро́ нахо́док.",
+     "en": "Wait a minute, I'll call the lost property office.",
+     "who": "B"
+    },
+    {
+     "ru": "Вам повезло́! Ва́шу су́мку нашли́.",
+     "en": "You're in luck! They've found your bag.",
+     "who": "B"
+    },
+    {
+     "ru": "Како́е сча́стье! Спаси́бо вам огро́мное!",
+     "en": "What a relief! Thank you so much!",
+     "who": "A"
+    }
+   ]
+  },
+  {
+   "id": "l040",
+   "title": "Plans and the forecast",
+   "level": "A2",
+   "kind": "dialogue",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Ты ви́дел прогно́з пого́ды на за́втра?",
+     "en": "Have you seen the weather forecast for tomorrow?",
+     "who": "A"
+    },
+    {
+     "ru": "Да, обеща́ют дождь весь день.",
+     "en": "Yes, they're saying rain all day.",
+     "who": "B"
+    },
+    {
+     "ru": "Жаль! Мы хоте́ли пое́хать за го́род.",
+     "en": "What a shame! We wanted to go out of town.",
+     "who": "A"
+    },
+    {
+     "ru": "Мо́жно пое́хать в суббо́ту. Бу́дет со́лнце.",
+     "en": "You could go on Saturday. It'll be sunny.",
+     "who": "B"
+    },
+    {
+     "ru": "А кака́я бу́дет температу́ра?",
+     "en": "And what will the temperature be?",
+     "who": "A"
+    },
+    {
+     "ru": "О́коло двадцати́ пяти́ гра́дусов.",
+     "en": "Around twenty-five degrees.",
+     "who": "B"
+    },
+    {
+     "ru": "Отли́чно. Тогда́ за́втра пойдём в музе́й.",
+     "en": "Great. Then tomorrow we'll go to a museum.",
+     "who": "A"
+    },
+    {
+     "ru": "Хоро́шая мысль. Возьми́ зонт!",
+     "en": "Good thinking. Take an umbrella!",
+     "who": "B"
+    }
+   ]
+  },
+  {
+   "id": "l041",
+   "title": "Meeting an old friend",
+   "level": "A2",
+   "kind": "dialogue",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Ка́тя? Э́то ты? Ско́лько лет, ско́лько зим!",
+     "en": "Katya? Is that you? Long time no see!",
+     "who": "A"
+    },
+    {
+     "ru": "Ми́ша! Я тебя́ сра́зу не узна́ла!",
+     "en": "Misha! I didn't recognise you at first!",
+     "who": "B"
+    },
+    {
+     "ru": "Мы не ви́делись лет де́сять!",
+     "en": "We haven't seen each other for about ten years!",
+     "who": "A"
+    },
+    {
+     "ru": "Где ты сейча́с живёшь?",
+     "en": "Where do you live now?",
+     "who": "B"
+    },
+    {
+     "ru": "В Ло́ндоне. Я перее́хал туда́ пять лет наза́д.",
+     "en": "In London. I moved there five years ago.",
+     "who": "A"
+    },
+    {
+     "ru": "А чем ты занима́ешься?",
+     "en": "And what do you do?",
+     "who": "B"
+    },
+    {
+     "ru": "Рабо́таю в ба́нке. А ты?",
+     "en": "I work in a bank. And you?",
+     "who": "A"
+    },
+    {
+     "ru": "Я ста́ла врачо́м, как мечта́ла.",
+     "en": "I became a doctor, as I'd dreamed.",
+     "who": "B"
+    },
+    {
+     "ru": "Дава́й обменя́емся телефо́нами.",
+     "en": "Let's swap phone numbers.",
+     "who": "A"
+    },
+    {
+     "ru": "Обяза́тельно! На́до встре́титься и поговори́ть.",
+     "en": "Definitely! We must meet up and have a chat.",
+     "who": "B"
+    }
+   ]
+  },
+  {
+   "id": "l042",
+   "title": "Moving to another city",
+   "level": "A2",
+   "kind": "sentences",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "В сле́дующем году́ я переезжа́ю в другу́ю страну́.",
+     "en": "Next year I'm moving to another country.",
+     "who": null
+    },
+    {
+     "ru": "Там живу́т мои́ роди́тели.",
+     "en": "My parents live there.",
+     "who": null
+    },
+    {
+     "ru": "Снача́ла я бу́ду жить у них.",
+     "en": "At first I'll live with them.",
+     "who": null
+    },
+    {
+     "ru": "Мне придётся иска́ть но́вую рабо́ту.",
+     "en": "I'll have to look for a new job.",
+     "who": null
+    },
+    {
+     "ru": "Я немно́го волну́юсь, но о́чень рад.",
+     "en": "I'm a bit nervous, but very happy.",
+     "who": null
+    },
+    {
+     "ru": "По доро́ге я хочу́ посети́ть Япо́нию.",
+     "en": "On the way I want to visit Japan.",
+     "who": null
+    },
+    {
+     "ru": "Я уже́ на́чал собира́ть ве́щи.",
+     "en": "I've already started packing.",
+     "who": null
+    },
+    {
+     "ru": "Кни́ги я отда́м друзья́м.",
+     "en": "I'll give my books to friends.",
+     "who": null
+    },
+    {
+     "ru": "Мне бу́дет не хвата́ть мои́х колле́г.",
+     "en": "I'll miss my colleagues.",
+     "who": null
+    },
+    {
+     "ru": "Но я бу́ду ча́сто звони́ть им.",
+     "en": "But I'll call them often.",
+     "who": null
+    }
+   ]
+  },
+  {
+   "id": "l043",
+   "title": "A letter to a friend",
+   "level": "A2",
+   "kind": "sentences",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Дорога́я Ле́на!",
+     "en": "Dear Lena,",
+     "who": null
+    },
+    {
+     "ru": "Спаси́бо за твоё письмо́.",
+     "en": "Thank you for your letter.",
+     "who": null
+    },
+    {
+     "ru": "Извини́, что я до́лго не отвеча́л.",
+     "en": "Sorry I took so long to reply.",
+     "who": null
+    },
+    {
+     "ru": "У меня́ бы́ло о́чень мно́го рабо́ты.",
+     "en": "I've had a lot of work on.",
+     "who": null
+    },
+    {
+     "ru": "Сейча́с у нас ле́то, и о́чень жа́рко.",
+     "en": "It's summer here now, and very hot.",
+     "who": null
+    },
+    {
+     "ru": "В выходны́е я ча́сто хожу́ на пляж.",
+     "en": "At weekends I often go to the beach.",
+     "who": null
+    },
+    {
+     "ru": "Я продолжа́ю учи́ть ру́сский язы́к.",
+     "en": "I'm still learning Russian.",
+     "who": null
+    },
+    {
+     "ru": "Тепе́рь я могу́ чита́ть просты́е расска́зы.",
+     "en": "Now I can read simple stories.",
+     "who": null
+    },
+    {
+     "ru": "Пиши́ мне, как у тебя́ дела́.",
+     "en": "Write and tell me how you're doing.",
+     "who": null
+    },
+    {
+     "ru": "Обнима́ю, твой друг Том.",
+     "en": "Hugs, your friend Tom.",
+     "who": null
+    }
+   ]
+  },
+  {
+   "id": "l044",
+   "title": "A postcard from Sydney",
+   "level": "A2",
+   "kind": "story",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Приве́т, Пе́тя!",
+     "en": "Hi, Petya!",
+     "who": null
+    },
+    {
+     "ru": "Пишу́ тебе́ из Си́днея.",
+     "en": "I'm writing to you from Sydney.",
+     "who": null
+    },
+    {
+     "ru": "Здесь сейча́с дека́брь, но о́чень жа́рко.",
+     "en": "It's December here now, but it's very hot.",
+     "who": null
+    },
+    {
+     "ru": "Вчера́ бы́ло три́дцать пять гра́дусов!",
+     "en": "Yesterday it was thirty-five degrees!",
+     "who": null
+    },
+    {
+     "ru": "У́тром я ходи́л на пляж Бо́нди.",
+     "en": "In the morning I went to Bondi Beach.",
+     "who": null
+    },
+    {
+     "ru": "Вода́ в океа́не была́ холо́дная, но я пла́вал.",
+     "en": "The ocean water was cold, but I swam.",
+     "who": null
+    },
+    {
+     "ru": "Днём я гуля́л о́коло о́перного теа́тра.",
+     "en": "In the afternoon I walked around near the opera house.",
+     "who": null
+    },
+    {
+     "ru": "Там о́чень краси́во, осо́бенно ве́чером.",
+     "en": "It's very beautiful there, especially in the evening.",
+     "who": null
+    },
+    {
+     "ru": "Лю́ди здесь весёлые и дружелю́бные.",
+     "en": "The people here are cheerful and friendly.",
+     "who": null
+    },
+    {
+     "ru": "Но́вый год я бу́ду встреча́ть на пля́же.",
+     "en": "I'll be seeing in the New Year on the beach.",
+     "who": null
+    },
+    {
+     "ru": "Жа́лко, что тебя́ нет здесь.",
+     "en": "It's a pity you aren't here.",
+     "who": null
+    },
+    {
+     "ru": "До встре́чи в Москве́!",
+     "en": "See you in Moscow!",
+     "who": null
+    }
+   ]
+  },
+  {
+   "id": "l045",
+   "title": "The new flat",
+   "level": "A2",
+   "kind": "story",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Ме́сяц наза́д И́горь и Све́та купи́ли кварти́ру.",
+     "en": "A month ago Igor and Sveta bought a flat.",
+     "who": null
+    },
+    {
+     "ru": "Кварти́ра была́ ста́рая и гря́зная.",
+     "en": "The flat was old and dirty.",
+     "who": null
+    },
+    {
+     "ru": "Все выходны́е они́ де́лали ремо́нт.",
+     "en": "They spent every weekend renovating.",
+     "who": null
+    },
+    {
+     "ru": "И́горь покра́сил сте́ны в све́тлый цвет.",
+     "en": "Igor painted the walls a light colour.",
+     "who": null
+    },
+    {
+     "ru": "Све́та вы́брала но́вые што́ры.",
+     "en": "Sveta chose new curtains.",
+     "who": null
+    },
+    {
+     "ru": "Друзья́ помогли́ им принести́ дива́н.",
+     "en": "Friends helped them carry in a sofa.",
+     "who": null
+    },
+    {
+     "ru": "Дива́н был тако́й большо́й, что не проходи́л в дверь.",
+     "en": "The sofa was so big that it wouldn't go through the door.",
+     "who": null
+    },
+    {
+     "ru": "Они́ до́лго ду́мали, что де́лать.",
+     "en": "They spent a long time thinking about what to do.",
+     "who": null
+    },
+    {
+     "ru": "Наконе́ц они́ по́дняли его́ че́рез окно́.",
+     "en": "In the end they lifted it in through the window.",
+     "who": null
+    },
+    {
+     "ru": "Сосе́ди смотре́ли и смея́лись.",
+     "en": "The neighbours watched and laughed.",
+     "who": null
+    },
+    {
+     "ru": "Тепе́рь кварти́ра све́тлая и ую́тная.",
+     "en": "Now the flat is bright and cosy.",
+     "who": null
+    },
+    {
+     "ru": "В суббо́ту И́горь и Све́та пригласи́ли всех на новосе́лье.",
+     "en": "On Saturday Igor and Sveta invited everyone to a housewarming.",
+     "who": null
+    }
+   ]
+  },
+  {
+   "id": "l046",
+   "title": "The night train",
+   "level": "A2",
+   "kind": "story",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Ве́чером Ма́ша се́ла на по́езд в Москве́.",
+     "en": "In the evening Masha got on a train in Moscow.",
+     "who": null
+    },
+    {
+     "ru": "Она́ е́хала в Санкт-Петербу́рг к сестре́.",
+     "en": "She was going to St Petersburg to see her sister.",
+     "who": null
+    },
+    {
+     "ru": "В купе́ бы́ло ещё три челове́ка.",
+     "en": "There were three other people in the compartment.",
+     "who": null
+    },
+    {
+     "ru": "Стару́шка, молодо́й солда́т и мужчи́на с газе́той.",
+     "en": "An old woman, a young soldier and a man with a newspaper.",
+     "who": null
+    },
+    {
+     "ru": "Проводни́ца принесла́ всем чай в стака́нах.",
+     "en": "The attendant brought everyone tea in glasses.",
+     "who": null
+    },
+    {
+     "ru": "Стару́шка доста́ла пирожки́ и угости́ла всех.",
+     "en": "The old woman took out some pies and offered them to everyone.",
+     "who": null
+    },
+    {
+     "ru": "Солда́т расска́зывал смешны́е исто́рии.",
+     "en": "The soldier told funny stories.",
+     "who": null
+    },
+    {
+     "ru": "Мужчи́на с газе́той снача́ла молча́л.",
+     "en": "At first the man with the newspaper was silent.",
+     "who": null
+    },
+    {
+     "ru": "Пото́м он то́же на́чал смея́ться.",
+     "en": "Then he started laughing too.",
+     "who": null
+    },
+    {
+     "ru": "Ма́ша почти́ не спала́, но ей бы́ло ве́село.",
+     "en": "Masha hardly slept, but she had fun.",
+     "who": null
+    },
+    {
+     "ru": "У́тром по́езд пришёл в Петербу́рг.",
+     "en": "In the morning the train arrived in Petersburg.",
+     "who": null
+    },
+    {
+     "ru": "Сестра́ уже́ ждала́ её на платфо́рме.",
+     "en": "Her sister was already waiting for her on the platform.",
+     "who": null
+    }
+   ]
+  },
+  {
+   "id": "l047",
+   "title": "Grandma's pie",
+   "level": "A2",
+   "kind": "story",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Ка́ждое ле́то я жил у ба́бушки в дере́вне.",
+     "en": "Every summer I stayed with my grandmother in the village.",
+     "who": null
+    },
+    {
+     "ru": "У ба́бушки был большо́й сад.",
+     "en": "Grandma had a big garden.",
+     "who": null
+    },
+    {
+     "ru": "В саду́ росли́ я́блони и ви́шни.",
+     "en": "Apple trees and cherry trees grew in the garden.",
+     "who": null
+    },
+    {
+     "ru": "По воскресе́ньям ба́бушка пекла́ пиро́г.",
+     "en": "On Sundays Grandma baked a pie.",
+     "who": null
+    },
+    {
+     "ru": "Я помога́л ей собира́ть ви́шню.",
+     "en": "I helped her pick the cherries.",
+     "who": null
+    },
+    {
+     "ru": "Полови́ну ви́шни я, коне́чно, съеда́л сра́зу.",
+     "en": "Of course, I ate half the cherries straight away.",
+     "who": null
+    },
+    {
+     "ru": "Ба́бушка де́лала вид, что ничего́ не замеча́ет.",
+     "en": "Grandma pretended not to notice anything.",
+     "who": null
+    },
+    {
+     "ru": "Пиро́г пах на весь дом.",
+     "en": "The smell of the pie filled the whole house.",
+     "who": null
+    },
+    {
+     "ru": "Мы пи́ли чай на вера́нде и до́лго разгова́ривали.",
+     "en": "We drank tea on the veranda and talked for a long time.",
+     "who": null
+    },
+    {
+     "ru": "Ба́бушки уже́ нет, но я по́мню её пиро́г.",
+     "en": "Grandma is gone now, but I remember her pie.",
+     "who": null
+    },
+    {
+     "ru": "Тепе́рь я сам пеку́ его́ по её реце́пту.",
+     "en": "Now I bake it myself from her recipe.",
+     "who": null
+    }
+   ]
+  },
+  {
+   "id": "l048",
+   "title": "The umbrella",
+   "level": "A2",
+   "kind": "story",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "У́тром шёл си́льный дождь.",
+     "en": "In the morning it was raining hard.",
+     "who": null
+    },
+    {
+     "ru": "Оле́г взял на рабо́ту ста́рый зонт.",
+     "en": "Oleg took an old umbrella to work.",
+     "who": null
+    },
+    {
+     "ru": "Ве́чером дождь ко́нчился.",
+     "en": "In the evening the rain stopped.",
+     "who": null
+    },
+    {
+     "ru": "Оле́г зашёл в кафе́ и вы́пил ча́шку ко́фе.",
+     "en": "Oleg dropped into a café and had a cup of coffee.",
+     "who": null
+    },
+    {
+     "ru": "Он вы́шел из кафе́ и забы́л там зонт.",
+     "en": "He left the café and forgot his umbrella there.",
+     "who": null
+    },
+    {
+     "ru": "На сле́дующий день опя́ть пошёл дождь.",
+     "en": "The next day it started raining again.",
+     "who": null
+    },
+    {
+     "ru": "Оле́г вспо́мнил про зонт и побежа́л в кафе́.",
+     "en": "Oleg remembered the umbrella and ran to the café.",
+     "who": null
+    },
+    {
+     "ru": "Де́вушка за сто́йкой улыбну́лась и отдала́ ему́ зонт.",
+     "en": "The girl behind the counter smiled and gave him his umbrella.",
+     "who": null
+    },
+    {
+     "ru": "«Вы всегда́ пьёте здесь ко́фе?» — спроси́ла она́.",
+     "en": "'Do you always have coffee here?' she asked.",
+     "who": null
+    },
+    {
+     "ru": "«Тепе́рь — всегда́», — отве́тил Оле́г.",
+     "en": "'From now on, always,' Oleg replied.",
+     "who": null
+    },
+    {
+     "ru": "С тех пор он ча́сто забыва́ет зонт в э́том кафе́.",
+     "en": "Since then he often forgets his umbrella in that café.",
+     "who": null
+    }
+   ]
+  },
+  {
+   "id": "l049",
+   "title": "Winter in the village",
+   "level": "A2",
+   "kind": "story",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Зимо́й в дере́вне о́чень ти́хо.",
+     "en": "In winter it is very quiet in the village.",
+     "who": null
+    },
+    {
+     "ru": "Всё покры́то бе́лым сне́гом.",
+     "en": "Everything is covered in white snow.",
+     "who": null
+    },
+    {
+     "ru": "У́тром де́душка чи́стит доро́жку к до́му.",
+     "en": "In the morning Grandad clears the path to the house.",
+     "who": null
+    },
+    {
+     "ru": "Ба́бушка то́пит пе́чку.",
+     "en": "Grandma lights the stove.",
+     "who": null
+    },
+    {
+     "ru": "В до́ме тепло́ и па́хнет дрова́ми.",
+     "en": "It's warm in the house and smells of firewood.",
+     "who": null
+    },
+    {
+     "ru": "Де́ти ката́ются с го́рки на са́нках.",
+     "en": "The children go sledging down the hill.",
+     "who": null
+    },
+    {
+     "ru": "Пото́м они́ ле́пят снеговика́.",
+     "en": "Then they make a snowman.",
+     "who": null
+    },
+    {
+     "ru": "Вме́сто но́са у снеговика́ морко́вка.",
+     "en": "The snowman has a carrot for a nose.",
+     "who": null
+    },
+    {
+     "ru": "Ве́чером ра́но темне́ет.",
+     "en": "In the evening it gets dark early.",
+     "who": null
+    },
+    {
+     "ru": "Вся семья́ сиди́т за столо́м и пьёт чай.",
+     "en": "The whole family sits at the table drinking tea.",
+     "who": null
+    },
+    {
+     "ru": "За окно́м па́дает снег, а в до́ме хорошо́.",
+     "en": "Outside the snow is falling, but it's nice indoors.",
+     "who": null
+    }
+   ]
+  },
+  {
+   "id": "l050",
+   "title": "Толстый и тонкий — Fat and Thin",
+   "level": "B1",
+   "kind": "story",
+   "source": "А. П. Чехов, «Толстый и тонкий» (1883)",
+   "license": "Public domain (author died 1904); English translation original (written for this app)",
+   "url": "https://github.com/d0rj/RusLit",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "На вокза́ле Никола́евской желе́зной доро́ги встре́тились два прия́теля: оди́н то́лстый, друго́й то́нкий.",
+     "en": "At the Nikolaevsky Railway station two friends met: one fat, the other thin.",
+     "who": null
+    },
+    {
+     "ru": "То́лстый то́лько что пообе́дал на вокза́ле, и гу́бы его́, подёрнутые ма́слом, лосни́лись, как спе́лые ви́шни.",
+     "en": "The fat one had just had lunch at the station, and his lips, glossy with butter, shone like ripe cherries.",
+     "who": null
+    },
+    {
+     "ru": "Па́хло от него́ хе́ресом и флер-д'ора́нжем. То́нкий же то́лько что вы́шел из ваго́на и был навью́чен чемода́нами, узла́ми и карто́нками.",
+     "en": "He smelled of sherry and orange blossom. The thin one, on the other hand, had just stepped off the train and was loaded down with suitcases, bundles and cardboard boxes.",
+     "who": null
+    },
+    {
+     "ru": "Па́хло от него́ ветчино́й и кофе́йной гу́щей.",
+     "en": "He smelled of ham and coffee grounds.",
+     "who": null
+    },
+    {
+     "ru": "Из-за его́ спины́ выгля́дывала ху́денькая же́нщина с дли́нным подборо́дком — его́ жена́, и высо́кий гимнази́ст с прищу́ренным гла́зом — его́ сын.",
+     "en": "Peering out from behind him were a skinny woman with a long chin — his wife — and a tall schoolboy with a squint — his son.",
+     "who": null
+    },
+    {
+     "ru": "— Порфи́рий! — воскли́кнул то́лстый, уви́дев то́нкого. — Ты ли э́то?",
+     "en": "'Porfiry!' cried the fat one, seeing the thin one. 'Is it really you?",
+     "who": null
+    },
+    {
+     "ru": "Голу́бчик мой! Ско́лько зим, ско́лько лет!",
+     "en": "My dear fellow! It's been ages!'",
+     "who": null
+    },
+    {
+     "ru": "— Ба́тюшки! — изуми́лся то́нкий. — Ми́ша! Друг де́тства! Отку́да ты взя́лся?",
+     "en": "'Good heavens!' the thin one exclaimed. 'Misha! My childhood friend! Where did you spring from?'",
+     "who": null
+    },
+    {
+     "ru": "Прия́тели троекра́тно облобыза́лись и устреми́ли друг на дру́га глаза́, по́лные слёз.",
+     "en": "The friends kissed three times and gazed at each other with eyes full of tears.",
+     "who": null
+    },
+    {
+     "ru": "О́ба бы́ли прия́тно ошеломлены́.",
+     "en": "Both were pleasantly stunned.",
+     "who": null
+    },
+    {
+     "ru": "— Ми́лый мой! — на́чал то́нкий по́сле лобыза́ния. — Вот не ожида́л!",
+     "en": "'My dear friend!' the thin one began after the kissing. 'I never expected this!",
+     "who": null
+    },
+    {
+     "ru": "Вот сюрпри́з! Ну, да погляди́ же на меня́ хороше́нько! Тако́й же краса́вец, как и был!",
+     "en": "What a surprise! Come on, take a good look at me! Just as handsome as ever!",
+     "who": null
+    },
+    {
+     "ru": "Тако́й же душо́нок и щёголь! Ах ты, го́споди! Ну, что же ты?",
+     "en": "Still the same charmer and dandy! Oh, good Lord! Well, how are you?",
+     "who": null
+    },
+    {
+     "ru": "Бога́т? Жена́т? Я уже́ жена́т, как ви́дишь... Э́то вот моя́ жена́, Луи́за, урождённая Ва́нценбах... лютера́нка...",
+     "en": "Rich? Married? I'm married already, as you can see... This is my wife, Louisa, née Vanzenbach... a Lutheran...",
+     "who": null
+    },
+    {
+     "ru": "А э́то сын мой, Нафанаи́л, учени́к III кла́сса. Э́то, Нафа́ня, друг моего́ де́тства!",
+     "en": "And this is my son, Nathanael, in the third form. Nafanya, this is my childhood friend!",
+     "who": null
+    },
+    {
+     "ru": "В гимна́зии вме́сте учи́лись!",
+     "en": "We were at school together!'",
+     "who": null
+    },
+    {
+     "ru": "Нафанаи́л немно́го поду́мал и снял ша́пку.",
+     "en": "Nathanael thought for a moment and took off his cap.",
+     "who": null
+    },
+    {
+     "ru": "— В гимна́зии вме́сте учи́лись! — продолжа́л то́нкий. — По́мнишь, как тебя́ дразни́ли?",
+     "en": "'We were at school together!' the thin one went on. 'Remember how they used to tease you?",
+     "who": null
+    },
+    {
+     "ru": "Тебя́ дразни́ли Геростра́том за то, что ты казённую кни́жку папиро́ской прожёг, а меня́ Эфиа́льтом за то, что я я́бедничать люби́л.",
+     "en": "They called you Herostratus because you burned a hole in a school book with a cigarette, and they called me Ephialtes because I liked telling tales.",
+     "who": null
+    },
+    {
+     "ru": "Хо-хо... Детьми́ бы́ли! Не бо́йся, Нафа́ня! Подойди́ к нему́ побли́же...",
+     "en": "Ho-ho... We were just children! Don't be shy, Nafanya! Go a bit closer to him...",
+     "who": null
+    },
+    {
+     "ru": "А э́то моя́ жена́, урождённая Ва́нценбах... лютера́нка.",
+     "en": "And this is my wife, née Vanzenbach... a Lutheran.'",
+     "who": null
+    },
+    {
+     "ru": "Нафанаи́л немно́го поду́мал и спря́тался за спи́ну отца́.",
+     "en": "Nathanael thought for a moment and hid behind his father's back.",
+     "who": null
+    },
+    {
+     "ru": "— Ну, как живёшь, друг? — спроси́л то́лстый, восто́рженно гля́дя на дру́га.",
+     "en": "'So how are you getting on, my friend?' asked the fat one, looking at his friend with delight.",
+     "who": null
+    },
+    {
+     "ru": "— Слу́жишь где? Дослужи́лся?",
+     "en": "'Are you in the civil service? Have you risen far?'",
+     "who": null
+    },
+    {
+     "ru": "— Служу́, ми́лый мой! Колле́жским асе́ссором уже́ второ́й год и Станисла́ва име́ю.",
+     "en": "'I am, my dear fellow! I've been a collegiate assessor for two years now and I have the Order of St Stanislaus.",
+     "who": null
+    },
+    {
+     "ru": "Жа́лованье плохо́е... ну, да бог с ним! Жена́ уро́ки му́зыки даёт, я портсига́ры прива́тно из де́рева де́лаю.",
+     "en": "The salary's poor... but never mind! My wife gives music lessons, and on the side I make cigarette cases out of wood.",
+     "who": null
+    },
+    {
+     "ru": "Отли́чные портсига́ры! По рублю́ за шту́ку продаю́. Е́сли кто берёт де́сять штук и бо́лее, тому́, понима́ешь, усту́пка.",
+     "en": "Excellent cigarette cases! I sell them for a rouble each. If someone takes ten or more, there's a discount, you understand.",
+     "who": null
+    },
+    {
+     "ru": "Пробавля́емся ко́е-как. Служи́л, зна́ешь, в департа́менте, а тепе́рь сюда́ переведён столонача́льником по тому́ же ве́домству...",
+     "en": "We scrape by somehow. I used to work in a ministry department, you know, and now I've been transferred here as head clerk in the same office...",
+     "who": null
+    },
+    {
+     "ru": "Здесь бу́ду служи́ть. Ну, а ты как? Небо́сь, уже́ ста́тский?",
+     "en": "I'll be serving here. Well, and how about you? A state councillor by now, I expect?",
+     "who": null
+    },
+    {
+     "ru": "А?",
+     "en": "Eh?'",
+     "who": null
+    },
+    {
+     "ru": "— Нет, ми́лый мой, поднима́й повы́ше,— сказа́л то́лстый. — Я уже́ до та́йного дослужи́лся...",
+     "en": "'No, my dear fellow, aim higher,' said the fat one. 'I've risen to privy councillor...",
+     "who": null
+    },
+    {
+     "ru": "Две звезды́ име́ю.",
+     "en": "I have two stars.'",
+     "who": null
+    },
+    {
+     "ru": "То́нкий вдруг побледне́л, окамене́л, но ско́ро лицо́ его́ искриви́лось во все сто́роны широча́йшей улы́бкой; каза́лось, что от лица́ и глаз его́ посы́пались и́скры.",
+     "en": "The thin one suddenly turned pale and froze, but soon his face twisted in every direction into the broadest of smiles; it seemed as if sparks were flying from his face and eyes.",
+     "who": null
+    },
+    {
+     "ru": "Сам он съёжился, сго́рбился, су́зился... Его́ чемода́ны, узлы́ и карто́нки съёжились, помо́рщились...",
+     "en": "He himself shrank, hunched and narrowed... His suitcases, bundles and boxes shrank and crumpled...",
+     "who": null
+    },
+    {
+     "ru": "Дли́нный подборо́док жены́ стал ещё длинне́е; Нафанаи́л вы́тянулся во фрунт и застегну́л все пу́говки своего́ мунди́ра...",
+     "en": "His wife's long chin grew even longer; Nathanael stood to attention and did up all the buttons of his uniform...",
+     "who": null
+    },
+    {
+     "ru": "— Я, ва́ше превосходи́тельство... О́чень прия́тно-с! Друг, мо́жно сказа́ть, де́тства и вдруг вы́шли в таки́е вельмо́жи-с!",
+     "en": "'I, Your Excellency... Delighted, sir! A childhood friend, one might say, and suddenly risen to such a great personage, sir!",
+     "who": null
+    },
+    {
+     "ru": "Хи-хи-с.",
+     "en": "Hee-hee, sir.'",
+     "who": null
+    },
+    {
+     "ru": "— Ну, полно́! — помо́рщился то́лстый. — Для чего́ э́тот тон?",
+     "en": "'Oh, stop it!' the fat one frowned. 'Why this tone?",
+     "who": null
+    },
+    {
+     "ru": "Мы с тобо́й друзья́ де́тства — и к чему́ тут э́то чинопочита́ние!",
+     "en": "You and I are childhood friends — what's all this bowing to rank for!'",
+     "who": null
+    },
+    {
+     "ru": "— Поми́луйте... Что вы-с... — захихи́кал то́нкий, ещё бо́лее съёживаясь.",
+     "en": "'Pardon me... How can you, sir...' the thin one tittered, shrinking even further.",
+     "who": null
+    },
+    {
+     "ru": "— Ми́лостивое внима́ние ва́шего превосходи́тельства... вро́де как бы живи́тельной вла́ги...",
+     "en": "'Your Excellency's gracious attention... is like life-giving water...",
+     "who": null
+    },
+    {
+     "ru": "Э́то вот, ва́ше превосходи́тельство, сын мой Нафанаи́л... жена́ Луи́за, лютера́нка, не́которым о́бразом...",
+     "en": "This, Your Excellency, is my son Nathanael... my wife Louisa, a Lutheran, in a manner of speaking...'",
+     "who": null
+    },
+    {
+     "ru": "То́лстый хоте́л бы́ло возрази́ть что-то, но на лице́ у то́нкого бы́ло напи́сано сто́лько благогове́ния, сла́дости и почти́тельной кислоты́, что та́йного сове́тника стошни́ло.",
+     "en": "The fat one was about to object, but the thin one's face showed so much reverence, sweetness and respectful sourness that the privy councillor felt sick.",
+     "who": null
+    },
+    {
+     "ru": "Он отверну́лся от то́нкого и по́дал ему́ на проща́нье ру́ку.",
+     "en": "He turned away from the thin one and offered him his hand in farewell.",
+     "who": null
+    },
+    {
+     "ru": "То́нкий пожа́л три па́льца, поклони́лся всем ту́ловищем и захихи́кал, как кита́ец: «хи-хи-хи».",
+     "en": "The thin one shook three of his fingers, bowed with his whole body and tittered like a mandarin: 'hee-hee-hee'.",
+     "who": null
+    },
+    {
+     "ru": "Жена́ улыбну́лась. Нафанаи́л ша́ркнул ного́й и урони́л фура́жку.",
+     "en": "His wife smiled. Nathanael scraped his foot and dropped his cap.",
+     "who": null
+    },
+    {
+     "ru": "Все тро́е бы́ли прия́тно ошеломлены́.",
+     "en": "All three were pleasantly stunned.",
+     "who": null
+    }
+   ]
+  },
+  {
+   "id": "l051",
+   "title": "Смерть чиновника — The Death of a Civil Servant",
+   "level": "B1",
+   "kind": "story",
+   "source": "А. П. Чехов, «Смерть чиновника» (1883)",
+   "license": "Public domain (author died 1904); English translation original (written for this app)",
+   "url": "https://github.com/d0rj/RusLit",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "В оди́н прекра́сный ве́чер не ме́нее прекра́сный экзеку́тор, Ива́н Дми́трич Червяко́в, сиде́л во второ́м ряду́ кре́сел и гляде́л в бино́кль на «Корневи́льские колокола́».",
+     "en": "One fine evening an equally fine office manager, Ivan Dmitrich Chervyakov, was sitting in the second row of the stalls, watching 'The Bells of Corneville' through opera glasses.",
+     "who": null
+    },
+    {
+     "ru": "Он гляде́л и чу́вствовал себя́ на ве́рху блаже́нства. Но вдруг...",
+     "en": "He watched and felt he was in seventh heaven. But suddenly...",
+     "who": null
+    },
+    {
+     "ru": "В расска́зах ча́сто встреча́ется э́то «но вдруг». А́вторы пра́вы: жизнь так полна́ внеза́пностей!",
+     "en": "In stories you often come across this 'but suddenly'. The authors are right: life is so full of surprises!",
+     "who": null
+    },
+    {
+     "ru": "Но вдруг лицо́ его́ помо́рщилось, глаза́ подкати́лись, дыха́ние останови́лось... он отвёл от глаз бино́кль, нагну́лся и.. апчхи́!!!",
+     "en": "But suddenly his face wrinkled, his eyes rolled up, his breathing stopped... he took the glasses from his eyes, bent forward and... atchoo!!!",
+     "who": null
+    },
+    {
+     "ru": "Чихну́л, как ви́дите. Чиха́ть никому́ и нигде́ не возбраня́ется.",
+     "en": "He sneezed, as you see. Nobody anywhere is forbidden to sneeze.",
+     "who": null
+    },
+    {
+     "ru": "Чиха́ют и мужики́, и полицейме́йстеры, и иногда́ да́же и та́йные сове́тники.",
+     "en": "Peasants sneeze, police chiefs sneeze, and sometimes even privy councillors.",
+     "who": null
+    },
+    {
+     "ru": "Все чиха́ют. Червяко́в ниско́лько не сконфу́зился, утёрся плато́чком и, как ве́жливый челове́к, погляде́л вокру́г себя́: не обеспоко́ил ли он кого́-нибудь свои́м чиха́ньем?",
+     "en": "Everyone sneezes. Chervyakov was not the least embarrassed; he wiped his face with his handkerchief and, like a polite man, looked around: had he disturbed anyone with his sneezing?",
+     "who": null
+    },
+    {
+     "ru": "Но тут уж пришло́сь сконфу́зиться. Он уви́дел, что старичо́к, сиде́вший впереди́ него́, в пе́рвом ряду́ кре́сел, стара́тельно вытира́л свою́ лы́сину и ше́ю перча́ткой и бормота́л что-то.",
+     "en": "But then he did have reason to be embarrassed. He saw that the little old man sitting in front of him, in the first row of the stalls, was carefully wiping his bald head and neck with his glove and muttering something.",
+     "who": null
+    },
+    {
+     "ru": "В старичке́ Червяко́в узна́л ста́тского генера́ла Бризжа́лова, слу́жащего по ве́домству путе́й сообще́ния.",
+     "en": "In the old man Chervyakov recognised General Brizzhalov, a civilian general who served in the Ministry of Transport.",
+     "who": null
+    },
+    {
+     "ru": "«Я его́ обры́згал! — поду́мал Червяко́в. — Не мой нача́льник, чужо́й, но все-таки́ нело́вко.",
+     "en": "'I've sprayed him!' thought Chervyakov. 'He's not my superior, he's from another department, but it's still awkward.",
+     "who": null
+    },
+    {
+     "ru": "Извини́ться на́до».",
+     "en": "I must apologise.'",
+     "who": null
+    },
+    {
+     "ru": "Червяко́в ка́шлянул, пода́лся ту́ловищем вперёд и зашепта́л генера́лу на у́хо:",
+     "en": "Chervyakov coughed, leaned forward and whispered into the general's ear:",
+     "who": null
+    },
+    {
+     "ru": "— Извини́те, ва́ше — ство, я вас обры́згал... я неча́янно...",
+     "en": "'Forgive me, Your Excellency, I sprayed you... I didn't mean to...'",
+     "who": null
+    },
+    {
+     "ru": "— Ничего́, ничего́...",
+     "en": "'It's nothing, nothing...'",
+     "who": null
+    },
+    {
+     "ru": "— Ра́ди бо́га, извини́те. Я ведь... я не жела́л!",
+     "en": "'For heaven's sake, forgive me. I really... I didn't intend to!'",
+     "who": null
+    },
+    {
+     "ru": "— Ах, сиди́те, пожа́луйста! Да́йте слу́шать!",
+     "en": "'Oh, do sit down, please! Let me listen!'",
+     "who": null
+    },
+    {
+     "ru": "Червяко́в сконфу́зился, глу́по улыбну́лся и на́чал гляде́ть на сце́ну.",
+     "en": "Chervyakov was embarrassed, smiled foolishly and began to watch the stage.",
+     "who": null
+    },
+    {
+     "ru": "Гляде́л он, но уж блаже́нства бо́льше не чу́вствовал. Его́ нача́ло пому́чивать беспоко́йство.",
+     "en": "He watched, but he no longer felt any bliss. Uneasiness began to nag at him.",
+     "who": null
+    },
+    {
+     "ru": "В антра́кте он подошёл к Бризжа́лову, походи́л во́зле него́ и, поборо́вши ро́бость, пробормота́л:",
+     "en": "In the interval he went up to Brizzhalov, hovered near him and, overcoming his shyness, mumbled:",
+     "who": null
+    },
+    {
+     "ru": "— Я вас обры́згал, ва́ше — ство... Прости́те... Я ведь... не то что́бы...",
+     "en": "'I sprayed you, Your Excellency... Forgive me... I really... it wasn't that...'",
+     "who": null
+    },
+    {
+     "ru": "— Ах, полноте́... Я уж забы́л, а вы всё о том же! — сказа́л генера́л и нетерпели́во шевельну́л ни́жней губо́й.",
+     "en": "'Oh, enough... I've already forgotten it, and you keep on about it!' said the general, twitching his lower lip impatiently.",
+     "who": null
+    },
+    {
+     "ru": "«Забы́л, а у самого́ ехи́дство в глаза́х, — поду́мал Червяко́в, подозри́тельно погля́дывая на генера́ла.",
+     "en": "'He's forgotten, but there's malice in his eyes,' thought Chervyakov, glancing at the general suspiciously.",
+     "who": null
+    },
+    {
+     "ru": "— И говори́ть не хо́чет. На́до бы ему́ объясни́ть, что я во́все не жела́л... что э́то зако́н приро́ды, а то поду́мает, что я плю́нуть хоте́л.",
+     "en": "'And he won't even talk. I ought to explain to him that I didn't mean it at all... that it's a law of nature, or else he'll think I meant to spit at him.",
+     "who": null
+    },
+    {
+     "ru": "Тепе́рь не поду́мает, так по́сле поду́мает!..»",
+     "en": "If he doesn't think so now, he'll think so later!..'",
+     "who": null
+    },
+    {
+     "ru": "Придя́ домо́й, Червяко́в рассказа́л жене́ о своём неве́жестве.",
+     "en": "When he got home, Chervyakov told his wife about his bad manners.",
+     "who": null
+    },
+    {
+     "ru": "Жена́, как показа́лось ему́, сли́шком легкомы́сленно отнесла́сь к происше́дшему; она́ то́лько испуга́лась, а пото́м, когда́ узна́ла, что Бризжа́лов «чужо́й», успоко́илась.",
+     "en": "His wife, it seemed to him, took what had happened far too lightly; at first she was frightened, but then, when she learned that Brizzhalov was from 'another department', she calmed down.",
+     "who": null
+    },
+    {
+     "ru": "— А все-таки́ ты сходи́, извини́сь, — сказа́ла она́. — Поду́мает, что ты себя́ в пу́блике держа́ть не уме́ешь!",
+     "en": "'All the same, go and apologise,' she said. 'He'll think you don't know how to behave in public!'",
+     "who": null
+    },
+    {
+     "ru": "— То-то вот и есть! Я извиня́лся, да он как-то стра́нно...",
+     "en": "'That's just it! I did apologise, but he was somehow strange...",
+     "who": null
+    },
+    {
+     "ru": "Ни одного́ сло́ва пу́тного не сказа́л. Да и не́когда бы́ло разгова́ривать.",
+     "en": "He didn't say a single sensible word. And there was no time to talk anyway.'",
+     "who": null
+    },
+    {
+     "ru": "На друго́й день Червяко́в наде́л но́вый вицмунди́р, постри́гся и пошёл к Бризжа́лову объясни́ть...",
+     "en": "The next day Chervyakov put on his new uniform, had his hair cut and went to Brizzhalov to explain...",
+     "who": null
+    },
+    {
+     "ru": "Войдя́ в приёмную генера́ла, он уви́дел там мно́го проси́телей, а ме́жду проси́телями и самого́ генера́ла, кото́рый уже́ на́чал приём проше́ний.",
+     "en": "Entering the general's reception room, he saw many petitioners there, and among them the general himself, who had already begun receiving petitions.",
+     "who": null
+    },
+    {
+     "ru": "Опроси́в не́сколько проси́телей, генера́л по́днял глаза́ и на Червяко́ва.",
+     "en": "Having questioned several petitioners, the general raised his eyes to Chervyakov as well.",
+     "who": null
+    },
+    {
+     "ru": "— Вчера́ в «Арка́дии», е́жели припо́мните, ва́ше — ство, — на́чал докла́дывать экзеку́тор, — я чихну́л-с и... неча́янно обры́згал...",
+     "en": "'Yesterday at the Arcadia, if you remember, Your Excellency,' the office manager began to report, 'I sneezed, sir, and... accidentally sprayed...",
+     "who": null
+    },
+    {
+     "ru": "Изв...",
+     "en": "Forg...'",
+     "who": null
+    },
+    {
+     "ru": "— Каки́е пустяки́... Бог зна́ет что! Вам что уго́дно? — обрати́лся генера́л к сле́дующему проси́телю.",
+     "en": "'What nonsense... Heaven knows what! What can I do for you?' The general turned to the next petitioner.",
+     "who": null
+    },
+    {
+     "ru": "«Говори́ть не хо́чет! — поду́мал Червяко́в, бледне́я. — Се́рдится, зна́чит...",
+     "en": "'He won't talk!' thought Chervyakov, turning pale. 'That means he's angry...",
+     "who": null
+    },
+    {
+     "ru": "Нет, э́того нельзя́ так оста́вить... Я ему́ объясню́...»",
+     "en": "No, this can't be left like this... I'll explain to him...'",
+     "who": null
+    },
+    {
+     "ru": "Когда́ генера́л ко́нчил бесе́ду с после́дним проси́телем и напра́вился во вну́тренние апарта́менты, Червяко́в шагну́л за ним и забормота́л:",
+     "en": "When the general had finished talking to the last petitioner and was heading for his private rooms, Chervyakov stepped after him and began to mumble:",
+     "who": null
+    },
+    {
+     "ru": "— Ва́ше — ство! Е́жели я осме́ливаюсь беспоко́ить ва́ше — ство, то и́менно из чу́вства, могу́ сказа́ть, раска́яния!..",
+     "en": "'Your Excellency! If I dare to trouble Your Excellency, it is precisely from a feeling, I may say, of repentance!..",
+     "who": null
+    },
+    {
+     "ru": "Не наро́чно, са́ми изво́лите знать-с!",
+     "en": "It wasn't on purpose, as you yourself know, sir!'",
+     "who": null
+    },
+    {
+     "ru": "Генера́л состро́ил плакси́вое лицо́ и махну́л руко́й.",
+     "en": "The general pulled a tearful face and waved his hand.",
+     "who": null
+    },
+    {
+     "ru": "— Да вы про́сто смеётесь, ми́лостисдарь! — сказа́л он, скрыва́ясь за две́рью.",
+     "en": "'You're simply making fun of me, my dear sir!' he said, disappearing behind the door.",
+     "who": null
+    },
+    {
+     "ru": "«Каки́е же тут насме́шки? — поду́мал Червяко́в. — Во́все тут нет никаки́х насме́шек!",
+     "en": "'How is this making fun?' thought Chervyakov. 'There's no mockery here at all!",
+     "who": null
+    },
+    {
+     "ru": "Генера́л, а не мо́жет поня́ть! Когда́ так, не ста́ну же я бо́льше извиня́ться пе́ред э́тим фанфаро́ном!",
+     "en": "A general, and he can't understand! In that case I won't apologise to this show-off any more!",
+     "who": null
+    },
+    {
+     "ru": "Чёрт с ним! Напишу́ ему́ письмо́, а ходи́ть не ста́ну! Ей-бо́гу, не ста́ну!»",
+     "en": "To hell with him! I'll write him a letter, but I won't go again! By God, I won't!'",
+     "who": null
+    },
+    {
+     "ru": "Так ду́мал Червяко́в, идя́ домо́й. Письма́ генера́лу он не написа́л.",
+     "en": "So Chervyakov thought as he walked home. He did not write the general a letter.",
+     "who": null
+    },
+    {
+     "ru": "Ду́мал, ду́мал, и ника́к не вы́думал э́того письма́. Пришло́сь на друго́й день идти́ самому́ объясня́ть.",
+     "en": "He thought and thought, and could not come up with that letter at all. The next day he had to go and explain in person.",
+     "who": null
+    },
+    {
+     "ru": "— Я вчера́ приходи́л беспоко́ить ва́ше — ство, — забормота́л он, когда́ генера́л по́днял на него́ вопроша́ющие глаза́, — не для того́, что́бы смея́ться, как вы изво́лили сказа́ть.",
+     "en": "'I came to trouble Your Excellency yesterday,' he mumbled, when the general raised questioning eyes to him, 'not to make fun of you, as you were pleased to say.",
+     "who": null
+    },
+    {
+     "ru": "Я извиня́лся за то, что, чиха́я, бры́знул-с..., а смея́ться я и не ду́мал.",
+     "en": "I was apologising because, when I sneezed, I sprayed you, sir... and I never thought of making fun.",
+     "who": null
+    },
+    {
+     "ru": "Сме́ю ли я смея́ться? Е́жели мы бу́дем смея́ться, так никако́го тогда́, зна́чит, и уваже́ния к персо́нам... не бу́дет...",
+     "en": "How would I dare make fun? If we start making fun, then there'll be no respect for persons at all...'",
+     "who": null
+    },
+    {
+     "ru": "— Пошёл вон!! — га́ркнул вдруг посине́вший и затря́сшийся генера́л.",
+     "en": "'Get out!!' the general suddenly bellowed, turning purple and shaking.",
+     "who": null
+    },
+    {
+     "ru": "— Что-с? — спроси́л шёпотом Червяко́в, мле́я от у́жаса.",
+     "en": "'What, sir?' asked Chervyakov in a whisper, faint with horror.",
+     "who": null
+    },
+    {
+     "ru": "— Пошёл вон!! — повтори́л генера́л, затопа́в нога́ми.",
+     "en": "'Get out!!' the general repeated, stamping his feet.",
+     "who": null
+    },
+    {
+     "ru": "В животе́ у Червяко́ва что-то оторвало́сь. Ничего́ не ви́дя, ничего́ не слы́ша, он попя́тился к две́ри, вы́шел на у́лицу и поплёлся...",
+     "en": "Something broke inside Chervyakov's stomach. Seeing nothing, hearing nothing, he backed towards the door, went out into the street and trudged off...",
+     "who": null
+    },
+    {
+     "ru": "Придя́ машина́льно домо́й, не снима́я вицмунди́ра, он лег на дива́н и... по́мер.",
+     "en": "Arriving home mechanically, without taking off his uniform, he lay down on the sofa and... died.",
+     "who": null
+    }
+   ]
+  },
+  {
+   "id": "l052",
+   "title": "Хамелеон — The Chameleon",
+   "level": "B1",
+   "kind": "story",
+   "source": "А. П. Чехов, «Хамелеон» (1884)",
+   "license": "Public domain (author died 1904); English translation original (written for this app)",
+   "url": "https://github.com/d0rj/RusLit",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Че́рез база́рную пло́щадь идёт полице́йский надзира́тель Очуме́лов в но́вой шине́ли и с узелко́м в руке́.",
+     "en": "Police inspector Ochumelov is walking across the market square in a new greatcoat with a small bundle in his hand.",
+     "who": null
+    },
+    {
+     "ru": "За ним шага́ет ры́жий городово́й с решето́м, до́верху напо́лненным конфиско́ванным крыжо́вником.",
+     "en": "Behind him strides a red-haired constable with a sieve filled to the brim with confiscated gooseberries.",
+     "who": null
+    },
+    {
+     "ru": "Круго́м тишина́... На пло́щади ни души́... Откры́тые две́ри ла́вок и кабако́в глядя́т на свет бо́жий уны́ло, как голо́дные па́сти; о́коло них нет да́же ни́щих.",
+     "en": "All around is silence... There's not a soul in the square... The open doors of the shops and taverns gaze dismally at God's world like hungry jaws; there aren't even any beggars near them.",
+     "who": null
+    },
+    {
+     "ru": "— Так ты куса́ться, окая́нная? — слы́шит вдруг Очуме́лов. — Ребя́та, не пуща́й её!",
+     "en": "'So you'd bite, would you, you damned thing?' Ochumelov suddenly hears. 'Lads, don't let it go!",
+     "who": null
+    },
+    {
+     "ru": "Ны́нче не ве́лено куса́ться! Держи́! А... а!",
+     "en": "Biting isn't allowed these days! Grab it! Ah... ah!'",
+     "who": null
+    },
+    {
+     "ru": "Слы́шен соба́чий визг. Очуме́лов гляди́т в сто́рону и ви́дит: из дровяно́го скла́да купца́ Пичу́гина, пры́гая на трех нога́х и огля́дываясь, бежи́т соба́ка.",
+     "en": "A dog's yelp is heard. Ochumelov looks to the side and sees a dog running out of the merchant Pichugin's timber yard, hopping on three legs and looking back.",
+     "who": null
+    },
+    {
+     "ru": "За ней го́нится челове́к в си́тцевой крахма́льной руба́хе и расстёгнутой жиле́тке.",
+     "en": "A man in a starched cotton shirt and an unbuttoned waistcoat is chasing it.",
+     "who": null
+    },
+    {
+     "ru": "Он бежи́т за ней и, пода́вшись ту́ловищем вперёд, па́дает на зе́млю и хвата́ет соба́ку за за́дние ла́пы.",
+     "en": "He runs after it, lunges forward, falls to the ground and seizes the dog by its hind legs.",
+     "who": null
+    },
+    {
+     "ru": "Слы́шен втори́чно соба́чий визг и крик: «Не пуща́й!» Из ла́вок высо́вываются со́нные физионо́мии, и ско́ро о́коло дровяно́го скла́да, сло́вно из земли́ вы́росши, собира́ется толпа́.",
+     "en": "There's a second yelp and a shout of 'Don't let go!' Sleepy faces poke out of the shops, and soon a crowd gathers by the timber yard, as if it had sprung out of the ground.",
+     "who": null
+    },
+    {
+     "ru": "— Ника́к беспоря́док, ва́ше благоро́дие!.. — говори́т городово́й.",
+     "en": "'Looks like a disturbance, Your Honour!..' says the constable.",
+     "who": null
+    },
+    {
+     "ru": "Очуме́лов де́лает полуоборо́т нале́во и шага́ет к сбо́рищу.",
+     "en": "Ochumelov makes a half-turn to the left and strides towards the gathering.",
+     "who": null
+    },
+    {
+     "ru": "О́коло са́мых воро́т скла́да, ви́дит он, стои́т вышепи́санный челове́к в расстёгнутой жиле́тке и, подня́в вверх пра́вую ру́ку, пока́зывает толпе́ окрова́вленный па́лец.",
+     "en": "Right by the gates of the yard, he sees, stands the aforementioned man in the unbuttoned waistcoat, raising his right hand and showing the crowd a bloodied finger.",
+     "who": null
+    },
+    {
+     "ru": "На полупья́ном лице́ его́ как бы напи́сано: «Ужо́ я сорву́ с тебя́, ше́льма!» да и са́мый па́лец име́ет вид зна́мения побе́ды.",
+     "en": "His half-drunk face seems to say, 'I'll make you pay for this, you rascal!' and the very finger looks like a banner of victory.",
+     "who": null
+    },
+    {
+     "ru": "В э́том челове́ке Очуме́лов узнаёт золоты́х дел ма́стера Хрю́кина.",
+     "en": "In this man Ochumelov recognises the goldsmith Khryukin.",
+     "who": null
+    },
+    {
+     "ru": "В це́нтре толпы́, растопы́рив пере́дние но́ги и дрожа́ всем те́лом, сиди́т на земле́ сам вино́вник сканда́ла — бе́лый борзо́й щено́к с о́строй мо́рдой и жёлтым пятно́м на спине́.",
+     "en": "In the middle of the crowd, front legs splayed and trembling all over, the culprit of the scandal sits on the ground: a white borzoi puppy with a sharp muzzle and a yellow patch on its back.",
+     "who": null
+    },
+    {
+     "ru": "В слезя́щихся глаза́х его́ выраже́ние тоски́ и у́жаса.",
+     "en": "In its watering eyes there is a look of misery and terror.",
+     "who": null
+    },
+    {
+     "ru": "— По како́му э́то слу́чаю тут? — спра́шивает Очуме́лов, вре́зываясь в толпу́.",
+     "en": "'What's all this about?' asks Ochumelov, cutting into the crowd.",
+     "who": null
+    },
+    {
+     "ru": "— Почему́ тут? Э́то ты заче́м па́лец?.. Кто крича́л?",
+     "en": "'What's going on here? Why are you holding up your finger?.. Who was shouting?'",
+     "who": null
+    },
+    {
+     "ru": "— Иду́ я, ва́ше благоро́дие, никого́ не тро́гаю... — начина́ет Хрю́кин, ка́шляя в кула́к.",
+     "en": "'I was walking along, Your Honour, not bothering anyone...' begins Khryukin, coughing into his fist.",
+     "who": null
+    },
+    {
+     "ru": "— Насчёт дров с Ми́трий Ми́тричем,— и вдруг э́та по́длая ни с того́, ни с сего́ за па́лец...",
+     "en": "'About some firewood with Mitry Mitrich, and suddenly this vile creature, for no reason at all, goes for my finger...",
+     "who": null
+    },
+    {
+     "ru": "Вы меня́ извини́те, я челове́к, кото́рый рабо́тающий... Рабо́та у меня́ ме́лкая.",
+     "en": "Excuse me, I'm a working man... My work is fine work.",
+     "who": null
+    },
+    {
+     "ru": "Пуща́й мне запла́тят, потому́ — я э́тим па́льцем, мо́жет, неде́лю не пошевельну́...",
+     "en": "They should pay me, because I may not be able to move this finger for a week...",
+     "who": null
+    },
+    {
+     "ru": "Э́того, ва́ше благоро́дие, и в зако́не нет, чтоб от тва́ри терпе́ть...",
+     "en": "There's nothing in the law, Your Honour, that says you have to put up with this from a beast...",
+     "who": null
+    },
+    {
+     "ru": "Е́жели ка́ждый бу́дет куса́ться, то лу́чше и не жить на све́те...",
+     "en": "If everyone starts biting, you might as well not be alive...'",
+     "who": null
+    },
+    {
+     "ru": "— Гм!.. Хорошо́... — говори́т Очуме́лов стро́го, ка́шляя и шевеля́ бровя́ми.",
+     "en": "'Hm!.. Very well...' says Ochumelov sternly, coughing and moving his eyebrows.",
+     "who": null
+    },
+    {
+     "ru": "— Хорошо́... Чья соба́ка? Я э́того так не оста́влю. Я покажу́ вам, как соба́к распуска́ть!",
+     "en": "'Very well... Whose dog is it? I won't let this pass. I'll show you lot what comes of letting dogs run loose!",
+     "who": null
+    },
+    {
+     "ru": "Пора́ обрати́ть внима́ние на подо́бных госпо́д, не жела́ющих подчиня́ться постановле́ниям!",
+     "en": "It's time we paid attention to gentlemen like that who don't want to obey the regulations!",
+     "who": null
+    },
+    {
+     "ru": "Как оштрафу́ют его́, мерза́вца, так он узнаёт у меня́, что зна́чит соба́ка и про́чий бродя́чий скот!",
+     "en": "Once he's fined, the scoundrel, he'll learn from me what a dog and other stray livestock mean!",
+     "who": null
+    },
+    {
+     "ru": "Я ему́ покажу́ Ку́зькину мать!.. Елды́рин,— обраща́ется надзира́тель к городово́му,— узна́й, чья э́то соба́ка, и составля́й протоко́л!",
+     "en": "I'll show him what's what!.. Yeldyrin,' the inspector turns to the constable, 'find out whose dog this is and write up a report!",
+     "who": null
+    },
+    {
+     "ru": "А соба́ку истреби́ть на́до. Неме́для! Она́ наве́рное бе́шеная...",
+     "en": "And the dog must be destroyed. At once! It's probably rabid...",
+     "who": null
+    },
+    {
+     "ru": "Чья э́то соба́ка, спра́шиваю?",
+     "en": "Whose dog is this, I'm asking?'",
+     "who": null
+    },
+    {
+     "ru": "— Э́то, кажи́сь, генера́ла Жига́лова! — кричи́т кто-то из толпы́.",
+     "en": "'I think it's General Zhigalov's!' someone shouts from the crowd.",
+     "who": null
+    },
+    {
+     "ru": "— Генера́ла Жига́лова? Гм!.. Сними́-ка, Елды́рин, с меня́ пальто́...",
+     "en": "'General Zhigalov's? Hm!.. Yeldyrin, take my coat off me...",
+     "who": null
+    },
+    {
+     "ru": "У́жас как жа́рко! Должно́ полага́ть, пе́ред дождём... Одного́ то́лько я не понима́ю: как она́ могла́ тебя́ укуси́ть? — обраща́ется Очуме́лов к Хрю́кину.",
+     "en": "It's terribly hot! Must be rain coming... There's just one thing I don't understand: how could it have bitten you?' Ochumelov turns to Khryukin.",
+     "who": null
+    },
+    {
+     "ru": "— Не́што она́ доста́нет до па́льца? Она́ ма́ленькая, а ты ведь вон како́й здорови́ла!",
+     "en": "'How could it reach your finger? It's little, and look how big and strong you are!",
+     "who": null
+    },
+    {
+     "ru": "Ты, должно́ быть, расковыря́л па́лец гво́здиком, а пото́м и пришла́ в твою́ го́лову иде́я, чтоб сорва́ть.",
+     "en": "You must have scratched your finger on a nail, and then the idea came into your head to get some money out of it.",
+     "who": null
+    },
+    {
+     "ru": "Ты ведь... изве́стный наро́д! Зна́ю вас, черте́й!",
+     "en": "I know your sort! I know you devils!'",
+     "who": null
+    },
+    {
+     "ru": "— Он, ва́ше благоро́дие, цыга́ркой ей в ха́рю для сме́ха, а она́ — не будь ду́ра и тя́пни...",
+     "en": "'He, Your Honour, poked a cigarette in its face for a laugh, and it wasn't stupid, it snapped at him...",
+     "who": null
+    },
+    {
+     "ru": "Вздо́рный челове́к, ва́ше благоро́дие!",
+     "en": "He's a troublemaker, Your Honour!'",
+     "who": null
+    },
+    {
+     "ru": "— Врешь криво́й! Не вида́л, так, ста́ло быть, заче́м врать?",
+     "en": "'You're lying, one-eye! You didn't see it, so why lie?",
+     "who": null
+    },
+    {
+     "ru": "Их благоро́дие у́мный господи́н и понима́ют, е́жели кто врет, а кто по со́вести, как пе́ред бо́гом...",
+     "en": "His Honour is a clever gentleman and understands who's lying and who's telling the truth as before God...",
+     "who": null
+    },
+    {
+     "ru": "А е́жели я вру, так пуща́й мирово́й рассу́дит. У него́ в зако́не ска́зано...",
+     "en": "And if I'm lying, let the justice of the peace decide. It's written in his law...",
+     "who": null
+    },
+    {
+     "ru": "Ны́нче все равны́... У меня́ у самого́ брат в жанда́рмах... е́жели хоти́те знать...",
+     "en": "Everyone's equal these days... My own brother's in the gendarmes... if you want to know...'",
+     "who": null
+    },
+    {
+     "ru": "— Не рассужда́ть!",
+     "en": "'No arguing!'",
+     "who": null
+    },
+    {
+     "ru": "— Нет, э́то не генера́льская... — глубокомы́сленно замеча́ет городово́й.",
+     "en": "'No, it's not the general's...' the constable remarks thoughtfully.",
+     "who": null
+    },
+    {
+     "ru": "— У генера́ла таки́х нет. У него́ всё бо́льше лега́вые...",
+     "en": "'The general doesn't have dogs like that. His are mostly pointers...'",
+     "who": null
+    },
+    {
+     "ru": "— Ты э́то ве́рно зна́ешь?",
+     "en": "'Do you know that for sure?'",
+     "who": null
+    },
+    {
+     "ru": "— Ве́рно, ва́ше благоро́дие...",
+     "en": "'For sure, Your Honour...'",
+     "who": null
+    },
+    {
+     "ru": "— Я и сам зна́ю. У генера́ла соба́ки дороги́е, поро́дистые, а э́та — чёрт зна́ет что!",
+     "en": "'I know it myself. The general's dogs are expensive, pedigree dogs, and this one is heaven knows what!",
+     "who": null
+    },
+    {
+     "ru": "Ни ше́рсти, ни ви́да... по́длость одна́ то́лько... И э́такую соба́ку держа́ть?!..",
+     "en": "No coat, no looks... nothing but a mongrel... And who keeps a dog like that?!..",
+     "who": null
+    },
+    {
+     "ru": "Где же у вас ум? Попади́сь э́такая соба́ка в Петербу́рге и́ли Москве́, то зна́ете, что бы́ло бы?",
+     "en": "Where are your brains? If a dog like this turned up in Petersburg or Moscow, do you know what would happen?",
+     "who": null
+    },
+    {
+     "ru": "Там не посмотре́ли бы в зако́н, а момента́льно — не дыши́! Ты, Хрю́кин, пострада́л и де́ла э́того так не оставля́й...",
+     "en": "They wouldn't look at the law there, it'd be done in an instant! Khryukin, you've suffered, and don't let this matter drop...",
+     "who": null
+    },
+    {
+     "ru": "Ну́жно проучи́ть! Пора́...",
+     "en": "They need to be taught a lesson! It's high time...'",
+     "who": null
+    },
+    {
+     "ru": "— А мо́жет быть, и генера́льская... — ду́мает вслух городово́й.",
+     "en": "'But maybe it is the general's...' the constable thinks aloud.",
+     "who": null
+    },
+    {
+     "ru": "— На мо́рде у ней не напи́сано... Наме́дни во дворе́ у него́ таку́ю ви́дел.",
+     "en": "'It's not written on its face... The other day I saw one like it in his yard.'",
+     "who": null
+    },
+    {
+     "ru": "— Вести́мо, генера́льская! — говори́т го́лос из толпы́.",
+     "en": "'Of course it's the general's!' says a voice from the crowd.",
+     "who": null
+    },
+    {
+     "ru": "— Гм!.. Наде́нь-ка, брат Елды́рин, на меня́ пальто́... Что-то ве́тром поду́ло...",
+     "en": "'Hm!.. Yeldyrin, old chap, put my coat back on me... There's a bit of a wind...",
+     "who": null
+    },
+    {
+     "ru": "Зноби́т... Ты отведёшь её к генера́лу и спро́сишь там. Ска́жешь, что я нашёл и присла́л...",
+     "en": "I feel chilly... You'll take it to the general's and ask there. Say I found it and sent it...",
+     "who": null
+    },
+    {
+     "ru": "И скажи́, что́бы её не выпуска́ли на у́лицу... Она́, мо́жет быть, дорога́я, а е́жели ка́ждый свинья́ бу́дет ей в нос сига́ркой ты́кать, то до́лго ли испо́ртить.",
+     "en": "And tell them not to let it out into the street... It may be valuable, and if every swine pokes a cigar in its nose, it won't take long to ruin it.",
+     "who": null
+    },
+    {
+     "ru": "Соба́ка — не́жная тварь... А ты, болва́н, опусти́ ру́ку! Не́чего свой дура́цкий па́лец выставля́ть!",
+     "en": "A dog is a delicate creature... And you, you blockhead, put your hand down! Stop showing off your stupid finger!",
+     "who": null
+    },
+    {
+     "ru": "Сам винова́т!..",
+     "en": "It's your own fault!..'",
+     "who": null
+    },
+    {
+     "ru": "— По́вар генера́льский идёт, его́ спро́сим... Эй, Про́хор! Поди́-ка, ми́лый, сюда́!",
+     "en": "'Here comes the general's cook, let's ask him... Hey, Prokhor! Come over here, my good man!",
+     "who": null
+    },
+    {
+     "ru": "Погляди́ на соба́ку... Ва́ша?",
+     "en": "Look at this dog... Is it yours?'",
+     "who": null
+    },
+    {
+     "ru": "— Вы́думал! Э́таких у нас отродя́сь не быва́ло!",
+     "en": "'What an idea! We've never had one like that in our lives!'",
+     "who": null
+    },
+    {
+     "ru": "— И спра́шивать тут до́лго не́чего,— говори́т Очуме́лов. — Она́ бродя́чая!",
+     "en": "'There's no need to ask any further,' says Ochumelov. 'It's a stray!",
+     "who": null
+    },
+    {
+     "ru": "Не́чего тут до́лго разгова́ривать... Е́жели сказа́л, что бродя́чая, ста́ло быть и бродя́чая...",
+     "en": "No point talking about it... If I've said it's a stray, then it's a stray...",
+     "who": null
+    },
+    {
+     "ru": "Истреби́ть, вот и всё.",
+     "en": "Destroy it, and that's that.'",
+     "who": null
+    },
+    {
+     "ru": "— Э́то не на́ша,— продолжа́ет Про́хор. — Э́то генера́лова бра́та, что наме́днись прие́хал.",
+     "en": "'It's not ours,' Prokhor goes on. 'It's the general's brother's, who arrived the other day.",
+     "who": null
+    },
+    {
+     "ru": "Наш не охо́тник до борзы́х. Брат и́хний охо́ч...",
+     "en": "Ours isn't keen on borzois. His brother is...'",
+     "who": null
+    },
+    {
+     "ru": "— Да ра́зве бра́тец и́хний прие́хали? Влади́мир Ива́ныч? — спра́шивает Очуме́лов, и всё лицо́ его́ залива́ется улы́бкой умиле́ния.",
+     "en": "'Has his brother really arrived? Vladimir Ivanych?' asks Ochumelov, and his whole face is flooded with a tender smile.",
+     "who": null
+    },
+    {
+     "ru": "— Ишь ты, го́споди! А я и не знал! Погости́ть прие́хали?",
+     "en": "'Well, good Lord! And I didn't know! Has he come for a visit?'",
+     "who": null
+    },
+    {
+     "ru": "— В го́сти...",
+     "en": "'For a visit...'",
+     "who": null
+    },
+    {
+     "ru": "— Ишь ты, го́споди... Соску́чились по бра́тце... А я ведь и не знал!",
+     "en": "'Well, good Lord... He missed his brother... And I didn't even know!",
+     "who": null
+    },
+    {
+     "ru": "Так э́то и́хняя соба́чка? О́чень рад... Возьми́ её... Собачо́нка ничего́ себе́...",
+     "en": "So it's his little dog? Very glad... Take it... Not a bad little dog...",
+     "who": null
+    },
+    {
+     "ru": "Шу́страя така́я... Цап э́того за па́лец! Ха-ха-ха... Ну, чего́ дрожи́шь?",
+     "en": "So lively... Snapped at this fellow's finger! Ha-ha-ha... Well, why are you shaking?",
+     "who": null
+    },
+    {
+     "ru": "Ррр... Рр... Се́рдится, ше́льма... цу́цык э́такий...",
+     "en": "Grrr... Grr... It's angry, the rascal... the little pup...'",
+     "who": null
+    },
+    {
+     "ru": "Про́хор зовёт соба́ку и идёт с ней от дровяно́го скла́да...",
+     "en": "Prokhor calls the dog and walks away from the timber yard with it...",
+     "who": null
+    },
+    {
+     "ru": "Толпа́ хохо́чет над Хрю́киным.",
+     "en": "The crowd roars with laughter at Khryukin.",
+     "who": null
+    },
+    {
+     "ru": "— Я ещё доберу́сь до тебя́! — грози́т ему́ Очуме́лов и, запа́хиваясь в шине́ль, продолжа́ет свой путь по база́рной пло́щади.",
+     "en": "'I'll get you yet!' Ochumelov threatens him and, wrapping his greatcoat around him, continues on his way across the market square.",
+     "who": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Russian Practice</title>
+<link rel="icon" href="icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="theme-color" content="#ffffff">
+<meta name="claude:search" content="A plain black-and-white Russian self-study tool. Modes: Today (daily plan with tracked minutes), Alphabet (letter recognition with sound), Words (spaced-repetition flashcards from a frequency list), Grammar (units ordered after two beginner textbooks, with notes, ending tables and drills), Listening (read-along and dictation of open-licence sentences and public-domain stories), Speaking (read aloud with voice recognition). Every line can show Cyrillic, English and phonetic text, each switched on or off; an on-screen Cyrillic keyboard.">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: #fff; color: #000; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  html { touch-action: manipulation; -webkit-text-size-adjust: 100%; -webkit-tap-highlight-color: transparent; }
+  body { padding: 16px; }
+  #app { max-width: 1000px; margin: 0 auto; border: 1px solid #000; }
+  .bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 8px 10px; border-bottom: 1px solid #000; font-size: 14px; }
+  .bar label { display: flex; align-items: center; gap: 4px; }
+  select, button { font: inherit; padding: 2px 6px; border: 1px solid #000; border-radius: 0; background: #fff; color: #000; min-height: 28px; }
+  select { max-width: 240px; }
+  button { cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 4px; }
+  button:hover, select:hover { background: #f2f2f2; }
+  button:disabled { color: #aaa; border-color: #aaa; cursor: default; background: #fff; }
+  button[aria-pressed="true"] { background: #e6e6e6; }
+  button svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.6; }
+  #counter { margin-left: auto; white-space: nowrap; }
+  .hide { display: none !important; }
+  #ctx { display: contents; }
+
+  .menu { position: absolute; top: 100%; left: 0; z-index: 20; background: #fff; border: 1px solid #000; min-width: 170px; margin-top: -1px; padding: 2px 0; }
+  .menu .item { padding: 6px 12px; cursor: pointer; white-space: nowrap; display: flex; justify-content: space-between; gap: 16px; }
+  .menu .item:hover { background: #eee; }
+  .menu .item.sel { font-weight: 600; }
+  .menu hr { border: 0; border-top: 1px solid #ccc; margin: 2px 0; }
+  #modeWrap, #setWrap { position: relative; }
+  #modeBtn { min-width: 130px; justify-content: space-between; }
+  #setBtn { min-width: 32px; }
+  #setMenu { left: auto; right: 0; padding: 6px 0; min-width: 250px; }
+  #setMenu label { display: flex; align-items: center; gap: 8px; padding: 5px 12px; cursor: pointer; white-space: nowrap; }
+  #setMenu label:hover { background: #eee; }
+  #setMenu input { width: 16px; height: 16px; margin: 0; accent-color: #000; }
+  #setMenu .note { font-size: 12px; color: #666; padding: 6px 12px 2px; white-space: normal; }
+  #setMenu .head { font-size: 12px; color: #666; padding: 6px 12px 2px; border-top: 1px solid #ccc; margin-top: 4px; }
+  #setMenu .head:first-child { border-top: 0; margin-top: 0; }
+
+  #main { padding: 16px 10px 10px; display: flex; flex-direction: column; align-items: center; min-height: 340px; }
+  #stage { width: 100%; max-width: 720px; }
+  #msg { padding: 40px; color: #666; text-align: center; }
+
+  /* Three text layers: Cyrillic, phonetic, English */
+  .line { padding: 4px 6px; cursor: pointer; border-left: 3px solid transparent; }
+  .line:hover { background: #f7f7f7; }
+  .line.now { border-left-color: #000; background: #f2f2f2; }
+  .speaking { outline: 1px dashed #888; outline-offset: 2px; }
+  .cy { font-size: 20px; }
+  .ph { font-size: 14px; color: #555; font-style: italic; }
+  .en { font-size: 14px; color: #333; }
+  body.no-cy .line:not(.peek) .cy, body.no-ph .line:not(.peek) .ph, body.no-en .line:not(.peek) .en { display: none; }
+  .line .conceal { display: none !important; }
+  .line.empty::after { content: "(tap to show)"; color: #aaa; font-size: 13px; }
+  body:not(.no-cy) .line.empty::after, .line.peek.empty::after { content: none; }
+
+  .big .cy { font-size: 40px; }
+  .big .ph { font-size: 18px; }
+  .big .en { font-size: 18px; }
+  .card { border: 1px solid #000; padding: 18px 12px; text-align: center; margin: 4px auto; max-width: 560px; }
+  .card .line { border-left: 0; }
+  .sub { font-size: 12px; color: #666; margin-top: 8px; }
+  .row { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 12px; }
+  .row button { min-width: 72px; min-height: 36px; }
+  .row button small { color: #666; font-size: 11px; }
+  .opts button { min-width: 120px; font-size: 18px; }
+  .opts button.ok { background: #c9ebd1; }
+  .opts button.bad { background: #f6c9c9; }
+
+  /* Alphabet */
+  #letters { display: flex; justify-content: center; gap: 22px; flex-wrap: wrap; }
+  .letter { text-align: center; min-width: 110px; }
+  .letter .glyph { font-size: 72px; line-height: 1.1; cursor: pointer; }
+  .letter.done .glyph { color: #aaa; }
+  .letter.target .glyph { text-decoration: underline; text-underline-offset: 10px; text-decoration-thickness: 2px; }
+  .letter.wrong .glyph { color: #c00; }
+  .letter .glyph.q { color: #bbb; }
+  .letter .info { cursor: default; border-bottom: 1px solid #ddd; margin-bottom: 4px; }
+  .letter .info:hover { background: none; }
+  .letter { max-width: 200px; }
+  .chart { display: grid; grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); gap: 6px; }
+  .chart .cell { border: 1px solid #000; padding: 6px 4px; text-align: center; cursor: pointer; }
+  .chart .cell:hover { background: #f2f2f2; }
+  .chart .cell.learned { border-width: 3px; }
+  #aprog { width: 100%; max-width: 720px; margin-top: 14px; text-align: center; }
+  #aprog .cap { font-size: 12px; color: #555; margin: 3px 0; }
+  #aprog .cells { display: flex; flex-wrap: wrap; gap: 2px; justify-content: center; }
+  #aprog .cells span { width: 19px; height: 22px; border: 1px solid #000; font-size: 12px; line-height: 20px; }
+  #aprog .r1 { background: #ddd; } #aprog .r2 { background: #999; } #aprog .r3 { background: #000; color: #fff; }
+  .chart .g { font-size: 30px; }
+  .chart .n { font-size: 12px; color: #555; }
+  .chart .s { font-size: 11px; color: #333; }
+  body.no-ph .chart .n, body.no-en .chart .s { display: none; }
+
+  /* Grammar notes */
+  .notes h2 { font-size: 18px; margin: 4px 0 8px; }
+  .notes ul { margin: 0 0 10px; padding-left: 20px; }
+  .notes li { margin: 3px 0; }
+  table.t { border-collapse: collapse; margin: 6px 0 12px; font-size: 15px; }
+  table.t caption { text-align: left; font-size: 13px; color: #555; padding-bottom: 3px; }
+  table.t th, table.t td { border: 1px solid #000; padding: 3px 8px; text-align: left; }
+  table.t th { background: #f2f2f2; font-weight: 600; }
+  .tscroll { overflow-x: auto; }
+  .wlist { columns: 2 220px; column-gap: 20px; }
+  .wlist .line { break-inside: avoid; }
+  .wlist .cy { font-size: 17px; }
+  .meta { font-size: 12px; color: #666; margin: 2px 0 10px; }
+
+  /* Answer box (like the letter box) */
+  #answer { margin-top: 12px; min-width: 220px; max-width: 100%; min-height: 52px; padding: 6px 12px; border: 1px solid #000; display: flex; align-items: center; justify-content: center; font-size: 26px; flex-wrap: wrap; }
+  #answer.wrong { background: #fdd; }
+  #answer.right { background: #dff3e4; }
+  #answer .caret { display: inline-block; width: 2px; height: 1.1em; background: #000; margin-left: 1px; animation: blink 1s steps(1) infinite; }
+  #answer .ph-hint { color: #aaa; font-size: 16px; }
+  @keyframes blink { 50% { opacity: 0; } }
+  #fb { min-height: 22px; margin-top: 6px; font-size: 15px; text-align: center; }
+  #fb.bad { color: #c00; } #fb.good { color: #1a7f37; }
+  .w-ok { color: #1a7f37; } .w-bad { color: #c00; text-decoration: underline; }
+  .heard { font-size: 13px; color: #555; margin-top: 6px; }
+  #actions { margin-top: 4px; }
+
+  /* Today */
+  .plan { width: 100%; border-collapse: collapse; font-size: 15px; }
+  .plan td { border-bottom: 1px solid #ddd; padding: 8px 4px; }
+  .bar-out { width: 140px; height: 10px; border: 1px solid #000; display: inline-block; vertical-align: middle; }
+  .bar-in { height: 100%; background: #000; }
+  .plan .done { color: #1a7f37; }
+  .kv { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 14px; margin: 10px 0; }
+
+  /* Mic */
+  #micBtn.on, .micb.on { background: #c00; color: #fff; border-color: #c00; }
+
+  /* Cyrillic keyboard */
+  #kbFrame { position: relative; margin: 18px auto 4px; padding: 6px; border: 1px dashed transparent; }
+  #kbFrame:hover, #kbFrame.resizing { border-color: #888; }
+  #keyboard { user-select: none; touch-action: manipulation; display: flex; flex-direction: column; gap: 4px; align-items: center; }
+  .krow { display: flex; gap: 4px; }
+  .key { border: 1px solid #000; display: flex; flex-direction: column; align-items: center; justify-content: center; cursor: pointer; border-radius: 3px; background: #fff; position: relative; }
+  .key .l { font-size: 1.15em; line-height: 1; }
+  .key .kc { position: absolute; right: 3px; bottom: 1px; font-size: 0.55em; color: #888; display: none; }
+  .labels .key .kc { display: block; }
+  .anim .key { transition: transform 60ms, background-color 120ms; }
+  .key.down { background: #ddd; }
+  .anim .key.down { transform: translateY(1px); }
+  .key.target { background: #cfe0ff; box-shadow: inset 0 -5px 0 #6b93d6; }
+  .key.ok { background: #c9ebd1; }
+  .key.bad { background: #f6c9c9; }
+  .key.wide .l { font-size: 0.8em; }
+  .grip { position: absolute; right: -1px; bottom: -1px; width: 16px; height: 16px; cursor: nwse-resize; touch-action: none; z-index: 5; opacity: 0.6;
+          background: linear-gradient(135deg, transparent 50%, #888 50%, #888 58%, transparent 58%, transparent 70%, #888 70%, #888 78%, transparent 78%); }
+  #legend { font-size: 11px; color: #555; text-align: center; margin-top: 4px; }
+  #footer { font-size: 10px; color: #777; padding: 6px 10px; border-top: 1px solid #000; }
+  #footer a { color: inherit; }
+  #start { position: fixed; inset: 0; background: rgba(255,255,255,0.85); display: flex; align-items: center; justify-content: center; font-size: 18px; cursor: pointer; z-index: 30; }
+  #start span { border: 1px solid #000; background: #fff; padding: 14px 20px; }
+
+  @media (pointer: coarse) {
+    body { padding: 6px; }
+    .bar { gap: 8px; font-size: 15px; }
+    select, button { min-height: 40px; font-size: 16px; }
+    #setMenu label { padding: 10px 14px; font-size: 16px; }
+    #setMenu input { width: 22px; height: 22px; }
+    .menu .item { padding: 10px 14px; font-size: 16px; }
+    #main { padding: 10px 4px 8px; }
+    .grip { width: 30px; height: 30px; }
+    #kbFrame { border-color: #ccc; margin-top: 12px; }
+    #counter { font-size: 16px; }
+  }
+  @media (max-width: 600px) {
+    select { max-width: 46vw; }
+    .letter .glyph { font-size: 56px; }
+    .letter { min-width: 80px; }
+    .big .cy { font-size: 32px; }
+  }
+</style>
+</head>
+<body>
+<div id="app">
+  <div class="bar" id="bar">
+    <div id="modeWrap">
+      <button id="modeBtn" aria-haspopup="true"><span id="modeName">Today</span><span aria-hidden="true">▾</span></button>
+      <div id="modeMenu" class="menu hide" role="menu"></div>
+    </div>
+    <span id="ctx"></span>
+    <div id="counter"></div>
+    <div id="setWrap">
+      <button id="setBtn" title="Settings" aria-haspopup="true"><svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="2.2"/><path d="M8 1.5v2M8 12.5v2M1.5 8h2M12.5 8h2M3.4 3.4l1.4 1.4M11.2 11.2l1.4 1.4M3.4 12.6l1.4-1.4M11.2 4.8l1.4-1.4"/></svg></button>
+      <div id="setMenu" class="menu hide" role="menu"></div>
+    </div>
+  </div>
+  <div class="bar hide" id="tools"></div>
+  <div id="main">
+    <div id="stage"></div>
+    <div id="answer" class="hide" aria-live="polite"></div>
+    <div id="fb" aria-live="polite"></div>
+    <div id="actions" class="row"></div>
+    <div id="kbFrame" class="hide"><div id="keyboard"></div><div id="kbGrip" class="grip" title="Drag to resize the keys (double-click to reset)"></div></div>
+    <div id="legend"></div>
+  </div>
+  <div id="footer"></div>
+</div>
+<div id="start"><span>Tap, click or press any key to start</span></div>
+
+<script src="core.js"></script>
+<script src="phonetic.js"></script>
+<script>
+(function () {
+  const C = window.RUCore;
+  const STANDALONE = true;   // the build script sets this to true for the version hosted outside Claude
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const TOUCH = matchMedia('(pointer: coarse)').matches;
+  const store = {
+    get(k, d) { try { const v = localStorage.getItem('ru.' + k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } },
+    set(k, v) { try { localStorage.setItem('ru.' + k, JSON.stringify(v)); } catch (e) {} }
+  };
+  const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+  const today = () => C.dayNumber();
+
+  /* ---------- Phonetic layer ---------- */
+  const PH = window.RuPhon || null;
+  function phon(ru) {
+    if (!PH || !ru) return '';
+    try { return SET.translit ? PH.translit(ru) : PH.phonetic(ru); } catch (e) { return ''; }
+  }
+  const show = ru => (SET.stress ? ru : C.stripStress(ru));
+
+  /* ---------- Settings (tick boxes) ---------- */
+  const SETTINGS = [
+    ['#', 'Show text'],
+    ['cy', 'Cyrillic', true],
+    ['ph', 'Phonetic', true],
+    ['en', 'English', true],
+    ['stress', 'Stress marks (а́)', true],
+    ['translit', 'Plain transliteration instead of phonetic', false],
+    ['#', 'Sound'],
+    ['auto', 'Speak automatically', true],
+    ['slow', 'Slower speech', false],
+    ['claudeVoice', 'Claude voice (clearer, but slower to start)', false],
+    ['#', 'Keyboard'],
+    ['kb', 'On-screen keyboard', true],
+    ['labels', 'Computer key letters on keys', !TOUCH],
+    ['soundKeys', 'Sound-alike keys (A=а, B=б, V=в …)', false],
+    ['hint', 'Highlight next key', false],
+    ['anim', 'Key press animation', true],
+    ['#', 'Course'],
+    ['alphaDone', 'I already know the alphabet', false],
+    ['legend', 'Key legend under keyboard', !TOUCH]
+  ];
+  const SET = Object.assign(Object.fromEntries(SETTINGS.filter(s => s[0] !== '#').map(([k, , d]) => [k, d])), store.get('settings', {}));
+  function applySettings() {
+    document.body.classList.toggle('no-cy', !SET.cy);
+    document.body.classList.toggle('no-ph', !SET.ph);
+    document.body.classList.toggle('no-en', !SET.en);
+    $('keyboard').classList.toggle('labels', SET.labels);
+    $('kbFrame').classList.toggle('anim', SET.anim);
+    $('legend').style.display = SET.legend ? '' : 'none';
+    showKeyboard(state.kbWanted);
+    buildKeyboard();
+  }
+  function buildSettings() {
+    $('setMenu').innerHTML = SETTINGS.map(([k, label]) => k === '#' ? `<div class="head">${label}</div>` :
+      `<label><input type="checkbox" data-k="${k}"${SET[k] ? ' checked' : ''}>${label}</label>`).join('') +
+      '<div class="note">Tap any line to show all three layers for it and hear it. Drag the dashed corner to resize the keys.</div>';
+    $('setMenu').querySelectorAll('input').forEach(i => i.addEventListener('change', () => {
+      SET[i.dataset.k] = i.checked; store.set('settings', SET); applySettings();
+      if (['stress', 'translit', 'alphaDone'].includes(i.dataset.k)) render();
+    }));
+  }
+
+  /* ---------- Saved progress (this device, plus your account when available) ---------- */
+  const P = Object.assign({ cards: {}, newDone: { day: 0, n: 0 }, time: {}, units: {}, alpha: {}, speak: {}, listen: {}, days: [] }, store.get('progress', {}));
+  let saveT = null;
+  function save() {
+    P.updated = Date.now();
+    store.set('progress', P);
+    clearTimeout(saveT); saveT = setTimeout(cloudSave, 4000);
+  }
+  const cloud = { db: null, id: null, ok: false };
+  function mergeProgress(r) {
+    if (!r) return;
+    for (const id in r.cards || {}) { const a = P.cards[id], b = r.cards[id]; if (!a || (b.last > a.last) || (b.last === a.last && b.reps > a.reps)) P.cards[id] = b; }
+    for (const d in r.time || {}) { P.time[d] = P.time[d] || {}; for (const m in r.time[d]) P.time[d][m] = Math.max(P.time[d][m] || 0, r.time[d][m]); }
+    for (const u in r.units || {}) { const a = P.units[u] || {}, b = r.units[u]; P.units[u] = { best: Math.max(a.best || 0, b.best || 0), passed: !!(a.passed || b.passed) }; }
+    for (const l in r.alpha || {}) { const a = P.alpha[l] || { ok: 0, miss: 0 }, b = r.alpha[l]; P.alpha[l] = { ok: Math.max(a.ok, b.ok), miss: Math.max(a.miss, b.miss) }; if (a.run != null || b.run != null) P.alpha[l].run = Math.max(a.run || 0, b.run || 0); }
+    for (const k of ['speak', 'listen']) Object.assign(P[k], r[k] || {}, P[k]);
+    if (r.newDone && r.newDone.day === P.newDone.day) P.newDone.n = Math.max(P.newDone.n, r.newDone.n);
+    else if (r.newDone && r.newDone.day > P.newDone.day) P.newDone = r.newDone;
+    P.log = Object.assign({}, r.log || {}, P.log || {});
+    P.days = [...new Set([...(P.days || []), ...(r.days || [])])].sort((a, b) => a - b).slice(-400);
+  }
+  async function cloudInit() {
+    try {
+      if (!window.claude || !claude.use) return;
+      const [db, user] = await Promise.all([claude.use('db'), claude.use('user')]);
+      if (!db || !user) return;
+      const id = await user.id(); if (!id) return;
+      cloud.db = db; cloud.id = id;
+      const snap = await db.doc('data/users/' + id + '/progress').get();
+      if (snap.exists) { mergeProgress(snap.data()); store.set('progress', P); render(); }
+      cloud.ok = true;
+      cloudSave();
+    } catch (e) { /* stays on this device only */ }
+  }
+  async function cloudSave() {
+    if (!cloud.ok) return;
+    try {
+      const d = today(), out = JSON.parse(JSON.stringify(P));
+      delete out.speak;
+      for (const k in out.time) if (+k < d - 120) delete out.time[k];
+      for (const id in out.cards) out.cards[id].ease = Math.round(out.cards[id].ease * 100) / 100;
+      await cloud.db.doc('data/users/' + cloud.id + '/progress').set(out);
+    } catch (e) {}
+  }
+
+  /* ---------- Time tracking for the daily plan ---------- */
+  let lastAct = Date.now();
+  ['pointerdown', 'keydown'].forEach(ev => document.addEventListener(ev, () => { lastAct = Date.now(); }, true));
+  setInterval(() => {
+    if (!state.started || document.hidden || Date.now() - lastAct > 90000 || state.mode === 'today') return;
+    const d = today(); P.time[d] = P.time[d] || {};
+    P.time[d][state.mode] = (P.time[d][state.mode] || 0) + 5;
+    if (!P.days.includes(d)) P.days.push(d);
+    store.set('progress', P);
+    if (Math.random() < 0.08) { clearTimeout(saveT); saveT = setTimeout(cloudSave, 1000); }
+  }, 5000);
+  function LOG() { const d = today(); P.log = P.log || {}; for (const k in P.log) if (+k < d - 30) delete P.log[k]; return (P.log[d] = P.log[d] || { rev: 0, newW: 0, hard: [], dOk: 0, dN: 0, let: [], sN: 0, sSum: 0 }); }
+  const mins = (d, m) => Math.floor(((P.time[d] || {})[m] || 0) / 60);
+
+  /* ---------- Speech out ---------- */
+  const Voice = {
+    t: null, cb: null, seq: 0, ruVoice: null, mode: '', lastKey: '', lastAt: 0,
+    async init() {
+      this.findVoice();
+      try { window.speechSynthesis && speechSynthesis.addEventListener('voiceschanged', () => this.findVoice()); } catch (e) {}
+      try { if (window.claude && claude.use) { this.t = await claude.use('tts'); if (this.t) { this.t.onLine(({ id }) => this.cb && this.cb(+id)); } } } catch (e) { this.t = null; }
+    },
+    findVoice() {
+      try {
+        const vs = speechSynthesis.getVoices().filter(v => /^ru/i.test(v.lang));
+        this.ruVoice = vs.find(v => v.localService) || vs[0] || null;   // an on-device voice answers instantly
+      } catch (e) { this.ruVoice = null; }
+    },
+    rate() { return SET.slow ? 0.75 : (state.rate || 1); },
+    useClaude() { return !!this.t && (SET.claudeVoice || !this.ruVoice); },
+    stop() { this.seq++; this.busy(null); try { this.t && this.mode === 'claude' && this.t.stop(); } catch (e) {} try { window.speechSynthesis && speechSynthesis.cancel(); } catch (e) {} this.mode = ''; },
+    // Mark the element being spoken so a slow start is visible
+    busy(el) { if (this.el) this.el.classList.remove('speaking'); this.el = el || null; if (el) el.classList.add('speaking'); },
+    // lines: array of strings. onLine(i) fires as each starts. el: element to mark. Resolves when finished.
+    async say(lines, onLine, el) {
+      lines = [].concat(lines).map(s => C.stripStress(s).replace(/[A-Za-z→?]*[A-Za-z→][A-Za-z→?]*/g, ' ').replace(/\s+/g, ' ').trim()).filter(s => /[а-яё]/i.test(s));
+      if (!lines.length) return;
+      // Ignore a repeat of the same request within a moment (double taps, tap + auto-speak)
+      const key = lines.join('|'), now = performance.now();
+      if (key === this.lastKey && now - this.lastAt < 700) return;
+      this.lastKey = key; this.lastAt = now;
+      const my = ++this.seq; this.cb = onLine || null; this.busy(el);
+      const done = () => { if (my === this.seq) this.busy(null); };
+      if (this.useClaude()) {
+        try { window.speechSynthesis && speechSynthesis.cancel(); } catch (e) {}
+        this.mode = 'claude';
+        try {
+          // A new speak() replaces the one playing, so there is no stop() first (that could cancel the new one)
+          if (lines.length === 1) { onLine && onLine(0); await this.t.speak(lines[0], { language: 'ru', rate: this.rate() }); }
+          else await this.t.speak(lines.map((text, i) => ({ text, id: String(i), language: 'ru', rate: this.rate() })));
+          return done();
+        } catch (e) {
+          if (my !== this.seq) return;                                   // replaced by a newer line
+          const c = e && e.code;
+          if (c === 'viewer_stopped' || c === 'busy') return done();
+          if (c === 'not_granted') this.t = null;
+        }
+      } else if (this.mode === 'claude') { try { this.t.stop(); } catch (e) {} }
+      if (my !== this.seq) return;
+      this.mode = 'device';
+      await this.device(lines, onLine, my);
+      done();
+    },
+    device(lines, onLine, my) {
+      return new Promise(res => {
+        if (!window.speechSynthesis) { setMsgOnce('No voice is available on this device.'); return res(); }
+        const was = speechSynthesis.speaking || speechSynthesis.pending;
+        try { speechSynthesis.cancel(); } catch (e) {}
+        let i = 0;
+        const next = () => {
+          if (my !== this.seq || i >= lines.length) return res();
+          const u = new SpeechSynthesisUtterance(lines[i]);
+          u.lang = 'ru-RU'; try { if (this.ruVoice) u.voice = this.ruVoice; } catch (e) {} u.rate = this.rate();
+          onLine && onLine(i);
+          u.onend = () => { i++; next(); }; u.onerror = () => res();
+          this.keep = u;                                                  // stops Chrome dropping the utterance early
+          speechSynthesis.speak(u);
+        };
+        // Chrome on Android drops a line spoken straight after cancel(); wait a beat only when something was playing
+        was ? setTimeout(next, 60) : next();
+      });
+    }
+  };
+  let msgShown = false;
+  function setMsgOnce(t) { if (!msgShown) { msgShown = true; fb(t, 'bad'); } }
+
+  /* ---------- Speech in (voice recognition) ---------- */
+  const Ear = {
+    dict: null, rec: null, on: false, useDict: false,
+    SR: window.SpeechRecognition || window.webkitSpeechRecognition || null,
+    async init() { try { if (window.claude && claude.use) this.dict = await claude.use('dictation'); } catch (e) {} },
+    blocked: false,
+    available() { return !this.blocked && !!(this.SR || this.dict); },
+    // Must be called straight from a click. cb.partial(text), cb.final(alternatives[]), cb.end(err)
+    start(cb) {
+      if (this.on) return this.stop();
+      Voice.stop();
+      if (this.dict) this.useDict = true;   // the page's frame blocks the browser's own microphone API, so prefer Claude dictation
+      if (this.SR && !this.useDict) {
+        try {
+          const r = new this.SR(); this.rec = r;
+          r.lang = 'ru-RU'; r.interimResults = true; r.maxAlternatives = 4; r.continuous = false;
+          let finals = null, failed = false;
+          r.onresult = e => {
+            const res = e.results[e.results.length - 1];
+            const alts = Array.from(res).map(a => a.transcript);
+            if (res.isFinal) finals = alts; else cb.partial(alts[0]);
+          };
+          r.onerror = e => {
+            if ((e.error === 'not-allowed' || e.error === 'service-not-allowed') && this.dict) { this.useDict = true; this.on = false; cb.end('switch'); return; }
+            if (e.error === 'not-allowed' || e.error === 'service-not-allowed' || e.error === 'audio-capture') this.blocked = true;
+            failed = true; this.on = false; cb.end(e.error);
+          };
+          r.onend = () => { this.on = false; if (failed) return; if (finals) cb.final(finals); cb.end(finals ? null : 'no-speech'); };
+          r.start(); this.on = true; cb.state(true);
+          return;
+        } catch (e) { if (!this.dict) { cb.end('unavailable'); return; } this.useDict = true; }
+      }
+      if (this.dict) {
+        const d = this.dict; let text = '';
+        this.on = true; cb.state(true);
+        d.onPartial(({ text: t }) => cb.partial((text + ' ' + t).trim()));
+        d.onFinal(({ text: t }) => { text = (text + ' ' + t).trim(); });
+        d.onState(({ state: s }) => { if (s === 'idle' && this.on) { this.on = false; if (text) cb.final([text]); cb.end(text ? null : 'no-speech'); } });
+        d.start().catch(err => { this.on = false; const c = err && err.code || 'unavailable'; if (c !== 'dismissed') this.blocked = true; cb.end(c); });
+      }
+    },
+    stop() { try { this.rec && this.rec.stop(); } catch (e) {} try { this.useDict && this.dict && this.dict.stop(); } catch (e) {} }
+  };
+
+  /* ---------- Record and compare (standalone only) ---------- */
+  const Rec = {
+    mr: null, url: null, on: false, timer: null,
+    available() { return STANDALONE && !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia && window.MediaRecorder); },
+    clear() { if (this.url) { try { URL.revokeObjectURL(this.url); } catch (e) {} } this.url = null; },
+    async toggle(done) {
+      if (this.on) { try { this.mr.stop(); } catch (e) {} return; }
+      Voice.stop(); Ear.stop();
+      let stream;
+      try { stream = await navigator.mediaDevices.getUserMedia({ audio: true }); }
+      catch (e) { fb('Microphone permission was refused. Allow it in the browser’s site settings.', 'bad'); return; }
+      const chunks = [], mr = new MediaRecorder(stream); this.mr = mr;
+      mr.ondataavailable = e => { if (e.data && e.data.size) chunks.push(e.data); };
+      mr.onstop = () => {
+        clearTimeout(this.timer); stream.getTracks().forEach(t => t.stop());
+        this.clear(); this.url = URL.createObjectURL(new Blob(chunks, { type: mr.mimeType || 'audio/webm' }));
+        this.on = false; done();
+      };
+      mr.start(); this.on = true;
+      this.timer = setTimeout(() => { if (this.on) { try { mr.stop(); } catch (e) {} } }, 15000);
+      done();
+    },
+    play() { return new Promise(r => { if (!this.url) return r(); const a = new Audio(this.url); a.onended = r; a.onerror = r; a.play().catch(r); }); }
+  };
+
+  /* ---------- Data ---------- */
+  const DATA = { alphabet: null, vocab: null, units: null, listening: null };
+  async function loadJSON(p) { try { const r = await fetch(p); if (!r.ok) throw 0; return await r.json(); } catch (e) { return null; } }
+
+  /* ---------- State ---------- */
+  const MODES = [['today', 'Today'], ['alphabet', 'Alphabet'], ['words', 'Words'], ['grammar', 'Grammar'], ['listening', 'Listening'], ['speaking', 'Speaking']];
+  const state = Object.assign({ mode: 'today', started: false, input: '', kbWanted: false, rate: 1,
+    alpha: { task: 'see', set: 'all', count: 1, letters: [], idx: 0, score: 0, wrong: false, review: false, missed: [] },
+    words: { dir: 'ru-en', newPer: 10, queue: [], cur: null, revealed: false, doneToday: 0, typedOk: null },
+    gram: { unit: 0, part: 'notes', items: [], idx: 0, ok: 0, n: 0, checked: false, chosen: null },
+    lis: { item: 0, how: 'read', idx: 0, ok: 0, n: 0, checked: false, playing: -1 },
+    spk: { src: 'words', lines: [], idx: 0, result: null, partial: '' }
+  }, {});
+  const saved = store.get('ui', {});
+  ['mode', 'rate'].forEach(k => { if (saved[k] != null) state[k] = saved[k]; });
+  if (saved.alpha) Object.assign(state.alpha, saved.alpha, { letters: [], idx: 0, score: 0, missed: [] });
+  if (saved.words) Object.assign(state.words, { dir: saved.words.dir || 'ru-en', newPer: saved.words.newPer || 10 });
+  if (saved.gram) Object.assign(state.gram, { unit: saved.gram.unit || 0, part: saved.gram.part || 'notes' });
+  if (saved.lis) Object.assign(state.lis, { item: saved.lis.item || 0, how: saved.lis.how || 'read' });
+  if (saved.spk) state.spk.src = saved.spk.src || 'words';
+  function saveUI() {
+    store.set('ui', { mode: state.mode, rate: state.rate, alpha: { task: state.alpha.task, set: state.alpha.set, count: state.alpha.count },
+      words: { dir: state.words.dir, newPer: state.words.newPer }, gram: { unit: state.gram.unit, part: state.gram.part },
+      lis: { item: state.lis.item, how: state.lis.how }, spk: { src: state.spk.src } });
+  }
+
+  /* ---------- Small UI helpers ---------- */
+  function fb(text, cls) { const f = $('fb'); f.className = cls || ''; f.textContent = text || ''; }
+  function counter(t) { $('counter').textContent = t || ''; }
+  function actions(btns) {
+    const a = $('actions'); a.innerHTML = '';
+    (btns || []).forEach(b => {
+      const el = document.createElement('button');
+      el.innerHTML = b.html || esc(b.label);
+      if (b.title) el.title = b.title;
+      if (b.id) el.id = b.id;
+      if (b.cls) el.className = b.cls;
+      if (b.disabled) el.disabled = true;
+      el.addEventListener('click', e => { e.currentTarget.blur(); b.on(); });
+      a.appendChild(el);
+    });
+  }
+  // A Russian line with its three layers. opts: {big, hideEn, hideRu, hidePh, speak:true}
+  function line(ru, en, opts) {
+    opts = opts || {};
+    const d = document.createElement('div');
+    d.className = 'line' + (opts.big ? ' big' : '');
+    const cy = ru ? `<div class="cy${opts.hideRu ? ' conceal' : ''}" lang="ru">${esc(show(ru))}</div>` : '';
+    const p = ru ? phon(ru) : '';
+    const ph = p ? `<div class="ph${opts.hidePh || opts.hideRu ? ' conceal' : ''}">${esc(p)}</div>` : '';
+    const e = en ? `<div class="en${opts.hideEn ? ' conceal' : ''}">${esc(en)}</div>` : '';
+    d.innerHTML = cy + ph + e;
+    if (!SET.cy && !SET.ph && !SET.en) d.classList.add('empty');
+    if (opts.force) d.classList.add('peek');
+    d.addEventListener('click', () => { if (!opts.force) d.classList.toggle('peek'); if (ru && opts.speak !== false) Voice.say(ru, null, d); });
+    return d;
+  }
+  function select(label, opts, value, onChange) {
+    const l = document.createElement('label');
+    l.innerHTML = (label ? esc(label) + ' ' : '') + '<select>' + opts.map(o => Array.isArray(o.group)
+      ? `<optgroup label="${esc(o.label)}">` + o.group.map(g => `<option value="${esc(g[0])}">${esc(g[1])}</option>`).join('') + '</optgroup>'
+      : `<option value="${esc(o[0])}">${esc(o[1])}</option>`).join('') + '</select>';
+    const s = l.querySelector('select'); s.value = String(value);
+    s.addEventListener('change', () => { onChange(s.value); s.blur(); });
+    return l;
+  }
+  function ctx(els) { const c = $('ctx'); c.innerHTML = ''; els.forEach(e => e && c.appendChild(e)); }
+  function tools(els) { const t = $('tools'); t.innerHTML = ''; t.classList.toggle('hide', !els || !els.length); (els || []).forEach(e => t.appendChild(e)); }
+  function btn(html, title, on, id) { const b = document.createElement('button'); b.innerHTML = html; if (title) b.title = title; if (id) b.id = id; b.addEventListener('click', e => { e.currentTarget.blur(); on(); }); return b; }
+  const ICON = {
+    play: '<svg viewBox="0 0 16 16"><path d="M4 2.5v11l9-5.5z"/></svg>',
+    stop: '<svg viewBox="0 0 16 16"><rect x="4" y="4" width="8" height="8"/></svg>',
+    prev: '<svg viewBox="0 0 16 16"><path d="M10 3L5 8l5 5"/></svg>',
+    next: '<svg viewBox="0 0 16 16"><path d="M6 3l5 5-5 5"/></svg>',
+    mic: '<svg viewBox="0 0 16 16"><rect x="5.5" y="1.5" width="5" height="8" rx="2.5"/><path d="M3 7.5a5 5 0 0 0 10 0M8 12.5v2"/></svg>',
+    spk: '<svg viewBox="0 0 16 16"><path d="M2 6h3l4-3v10l-4-3H2z"/><path d="M11.5 5.5a3.5 3.5 0 0 1 0 5"/></svg>'
+  };
+
+  /* ---------- Typed answers ---------- */
+  function setInput(v) { state.input = v; drawInput(); }
+  function drawInput(cls) {
+    const a = $('answer');
+    a.className = cls || '';
+    a.innerHTML = state.input ? `<span lang="ru">${esc(state.input)}</span><span class="caret"></span>` : '<span class="caret"></span>';
+    paintKeys();
+  }
+  function typeChar(ch) {
+    if (!state.kbWanted || state.inputLocked) return false;
+    setInput(state.input + ch);
+    const h = handlers();
+    if (h && h.typed) h.typed();
+    return true;
+  }
+  function backspace() { if (!state.kbWanted || state.inputLocked) return; setInput(state.input.slice(0, -1)); }
+  function showKeyboard(on) {
+    state.kbWanted = on;
+    $('answer').classList.toggle('hide', !on);
+    $('kbFrame').classList.toggle('hide', !(on && SET.kb));
+    $('legend').classList.toggle('hide', !(on && SET.kb));
+  }
+  let keyEls = {}, kbKW = store.get('kbKW', null);
+  function buildKeyboard() {
+    const kb = $('keyboard'); kb.innerHTML = ''; keyEls = {};
+    const layout = SET.soundKeys ? 'phonetic' : 'jcuken';
+    const avail = Math.min($('main').clientWidth - 24, 900);
+    const KW = kbKW || Math.max(24, Math.min(54, Math.floor((avail - 12 * 4) / 13)));
+    kb.style.fontSize = Math.round(KW * 0.5) + 'px';
+    const rows = layout === 'phonetic' ? phoneticRows() : C.JCUKEN.map(r => r.map(([l, c]) => [l, c]));
+    rows.forEach(r => {
+      const row = document.createElement('div'); row.className = 'krow';
+      r.forEach(([l, code]) => row.appendChild(makeKey(l, code ? C.codeLabel(code) : '', KW, KW, () => typeChar(l))));
+      kb.appendChild(row);
+    });
+    const last = document.createElement('div'); last.className = 'krow';
+    last.appendChild(makeKey('⌫', '', KW * 2, KW, backspace, 'wide'));
+    last.appendChild(makeKey('space', '', KW * 5, KW, () => typeChar(' '), 'wide'));
+    last.appendChild(makeKey('Enter', '', KW * 2.4, KW, () => { const h = handlers(); h && h.enter && h.enter(); }, 'wide'));
+    kb.appendChild(last);
+    $('legend').textContent = layout === 'phonetic'
+      ? 'Sound-alike keys: letters sit on the English key with the nearest sound. Enter = check / next. Backspace deletes.'
+      : 'Standard Russian (ЙЦУКЕН) layout: the small grey letter is the key on an English keyboard. Enter = check / next.';
+    paintKeys();
+  }
+  function phoneticRows() {
+    const order = [['Backquote', 'KeyQ', 'KeyW', 'KeyE', 'KeyR', 'KeyT', 'KeyY', 'KeyU', 'KeyI', 'KeyO', 'KeyP', 'BracketLeft', 'BracketRight', 'Backslash'],
+      ['KeyA', 'KeyS', 'KeyD', 'KeyF', 'KeyG', 'KeyH', 'KeyJ', 'KeyK', 'KeyL', 'Semicolon', 'Quote'],
+      ['KeyZ', 'KeyX', 'KeyC', 'KeyV', 'KeyB', 'KeyN', 'KeyM', 'Equal']];
+    return order.map(r => r.filter(c => C.PHONETIC_KEYS[c]).map(c => [C.PHONETIC_KEYS[c], c]));
+  }
+  function makeKey(label, code, w, h, fn, extra) {
+    const d = document.createElement('div');
+    d.className = 'key' + (extra ? ' ' + extra : '');
+    d.style.width = Math.round(w) + 'px'; d.style.height = Math.round(h * 1.15) + 'px';
+    d.innerHTML = `<span class="l">${esc(label)}</span>${code ? `<span class="kc">${esc(code)}</span>` : ''}`;
+    d.addEventListener('pointerdown', e => { e.preventDefault(); if (!state.started) return start(); flash(d); fn(); });
+    if (label.length === 1) keyEls[label] = d;
+    return d;
+  }
+  function flash(d) { d.classList.add('down'); clearTimeout(d._t); d._t = setTimeout(() => d.classList.remove('down'), 130); }
+  function keyFx(letter, ok) { const k = keyEls[letter]; if (!k) return; k.classList.remove('ok', 'bad'); void k.offsetWidth; k.classList.add(ok ? 'ok' : 'bad'); clearTimeout(k._f); k._f = setTimeout(() => k.classList.remove('ok', 'bad'), 320); }
+  function paintKeys() {
+    Object.values(keyEls).forEach(k => k.classList.remove('target'));
+    if (!SET.hint || !state.kbWanted) return;
+    const h = handlers(); const t = h && h.expected && h.expected();
+    if (!t) return;
+    const typed = C.stripStress(state.input).toLowerCase(), want = C.stripStress(t).toLowerCase();
+    if (want.startsWith(typed) && want.length > typed.length) { const k = keyEls[want[typed.length]]; if (k) k.classList.add('target'); }
+  }
+  window.addEventListener('resize', () => { clearTimeout(window._rz); window._rz = setTimeout(buildKeyboard, 150); });
+  (function kbGrip() {
+    const g = $('kbGrip'); let sx, kw0;
+    g.addEventListener('pointerdown', e => { e.preventDefault(); g.setPointerCapture(e.pointerId); sx = e.clientX; const k = Object.values(keyEls)[0]; kw0 = k ? k.offsetWidth : 40; $('kbFrame').classList.add('resizing'); });
+    g.addEventListener('pointermove', e => { if (!g.hasPointerCapture(e.pointerId)) return; const kw = Math.max(18, Math.round(kw0 + (e.clientX - sx) / 13)); if (kw !== kbKW) { kbKW = kw; buildKeyboard(); } });
+    g.addEventListener('pointerup', () => { $('kbFrame').classList.remove('resizing'); store.set('kbKW', kbKW); });
+    g.addEventListener('dblclick', () => { kbKW = null; store.set('kbKW', null); buildKeyboard(); });
+  })();
+
+  /* ================= Mode: Today ================= */
+  const MODE_LABEL = { alphabet: 'Alphabet', words: 'Words (flashcards)', grammar: 'Grammar', listening: 'Listening', speaking: 'Speaking' };
+  function alphabetDone() {
+    if (SET.alphaDone) return true;
+    const L = DATA.alphabet ? DATA.alphabet.letters : [];
+    return L.length > 0 && L.every(x => letterRun(x.l) >= 3);
+  }
+  function renderToday() {
+    showKeyboard(false); tools([]);
+    ctx([]);
+    const d = today(), wd = new Date().getDay();
+    const plan = C.planFor(wd, alphabetDone());
+    const st = $('stage'); st.innerHTML = '';
+    const box = document.createElement('div'); box.className = 'notes';
+    const total = plan.items.reduce((a, [, m]) => a + m, 0);
+    const doneMin = plan.items.reduce((a, [m, t]) => a + Math.min(t, mins(d, m)), 0);
+    box.innerHTML = `<h2>Today — ${esc(plan.label)}</h2>` +
+      '<table class="plan">' + plan.items.map(([m, t]) => {
+        const got = mins(d, m), pct = Math.min(100, Math.round(100 * got / t));
+        return `<tr><td>${esc(MODE_LABEL[m])}</td><td>${got} / ${t} min</td><td><span class="bar-out"><span class="bar-in" style="width:${pct}%;display:block"></span></span></td>` +
+          `<td>${got >= t ? '<span class="done">✓ done</span>' : `<button data-go="${m}">Start</button>`}</td></tr>`;
+      }).join('') + '</table>';
+    const due = DATA.vocab ? C.buildQueue(DATA.vocab.words.map(w => w.id), P.cards, d, state.words.newPer, P.newDone.day === d ? P.newDone.n : 0) : { due: [], fresh: [] };
+    const learned = Object.keys(P.cards).length;
+    const passed = Object.values(P.units).filter(u => u.passed).length;
+    let streak = 0; for (let x = P.days.includes(d) ? d : d - 1; P.days.includes(x); x--) streak++;
+    const kv = document.createElement('div'); kv.className = 'kv';
+    kv.innerHTML = `<span>Time today: <b>${doneMin}</b> / ${total} min</span><span>Words due: <b>${due.due.length}</b> · new: <b>${due.fresh.length}</b></span>` +
+      `<span>Words started: <b>${learned}</b></span><span>Grammar units passed: <b>${passed}</b>${DATA.units ? ' / ' + DATA.units.units.length : ''}</span><span>Streak: <b>${streak}</b> day${streak === 1 ? '' : 's'}</span>`;
+    box.appendChild(kv);
+    const ph = document.createElement('div'); ph.className = 'meta';
+    ph.innerHTML = 'Minutes count automatically while you practise in each mode. ' +
+      (alphabetDone() ? 'Phase: grammar, words and listening, then speaking with a tutor on Fridays.' : 'Phase: weeks 1–2, learn the alphabet before grammar (tick “I already know the alphabet” in settings to skip).');
+    box.appendChild(ph);
+    st.appendChild(box);
+    box.appendChild(recapBox());
+    st.querySelectorAll('[data-go]').forEach(b => b.addEventListener('click', () => setMode(b.dataset.go)));
+    fb(''); actions([]);
+    counter(`${doneMin} / ${total} min`);
+  }
+
+  /* ---------- End-of-session recap ---------- */
+  function recapItems() {
+    const g = (P.log || {})[today()]; if (!g || !DATA.vocab) return [];
+    const d = today();
+    const fresh = Object.keys(P.cards).filter(id => P.cards[id].reps <= 2 && P.cards[id].last === d && !g.hard.includes(id));
+    return [...g.hard, ...fresh].map(wordById).filter(Boolean).slice(0, 15);
+  }
+  function recapBox() {
+    const g = (P.log || {})[today()], el = document.createElement('div');
+    el.innerHTML = '<h2 style="margin-top:14px">Recap</h2>';
+    if (!g || !(g.rev || g.dN || g.sN || g.let.length)) { el.insertAdjacentHTML('beforeend', '<div class="meta">Nothing practised yet today. Come back here when you finish for a summary and a quick recap of what you found hard.</div>'); return el; }
+    const rows = [];
+    if (g.rev) rows.push(`Words reviewed: <b>${g.rev}</b> (${g.newW} new, ${g.hard.length} forgotten)`);
+    if (g.dN) rows.push(`Grammar answers: <b>${g.dOk} of ${g.dN}</b> right (${Math.round(100 * g.dOk / g.dN)}%)`);
+    if (g.sN) rows.push(`Pronunciation checks: <b>${g.sN}</b>, average ${Math.round(g.sSum / g.sN)}%`);
+    if (g.let.length) rows.push(`Letters missed: <b lang="ru">${g.let.map(esc).join(' ')}</b>`);
+    el.insertAdjacentHTML('beforeend', '<ul>' + rows.map(r => `<li>${r}</li>`).join('') + '</ul>');
+    const items = recapItems();
+    if (items.length) {
+      const b = btn(`Recap ${items.length} words from today`, 'Run back through the words you forgot or met for the first time', () => recapRun(items, 0, false));
+      el.appendChild(b);
+    }
+    return el;
+  }
+  function recapRun(items, i, shown) {
+    const st = $('stage'); st.innerHTML = ''; fb('');
+    counter(`Recap ${Math.min(i + 1, items.length)} / ${items.length}`);
+    if (i >= items.length) { st.innerHTML = '<div id="msg">Recap done.</div>'; actions([{ label: 'Back to Today', on: render }]); return; }
+    const x = items[i], card = document.createElement('div'); card.className = 'card';
+    const tag = document.createElement('div'); tag.className = 'sub'; tag.style.marginTop = '0'; tag.textContent = 'Do you remember it? Say the meaning, then check.';
+    card.appendChild(tag); card.appendChild(line(x.ru, x.en, { big: true, hideEn: !shown, force: shown }));
+    st.appendChild(card);
+    actions([{ html: ICON.spk, title: 'Hear it', on: () => Voice.say(x.ru) }, ...sayAction(x.ru),
+      shown ? { html: 'Next ' + ICON.next, on: () => recapRun(items, i + 1, false) } : { label: 'Show answer', on: () => recapRun(items, i, true) },
+      { label: 'Stop', on: render }]);
+    if (!shown && SET.auto) Voice.say(x.ru);
+  }
+
+  /* ================= Mode: Alphabet ================= */
+  function alphaPool() {
+    const L = DATA.alphabet.letters;
+    const a = state.alpha;
+    if (a.review && a.missed.length) return L.filter(x => a.missed.includes(x.l));
+    return a.set === 'all' ? L : L.filter(x => x.group === a.set);
+  }
+  function alphaNew() {
+    const a = state.alpha, pool = alphaPool();
+    // weight letters you miss more
+    const pick = () => { const w = pool.map(x => { const s = P.alpha[x.l] || { ok: 0, miss: 0 }; return 1 + 2 * s.miss / (1 + s.ok); });
+      let r = Math.random() * w.reduce((p, q) => p + q, 0); for (let i = 0; i < pool.length; i++) { r -= w[i]; if (r <= 0) return pool[i]; } return pool[0]; };
+    const out = []; let prev = a.letters.length ? a.letters[a.letters.length - 1].l : null;
+    for (let i = 0; i < (a.task === 'sound' || a.task === 'say' ? 1 : a.count); i++) { let x = pick(), g = 0; while (pool.length > 1 && x.l === prev && g++ < 10) x = pick(); out.push(x); prev = x.l; }
+    a.letters = out; a.idx = 0; a.wrong = false; a.choice = null;
+    setInput('');
+    renderAlphaStage();
+    if (state.started && (a.task === 'hear' || (a.task === 'sound' && SET.auto))) alphaSpeak();
+  }
+  function alphaSpeak() { const a = state.alpha; Voice.say(a.letters.map(x => x.name)); }
+  function renderAlphabet() {
+    const a = state.alpha;
+    ctx([
+      select('Task', [['see', 'See → type'], ['hear', 'Hear → type'], ['sound', 'See → pick sound']].concat(Ear.available() ? [['say', 'See → say']] : []).concat([['chart', 'Chart']]), a.task, v => { a.task = v; saveUI(); renderAlphabet(); }),
+      a.task === 'chart' ? null : select('Letters', [['all', 'All 33'], ['same', 'Like English'], ['false', 'False friends'], ['new', 'New shapes'], ['sign', 'Signs']], a.set, v => { a.set = v; a.review = false; saveUI(); alphaNew(); }),
+      a.task === 'chart' || a.task === 'sound' || a.task === 'say' ? null : select('Count', [[1, '1'], [2, '2'], [3, '3'], [4, '4']], a.count, v => { a.count = +v; saveUI(); alphaNew(); }),
+      a.task === 'chart' ? null : (() => { const b = btn(`Review mistakes (${a.missed.length})`, 'Practise only the letters you missed', () => { a.review = !a.review && a.missed.length > 0; renderAlphabet(); }); b.setAttribute('aria-pressed', a.review); return b; })()
+    ]);
+    tools([]);
+    if (a.task === 'chart') return renderChart();
+    if (a.task === 'say' && !Ear.available()) a.task = 'see';
+    showKeyboard(a.task === 'see' || a.task === 'hear');
+    renderProgress();
+    alphaNew();
+  }
+  function renderChart() {
+    showKeyboard(false); fb(''); actions([]);
+    const st = $('stage'); st.innerHTML = '';
+    const g = document.createElement('div'); g.className = 'chart';
+    DATA.alphabet.letters.forEach(x => {
+      const c = document.createElement('div'); c.className = 'cell' + (letterRun(x.l) >= 3 ? ' learned' : '');
+      c.innerHTML = `<div class="g" lang="ru">${x.u}${x.l}</div><div class="n">${esc(phon(x.name) || x.name)}</div><div class="s">${esc(x.sound)}</div>`;
+      c.title = `${x.ex} — ${x.en}`;
+      c.addEventListener('click', () => { Voice.say([x.name, x.ex], null, c); fb(`${show(x.ex)}${SET.ph ? '  [' + phon(x.ex) + ']' : ''}${SET.en ? '  — ' + x.en : ''}`); });
+      g.appendChild(c);
+    });
+    st.appendChild(g);
+    counter(`Learned ${learnedCount()}/33`);
+    renderProgress();
+  }
+  function renderAlphaStage() {
+    const a = state.alpha, st = $('stage'); st.innerHTML = '';
+    const row = document.createElement('div'); row.id = 'letters';
+    a.letters.forEach((x, i) => {
+      const done = i < a.idx, cur = i === a.idx;
+      const el = document.createElement('div');
+      el.className = 'letter' + (done ? ' done' : '') + (cur && a.letters.length > 1 ? ' target' : '') + (cur && a.wrong ? ' wrong' : '');
+      const hidden = a.task === 'hear' && !done;
+      el.innerHTML = `<div class="glyph${hidden ? ' q' : ''}" lang="ru">${hidden ? '?' : x.u + x.l}</div>`;
+      if (done || a.task !== 'hear') {
+        const ln = line(x.ex, x.en, { speak: true });
+        el.appendChild(ln);
+        if (a.task === 'sound') { if (!a.choice) ln.classList.add('hide'); else { const t = document.createElement('div'); t.className = 'sub'; t.textContent = 'Example word with this letter:'; el.appendChild(t); el.appendChild(ln); } }
+      }
+      if ((done || a.task !== 'hear') && (a.task !== 'sound' || a.choice)) {
+        const info = document.createElement('div'); info.className = 'line info';
+        info.innerHTML = `<div class="ph">${esc(phon(x.name) || x.name)}</div><div class="en">${esc(x.sound)}</div>`;
+        el.insertBefore(info, el.children[1] || null);
+      }
+      el.querySelector('.glyph').addEventListener('click', e => Voice.say(x.name, null, e.currentTarget));
+      row.appendChild(el);
+    });
+    st.appendChild(row);
+    const sub = document.createElement('div'); sub.className = 'sub'; sub.style.textAlign = 'center';
+    sub.textContent = a.task === 'hear' ? 'Listen, then type the letter(s). Tap ? or Replay to hear again.'
+      : a.task === 'sound' ? 'Which sound does this letter make?' : a.task === 'say' ? 'Say the word aloud. Tap Listen first if you need to.' : 'Type the letter(s) shown. Tap a letter to hear its name.';
+    st.appendChild(sub);
+    if (a.task === 'sound') {
+      const x = a.letters[0];
+      const others = shuffle(DATA.alphabet.letters.filter(y => y.l !== x.l && y.sound !== x.sound)).slice(0, 3);
+      const opts = a.opts && a.opts.key === x.l ? a.opts.list : (a.opts = { key: x.l, list: shuffle([x, ...others]) }).list;
+      const box = document.createElement('div'); box.className = 'row opts';
+      opts.forEach((y, i) => {
+        const b = document.createElement('button'); b.style.fontSize = '15px';
+        b.innerHTML = `<small>${i + 1}</small>&nbsp;sounds like ${esc(y.sound)}`;
+        if (a.choice) b.className = y.l === x.l ? 'ok' : (a.choice === y.l ? 'bad' : '');
+        b.addEventListener('click', () => alphaChoose(y.l));
+        box.appendChild(b);
+      });
+      st.appendChild(box);
+      actions(a.choice ? [{ label: 'Next (Enter)', on: alphaNew }] : [{ html: ICON.spk + ' Hear it', on: alphaSpeak }]);
+    } else if (a.task === 'say') {
+      const x = a.letters[0];
+      actions([{ html: ICON.spk + ' Listen', on: () => Voice.say(x.ex) }, { html: ICON.mic + ' Speak', cls: 'micb', on: () => sayCheck(x.ex, r => { if (!r) return; const ok = r.score === 100; if (ok && !a.wrong) a.score++; alphaMark(x.l, ok && !a.wrong); if (ok) { clearTimeout(a.timer); a.timer = setTimeout(() => { if (state.mode === 'alphabet' && a.task === 'say') alphaNew(); }, 1100); } else { a.wrong = true; } }) }, { html: 'Skip ' + ICON.next, on: alphaNew }]);
+    } else {
+      actions([{ html: ICON.spk + ' Replay', on: alphaSpeak }, { label: 'Peek', title: 'Show the answer (counts as a miss)', on: alphaPeek }]);
+    }
+    counter(`Learned ${learnedCount()}/33`);
+  }
+  // A letter is learned after 3 correct answers in a row; a miss resets its run.
+  const letterRun = l => { const s = P.alpha[l]; return !s ? 0 : s.run != null ? s.run : Math.min(3, s.ok); };
+  const learnedCount = () => (DATA.alphabet ? DATA.alphabet.letters.filter(x => letterRun(x.l) >= 3).length : 0);
+  function renderProgress() {
+    let el = $('aprog');
+    if (state.mode !== 'alphabet') { if (el) el.remove(); return; }
+    if (!el) { el = document.createElement('div'); el.id = 'aprog'; $('legend').after(el); }
+    const d = today(), n = learnedCount();
+    el.innerHTML = `<div class="cap">Letters learned: <b>${n} of 33</b> (3 right in a row each) · Today: ${mins(d, 'alphabet')} of 15 min · This session: ${state.alpha.score} right, ${state.alpha.missN || 0} missed</div><div class="cells">` +
+      DATA.alphabet.letters.map(x => { const r = Math.min(3, letterRun(x.l)); return `<span class="r${r}" title="${r} of 3" lang="ru">${x.u}</span>`; }).join('') +
+      '</div><div class="cap">White = not yet · grey = 1–2 right · black = learned</div>';
+  }
+  function alphaMark(l, ok) {
+    const s = P.alpha[l] || { ok: 0, miss: 0 };
+    s.run = ok ? Math.min(3, letterRun(l) + 1) : 0;
+    if (!ok) { state.alpha.missN = (state.alpha.missN || 0) + 1; const lg = LOG(); if (!lg.let.includes(l)) lg.let.push(l); }
+    if (ok) s.ok++; else s.miss++;
+    P.alpha[l] = s;
+    const m = state.alpha.missed;
+    if (!ok && !m.includes(l)) m.push(l);
+    if (ok && state.alpha.review && s.ok > 0) { const i = m.indexOf(l); if (i >= 0 && !state.alpha.wrong) m.splice(i, 1); }
+    save(); renderProgress();
+  }
+  function alphaChoose(l) {
+    const a = state.alpha; if (a.choice) return;
+    const x = a.letters[0]; a.choice = l;
+    const ok = l === x.l; if (ok) a.score++;
+    alphaMark(x.l, ok);
+    fb((ok ? 'Correct. ' : 'Not quite. ') + `${x.u}${x.l} sounds like ${x.sound}. Russian example: ${C.stripStress(x.ex)} (${x.en}).`, ok ? 'good' : 'bad');
+    renderAlphaStage();
+    Voice.say(x.ex);
+  }
+  function alphaPeek() {
+    const a = state.alpha, x = a.letters[a.idx]; if (!x) return;
+    a.wrong = true; alphaMark(x.l, false);
+    fb(`${x.u}${x.l} — ${x.sound}`, 'bad');
+    renderAlphaStage(); Voice.say(x.name);
+  }
+  function alphaTyped() {
+    const a = state.alpha, x = a.letters[a.idx];
+    const ch = state.input.slice(-1).toLowerCase(); setInput('');
+    if (!x || ch === ' ') return;
+    if (ch === x.l || (x.l === 'ё' && ch === 'ё')) {
+      keyFx(ch, true);
+      if (!a.wrong) { a.score++; alphaMark(x.l, true); }
+      a.idx++; a.wrong = false; fb('');
+      if (a.task === 'see') Voice.say(x.name);
+      if (a.idx >= a.letters.length) { renderAlphaStage(); clearTimeout(a.timer); const tk = a.task; a.timer = setTimeout(() => { if (state.mode === 'alphabet' && a.task === tk) alphaNew(); }, tk === 'hear' ? 900 : 650); }
+      else renderAlphaStage();
+    } else {
+      keyFx(ch, false);
+      if (!a.wrong) alphaMark(x.l, false);
+      a.wrong = true; fb(`That was ${ch}. Try again.`, 'bad');
+      renderAlphaStage();
+    }
+  }
+
+  /* ================= Mode: Words (spaced repetition) ================= */
+  const wordById = id => DATA.vocab.words.find(w => w.id === id);
+  function renderWords() {
+    const w = state.words;
+    ctx([
+      select('', [['ru-en', 'Russian → English'], ['en-ru', 'English → Russian (type)']], w.dir, v => { w.dir = v; saveUI(); w.cur = null; renderWords(); }),
+      select('New/day', [[5, '5'], [10, '10'], [15, '15'], [20, '20'], [30, '30']], w.newPer, v => { w.newPer = +v; saveUI(); wordsQueue(); wordsNext(); })
+    ]);
+    tools([]);
+    if (!DATA.vocab) return msg('The word list did not load.');
+    wordsQueue();
+    if (!w.cur) wordsNext(); else drawWord();
+  }
+  function wordsQueue() {
+    const w = state.words, d = today();
+    if (P.newDone.day !== d) P.newDone = { day: d, n: 0 };
+    const q = C.buildQueue(DATA.vocab.words.map(x => x.id), P.cards, d, w.newPer, P.newDone.n);
+    w.queue = [...q.due, ...q.fresh].filter(id => id !== (w.cur && w.cur.id));
+    w.dueN = q.due.length; w.newN = q.fresh.length;
+  }
+  function wordsNext() {
+    const w = state.words;
+    w.cur = null; w.revealed = false; w.typedOk = null;
+    const id = w.queue.shift();
+    if (id) w.cur = { id, again: w.again && w.again.includes(id) };
+    else if (w.again && w.again.length) w.cur = { id: w.again.shift(), again: true };
+    setInput('');
+    drawWord();
+    if (w.cur && SET.auto && w.dir === 'ru-en') Voice.say(wordById(w.cur.id).ru);
+  }
+  function wordsCount() {
+    const w = state.words, d = today();
+    const due = Object.keys(P.cards).filter(id => P.cards[id].due <= d).length + (w.again ? w.again.length : 0);
+    const nw = Math.max(0, w.newPer - (P.newDone.day === d ? P.newDone.n : 0));
+    counter(`Due ${due} · New ${Math.min(nw, DATA.vocab.words.length - Object.keys(P.cards).length)} · Done ${w.doneToday}`);
+  }
+  function drawWord() {
+    const w = state.words, st = $('stage'); st.innerHTML = '';
+    wordsCount();
+    if (!w.cur) {
+      showKeyboard(false); fb('');
+      st.innerHTML = '<div id="msg">All done for today.</div>';
+      actions([{ label: 'Learn 10 more new words', on: () => { w.newPer += 10; wordsQueue(); wordsNext(); } }]);
+      return;
+    }
+    const x = wordById(w.cur.id), c = P.cards[x.id];
+    const card = document.createElement('div'); card.className = 'card';
+    const tag = document.createElement('div'); tag.className = 'sub'; tag.style.marginTop = '0';
+    tag.textContent = (c ? (w.cur.again ? 'Again' : 'Review') : 'New') + ' · ' + [x.pos, x.g ? ({ m: 'masc.', f: 'fem.', n: 'neut.', pl: 'plural' }[x.g] || '') : '', x.level].filter(Boolean).join(' · ');
+    card.appendChild(tag);
+    if (w.dir === 'ru-en') {
+      card.appendChild(line(x.ru, x.en, { big: true, hideEn: !w.revealed, force: w.revealed }));
+      showKeyboard(false);
+    } else {
+      card.appendChild(line(x.ru, x.en, { big: true, hideRu: !w.revealed, force: true }));
+      showKeyboard(!w.revealed);
+    }
+    if (w.revealed && x.ex) { const e = line(x.ex.ru, x.ex.en); e.style.marginTop = '10px'; card.appendChild(e); }
+    st.appendChild(card);
+    if (!w.revealed) {
+      fb('');
+      actions(w.dir === 'ru-en'
+        ? [{ html: ICON.spk, title: 'Hear it', on: () => Voice.say(x.ru) }, ...sayAction(x.ru), { label: 'Show answer (Space)', on: wordsReveal }]
+        : [{ label: 'Check (Enter)', on: wordsReveal }, { label: "Don't know", on: () => { setInput(''); wordsReveal(); } }]);
+    } else {
+      const pv = C.preview(c, today());
+      const names = ['Again', 'Hard', 'Good', 'Easy'];
+      actions([...sayAction(x.ru), ...names.map((n, i) => ({ html: `${n}<br><small>${i + 1} · ${pv[i]}</small>`, on: () => wordsRate(i + 1) }))]);
+    }
+  }
+  function wordsReveal() {
+    const w = state.words; if (!w.cur || w.revealed) return;
+    const x = wordById(w.cur.id);
+    if (w.dir === 'en-ru') {
+      w.typedOk = C.isCorrect(state.input, [x.ru]);
+      fb(state.input ? (w.typedOk ? 'Correct.' : `You typed “${state.input}”.`) : '', w.typedOk ? 'good' : 'bad');
+    }
+    w.revealed = true; drawWord();
+    if (w.dir === 'en-ru') Voice.say(x.ru);
+  }
+  function wordsRate(r) {
+    const w = state.words; if (!w.cur || !w.revealed) return;
+    const d = today(), id = w.cur.id, wasNew = !P.cards[id];
+    const res = C.review(P.cards[id], r, d);
+    P.cards[id] = res.card;
+    if (wasNew) { if (P.newDone.day !== d) P.newDone = { day: d, n: 0 }; P.newDone.n++; }
+    { const g = LOG(); g.rev++; if (wasNew) g.newW++; if (r === 1 && !g.hard.includes(id)) g.hard.push(id); }
+    w.again = (w.again || []).filter(x => x !== id);
+    if (res.again) { w.again.push(id); if (w.queue.length > 3) { w.queue.splice(3, 0, id); w.again.pop(); } }
+    w.doneToday++;
+    save(); fb('');
+    wordsNext();
+  }
+
+  /* ================= Mode: Grammar ================= */
+  function unitOpts() {
+    const U = DATA.units ? DATA.units.units : [];
+    return U.map((u, i) => [i, `${i + 1}. ${u.title}${(P.units[u.id] || {}).passed ? ' ✓' : ''}`]);
+  }
+  function renderGrammar() {
+    const g = state.gram;
+    if (!DATA.units) { ctx([]); return msg('The grammar units did not load.'); }
+    g.unit = Math.min(g.unit, DATA.units.units.length - 1);
+    ctx([
+      select('', unitOpts(), g.unit, v => { g.unit = +v; g.part = 'notes'; saveUI(); renderGrammar(); }),
+      select('', [['notes', 'Notes'], ['drill', 'Drill']], g.part, v => { g.part = v; saveUI(); renderGrammar(); })
+    ]);
+    tools([]);
+    g.part === 'notes' ? gramNotes() : gramStart();
+  }
+  function gramNotes() {
+    const u = DATA.units.units[state.gram.unit];
+    showKeyboard(false); fb('');
+    const st = $('stage'); st.innerHTML = '';
+    const box = document.createElement('div'); box.className = 'notes';
+    box.innerHTML = `<h2>${esc(u.title)}</h2><div class="meta">${esc(u.level || '')}${u.basedOn ? ' · topic order after ' + esc(u.basedOn) : ''}</div>` +
+      '<ul>' + (u.explain || []).map(t => `<li>${esc(stressAware(t))}</li>`).join('') + '</ul>';
+    (u.tables || []).forEach(t => {
+      const w = document.createElement('div'); w.className = 'tscroll';
+      w.innerHTML = `<table class="t">${t.caption ? `<caption>${esc(t.caption)}</caption>` : ''}<tr>${(t.head || []).map(h => `<th>${esc(stressAware(h))}</th>`).join('')}</tr>` +
+        (t.rows || []).map(r => `<tr>${r.map(c => `<td lang="ru">${esc(stressAware(c))}</td>`).join('')}</tr>`).join('') + '</table>';
+      box.appendChild(w);
+    });
+    if (u.words && u.words.length) {
+      const h = document.createElement('div'); h.className = 'meta'; h.textContent = 'Key words (tap to hear)'; box.appendChild(h);
+      const wl = document.createElement('div'); wl.className = 'wlist';
+      u.words.forEach(x => wl.appendChild(line(x.ru, x.en)));
+      box.appendChild(wl);
+    }
+    st.appendChild(box);
+    const best = (P.units[u.id] || {}).best;
+    counter(best != null ? `Best drill: ${best}%` : '');
+    actions([{ label: 'Start drill', on: () => { state.gram.part = 'drill'; saveUI(); renderGrammar(); } }]);
+  }
+  const stressAware = s => (SET.stress ? s : C.stripStress(s));
+  function gramStart() {
+    const g = state.gram, u = DATA.units.units[g.unit];
+    g.items = shuffle(u.drills || []); g.idx = 0; g.ok = 0; g.n = 0; g.checked = false; g.chosen = null;
+    gramDraw();
+  }
+  function gramItem() { const g = state.gram; return g.items[g.idx]; }
+  function gramDraw() {
+    const g = state.gram, it = gramItem(), st = $('stage'); st.innerHTML = '';
+    counter(`Correct: ${g.ok} / ${g.n}`);
+    if (!it) return gramEnd();
+    const card = document.createElement('div'); card.className = 'card';
+    const tag = document.createElement('div'); tag.className = 'sub'; tag.style.marginTop = '0';
+    tag.textContent = `${g.idx + 1} of ${g.items.length} · ` + ({ fill: 'Fill the gap', choose: 'Choose', translate: 'Translate into Russian' }[it.type] || '');
+    card.appendChild(tag);
+    if (it.type === 'translate') {
+      card.appendChild(line(g.checked ? it.ru || [].concat(it.answer)[0] : null, it.en, { big: true, speak: g.checked, force: true }));
+    } else {
+      const prompt = g.checked ? it.ru.replace(/_{2,}/, [].concat(it.answer)[0]) : it.ru;
+      card.appendChild(line(prompt, it.en, { big: true, speak: g.checked, force: g.checked }));
+      if (it.hint && !g.checked) { const h = document.createElement('div'); h.className = 'sub'; h.lang = 'ru'; h.textContent = '(' + stressAware(it.hint) + ')'; card.appendChild(h); }
+    }
+    st.appendChild(card);
+    if (it.type === 'choose') {
+      showKeyboard(false);
+      const box = document.createElement('div'); box.className = 'row opts';
+      it._opts = it._opts || shuffle(it.options);
+      it._opts.forEach((o, i) => {
+        const b = document.createElement('button'); b.lang = 'ru';
+        b.innerHTML = `<small>${i + 1}</small>&nbsp;${esc(stressAware(o))}`;
+        if (g.checked) b.className = C.norm(o) === C.norm(it.answer) ? 'ok' : (g.chosen === o ? 'bad' : '');
+        b.addEventListener('click', () => gramChoose(o));
+        box.appendChild(b);
+      });
+      st.appendChild(box);
+      actions(g.checked ? [...sayAction(it.ru.replace(/_{2,}/, it.answer)), { label: 'Next (Enter)', on: gramNext }] : []);
+    } else {
+      showKeyboard(!g.checked);
+      actions(g.checked ? [...sayAction(it.type === 'translate' ? [].concat(it.answer)[0] : it.ru.replace(/_{2,}/, [].concat(it.answer)[0])), { label: 'Next (Enter)', on: gramNext }]
+        : [{ label: 'Check (Enter)', on: gramCheck }, { label: 'Show answer', on: () => { setInput(''); gramCheck(true); } }]);
+    }
+  }
+  function gramChoose(o) {
+    const g = state.gram, it = gramItem(); if (g.checked) return;
+    g.chosen = o; g.checked = true; g.n++;
+    const ok = C.norm(o) === C.norm(it.answer); if (ok) g.ok++;
+    { const lg = LOG(); lg.dN++; if (ok) lg.dOk++; }
+    fb(ok ? 'Correct.' : 'Answer: ' + stressAware(it.answer), ok ? 'good' : 'bad');
+    gramDraw();
+    Voice.say(it.ru.replace(/_{2,}/, it.answer));
+  }
+  function gramCheck(giveUp) {
+    const g = state.gram, it = gramItem(); if (g.checked) return;
+    if (!giveUp && !state.input.trim()) return;
+    g.checked = true; g.n++;
+    const ok = !giveUp && C.isCorrect(state.input, it.answer);
+    if (ok) g.ok++;
+    { const lg = LOG(); lg.dN++; if (ok) lg.dOk++; }
+    fb(ok ? 'Correct.' : 'Answer: ' + stressAware([].concat(it.answer)[0]), ok ? 'good' : 'bad');
+    drawInput(ok ? 'right' : (giveUp ? '' : 'wrong'));
+    gramDraw();
+    Voice.say(it.type === 'translate' ? [].concat(it.answer)[0] : it.ru.replace(/_{2,}/, [].concat(it.answer)[0]));
+  }
+  function gramNext() { const g = state.gram; g.idx++; g.checked = false; g.chosen = null; setInput(''); fb(''); gramDraw(); }
+  function gramEnd() {
+    const g = state.gram, u = DATA.units.units[g.unit];
+    const pct = g.n ? Math.round(100 * g.ok / g.n) : 0;
+    const rec = P.units[u.id] || { best: 0, passed: false };
+    rec.best = Math.max(rec.best, pct); rec.passed = rec.passed || pct >= 80;
+    P.units[u.id] = rec; save();
+    showKeyboard(false);
+    $('stage').innerHTML = `<div id="msg">Unit drill finished: ${pct}%. ${pct >= 80 ? 'Passed ✓' : 'Pass mark is 80%.'}</div>`;
+    fb('');
+    const nextU = g.unit + 1 < DATA.units.units.length;
+    actions([{ label: 'Drill again', on: gramStart }, { label: 'Back to notes', on: () => { g.part = 'notes'; renderGrammar(); } }]
+      .concat(nextU && pct >= 80 ? [{ label: 'Next unit', on: () => { g.unit++; g.part = 'notes'; saveUI(); renderGrammar(); } }] : []));
+  }
+
+  /* ================= Mode: Listening ================= */
+  function lisOpts() {
+    const I = DATA.listening ? DATA.listening.items : [];
+    const levels = [...new Set(I.map(x => x.level))];
+    return levels.map(lv => ({ label: lv, group: I.map((x, i) => [i, x]).filter(([, x]) => x.level === lv).map(([i, x]) => [i, `${x.title}${P.listen[x.id] ? ' ✓' : ''}`]) }));
+  }
+  function renderListening() {
+    const L = state.lis;
+    if (!DATA.listening) { ctx([]); return msg('The listening texts did not load.'); }
+    L.item = Math.min(L.item, DATA.listening.items.length - 1);
+    ctx([
+      select('', lisOpts(), L.item, v => { L.item = +v; L.idx = 0; saveUI(); renderListening(); }),
+      select('', [['read', 'Read along'], ['dict', 'Dictation']], L.how, v => { L.how = v; L.idx = 0; saveUI(); renderListening(); }),
+      select('Speed', [[0.7, '0.7×'], [0.85, '0.85×'], [1, '1×']], state.rate, v => { state.rate = +v; saveUI(); })
+    ]);
+    L.idx = 0; L.ok = 0; L.n = 0; L.checked = false;
+    if (L.how === 'read') lisRead(); else { lisDict(); if (state.started) Voice.say(DATA.listening.items[L.item].lines[0].ru); }
+  }
+  function lisRead() {
+    const L = state.lis, it = DATA.listening.items[L.item];
+    showKeyboard(false); fb('');
+    L.sel = 0;
+    tools([btn(ICON.play + ' Play all', 'Play every line', lisPlayAll, 'btnPlayAll'), btn(ICON.stop + ' Stop', 'Stop', () => { Voice.stop(); lisMark(-1); })]
+      .concat(Ear.available() ? [(() => { const b = btn(ICON.mic + ' Say tapped line', 'Tap a line, then say it aloud', () => { lisMark(L.sel); sayCheck(it.lines[L.sel].ru); }); b.className = 'micb'; return b; })()] : []));
+    const st = $('stage'); st.innerHTML = '';
+    const box = document.createElement('div'); box.className = 'notes';
+    box.innerHTML = `<h2>${esc(it.title)}</h2><div class="meta">${esc(it.level)} · ${esc(it.source || '')}${it.license && it.license !== it.source ? ' · ' + esc(it.license) : ''}</div>`;
+    it.lines.forEach((ln, i) => {
+      const el = line(ln.ru, ln.en);
+      if (ln.who) el.querySelector('.cy') && el.querySelector('.cy').insertAdjacentHTML('afterbegin', `<b>${esc(ln.who)}:</b> `);
+      el.dataset.i = i;
+      el.addEventListener('click', () => { L.sel = i; lisMark(i); });
+      box.appendChild(el);
+    });
+    st.appendChild(box);
+    counter(`${it.lines.length} lines`);
+    actions([{ label: 'Mark as listened ✓', on: () => { P.listen[it.id] = today(); save(); renderListening(); } }]);
+  }
+  function lisMark(i) { document.querySelectorAll('#stage .line').forEach(el => el.classList.toggle('now', +el.dataset.i === i)); }
+  function lisPlayAll() {
+    const it = DATA.listening.items[state.lis.item];
+    Voice.say(it.lines.map(l => l.ru), i => { lisMark(i); const el = document.querySelector(`#stage .line[data-i="${i}"]`); el && el.scrollIntoView({ block: 'nearest' }); }).then(() => lisMark(-1));
+  }
+  function lisDict() {
+    const L = state.lis, it = DATA.listening.items[L.item], ln = it.lines[L.idx];
+    tools([btn(ICON.play + ' Replay', 'Hear the line again', () => Voice.say(ln.ru))]);
+    const st = $('stage'); st.innerHTML = '';
+    counter(`Line ${Math.min(L.idx + 1, it.lines.length)} / ${it.lines.length} · Correct ${L.ok}`);
+    if (!ln) {
+      showKeyboard(false);
+      st.innerHTML = `<div id="msg">Dictation finished: ${L.ok} of ${L.n} lines exactly right.</div>`;
+      P.listen[it.id] = today(); save();
+      actions([{ label: 'Again', on: renderListening }]); return;
+    }
+    const card = document.createElement('div'); card.className = 'card';
+    const tag = document.createElement('div'); tag.className = 'sub'; tag.style.marginTop = '0';
+    tag.textContent = `${it.title} · type what you hear`;
+    card.appendChild(tag);
+    if (L.checked) {
+      const r = C.diffWords(ln.ru, state.input);
+      const d = document.createElement('div'); d.className = 'cy'; d.lang = 'ru'; d.style.fontSize = '24px';
+      d.innerHTML = r.words.map(w => `<span class="${w.ok ? 'w-ok' : 'w-bad'}">${esc(stressAware(w.word))}</span>`).join(' ');
+      card.appendChild(d);
+      card.appendChild(line(null, ln.en));
+      const p = phon(ln.ru); if (p) { const pp = document.createElement('div'); pp.className = 'ph'; pp.textContent = p; card.appendChild(pp); }
+    } else {
+      const q = document.createElement('div'); q.className = 'sub'; q.textContent = '🔊 Listen (Replay above), then type the line.';
+      card.appendChild(q);
+    }
+    st.appendChild(card);
+    showKeyboard(!L.checked);
+    actions(L.checked ? [{ label: 'Next (Enter)', on: () => { L.idx++; L.checked = false; setInput(''); fb(''); lisDict(); Voice.say((it.lines[L.idx] || {}).ru || ''); } }]
+      : [{ label: 'Check (Enter)', on: lisCheck }, { label: 'Show', on: () => { lisCheck(true); } }]);
+  }
+  function lisCheck(giveUp) {
+    const L = state.lis, ln = DATA.listening.items[L.item].lines[L.idx];
+    if (L.checked || (!giveUp && !state.input.trim())) return;
+    L.checked = true; L.n++;
+    const r = C.diffWords(ln.ru, giveUp ? '' : state.input);
+    if (r.score === 100) L.ok++;
+    fb(giveUp ? '' : `${r.score}% of words right.`, r.score === 100 ? 'good' : 'bad');
+    lisDict();
+  }
+
+  /* ================= Mode: Speaking ================= */
+  function spkLines() {
+    const s = state.spk, out = [];
+    if (s.src === 'words' && DATA.vocab) {
+      const ids = Object.keys(P.cards).sort((a, b) => P.cards[b].last - P.cards[a].last).slice(0, 40);
+      const list = (ids.length ? ids.map(wordById) : DATA.vocab.words.slice(0, 30)).filter(Boolean);
+      list.forEach(w => out.push({ ru: w.ru, en: w.en }));
+      list.forEach(w => w.ex && out.push({ ru: w.ex.ru, en: w.ex.en }));
+    } else if (s.src === 'listening' && DATA.listening) {
+      DATA.listening.items[state.lis.item].lines.forEach(l => out.push({ ru: l.ru, en: l.en }));
+    } else if (s.src === 'grammar' && DATA.units) {
+      const u = DATA.units.units[state.gram.unit];
+      (u.drills || []).forEach(d => { const ru = d.type === 'translate' ? [].concat(d.answer)[0] : d.ru.replace(/_{2,}/, [].concat(d.answer)[0]); out.push({ ru, en: d.en }); });
+    } else if (s.src === 'alphabet' && DATA.alphabet) {
+      DATA.alphabet.letters.forEach(x => out.push({ ru: x.ex, en: x.en }));
+    }
+    return s.src === 'listening' ? out : shuffle(out);
+  }
+  function renderSpeaking() {
+    const s = state.spk;
+    const curL = DATA.listening ? DATA.listening.items[state.lis.item] : null, curU = DATA.units ? DATA.units.units[state.gram.unit] : null;
+    ctx([select('From', [['words', 'My words'], ['grammar', 'Grammar: ' + (curU ? curU.title : '')], ['listening', 'Listening: ' + (curL ? curL.title : '')], ['alphabet', 'Alphabet words']], s.src,
+      v => { s.src = v; saveUI(); renderSpeaking(); })]);
+    tools([]);
+    showKeyboard(false);
+    s.lines = spkLines(); s.idx = 0; s.result = null; s.scores = [];
+    spkDraw();
+  }
+  function spkDraw() {
+    const s = state.spk, ln = s.lines[s.idx], st = $('stage'); st.innerHTML = '';
+    const avg = s.scores.length ? Math.round(s.scores.reduce((a, b) => a + b, 0) / s.scores.length) : null;
+    counter(`${Math.min(s.idx + 1, s.lines.length)} / ${s.lines.length}${avg != null ? ' · Avg ' + avg + '%' : ''}`);
+    if (!ln) { st.innerHTML = '<div id="msg">Nothing to practise here yet.</div>'; actions([]); return; }
+    const card = document.createElement('div'); card.className = 'card';
+    if (s.result) {
+      const d = document.createElement('div'); d.className = 'cy'; d.lang = 'ru'; d.style.fontSize = '30px';
+      d.innerHTML = s.result.words.map(w => `<span class="${w.ok ? 'w-ok' : 'w-bad'}">${esc(stressAware(w.word))}</span>`).join(' ');
+      card.appendChild(d);
+      card.appendChild(line(null, ln.en));
+      const p = phon(ln.ru); if (p && SET.ph) { const pp = document.createElement('div'); pp.className = 'ph'; pp.textContent = p; card.appendChild(pp); }
+      const h = document.createElement('div'); h.className = 'heard'; h.textContent = `Heard: “${s.result.heard || '…'}” — ${s.result.score}%`;
+      card.appendChild(h);
+    } else {
+      card.appendChild(line(ln.ru, ln.en, { big: true }));
+      if (s.partial) { const h = document.createElement('div'); h.className = 'heard'; h.textContent = s.partial; card.appendChild(h); }
+    }
+    st.appendChild(card);
+    const avail = Ear.available();
+    const b = [{ html: ICON.spk + ' Listen', on: () => Voice.say(ln.ru) }];
+    if (avail) b.push({ html: ICON.mic + (Ear.on ? ' Stop' : ' Speak'), id: 'micBtn', title: 'Read the line aloud', on: spkListen });
+    else b.push({ label: 'Said it ✓', title: 'Mark yourself', on: () => { s.scores.push(100); spkNext(); } }, { label: 'Not yet', on: () => { s.scores.push(0); spkNext(); } });
+    if (Rec.available()) {
+      b.push({ html: Rec.on ? ICON.stop + ' Stop' : '● Record', cls: Rec.on ? 'micb on' : '', title: 'Record yourself, then compare with the model voice', on: () => Rec.toggle(() => { fb(Rec.on ? 'Recording… tap Stop when done.' : 'Recorded. Tap Compare to hear the model, then yourself.'); spkDraw(); }) });
+      if (Rec.url && !Rec.on) b.push({ html: ICON.play + ' Compare', title: 'Model voice, then your recording', on: async () => { await Voice.say(ln.ru); await new Promise(r => setTimeout(r, 250)); await Rec.play(); } });
+    }
+    b.push({ html: 'Next ' + ICON.next, on: spkNext });
+    actions(b);
+    if (Ear.on) $('micBtn') && $('micBtn').classList.add('on');
+    if (!avail) fb('Voice recognition is not available here (it works in Chrome and the Claude desktop app). Listen, repeat aloud, and mark yourself.');
+  }
+  // Score what was heard against a Russian line (best of the recogniser's alternatives)
+  function scoreSpeech(ru, alts) {
+    let best = null;
+    alts.forEach(t => {
+      // Dictation may return Latin letters; then compare against the transliteration
+      const latin = !/[а-яё]/i.test(t) && /[a-z]/i.test(t) && PH;
+      const r = latin ? C.diffWords(PH.translit(ru).replace(/'/g, ''), t.replace(/'/g, '')) : C.diffWords(ru, t);
+      if (latin) r.words = C.diffWords(ru, '').words.map((w, i) => ({ word: w.word, ok: !!(r.words[i] && r.words[i].ok) }));
+      if (!best || r.score > best.score) best = Object.assign(r, { heard: t });
+    });
+    if (best) { const k = C.norm(ru); P.speak[k] = Math.max(P.speak[k] || 0, best.score); const lg = LOG(); lg.sN++; lg.sSum += best.score; save(); }
+    return best;
+  }
+  // "Say it" anywhere: listen, score, report in the feedback line. done(result) is optional.
+  function sayCheck(ru, done) {
+    if (!ru || !Ear.available()) return;
+    let result = null;
+    Ear.start({
+      state: () => { fb('Listening… say it aloud.'); document.querySelectorAll('.micb').forEach(b => b.classList.add('on')); },
+      partial: t => fb('… ' + t),
+      final: alts => { result = scoreSpeech(ru, alts); },
+      end: err => {
+        document.querySelectorAll('.micb').forEach(b => b.classList.remove('on'));
+        if (err === 'switch') return fb('Tap the microphone again.');
+        if (result) fb(`Heard “${result.heard}” — ${result.score}%` + (result.score === 100 ? '. Good.' : result.score >= 70 ? '. Close.' : '. Listen and try again.'), result.score >= 70 ? 'good' : 'bad');
+        else if (Ear.blocked) { fb('The microphone is not available here.', 'bad'); render(); return; }
+        else fb('Nothing heard. Tap the microphone and try again.', 'bad');
+        done && done(result);
+      }
+    });
+  }
+  const sayAction = ru => (Ear.available() ? [{ html: ICON.mic + ' Say it', cls: 'micb', title: 'Say it aloud and have it checked', on: () => sayCheck(ru) }] : []);
+  function spkListen() {
+    const s = state.spk, ln = s.lines[s.idx]; if (!ln) return;
+    s.result = null; s.partial = '';
+    Ear.start({
+      state: () => { fb('Listening… read the line aloud.'); spkDraw(); },
+      partial: t => { s.partial = t; const h = document.querySelector('#stage .heard'); if (h) h.textContent = t; else spkDraw(); },
+      final: alts => { s.result = scoreSpeech(ln.ru, alts); if (s.result) s.scores.push(s.result.score); },
+      end: err => {
+        s.partial = '';
+        if (err === 'switch') { fb('Switched to Claude dictation. Tap Speak again.'); return spkDraw(); }
+        if (err && err !== 'no-speech' && !s.result) { spkDraw(); fb(Ear.blocked ? 'The microphone is not available here. Listen, repeat aloud, and mark yourself.' : 'Microphone not available: ' + err + '.', 'bad'); return; }
+        else if (err === 'no-speech' && !s.result) fb('Nothing heard. Tap Speak and try again.', 'bad');
+        else if (s.result) fb(s.result.score === 100 ? 'Perfect.' : s.result.score >= 70 ? 'Close. Red words were missed.' : 'Try again. Tap Listen first.', s.result.score >= 70 ? 'good' : 'bad');
+        spkDraw();
+      }
+    });
+    if (Ear.on) $('micBtn') && $('micBtn').classList.add('on');
+  }
+  function spkNext() { const s = state.spk; Rec.clear(); s.idx++; s.result = null; s.partial = ''; fb(''); if (s.idx >= s.lines.length) { s.lines = spkLines(); s.idx = 0; } spkDraw(); if (SET.auto) { const l = s.lines[s.idx]; l && Voice.say(l.ru); } }
+
+  /* ---------- Mode switching ---------- */
+  function msg(t) { $('stage').innerHTML = `<div id="msg">${esc(t)}</div>`; showKeyboard(false); actions([]); counter(''); }
+  function handlers() {
+    switch (state.mode) {
+      case 'alphabet': return { typed: alphaTyped, enter: () => state.alpha.choice && alphaNew(), expected: () => { const x = state.alpha.letters[state.alpha.idx]; return x && state.alpha.task === 'see' ? x.l : null; } };
+      case 'words': return { enter: () => (state.words.revealed ? wordsRate(state.words.typedOk === false ? 1 : 3) : wordsReveal()), expected: () => state.words.cur && state.words.dir === 'en-ru' ? wordById(state.words.cur.id).ru : null };
+      case 'grammar': return { enter: () => (state.gram.part !== 'drill' ? null : state.gram.checked ? gramNext() : gramCheck()), expected: () => { const it = gramItem(); return it && state.gram.part === 'drill' ? [].concat(it.answer)[0] : null; } };
+      case 'listening': return { enter: () => { if (state.lis.how !== 'dict') return; const b = [...document.querySelectorAll('#actions button')][0]; b && b.click(); }, expected: () => null };
+      default: return null;
+    }
+  }
+  function render() {
+    Voice.stop(); clearTimeout(state.alpha.timer);
+    $('modeName').textContent = MODES.find(m => m[0] === state.mode)[1];
+    fb(''); setInput(''); state.inputLocked = false;
+    if (state.mode !== 'listening') tools([]);
+    ({ today: renderToday, alphabet: renderAlphabet, words: renderWords, grammar: renderGrammar, listening: renderListening, speaking: renderSpeaking })[state.mode]();
+    renderProgress();
+    buildMenu();
+  }
+  function setMode(m) { state.mode = m; saveUI(); closeMenu(); render(); }
+  function buildMenu() {
+    $('modeMenu').innerHTML = MODES.map(([k, n], i) => (i === 1 ? '<hr>' : '') + `<div class="item${k === state.mode ? ' sel' : ''}" data-m="${k}">${n}</div>`).join('');
+    $('modeMenu').querySelectorAll('[data-m]').forEach(it => it.addEventListener('click', e => { e.stopPropagation(); setMode(it.dataset.m); }));
+  }
+  function closeMenu() { $('modeMenu').classList.add('hide'); }
+  $('modeBtn').addEventListener('click', e => { e.stopPropagation(); $('modeMenu').classList.toggle('hide'); $('setMenu').classList.add('hide'); $('modeBtn').blur(); });
+  $('setBtn').addEventListener('click', e => { e.stopPropagation(); $('setMenu').classList.toggle('hide'); closeMenu(); $('setBtn').blur(); });
+  document.addEventListener('pointerdown', e => {
+    if (!$('setWrap').contains(e.target)) $('setMenu').classList.add('hide');
+    if (!$('modeWrap').contains(e.target)) closeMenu();
+  });
+
+  /* ---------- Start ---------- */
+  function start() {
+    if (state.started) return;
+    state.started = true;
+    $('start').style.display = 'none';
+    try { window.speechSynthesis && speechSynthesis.getVoices(); } catch (e) {}
+    if (state.mode === 'alphabet' && state.alpha.task === 'hear') alphaSpeak();
+    if (state.mode === 'words' && state.words.cur && SET.auto && state.words.dir === 'ru-en') Voice.say(wordById(state.words.cur.id).ru);
+  }
+  $('start').addEventListener('pointerdown', e => { e.preventDefault(); start(); });
+
+  document.addEventListener('keydown', e => {
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
+    if (e.target && /^(SELECT|INPUT|TEXTAREA)$/.test(e.target.tagName)) return;
+    if (!state.started) { e.preventDefault(); start(); return; }
+    if (e.key === 'Escape') { $('setMenu').classList.add('hide'); closeMenu(); return; }
+    const h = handlers();
+    if (e.key === 'Enter') { e.preventDefault(); h && h.enter && h.enter(); return; }
+    if (state.kbWanted) {
+      if (e.key === 'Backspace') { e.preventDefault(); backspace(); return; }
+      if (e.code === 'Space') { e.preventDefault(); if (state.mode === 'alphabet') alphaPeek(); else typeChar(' '); return; }
+      let ch = null;
+      if (/^[а-яё]$/i.test(e.key)) ch = e.key.toLowerCase();
+      else ch = C.letterForCode(e.code, SET.soundKeys ? 'phonetic' : 'jcuken');
+      if (!ch && /^[-',.?!]$/.test(e.key)) ch = e.key;
+      if (ch) { e.preventDefault(); if (e.repeat) return; if (keyEls[ch]) flash(keyEls[ch]); typeChar(ch); }
+      return;
+    }
+    if (/^[1-4]$/.test(e.key)) {
+      const n = +e.key;
+      if (state.mode === 'words' && state.words.revealed) { wordsRate(n); return; }
+      if (state.mode === 'grammar' && state.gram.part === 'drill') { const it = gramItem(); if (it && it.type === 'choose' && it._opts && it._opts[n - 1]) gramChoose(it._opts[n - 1]); return; }
+      if (state.mode === 'alphabet' && state.alpha.task === 'sound' && state.alpha.opts) { const y = state.alpha.opts.list[n - 1]; y && alphaChoose(y.l); return; }
+    }
+    if (e.code === 'Space') {
+      e.preventDefault();
+      if (state.mode === 'words' && !state.words.revealed) wordsReveal();
+      else if (state.mode === 'speaking') spkListen();
+    }
+  });
+
+  /* ---------- Boot ---------- */
+  async function boot() {
+    const [a, v, u, l] = await Promise.all(['data/alphabet.json', 'data/vocab.json', 'data/units.json', 'data/listening.json'].map(loadJSON));
+    Object.assign(DATA, { alphabet: a, vocab: v, units: u, listening: l });
+    const credits = [];
+    if (v && v.source) credits.push(`${esc(v.source)} Licence: ${esc(v.license || '')}`);
+    if (l) credits.push('Listening: dialogues, sentence sets and graded stories written for this app; Chekhov stories (public domain) from the RusLit corpus on GitHub; English translations original.');
+    credits.push('Grammar units follow the topic order of Szczepanska, <i>Russian: A Self-Teaching Guide</i>; Potapova, <i>Learning Russian</i>; and Fourman, <i>Teach Yourself Russian</i>. Explanations and drills are original.');
+    credits.push('Speech: Claude voice or your device voice. Phonetic spelling is approximate.');
+    $('footer').innerHTML = credits.join(' ');
+    if (!MODES.some(m => m[0] === state.mode)) state.mode = 'today';
+    buildSettings(); applySettings(); render();
+    if (STANDALONE && 'serviceWorker' in navigator) { try { navigator.serviceWorker.register('sw.js'); } catch (e) {} }
+    Voice.init(); Ear.init().then(() => { if (!Ear.dict) return; if (state.mode === 'speaking') spkDraw(); else if (state.mode !== 'alphabet' || state.alpha.score === 0) render(); }); cloudInit();
+  }
+  boot();
+  window.RU = { state, P, SET, DATA, Voice, Ear, render, setMode, typeChar };
+})();
+</script>
+</body>
+</html>

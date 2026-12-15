@@ -1,0 +1,6734 @@
+{
+ "units": [
+  {
+   "id": "u01",
+   "title": "The alphabet and sounds",
+   "level": "A1",
+   "basedOn": "Szczepanska ch.1; Potapova lessons 1–13; Fourman Part I (alphabet)",
+   "explain": [
+    "33 letters: 10 vowels, 21 consonants and 2 signs (ь, ъ).",
+    "Hard vowels а э ы о у pair with soft vowels я е и ё ю.",
+    "A soft vowel softens the consonant before it; at the start of a word or after a vowel it adds a 'y' sound (я = 'ya').",
+    "Stress can fall on any syllable. Normal text does not mark it; learner text does (сло́во). ё is always stressed.",
+    "Unstressed о sounds like а (молоко́ ≈ 'muh-luh-KO'); unstressed е and я sound close to и.",
+    "Voiced consonants become voiceless at the end of a word: хлеб ≈ 'khlyep', сад ≈ 'sat'.",
+    "ь softens the consonant before it; ъ keeps a consonant apart from a following я, е, ё or ю."
+   ],
+   "tables": [
+    {
+     "caption": "Hard and soft vowels",
+     "head": [
+      "Hard",
+      "а",
+      "э",
+      "ы",
+      "о",
+      "у"
+     ],
+     "rows": [
+      [
+       "Soft",
+       "я",
+       "е",
+       "и",
+       "ё",
+       "ю"
+      ]
+     ]
+    },
+    {
+     "caption": "Voiced and voiceless pairs",
+     "head": [
+      "Voiced",
+      "б",
+      "в",
+      "г",
+      "д",
+      "ж",
+      "з"
+     ],
+     "rows": [
+      [
+       "Voiceless",
+       "п",
+       "ф",
+       "к",
+       "т",
+       "ш",
+       "с"
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "ru": "ма́ма",
+     "en": "mum"
+    },
+    {
+     "ru": "па́па",
+     "en": "dad"
+    },
+    {
+     "ru": "дом",
+     "en": "house"
+    },
+    {
+     "ru": "кот",
+     "en": "cat"
+    },
+    {
+     "ru": "сло́во",
+     "en": "word"
+    },
+    {
+     "ru": "молоко́",
+     "en": "milk"
+    },
+    {
+     "ru": "хлеб",
+     "en": "bread"
+    },
+    {
+     "ru": "сад",
+     "en": "garden"
+    },
+    {
+     "ru": "вода́",
+     "en": "water"
+    },
+    {
+     "ru": "ры́ба",
+     "en": "fish"
+    },
+    {
+     "ru": "мя́со",
+     "en": "meat"
+    },
+    {
+     "ru": "чай",
+     "en": "tea"
+    },
+    {
+     "ru": "у́лица",
+     "en": "street"
+    },
+    {
+     "ru": "друг",
+     "en": "friend"
+    }
+   ],
+   "drills": [
+    {
+     "type": "fill",
+     "ru": "а → я, у → ___",
+     "hint": "soft partner",
+     "answer": [
+      "ю"
+     ],
+     "en": "Hard у pairs with soft ю."
+    },
+    {
+     "type": "fill",
+     "ru": "о → ё, ы → ___",
+     "hint": "soft partner",
+     "answer": [
+      "и"
+     ],
+     "en": "Hard ы pairs with soft и."
+    },
+    {
+     "type": "fill",
+     "ru": "э → ___",
+     "hint": "soft partner",
+     "answer": [
+      "е"
+     ],
+     "en": "Hard э pairs with soft е."
+    },
+    {
+     "type": "fill",
+     "ru": "б → п, д → ___",
+     "hint": "voiceless partner",
+     "answer": [
+      "т"
+     ],
+     "en": "д is pronounced т at the end of a word."
+    },
+    {
+     "type": "fill",
+     "ru": "в → ф, з → ___",
+     "hint": "voiceless partner",
+     "answer": [
+      "с"
+     ],
+     "en": "з is pronounced с at the end of a word."
+    },
+    {
+     "type": "fill",
+     "ru": "г → ___",
+     "hint": "voiceless partner",
+     "answer": [
+      "к"
+     ],
+     "en": "г is pronounced к at the end of a word."
+    },
+    {
+     "type": "choose",
+     "ru": "хлеб",
+     "options": [
+      "bread",
+      "milk",
+      "water"
+     ],
+     "answer": "bread",
+     "en": "bread"
+    },
+    {
+     "type": "choose",
+     "ru": "вода́",
+     "options": [
+      "fish",
+      "water",
+      "tea"
+     ],
+     "answer": "water",
+     "en": "water"
+    },
+    {
+     "type": "choose",
+     "ru": "молоко́",
+     "options": [
+      "milk",
+      "meat",
+      "garden"
+     ],
+     "answer": "milk",
+     "en": "milk"
+    },
+    {
+     "type": "choose",
+     "ru": "у́лица",
+     "options": [
+      "friend",
+      "street",
+      "word"
+     ],
+     "answer": "street",
+     "en": "street"
+    },
+    {
+     "type": "choose",
+     "ru": "ры́ба",
+     "options": [
+      "meat",
+      "fish",
+      "cat"
+     ],
+     "answer": "fish",
+     "en": "fish"
+    },
+    {
+     "type": "translate",
+     "en": "house",
+     "answer": [
+      "дом"
+     ],
+     "ru": "дом"
+    },
+    {
+     "type": "translate",
+     "en": "cat",
+     "answer": [
+      "кот"
+     ],
+     "ru": "кот"
+    },
+    {
+     "type": "translate",
+     "en": "tea",
+     "answer": [
+      "чай"
+     ],
+     "ru": "чай"
+    },
+    {
+     "type": "translate",
+     "en": "friend",
+     "answer": [
+      "друг"
+     ],
+     "ru": "друг"
+    },
+    {
+     "type": "translate",
+     "en": "word",
+     "answer": [
+      "сло́во"
+     ],
+     "ru": "сло́во"
+    }
+   ]
+  },
+  {
+   "id": "u02",
+   "title": "Nouns, gender and 'this is'",
+   "level": "A1",
+   "basedOn": "Szczepanska ch.2; Potapova lessons 1, 4, 8, 11, 14, 15; Fourman lessons 1–2",
+   "explain": [
+    "Russian has no 'a' or 'the': дом = a house / the house.",
+    "There is no 'is/are' in the present: Э́то дом. = This is a house.",
+    "Masculine nouns end in a consonant or -й (стол, музе́й).",
+    "Feminine nouns end in -а or -я (кни́га, неде́ля).",
+    "Neuter nouns end in -о or -е (окно́, мо́ре).",
+    "Nouns in -ь can be masculine (слова́рь) or feminine (тетра́дь): learn each one.",
+    "Кто? asks about people and animals; что? asks about things.",
+    "Yes/no questions keep normal word order; only the voice rises: Э́то стол?"
+   ],
+   "tables": [
+    {
+     "caption": "Gender by ending",
+     "head": [
+      "Masculine",
+      "Feminine",
+      "Neuter"
+     ],
+     "rows": [
+      [
+       "consonant: стол",
+       "-а: кни́га",
+       "-о: окно́"
+      ],
+      [
+       "-й: музе́й",
+       "-я: неде́ля",
+       "-е: мо́ре"
+      ],
+      [
+       "-ь: слова́рь",
+       "-ь: тетра́дь",
+       "-мя: и́мя"
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "ru": "э́то",
+     "en": "this is"
+    },
+    {
+     "ru": "кто",
+     "en": "who"
+    },
+    {
+     "ru": "что",
+     "en": "what"
+    },
+    {
+     "ru": "да",
+     "en": "yes"
+    },
+    {
+     "ru": "нет",
+     "en": "no"
+    },
+    {
+     "ru": "и",
+     "en": "and"
+    },
+    {
+     "ru": "а",
+     "en": "and/but (contrast)"
+    },
+    {
+     "ru": "но",
+     "en": "but"
+    },
+    {
+     "ru": "стол",
+     "en": "table"
+    },
+    {
+     "ru": "кни́га",
+     "en": "book"
+    },
+    {
+     "ru": "окно́",
+     "en": "window"
+    },
+    {
+     "ru": "мо́ре",
+     "en": "sea"
+    },
+    {
+     "ru": "ру́чка",
+     "en": "pen"
+    },
+    {
+     "ru": "ко́мната",
+     "en": "room"
+    },
+    {
+     "ru": "студе́нт",
+     "en": "student (m)"
+    },
+    {
+     "ru": "студе́нтка",
+     "en": "student (f)"
+    },
+    {
+     "ru": "врач",
+     "en": "doctor"
+    },
+    {
+     "ru": "слова́рь",
+     "en": "dictionary"
+    },
+    {
+     "ru": "тетра́дь",
+     "en": "exercise book"
+    }
+   ],
+   "drills": [
+    {
+     "type": "choose",
+     "ru": "___ э́то? — Э́то кни́га.",
+     "options": [
+      "Кто",
+      "Что"
+     ],
+     "answer": "Что",
+     "en": "What is this? — It's a book."
+    },
+    {
+     "type": "choose",
+     "ru": "___ э́то? — Э́то студе́нт.",
+     "options": [
+      "Кто",
+      "Что"
+     ],
+     "answer": "Кто",
+     "en": "Who is this? — It's a student."
+    },
+    {
+     "type": "choose",
+     "ru": "окно́ — gender?",
+     "options": [
+      "masculine",
+      "feminine",
+      "neuter"
+     ],
+     "answer": "neuter",
+     "en": "window"
+    },
+    {
+     "type": "choose",
+     "ru": "кни́га — gender?",
+     "options": [
+      "masculine",
+      "feminine",
+      "neuter"
+     ],
+     "answer": "feminine",
+     "en": "book"
+    },
+    {
+     "type": "choose",
+     "ru": "музе́й — gender?",
+     "options": [
+      "masculine",
+      "feminine",
+      "neuter"
+     ],
+     "answer": "masculine",
+     "en": "museum"
+    },
+    {
+     "type": "choose",
+     "ru": "тетра́дь — gender?",
+     "options": [
+      "masculine",
+      "feminine",
+      "neuter"
+     ],
+     "answer": "feminine",
+     "en": "exercise book"
+    },
+    {
+     "type": "choose",
+     "ru": "слова́рь — gender?",
+     "options": [
+      "masculine",
+      "feminine",
+      "neuter"
+     ],
+     "answer": "masculine",
+     "en": "dictionary"
+    },
+    {
+     "type": "choose",
+     "ru": "мо́ре — gender?",
+     "options": [
+      "masculine",
+      "feminine",
+      "neuter"
+     ],
+     "answer": "neuter",
+     "en": "sea"
+    },
+    {
+     "type": "choose",
+     "ru": "Э́то стол? — ___, э́то стул.",
+     "options": [
+      "Да",
+      "Нет"
+     ],
+     "answer": "Нет",
+     "en": "Is this a table? — No, it's a chair."
+    },
+    {
+     "type": "fill",
+     "ru": "Э́то не ру́чка, ___ каранда́ш.",
+     "hint": "but (contrast)",
+     "answer": [
+      "а"
+     ],
+     "en": "This isn't a pen, it's a pencil."
+    },
+    {
+     "type": "translate",
+     "en": "This is a room.",
+     "answer": [
+      "Э́то ко́мната."
+     ],
+     "ru": "Э́то ко́мната."
+    },
+    {
+     "type": "translate",
+     "en": "Who is this? — This is a doctor.",
+     "answer": [
+      "Кто э́то? — Э́то врач."
+     ],
+     "ru": "Кто э́то? — Э́то врач."
+    },
+    {
+     "type": "translate",
+     "en": "Is this a book? — Yes, it's a book.",
+     "answer": [
+      "Э́то кни́га? — Да, э́то кни́га."
+     ],
+     "ru": "Э́то кни́га? — Да, э́то кни́га."
+    },
+    {
+     "type": "translate",
+     "en": "This is a window and this is a table.",
+     "answer": [
+      "Э́то окно́, а э́то стол.",
+      "Э́то окно́, и э́то стол."
+     ],
+     "ru": "Э́то окно́, а э́то стол."
+    }
+   ]
+  },
+  {
+   "id": "u03",
+   "title": "Personal and possessive pronouns",
+   "level": "A1",
+   "basedOn": "Szczepanska ch.2 (personal pronouns); Potapova lessons 4, 5, 17, 20; Fourman lessons 4, 24, 25, 27",
+   "explain": [
+    "Personal pronouns: я, ты, он, она́, оно́, мы, вы, они́.",
+    "ты is informal singular; вы is plural or polite singular.",
+    "он, она́, оно́ replace nouns by gender: Где стол? — Вот он.",
+    "мой, твой, наш, ваш change ending to match the noun's gender and number.",
+    "его́ (his), её (her), их (their) never change.",
+    "Чей? (whose) also agrees: чей, чья, чьё, чьи.",
+    "его́ is pronounced with в: 'yi-VO'."
+   ],
+   "tables": [
+    {
+     "caption": "My / your / our / your (pl.)",
+     "head": [
+      "",
+      "Masc.",
+      "Fem.",
+      "Neut.",
+      "Plural"
+     ],
+     "rows": [
+      [
+       "my",
+       "мой",
+       "моя́",
+       "моё",
+       "мои́"
+      ],
+      [
+       "your (ты)",
+       "твой",
+       "твоя́",
+       "твоё",
+       "твои́"
+      ],
+      [
+       "our",
+       "наш",
+       "на́ша",
+       "на́ше",
+       "на́ши"
+      ],
+      [
+       "your (вы)",
+       "ваш",
+       "ва́ша",
+       "ва́ше",
+       "ва́ши"
+      ],
+      [
+       "whose?",
+       "чей",
+       "чья",
+       "чьё",
+       "чьи"
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "ru": "я",
+     "en": "I"
+    },
+    {
+     "ru": "ты",
+     "en": "you (informal)"
+    },
+    {
+     "ru": "он",
+     "en": "he/it"
+    },
+    {
+     "ru": "она́",
+     "en": "she/it"
+    },
+    {
+     "ru": "оно́",
+     "en": "it"
+    },
+    {
+     "ru": "мы",
+     "en": "we"
+    },
+    {
+     "ru": "вы",
+     "en": "you (plural/polite)"
+    },
+    {
+     "ru": "они́",
+     "en": "they"
+    },
+    {
+     "ru": "мой",
+     "en": "my"
+    },
+    {
+     "ru": "твой",
+     "en": "your"
+    },
+    {
+     "ru": "наш",
+     "en": "our"
+    },
+    {
+     "ru": "ваш",
+     "en": "your"
+    },
+    {
+     "ru": "его́",
+     "en": "his"
+    },
+    {
+     "ru": "её",
+     "en": "her"
+    },
+    {
+     "ru": "их",
+     "en": "their"
+    },
+    {
+     "ru": "чей",
+     "en": "whose"
+    },
+    {
+     "ru": "где",
+     "en": "where"
+    },
+    {
+     "ru": "вот",
+     "en": "here is"
+    },
+    {
+     "ru": "брат",
+     "en": "brother"
+    },
+    {
+     "ru": "сестра́",
+     "en": "sister"
+    }
+   ],
+   "drills": [
+    {
+     "type": "fill",
+     "ru": "Э́то ___ кни́га.",
+     "hint": "my",
+     "answer": [
+      "моя́"
+     ],
+     "en": "This is my book."
+    },
+    {
+     "type": "fill",
+     "ru": "Э́то ___ дом.",
+     "hint": "our",
+     "answer": [
+      "наш"
+     ],
+     "en": "This is our house."
+    },
+    {
+     "type": "fill",
+     "ru": "Где ___ окно́?",
+     "hint": "your (вы)",
+     "answer": [
+      "ва́ше"
+     ],
+     "en": "Where is your window?"
+    },
+    {
+     "type": "fill",
+     "ru": "Э́то ___ ру́чки.",
+     "hint": "my",
+     "answer": [
+      "мои́"
+     ],
+     "en": "These are my pens."
+    },
+    {
+     "type": "fill",
+     "ru": "Где кни́га? — Вот ___.",
+     "hint": "it",
+     "answer": [
+      "она́"
+     ],
+     "en": "Where is the book? — Here it is."
+    },
+    {
+     "type": "fill",
+     "ru": "Где стол? — Вот ___.",
+     "hint": "it",
+     "answer": [
+      "он"
+     ],
+     "en": "Where is the table? — Here it is."
+    },
+    {
+     "type": "fill",
+     "ru": "Где окно́? — Вот ___.",
+     "hint": "it",
+     "answer": [
+      "оно́"
+     ],
+     "en": "Where is the window? — Here it is."
+    },
+    {
+     "type": "choose",
+     "ru": "___ э́то слова́рь?",
+     "options": [
+      "Чей",
+      "Чья",
+      "Чьё"
+     ],
+     "answer": "Чей",
+     "en": "Whose dictionary is this?"
+    },
+    {
+     "type": "choose",
+     "ru": "___ э́то ко́мната?",
+     "options": [
+      "Чей",
+      "Чья",
+      "Чьи"
+     ],
+     "answer": "Чья",
+     "en": "Whose room is this?"
+    },
+    {
+     "type": "choose",
+     "ru": "Э́то Анто́н. Э́то ___ сестра́.",
+     "options": [
+      "его́",
+      "её",
+      "их"
+     ],
+     "answer": "его́",
+     "en": "This is Anton. This is his sister."
+    },
+    {
+     "type": "choose",
+     "ru": "Э́то А́нна. Э́то ___ брат.",
+     "options": [
+      "его́",
+      "её",
+      "их"
+     ],
+     "answer": "её",
+     "en": "This is Anna. This is her brother."
+    },
+    {
+     "type": "translate",
+     "en": "This is my brother.",
+     "answer": [
+      "Э́то мой брат."
+     ],
+     "ru": "Э́то мой брат."
+    },
+    {
+     "type": "translate",
+     "en": "Where is your sister? (ты)",
+     "answer": [
+      "Где твоя́ сестра́?"
+     ],
+     "ru": "Где твоя́ сестра́?"
+    },
+    {
+     "type": "translate",
+     "en": "This is their house.",
+     "answer": [
+      "Э́то их дом."
+     ],
+     "ru": "Э́то их дом."
+    },
+    {
+     "type": "translate",
+     "en": "Whose pen is this? — It's mine.",
+     "answer": [
+      "Чья э́то ру́чка? — Моя́."
+     ],
+     "ru": "Чья э́то ру́чка? — Моя́."
+    }
+   ]
+  },
+  {
+   "id": "u04",
+   "title": "Noun plurals",
+   "level": "A1",
+   "basedOn": "Szczepanska ch.2 (nouns in the plural); Potapova lessons 15, 16; Fourman lessons 15, 16",
+   "explain": [
+    "Masculine and feminine nouns usually add -ы: стол → столы́, ко́мната → ко́мнаты.",
+    "Soft endings (-й, -ь, -я) take -и: музе́й → музе́и, неде́ля → неде́ли, тетра́дь → тетра́ди.",
+    "Spelling rule: after г, к, х, ж, ч, ш, щ write и, not ы: кни́га → кни́ги, врач → врачи́.",
+    "Neuter -о → -а, -е → -я: окно́ → о́кна, мо́ре → моря́.",
+    "Stress often moves in the plural: окно́ → о́кна, сестра́ → сёстры.",
+    "Some masculines take stressed -а́: дом → дома́, го́род → города́.",
+    "Learn irregulars as words: брат → бра́тья, друг → друзья́, челове́к → лю́ди, ребёнок → де́ти."
+   ],
+   "tables": [
+    {
+     "caption": "Plural endings",
+     "head": [
+      "Singular ends in",
+      "Plural",
+      "Example"
+     ],
+     "rows": [
+      [
+       "consonant / -а",
+       "-ы",
+       "стол → столы́"
+      ],
+      [
+       "-й / -ь / -я",
+       "-и",
+       "музе́й → музе́и"
+      ],
+      [
+       "г к х ж ч ш щ + -а",
+       "-и",
+       "кни́га → кни́ги"
+      ],
+      [
+       "-о",
+       "-а",
+       "сло́во → слова́"
+      ],
+      [
+       "-е",
+       "-я",
+       "зда́ние → зда́ния"
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "ru": "стол",
+     "en": "table"
+    },
+    {
+     "ru": "ко́мната",
+     "en": "room"
+    },
+    {
+     "ru": "кни́га",
+     "en": "book"
+    },
+    {
+     "ru": "окно́",
+     "en": "window"
+    },
+    {
+     "ru": "сло́во",
+     "en": "word"
+    },
+    {
+     "ru": "го́род",
+     "en": "city"
+    },
+    {
+     "ru": "дом",
+     "en": "house"
+    },
+    {
+     "ru": "врач",
+     "en": "doctor"
+    },
+    {
+     "ru": "студе́нт",
+     "en": "student"
+    },
+    {
+     "ru": "ма́льчик",
+     "en": "boy"
+    },
+    {
+     "ru": "де́вочка",
+     "en": "girl"
+    },
+    {
+     "ru": "челове́к",
+     "en": "person"
+    },
+    {
+     "ru": "лю́ди",
+     "en": "people"
+    },
+    {
+     "ru": "ребёнок",
+     "en": "child"
+    },
+    {
+     "ru": "де́ти",
+     "en": "children"
+    },
+    {
+     "ru": "брат",
+     "en": "brother"
+    },
+    {
+     "ru": "бра́тья",
+     "en": "brothers"
+    },
+    {
+     "ru": "друг",
+     "en": "friend"
+    },
+    {
+     "ru": "друзья́",
+     "en": "friends"
+    }
+   ],
+   "drills": [
+    {
+     "type": "fill",
+     "ru": "студе́нт → ___",
+     "hint": "plural",
+     "answer": [
+      "студе́нты"
+     ],
+     "en": "students"
+    },
+    {
+     "type": "fill",
+     "ru": "кни́га → ___",
+     "hint": "plural",
+     "answer": [
+      "кни́ги"
+     ],
+     "en": "books"
+    },
+    {
+     "type": "fill",
+     "ru": "музе́й → ___",
+     "hint": "plural",
+     "answer": [
+      "музе́и"
+     ],
+     "en": "museums"
+    },
+    {
+     "type": "fill",
+     "ru": "тетра́дь → ___",
+     "hint": "plural",
+     "answer": [
+      "тетра́ди"
+     ],
+     "en": "exercise books"
+    },
+    {
+     "type": "fill",
+     "ru": "сло́во → ___",
+     "hint": "plural",
+     "answer": [
+      "слова́"
+     ],
+     "en": "words"
+    },
+    {
+     "type": "fill",
+     "ru": "зда́ние → ___",
+     "hint": "plural",
+     "answer": [
+      "зда́ния"
+     ],
+     "en": "buildings"
+    },
+    {
+     "type": "fill",
+     "ru": "ма́льчик → ___",
+     "hint": "plural",
+     "answer": [
+      "ма́льчики"
+     ],
+     "en": "boys"
+    },
+    {
+     "type": "fill",
+     "ru": "врач → ___",
+     "hint": "plural",
+     "answer": [
+      "врачи́"
+     ],
+     "en": "doctors"
+    },
+    {
+     "type": "fill",
+     "ru": "неде́ля → ___",
+     "hint": "plural",
+     "answer": [
+      "неде́ли"
+     ],
+     "en": "weeks"
+    },
+    {
+     "type": "choose",
+     "ru": "го́род → ?",
+     "options": [
+      "го́роды",
+      "города́",
+      "го́роди"
+     ],
+     "answer": "города́",
+     "en": "cities"
+    },
+    {
+     "type": "choose",
+     "ru": "ребёнок → ?",
+     "options": [
+      "ребёнки",
+      "де́ти",
+      "лю́ди"
+     ],
+     "answer": "де́ти",
+     "en": "children"
+    },
+    {
+     "type": "choose",
+     "ru": "друг → ?",
+     "options": [
+      "дру́ги",
+      "друзья́",
+      "дру́зи"
+     ],
+     "answer": "друзья́",
+     "en": "friends"
+    },
+    {
+     "type": "choose",
+     "ru": "де́вочка → ?",
+     "options": [
+      "де́вочкы",
+      "де́вочки",
+      "де́вочка"
+     ],
+     "answer": "де́вочки",
+     "en": "girls"
+    },
+    {
+     "type": "translate",
+     "en": "These are my books.",
+     "answer": [
+      "Э́то мои́ кни́ги."
+     ],
+     "ru": "Э́то мои́ кни́ги."
+    },
+    {
+     "type": "translate",
+     "en": "Where are the children?",
+     "answer": [
+      "Где де́ти?"
+     ],
+     "ru": "Где де́ти?"
+    },
+    {
+     "type": "translate",
+     "en": "These are our friends.",
+     "answer": [
+      "Э́то на́ши друзья́."
+     ],
+     "ru": "Э́то на́ши друзья́."
+    }
+   ]
+  },
+  {
+   "id": "u05",
+   "title": "Present tense: first conjugation",
+   "level": "A1",
+   "basedOn": "Szczepanska ch.7; Potapova lessons 5, 7, 8, 17; Fourman lessons 9, 11",
+   "explain": [
+    "Most verbs in -ать/-ять follow one pattern: drop -ть, add the endings.",
+    "Endings: -ю, -ешь, -ет, -ем, -ете, -ют.",
+    "Russian present covers 'I read', 'I am reading' and 'I do read'.",
+    "не goes straight before the verb: Я не зна́ю.",
+    "Stress usually stays where it is in the infinitive: чита́ть → чита́ю.",
+    "Question words go first: Что ты де́лаешь?"
+   ],
+   "tables": [
+    {
+     "caption": "чита́ть (to read)",
+     "head": [
+      "Person",
+      "Form"
+     ],
+     "rows": [
+      [
+       "я",
+       "чита́ю"
+      ],
+      [
+       "ты",
+       "чита́ешь"
+      ],
+      [
+       "он / она́",
+       "чита́ет"
+      ],
+      [
+       "мы",
+       "чита́ем"
+      ],
+      [
+       "вы",
+       "чита́ете"
+      ],
+      [
+       "они́",
+       "чита́ют"
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "ru": "чита́ть",
+     "en": "to read"
+    },
+    {
+     "ru": "знать",
+     "en": "to know"
+    },
+    {
+     "ru": "де́лать",
+     "en": "to do/make"
+    },
+    {
+     "ru": "понима́ть",
+     "en": "to understand"
+    },
+    {
+     "ru": "слу́шать",
+     "en": "to listen"
+    },
+    {
+     "ru": "рабо́тать",
+     "en": "to work"
+    },
+    {
+     "ru": "отвеча́ть",
+     "en": "to answer"
+    },
+    {
+     "ru": "спра́шивать",
+     "en": "to ask"
+    },
+    {
+     "ru": "гуля́ть",
+     "en": "to go for a walk"
+    },
+    {
+     "ru": "игра́ть",
+     "en": "to play"
+    },
+    {
+     "ru": "сейча́с",
+     "en": "now"
+    },
+    {
+     "ru": "всегда́",
+     "en": "always"
+    },
+    {
+     "ru": "ча́сто",
+     "en": "often"
+    },
+    {
+     "ru": "иногда́",
+     "en": "sometimes"
+    },
+    {
+     "ru": "ра́дио",
+     "en": "radio"
+    },
+    {
+     "ru": "му́зыка",
+     "en": "music"
+    }
+   ],
+   "drills": [
+    {
+     "type": "fill",
+     "ru": "Я ___ кни́гу.",
+     "hint": "чита́ть",
+     "answer": [
+      "чита́ю"
+     ],
+     "en": "I'm reading a book."
+    },
+    {
+     "type": "fill",
+     "ru": "Ты ___ по-ру́сски?",
+     "hint": "понима́ть",
+     "answer": [
+      "понима́ешь"
+     ],
+     "en": "Do you understand Russian?"
+    },
+    {
+     "type": "fill",
+     "ru": "Он ___ до́ма.",
+     "hint": "рабо́тать",
+     "answer": [
+      "рабо́тает"
+     ],
+     "en": "He works at home."
+    },
+    {
+     "type": "fill",
+     "ru": "Мы ___ му́зыку.",
+     "hint": "слу́шать",
+     "answer": [
+      "слу́шаем"
+     ],
+     "en": "We are listening to music."
+    },
+    {
+     "type": "fill",
+     "ru": "Что вы ___?",
+     "hint": "де́лать",
+     "answer": [
+      "де́лаете"
+     ],
+     "en": "What are you doing?"
+    },
+    {
+     "type": "fill",
+     "ru": "Они́ ___ в па́рке.",
+     "hint": "гуля́ть",
+     "answer": [
+      "гуля́ют"
+     ],
+     "en": "They are walking in the park."
+    },
+    {
+     "type": "fill",
+     "ru": "Я не ___.",
+     "hint": "знать",
+     "answer": [
+      "зна́ю"
+     ],
+     "en": "I don't know."
+    },
+    {
+     "type": "fill",
+     "ru": "Де́ти ___ в саду́.",
+     "hint": "игра́ть",
+     "answer": [
+      "игра́ют"
+     ],
+     "en": "The children are playing in the garden."
+    },
+    {
+     "type": "choose",
+     "ru": "Студе́нт ___ на вопро́с.",
+     "options": [
+      "отвеча́ет",
+      "отвеча́ют",
+      "отвеча́ю"
+     ],
+     "answer": "отвеча́ет",
+     "en": "The student answers the question."
+    },
+    {
+     "type": "choose",
+     "ru": "Вы ча́сто ___ ра́дио?",
+     "options": [
+      "слу́шаешь",
+      "слу́шаете",
+      "слу́шают"
+     ],
+     "answer": "слу́шаете",
+     "en": "Do you often listen to the radio?"
+    },
+    {
+     "type": "translate",
+     "en": "I know.",
+     "answer": [
+      "Я зна́ю."
+     ],
+     "ru": "Я зна́ю."
+    },
+    {
+     "type": "translate",
+     "en": "We work.",
+     "answer": [
+      "Мы рабо́таем."
+     ],
+     "ru": "Мы рабо́таем."
+    },
+    {
+     "type": "translate",
+     "en": "What is she doing?",
+     "answer": [
+      "Что она́ де́лает?"
+     ],
+     "ru": "Что она́ де́лает?"
+    },
+    {
+     "type": "translate",
+     "en": "They don't understand.",
+     "answer": [
+      "Они́ не понима́ют."
+     ],
+     "ru": "Они́ не понима́ют."
+    },
+    {
+     "type": "translate",
+     "en": "I often read.",
+     "answer": [
+      "Я ча́сто чита́ю."
+     ],
+     "ru": "Я ча́сто чита́ю."
+    }
+   ]
+  },
+  {
+   "id": "u06",
+   "title": "Present tense: second conjugation and key verbs",
+   "level": "A1",
+   "basedOn": "Szczepanska ch.7 (irregular verbs, consonant alternation); Potapova lessons 18, 19, 25; Fourman lessons 11, 19, 33",
+   "explain": [
+    "Most verbs in -ить (and some in -еть) take: -ю, -ишь, -ит, -им, -ите, -ят.",
+    "After ж ч ш щ write -у and -ат: учи́ть → учу́, у́чат.",
+    "Some verbs change б в п м ф → бл вл пл мл фл in the я-form only: люби́ть → люблю́, лю́бишь.",
+    "Stress often moves back after the я-form: люблю́, лю́бишь; смотрю́, смо́тришь.",
+    "жить and писа́ть are irregular first-conjugation verbs: живу́, живёшь; пишу́, пи́шешь.",
+    "по-ру́сски = in Russian; говори́ть по-англи́йски = to speak English."
+   ],
+   "tables": [
+    {
+     "caption": "говори́ть / люби́ть",
+     "head": [
+      "Person",
+      "говори́ть",
+      "люби́ть"
+     ],
+     "rows": [
+      [
+       "я",
+       "говорю́",
+       "люблю́"
+      ],
+      [
+       "ты",
+       "говори́шь",
+       "лю́бишь"
+      ],
+      [
+       "он / она́",
+       "говори́т",
+       "лю́бит"
+      ],
+      [
+       "мы",
+       "говори́м",
+       "лю́бим"
+      ],
+      [
+       "вы",
+       "говори́те",
+       "лю́бите"
+      ],
+      [
+       "они́",
+       "говоря́т",
+       "лю́бят"
+      ]
+     ]
+    },
+    {
+     "caption": "жить / писа́ть",
+     "head": [
+      "Person",
+      "жить",
+      "писа́ть"
+     ],
+     "rows": [
+      [
+       "я",
+       "живу́",
+       "пишу́"
+      ],
+      [
+       "ты",
+       "живёшь",
+       "пи́шешь"
+      ],
+      [
+       "он / она́",
+       "живёт",
+       "пи́шет"
+      ],
+      [
+       "мы",
+       "живём",
+       "пи́шем"
+      ],
+      [
+       "вы",
+       "живёте",
+       "пи́шете"
+      ],
+      [
+       "они́",
+       "живу́т",
+       "пи́шут"
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "ru": "говори́ть",
+     "en": "to speak"
+    },
+    {
+     "ru": "люби́ть",
+     "en": "to love/like"
+    },
+    {
+     "ru": "смотре́ть",
+     "en": "to watch"
+    },
+    {
+     "ru": "звони́ть",
+     "en": "to phone"
+    },
+    {
+     "ru": "учи́ть",
+     "en": "to learn/teach"
+    },
+    {
+     "ru": "ду́мать",
+     "en": "to think"
+    },
+    {
+     "ru": "жить",
+     "en": "to live"
+    },
+    {
+     "ru": "писа́ть",
+     "en": "to write"
+    },
+    {
+     "ru": "по-ру́сски",
+     "en": "in Russian"
+    },
+    {
+     "ru": "по-англи́йски",
+     "en": "in English"
+    },
+    {
+     "ru": "хорошо́",
+     "en": "well"
+    },
+    {
+     "ru": "пло́хо",
+     "en": "badly"
+    },
+    {
+     "ru": "бы́стро",
+     "en": "quickly"
+    },
+    {
+     "ru": "ме́дленно",
+     "en": "slowly"
+    },
+    {
+     "ru": "телеви́зор",
+     "en": "television"
+    },
+    {
+     "ru": "письмо́",
+     "en": "letter"
+    }
+   ],
+   "drills": [
+    {
+     "type": "fill",
+     "ru": "Я ___ по-ру́сски.",
+     "hint": "говори́ть",
+     "answer": [
+      "говорю́"
+     ],
+     "en": "I speak Russian."
+    },
+    {
+     "type": "fill",
+     "ru": "Ты ___ телеви́зор?",
+     "hint": "смотре́ть",
+     "answer": [
+      "смо́тришь"
+     ],
+     "en": "Are you watching TV?"
+    },
+    {
+     "type": "fill",
+     "ru": "Она́ ___ ма́ме.",
+     "hint": "звони́ть",
+     "answer": [
+      "звони́т"
+     ],
+     "en": "She is phoning her mum."
+    },
+    {
+     "type": "fill",
+     "ru": "Мы ___ ру́сские слова́.",
+     "hint": "учи́ть",
+     "answer": [
+      "у́чим"
+     ],
+     "en": "We are learning Russian words."
+    },
+    {
+     "type": "fill",
+     "ru": "Я ___ ко́фе.",
+     "hint": "люби́ть",
+     "answer": [
+      "люблю́"
+     ],
+     "en": "I like coffee."
+    },
+    {
+     "type": "fill",
+     "ru": "Где вы ___?",
+     "hint": "жить",
+     "answer": [
+      "живёте"
+     ],
+     "en": "Where do you live?"
+    },
+    {
+     "type": "fill",
+     "ru": "Они́ ___ пи́сьма.",
+     "hint": "писа́ть",
+     "answer": [
+      "пи́шут"
+     ],
+     "en": "They are writing letters."
+    },
+    {
+     "type": "fill",
+     "ru": "Он ___ ме́дленно.",
+     "hint": "говори́ть",
+     "answer": [
+      "говори́т"
+     ],
+     "en": "He speaks slowly."
+    },
+    {
+     "type": "choose",
+     "ru": "Они́ ___ по-англи́йски.",
+     "options": [
+      "говори́т",
+      "говоря́т",
+      "говори́те"
+     ],
+     "answer": "говоря́т",
+     "en": "They speak English."
+    },
+    {
+     "type": "choose",
+     "ru": "Ты ___ му́зыку?",
+     "options": [
+      "лю́бишь",
+      "лю́бите",
+      "лю́бит"
+     ],
+     "answer": "лю́бишь",
+     "en": "Do you like music?"
+    },
+    {
+     "type": "choose",
+     "ru": "Я ___ в Сингапу́ре.",
+     "options": [
+      "живу́",
+      "живёт",
+      "живём"
+     ],
+     "answer": "живу́",
+     "en": "I live in Singapore."
+    },
+    {
+     "type": "translate",
+     "en": "I live in Sydney.",
+     "answer": [
+      "Я живу́ в Си́днее."
+     ],
+     "ru": "Я живу́ в Си́днее."
+    },
+    {
+     "type": "translate",
+     "en": "Do you speak Russian? (вы)",
+     "answer": [
+      "Вы говори́те по-ру́сски?"
+     ],
+     "ru": "Вы говори́те по-ру́сски?"
+    },
+    {
+     "type": "translate",
+     "en": "She writes well.",
+     "answer": [
+      "Она́ хорошо́ пи́шет."
+     ],
+     "ru": "Она́ хорошо́ пи́шет."
+    },
+    {
+     "type": "translate",
+     "en": "We are watching television.",
+     "answer": [
+      "Мы смо́трим телеви́зор."
+     ],
+     "ru": "Мы смо́трим телеви́зор."
+    }
+   ]
+  },
+  {
+   "id": "u07",
+   "title": "Adjectives",
+   "level": "A1",
+   "basedOn": "Szczepanska ch.4 (gender, endings, plural); Potapova lessons 21, 22; Fourman lesson 3",
+   "explain": [
+    "Adjectives agree with the noun in gender and number.",
+    "Hard type: но́вый, но́вая, но́вое, но́вые.",
+    "Stressed ending: молодо́й, молода́я, молодо́е, молоды́е.",
+    "Soft type (mostly -ний): си́ний, си́няя, си́нее, си́ние.",
+    "Spelling rules: after г к х ж ч ш щ write и (ру́сские); after ж ч ш щ ц write е for unstressed о (хоро́шее).",
+    "Како́й? (what kind of?) agrees too: како́й, кака́я, како́е, каки́е.",
+    "Adverbs often end in -о: хоро́ший → хорошо́."
+   ],
+   "tables": [
+    {
+     "caption": "Adjective endings",
+     "head": [
+      "Type",
+      "Masc.",
+      "Fem.",
+      "Neut.",
+      "Plural"
+     ],
+     "rows": [
+      [
+       "hard",
+       "но́вый",
+       "но́вая",
+       "но́вое",
+       "но́вые"
+      ],
+      [
+       "stressed",
+       "молодо́й",
+       "молода́я",
+       "молодо́е",
+       "молоды́е"
+      ],
+      [
+       "soft",
+       "си́ний",
+       "си́няя",
+       "си́нее",
+       "си́ние"
+      ],
+      [
+       "spelling rule",
+       "хоро́ший",
+       "хоро́шая",
+       "хоро́шее",
+       "хоро́шие"
+      ],
+      [
+       "spelling rule",
+       "большо́й",
+       "больша́я",
+       "большо́е",
+       "больши́е"
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "ru": "но́вый",
+     "en": "new"
+    },
+    {
+     "ru": "ста́рый",
+     "en": "old"
+    },
+    {
+     "ru": "молодо́й",
+     "en": "young"
+    },
+    {
+     "ru": "большо́й",
+     "en": "big"
+    },
+    {
+     "ru": "ма́ленький",
+     "en": "small"
+    },
+    {
+     "ru": "хоро́ший",
+     "en": "good"
+    },
+    {
+     "ru": "плохо́й",
+     "en": "bad"
+    },
+    {
+     "ru": "краси́вый",
+     "en": "beautiful"
+    },
+    {
+     "ru": "интере́сный",
+     "en": "interesting"
+    },
+    {
+     "ru": "ру́сский",
+     "en": "Russian"
+    },
+    {
+     "ru": "си́ний",
+     "en": "dark blue"
+    },
+    {
+     "ru": "кра́сный",
+     "en": "red"
+    },
+    {
+     "ru": "бе́лый",
+     "en": "white"
+    },
+    {
+     "ru": "чёрный",
+     "en": "black"
+    },
+    {
+     "ru": "како́й",
+     "en": "what kind of"
+    },
+    {
+     "ru": "маши́на",
+     "en": "car"
+    }
+   ],
+   "drills": [
+    {
+     "type": "fill",
+     "ru": "Э́то ___ дом.",
+     "hint": "но́вый",
+     "answer": [
+      "но́вый"
+     ],
+     "en": "This is a new house."
+    },
+    {
+     "type": "fill",
+     "ru": "Э́то ___ кни́га.",
+     "hint": "интере́сный",
+     "answer": [
+      "интере́сная"
+     ],
+     "en": "This is an interesting book."
+    },
+    {
+     "type": "fill",
+     "ru": "Э́то ___ окно́.",
+     "hint": "большо́й",
+     "answer": [
+      "большо́е"
+     ],
+     "en": "This is a big window."
+    },
+    {
+     "type": "fill",
+     "ru": "Э́то ___ студе́нты.",
+     "hint": "ру́сский",
+     "answer": [
+      "ру́сские"
+     ],
+     "en": "These are Russian students."
+    },
+    {
+     "type": "fill",
+     "ru": "У меня́ ___ ру́чка.",
+     "hint": "си́ний",
+     "answer": [
+      "си́няя"
+     ],
+     "en": "I have a blue pen."
+    },
+    {
+     "type": "fill",
+     "ru": "Э́то ___ сло́во.",
+     "hint": "хоро́ший",
+     "answer": [
+      "хоро́шее"
+     ],
+     "en": "This is a good word."
+    },
+    {
+     "type": "fill",
+     "ru": "Мой брат ещё ___.",
+     "hint": "молодо́й",
+     "answer": [
+      "молодо́й"
+     ],
+     "en": "My brother is still young."
+    },
+    {
+     "type": "choose",
+     "ru": "___ э́то кни́га?",
+     "options": [
+      "Како́й",
+      "Кака́я",
+      "Како́е"
+     ],
+     "answer": "Кака́я",
+     "en": "What kind of book is it?"
+    },
+    {
+     "type": "choose",
+     "ru": "Э́то ___ маши́ны.",
+     "options": [
+      "кра́сный",
+      "кра́сная",
+      "кра́сные"
+     ],
+     "answer": "кра́сные",
+     "en": "These are red cars."
+    },
+    {
+     "type": "choose",
+     "ru": "Э́то ___ мо́ре.",
+     "options": [
+      "си́ний",
+      "си́нее",
+      "си́няя"
+     ],
+     "answer": "си́нее",
+     "en": "This is a blue sea."
+    },
+    {
+     "type": "choose",
+     "ru": "Он ___ говори́т по-ру́сски.",
+     "options": [
+      "хоро́ший",
+      "хорошо́",
+      "хоро́шая"
+     ],
+     "answer": "хорошо́",
+     "en": "He speaks Russian well."
+    },
+    {
+     "type": "translate",
+     "en": "This is a beautiful city.",
+     "answer": [
+      "Э́то краси́вый го́род."
+     ],
+     "ru": "Э́то краси́вый го́род."
+    },
+    {
+     "type": "translate",
+     "en": "My car is old.",
+     "answer": [
+      "Моя́ маши́на ста́рая."
+     ],
+     "ru": "Моя́ маши́на ста́рая."
+    },
+    {
+     "type": "translate",
+     "en": "These are small rooms.",
+     "answer": [
+      "Э́то ма́ленькие ко́мнаты."
+     ],
+     "ru": "Э́то ма́ленькие ко́мнаты."
+    },
+    {
+     "type": "translate",
+     "en": "What kind of house is it? — Big and white.",
+     "answer": [
+      "Како́й э́то дом? — Большо́й и бе́лый."
+     ],
+     "ru": "Како́й э́то дом? — Большо́й и бе́лый."
+    }
+   ]
+  },
+  {
+   "id": "u08",
+   "title": "The accusative case",
+   "level": "A1",
+   "basedOn": "Szczepanska ch.3; Potapova lessons 17, 34; Fourman lessons 11, 13",
+   "explain": [
+    "The accusative marks the direct object: Я чита́ю кни́гу.",
+    "Feminine -а → -у, -я → -ю: кни́га → кни́гу, неде́ля → неде́лю.",
+    "Inanimate masculine and all neuter nouns don't change: Я ви́жу дом / окно́.",
+    "Animate masculines take -а/-я: Я зна́ю бра́та, учи́теля.",
+    "Feminine nouns in -ь don't change: Я люблю́ мать.",
+    "Pronouns: меня́, тебя́, его́, её, нас, вас, их.",
+    "Feminine adjectives take -ую/-юю: Я чита́ю интере́сную кни́гу."
+   ],
+   "tables": [
+    {
+     "caption": "Accusative singular",
+     "head": [
+      "",
+      "Nominative",
+      "Accusative"
+     ],
+     "rows": [
+      [
+       "fem. -а",
+       "кни́га",
+       "кни́гу"
+      ],
+      [
+       "fem. -я",
+       "неде́ля",
+       "неде́лю"
+      ],
+      [
+       "masc. thing",
+       "дом",
+       "дом"
+      ],
+      [
+       "masc. person",
+       "брат",
+       "бра́та"
+      ],
+      [
+       "neuter",
+       "окно́",
+       "окно́"
+      ],
+      [
+       "fem. -ь",
+       "мать",
+       "мать"
+      ]
+     ]
+    },
+    {
+     "caption": "Pronouns",
+     "head": [
+      "Nom.",
+      "я",
+      "ты",
+      "он",
+      "она́",
+      "мы",
+      "вы",
+      "они́"
+     ],
+     "rows": [
+      [
+       "Acc.",
+       "меня́",
+       "тебя́",
+       "его́",
+       "её",
+       "нас",
+       "вас",
+       "их"
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "ru": "ви́деть",
+     "en": "to see (ви'жу, ви'дишь)"
+    },
+    {
+     "ru": "ждать",
+     "en": "to wait for (жду, ждёшь)"
+    },
+    {
+     "ru": "люби́ть",
+     "en": "to love"
+    },
+    {
+     "ru": "покупа́ть",
+     "en": "to buy"
+    },
+    {
+     "ru": "газе́та",
+     "en": "newspaper"
+    },
+    {
+     "ru": "фильм",
+     "en": "film"
+    },
+    {
+     "ru": "вопро́с",
+     "en": "question"
+    },
+    {
+     "ru": "ма́ма",
+     "en": "mum"
+    },
+    {
+     "ru": "па́па",
+     "en": "dad"
+    },
+    {
+     "ru": "учи́тель",
+     "en": "teacher"
+    },
+    {
+     "ru": "подру́га",
+     "en": "female friend"
+    },
+    {
+     "ru": "Москва́",
+     "en": "Moscow"
+    },
+    {
+     "ru": "пи́цца",
+     "en": "pizza"
+    }
+   ],
+   "drills": [
+    {
+     "type": "fill",
+     "ru": "Я чита́ю ___.",
+     "hint": "газе́та",
+     "answer": [
+      "газе́ту"
+     ],
+     "en": "I'm reading the newspaper."
+    },
+    {
+     "type": "fill",
+     "ru": "Мы смо́трим ___.",
+     "hint": "фильм",
+     "answer": [
+      "фильм"
+     ],
+     "en": "We're watching a film."
+    },
+    {
+     "type": "fill",
+     "ru": "Ты зна́ешь ___?",
+     "hint": "мой брат",
+     "answer": [
+      "моего́ бра́та"
+     ],
+     "en": "Do you know my brother?"
+    },
+    {
+     "type": "fill",
+     "ru": "Я люблю́ ___.",
+     "hint": "Москва́",
+     "answer": [
+      "Москву́"
+     ],
+     "en": "I love Moscow."
+    },
+    {
+     "type": "fill",
+     "ru": "Она́ ждёт ___.",
+     "hint": "подру́га",
+     "answer": [
+      "подру́гу"
+     ],
+     "en": "She's waiting for her friend."
+    },
+    {
+     "type": "fill",
+     "ru": "Он лю́бит ___.",
+     "hint": "ма́ма",
+     "answer": [
+      "ма́му"
+     ],
+     "en": "He loves his mum."
+    },
+    {
+     "type": "fill",
+     "ru": "Мы ви́дим ___.",
+     "hint": "учи́тель",
+     "answer": [
+      "учи́теля"
+     ],
+     "en": "We see the teacher."
+    },
+    {
+     "type": "fill",
+     "ru": "Я покупа́ю ___ кни́гу.",
+     "hint": "но́вый",
+     "answer": [
+      "но́вую"
+     ],
+     "en": "I'm buying a new book."
+    },
+    {
+     "type": "choose",
+     "ru": "Я ___ ви́жу.",
+     "options": [
+      "ты",
+      "тебя́",
+      "твой"
+     ],
+     "answer": "тебя́",
+     "en": "I see you."
+    },
+    {
+     "type": "choose",
+     "ru": "Ты ___ зна́ешь?",
+     "options": [
+      "она́",
+      "её",
+      "ей"
+     ],
+     "answer": "её",
+     "en": "Do you know her?"
+    },
+    {
+     "type": "choose",
+     "ru": "Они́ ждут ___.",
+     "options": [
+      "мы",
+      "нас",
+      "наш"
+     ],
+     "answer": "нас",
+     "en": "They're waiting for us."
+    },
+    {
+     "type": "translate",
+     "en": "I love you.",
+     "answer": [
+      "Я тебя́ люблю́.",
+      "Я люблю́ тебя́."
+     ],
+     "ru": "Я тебя́ люблю́."
+    },
+    {
+     "type": "translate",
+     "en": "Do you see the sea? (ты)",
+     "answer": [
+      "Ты ви́дишь мо́ре?"
+     ],
+     "ru": "Ты ви́дишь мо́ре?"
+    },
+    {
+     "type": "translate",
+     "en": "I'm waiting for my sister.",
+     "answer": [
+      "Я жду сестру́.",
+      "Я жду мою́ сестру́."
+     ],
+     "ru": "Я жду сестру́."
+    },
+    {
+     "type": "translate",
+     "en": "We're reading an interesting book.",
+     "answer": [
+      "Мы чита́ем интере́сную кни́гу."
+     ],
+     "ru": "Мы чита́ем интере́сную кни́гу."
+    }
+   ]
+  },
+  {
+   "id": "u09",
+   "title": "The prepositional case: where and about",
+   "level": "A1",
+   "basedOn": "Szczepanska ch.6; Potapova lessons 34, 37; Fourman lessons 20–22",
+   "explain": [
+    "Use в or на + prepositional for location: в шко́ле, на рабо́те.",
+    "Most nouns take -е: стол → на столе́, Москва́ → в Москве́.",
+    "Nouns in -ия, -ие, -ий and feminines in -ь take -и: в Росси́и, в зда́нии, в тетра́ди.",
+    "на is used with open spaces, events and some fixed places: на у́лице, на конце́рте, на по́чте.",
+    "A few masculines take stressed -у́: в саду́, в лесу́, в аэропорту́.",
+    "о (обо before мне) + prepositional = about: о бра́те, обо мне.",
+    "Adjectives: -ом/-ем (masc., neut.), -ой/-ей (fem.): в большо́м го́роде, в ма́ленькой ко́мнате."
+   ],
+   "tables": [
+    {
+     "caption": "Prepositional singular",
+     "head": [
+      "Nominative",
+      "Prepositional"
+     ],
+     "rows": [
+      [
+       "го́род",
+       "в го́роде"
+      ],
+      [
+       "шко́ла",
+       "в шко́ле"
+      ],
+      [
+       "окно́",
+       "на окне́"
+      ],
+      [
+       "Росси́я",
+       "в Росси́и"
+      ],
+      [
+       "зда́ние",
+       "в зда́нии"
+      ],
+      [
+       "тетра́дь",
+       "в тетра́ди"
+      ],
+      [
+       "сад",
+       "в саду́"
+      ]
+     ]
+    },
+    {
+     "caption": "Pronouns after о",
+     "head": [
+      "я",
+      "ты",
+      "он",
+      "она́",
+      "мы",
+      "вы",
+      "они́"
+     ],
+     "rows": [
+      [
+       "обо мне",
+       "о тебе́",
+       "о нём",
+       "о ней",
+       "о нас",
+       "о вас",
+       "о них"
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "ru": "где",
+     "en": "where"
+    },
+    {
+     "ru": "в",
+     "en": "in"
+    },
+    {
+     "ru": "на",
+     "en": "on/at"
+    },
+    {
+     "ru": "о",
+     "en": "about"
+    },
+    {
+     "ru": "шко́ла",
+     "en": "school"
+    },
+    {
+     "ru": "рабо́та",
+     "en": "work"
+    },
+    {
+     "ru": "университе́т",
+     "en": "university"
+    },
+    {
+     "ru": "библиоте́ка",
+     "en": "library"
+    },
+    {
+     "ru": "магази́н",
+     "en": "shop"
+    },
+    {
+     "ru": "парк",
+     "en": "park"
+    },
+    {
+     "ru": "по́чта",
+     "en": "post office"
+    },
+    {
+     "ru": "кварти́ра",
+     "en": "flat"
+    },
+    {
+     "ru": "ку́хня",
+     "en": "kitchen"
+    },
+    {
+     "ru": "Росси́я",
+     "en": "Russia"
+    },
+    {
+     "ru": "конце́рт",
+     "en": "concert"
+    },
+    {
+     "ru": "лес",
+     "en": "forest"
+    },
+    {
+     "ru": "аэропо́рт",
+     "en": "airport"
+    },
+    {
+     "ru": "ду́мать",
+     "en": "to think"
+    }
+   ],
+   "drills": [
+    {
+     "type": "fill",
+     "ru": "Я живу́ в ___.",
+     "hint": "Москва́",
+     "answer": [
+      "Москве́"
+     ],
+     "en": "I live in Moscow."
+    },
+    {
+     "type": "fill",
+     "ru": "Она́ рабо́тает в ___.",
+     "hint": "библиоте́ка",
+     "answer": [
+      "библиоте́ке"
+     ],
+     "en": "She works in the library."
+    },
+    {
+     "type": "fill",
+     "ru": "Мы у́чимся в ___.",
+     "hint": "университе́т",
+     "answer": [
+      "университе́те"
+     ],
+     "en": "We study at university."
+    },
+    {
+     "type": "fill",
+     "ru": "Кни́га на ___.",
+     "hint": "стол",
+     "answer": [
+      "столе́"
+     ],
+     "en": "The book is on the table."
+    },
+    {
+     "type": "fill",
+     "ru": "Па́па на ___.",
+     "hint": "рабо́та",
+     "answer": [
+      "рабо́те"
+     ],
+     "en": "Dad is at work."
+    },
+    {
+     "type": "fill",
+     "ru": "Они́ живу́т в ___.",
+     "hint": "Росси́я",
+     "answer": [
+      "Росси́и"
+     ],
+     "en": "They live in Russia."
+    },
+    {
+     "type": "fill",
+     "ru": "Де́ти игра́ют в ___.",
+     "hint": "сад",
+     "answer": [
+      "саду́"
+     ],
+     "en": "The children are playing in the garden."
+    },
+    {
+     "type": "fill",
+     "ru": "Мы бы́ли на ___.",
+     "hint": "конце́рт",
+     "answer": [
+      "конце́рте"
+     ],
+     "en": "We were at a concert."
+    },
+    {
+     "type": "fill",
+     "ru": "Я ду́маю о ___.",
+     "hint": "ма́ма",
+     "answer": [
+      "ма́ме"
+     ],
+     "en": "I'm thinking about mum."
+    },
+    {
+     "type": "fill",
+     "ru": "Он живёт в ___ кварти́ре.",
+     "hint": "но́вый",
+     "answer": [
+      "но́вой"
+     ],
+     "en": "He lives in a new flat."
+    },
+    {
+     "type": "choose",
+     "ru": "Ма́ма на ___.",
+     "options": [
+      "ку́хне",
+      "ку́хню",
+      "ку́хня"
+     ],
+     "answer": "ку́хне",
+     "en": "Mum is in the kitchen."
+    },
+    {
+     "type": "choose",
+     "ru": "Вы ду́маете обо ___?",
+     "options": [
+      "я",
+      "мне",
+      "меня́"
+     ],
+     "answer": "мне",
+     "en": "Are you thinking about me?"
+    },
+    {
+     "type": "choose",
+     "ru": "Я жду в ___.",
+     "options": [
+      "аэропо́рте",
+      "аэропорту́",
+      "аэропо́рт"
+     ],
+     "answer": "аэропорту́",
+     "en": "I'm waiting at the airport."
+    },
+    {
+     "type": "translate",
+     "en": "Where do you work? (вы)",
+     "answer": [
+      "Где вы рабо́таете?"
+     ],
+     "ru": "Где вы рабо́таете?"
+    },
+    {
+     "type": "translate",
+     "en": "I live in Sydney.",
+     "answer": [
+      "Я живу́ в Си́днее."
+     ],
+     "ru": "Я живу́ в Си́днее."
+    },
+    {
+     "type": "translate",
+     "en": "The children are at school.",
+     "answer": [
+      "Де́ти в шко́ле."
+     ],
+     "ru": "Де́ти в шко́ле."
+    },
+    {
+     "type": "translate",
+     "en": "We are talking about the film.",
+     "answer": [
+      "Мы говори́м о фи́льме."
+     ],
+     "ru": "Мы говори́м о фи́льме."
+    }
+   ]
+  },
+  {
+   "id": "u10",
+   "title": "The past tense",
+   "level": "A1",
+   "basedOn": "Szczepanska ch.5; Potapova lessons 28, 29; Fourman lesson 19",
+   "explain": [
+    "Drop -ть, add -л (he), -ла (she), -ло (it), -ли (plural): чита́ть → чита́л, чита́ла, чита́ло, чита́ли.",
+    "The ending agrees with the subject's gender, not the person: я чита́л (man), я чита́ла (woman).",
+    "вы always takes -ли, even for one person.",
+    "быть (to be) appears in the past: был, была́, бы́ло, бы́ли.",
+    "Some verbs are irregular: идти́ → шёл, шла, шли; мочь → мог, могла́, могли́; есть → ел, е́ла, е́ли.",
+    "Stress can shift to the feminine ending: была́, жила́, могла́."
+   ],
+   "tables": [
+    {
+     "caption": "Past tense",
+     "head": [
+      "Subject",
+      "чита́ть",
+      "быть",
+      "жить"
+     ],
+     "rows": [
+      [
+       "он / я (m)",
+       "чита́л",
+       "был",
+       "жил"
+      ],
+      [
+       "она́ / я (f)",
+       "чита́ла",
+       "была́",
+       "жила́"
+      ],
+      [
+       "оно́",
+       "чита́ло",
+       "бы́ло",
+       "жи́ло"
+      ],
+      [
+       "мы / вы / они́",
+       "чита́ли",
+       "бы́ли",
+       "жи́ли"
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "ru": "вчера́",
+     "en": "yesterday"
+    },
+    {
+     "ru": "ра́ньше",
+     "en": "before/earlier"
+    },
+    {
+     "ru": "давно́",
+     "en": "long ago"
+    },
+    {
+     "ru": "у́тром",
+     "en": "in the morning"
+    },
+    {
+     "ru": "ве́чером",
+     "en": "in the evening"
+    },
+    {
+     "ru": "был",
+     "en": "was"
+    },
+    {
+     "ru": "ле́том",
+     "en": "in summer"
+    },
+    {
+     "ru": "зимо́й",
+     "en": "in winter"
+    },
+    {
+     "ru": "у́жин",
+     "en": "dinner"
+    },
+    {
+     "ru": "обе́д",
+     "en": "lunch"
+    },
+    {
+     "ru": "за́втрак",
+     "en": "breakfast"
+    },
+    {
+     "ru": "кино́",
+     "en": "cinema"
+    },
+    {
+     "ru": "теа́тр",
+     "en": "theatre"
+    }
+   ],
+   "drills": [
+    {
+     "type": "fill",
+     "ru": "Вчера́ я ___ кни́гу. (man)",
+     "hint": "чита́ть",
+     "answer": [
+      "чита́л"
+     ],
+     "en": "Yesterday I read a book."
+    },
+    {
+     "type": "fill",
+     "ru": "Вчера́ я ___ кни́гу. (woman)",
+     "hint": "чита́ть",
+     "answer": [
+      "чита́ла"
+     ],
+     "en": "Yesterday I read a book."
+    },
+    {
+     "type": "fill",
+     "ru": "Где ты ___ вчера́? (man)",
+     "hint": "быть",
+     "answer": [
+      "был"
+     ],
+     "en": "Where were you yesterday?"
+    },
+    {
+     "type": "fill",
+     "ru": "Мы ___ в теа́тре.",
+     "hint": "быть",
+     "answer": [
+      "бы́ли"
+     ],
+     "en": "We were at the theatre."
+    },
+    {
+     "type": "fill",
+     "ru": "Она́ ___ в Ло́ндоне.",
+     "hint": "жить",
+     "answer": [
+      "жила́"
+     ],
+     "en": "She lived in London."
+    },
+    {
+     "type": "fill",
+     "ru": "Они́ ___ фильм.",
+     "hint": "смотре́ть",
+     "answer": [
+      "смотре́ли"
+     ],
+     "en": "They watched a film."
+    },
+    {
+     "type": "fill",
+     "ru": "Что вы ___ ве́чером?",
+     "hint": "де́лать",
+     "answer": [
+      "де́лали"
+     ],
+     "en": "What did you do in the evening?"
+    },
+    {
+     "type": "fill",
+     "ru": "Ра́ньше он ___ в шко́ле.",
+     "hint": "рабо́тать",
+     "answer": [
+      "рабо́тал"
+     ],
+     "en": "He used to work at a school."
+    },
+    {
+     "type": "fill",
+     "ru": "Вчера́ ___ хоро́шая пого́да.",
+     "hint": "быть",
+     "answer": [
+      "была́"
+     ],
+     "en": "Yesterday the weather was good."
+    },
+    {
+     "type": "choose",
+     "ru": "Вчера́ ___ хо́лодно.",
+     "options": [
+      "был",
+      "была́",
+      "бы́ло"
+     ],
+     "answer": "бы́ло",
+     "en": "Yesterday it was cold."
+    },
+    {
+     "type": "choose",
+     "ru": "Он ___ домо́й.",
+     "options": [
+      "шёл",
+      "шла",
+      "шли"
+     ],
+     "answer": "шёл",
+     "en": "He was walking home."
+    },
+    {
+     "type": "choose",
+     "ru": "Она́ не ___ прийти́.",
+     "options": [
+      "мог",
+      "могла́",
+      "могли́"
+     ],
+     "answer": "могла́",
+     "en": "She couldn't come."
+    },
+    {
+     "type": "translate",
+     "en": "I was at home. (woman)",
+     "answer": [
+      "Я была́ до́ма."
+     ],
+     "ru": "Я была́ до́ма."
+    },
+    {
+     "type": "translate",
+     "en": "We lived in Moscow.",
+     "answer": [
+      "Мы жи́ли в Москве́."
+     ],
+     "ru": "Мы жи́ли в Москве́."
+    },
+    {
+     "type": "translate",
+     "en": "What did he say?",
+     "answer": [
+      "Что он сказа́л?",
+      "Что он говори́л?"
+     ],
+     "ru": "Что он сказа́л?"
+    },
+    {
+     "type": "translate",
+     "en": "Were you at the cinema? (вы)",
+     "answer": [
+      "Вы бы́ли в кино́?"
+     ],
+     "ru": "Вы бы́ли в кино́?"
+    }
+   ]
+  },
+  {
+   "id": "u11",
+   "title": "Having: у меня́ есть",
+   "level": "A1",
+   "basedOn": "Potapova lessons 25, 28, 30, 44 (у меня' есть / был / бу'дет / нет); Fourman lesson 14",
+   "explain": [
+    "Russian says 'at me there is': У меня́ есть брат. = I have a brother.",
+    "The owner after у uses special forms: у меня́, у тебя́, у него́, у неё, у нас, у вас, у них.",
+    "The thing owned stays in the nominative.",
+    "есть is often dropped when describing: У неё краси́вые глаза́.",
+    "Past: у меня́ был / была́ / бы́ло / бы́ли — agrees with the thing owned.",
+    "Not having (у меня́ нет + genitive) comes in the genitive unit; learn the phrase now: У меня́ нет вре́мени."
+   ],
+   "tables": [
+    {
+     "caption": "у + pronoun",
+     "head": [
+      "я",
+      "ты",
+      "он",
+      "она́",
+      "мы",
+      "вы",
+      "они́"
+     ],
+     "rows": [
+      [
+       "у меня́",
+       "у тебя́",
+       "у него́",
+       "у неё",
+       "у нас",
+       "у вас",
+       "у них"
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "ru": "семья́",
+     "en": "family"
+    },
+    {
+     "ru": "оте́ц",
+     "en": "father"
+    },
+    {
+     "ru": "мать",
+     "en": "mother"
+    },
+    {
+     "ru": "сын",
+     "en": "son"
+    },
+    {
+     "ru": "дочь",
+     "en": "daughter"
+    },
+    {
+     "ru": "муж",
+     "en": "husband"
+    },
+    {
+     "ru": "жена́",
+     "en": "wife"
+    },
+    {
+     "ru": "де́душка",
+     "en": "grandfather"
+    },
+    {
+     "ru": "ба́бушка",
+     "en": "grandmother"
+    },
+    {
+     "ru": "ребёнок",
+     "en": "child"
+    },
+    {
+     "ru": "соба́ка",
+     "en": "dog"
+    },
+    {
+     "ru": "ко́шка",
+     "en": "cat"
+    },
+    {
+     "ru": "вре́мя",
+     "en": "time"
+    },
+    {
+     "ru": "вопро́с",
+     "en": "question"
+    },
+    {
+     "ru": "есть",
+     "en": "there is"
+    }
+   ],
+   "drills": [
+    {
+     "type": "fill",
+     "ru": "У ___ есть брат.",
+     "hint": "я",
+     "answer": [
+      "меня́"
+     ],
+     "en": "I have a brother."
+    },
+    {
+     "type": "fill",
+     "ru": "У ___ есть соба́ка?",
+     "hint": "ты",
+     "answer": [
+      "тебя́"
+     ],
+     "en": "Do you have a dog?"
+    },
+    {
+     "type": "fill",
+     "ru": "У ___ есть сын.",
+     "hint": "он",
+     "answer": [
+      "него́"
+     ],
+     "en": "He has a son."
+    },
+    {
+     "type": "fill",
+     "ru": "У ___ есть маши́на?",
+     "hint": "вы",
+     "answer": [
+      "вас"
+     ],
+     "en": "Do you have a car?"
+    },
+    {
+     "type": "fill",
+     "ru": "У ___ больша́я семья́.",
+     "hint": "мы",
+     "answer": [
+      "нас"
+     ],
+     "en": "We have a big family."
+    },
+    {
+     "type": "fill",
+     "ru": "У ___ есть де́ти.",
+     "hint": "они́",
+     "answer": [
+      "них"
+     ],
+     "en": "They have children."
+    },
+    {
+     "type": "fill",
+     "ru": "У ___ есть ко́шка.",
+     "hint": "она́",
+     "answer": [
+      "неё"
+     ],
+     "en": "She has a cat."
+    },
+    {
+     "type": "choose",
+     "ru": "У меня́ ___ соба́ка.",
+     "options": [
+      "был",
+      "была́",
+      "бы́ли"
+     ],
+     "answer": "была́",
+     "en": "I had a dog."
+    },
+    {
+     "type": "choose",
+     "ru": "У нас ___ ма́ленький дом.",
+     "options": [
+      "был",
+      "была́",
+      "бы́ло"
+     ],
+     "answer": "был",
+     "en": "We had a small house."
+    },
+    {
+     "type": "choose",
+     "ru": "У тебя́ ___ вопро́сы?",
+     "options": [
+      "есть",
+      "нет",
+      "был"
+     ],
+     "answer": "есть",
+     "en": "Do you have questions?"
+    },
+    {
+     "type": "translate",
+     "en": "I have a sister.",
+     "answer": [
+      "У меня́ есть сестра́."
+     ],
+     "ru": "У меня́ есть сестра́."
+    },
+    {
+     "type": "translate",
+     "en": "Do you have children? (вы)",
+     "answer": [
+      "У вас есть де́ти?"
+     ],
+     "ru": "У вас есть де́ти?"
+    },
+    {
+     "type": "translate",
+     "en": "He has a car.",
+     "answer": [
+      "У него́ есть маши́на."
+     ],
+     "ru": "У него́ есть маши́на."
+    },
+    {
+     "type": "translate",
+     "en": "I don't have time.",
+     "answer": [
+      "У меня́ нет вре́мени."
+     ],
+     "ru": "У меня́ нет вре́мени."
+    }
+   ]
+  },
+  {
+   "id": "u12",
+   "title": "Want, can, must",
+   "level": "A1",
+   "basedOn": "Potapova lessons 27, 29; Szczepanska ch.8 (permission and necessity); Fourman lessons 33, 37",
+   "explain": [
+    "хоте́ть (want) is irregular: хочу́, хо́чешь, хо́чет, хоти́м, хоти́те, хотя́т.",
+    "мочь (can, be able) is irregular: могу́, мо́жешь, мо́жет, мо́жем, мо́жете, мо́гут.",
+    "уме́ть = know how to (a skill): Я уме́ю пла́вать.",
+    "до́лжен (must) agrees with the subject: до́лжен, должна́, должны́.",
+    "Impersonal: мо́жно (may), ну́жно / на́до (need to), нельзя́ (must not). The person goes in the dative: Мне ну́жно идти́.",
+    "All of these take an infinitive: Я хочу́ спать."
+   ],
+   "tables": [
+    {
+     "caption": "хоте́ть / мочь",
+     "head": [
+      "Person",
+      "хоте́ть",
+      "мочь"
+     ],
+     "rows": [
+      [
+       "я",
+       "хочу́",
+       "могу́"
+      ],
+      [
+       "ты",
+       "хо́чешь",
+       "мо́жешь"
+      ],
+      [
+       "он / она́",
+       "хо́чет",
+       "мо́жет"
+      ],
+      [
+       "мы",
+       "хоти́м",
+       "мо́жем"
+      ],
+      [
+       "вы",
+       "хоти́те",
+       "мо́жете"
+      ],
+      [
+       "они́",
+       "хотя́т",
+       "мо́гут"
+      ]
+     ]
+    },
+    {
+     "caption": "до́лжен",
+     "head": [
+      "он / я (m)",
+      "она́ / я (f)",
+      "мы / вы / они́"
+     ],
+     "rows": [
+      [
+       "до́лжен",
+       "должна́",
+       "должны́"
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "ru": "хоте́ть",
+     "en": "to want"
+    },
+    {
+     "ru": "мочь",
+     "en": "to be able"
+    },
+    {
+     "ru": "уме́ть",
+     "en": "to know how"
+    },
+    {
+     "ru": "до́лжен",
+     "en": "must"
+    },
+    {
+     "ru": "мо́жно",
+     "en": "may/it's allowed"
+    },
+    {
+     "ru": "ну́жно",
+     "en": "need to"
+    },
+    {
+     "ru": "на́до",
+     "en": "need to"
+    },
+    {
+     "ru": "нельзя́",
+     "en": "must not"
+    },
+    {
+     "ru": "спать",
+     "en": "to sleep"
+    },
+    {
+     "ru": "есть",
+     "en": "to eat"
+    },
+    {
+     "ru": "пить",
+     "en": "to drink"
+    },
+    {
+     "ru": "пла́вать",
+     "en": "to swim"
+    },
+    {
+     "ru": "отдыха́ть",
+     "en": "to rest"
+    },
+    {
+     "ru": "помо́чь",
+     "en": "to help"
+    }
+   ],
+   "drills": [
+    {
+     "type": "fill",
+     "ru": "Я ___ спать.",
+     "hint": "хоте́ть",
+     "answer": [
+      "хочу́"
+     ],
+     "en": "I want to sleep."
+    },
+    {
+     "type": "fill",
+     "ru": "Ты ___ мне помо́чь?",
+     "hint": "мочь",
+     "answer": [
+      "мо́жешь"
+     ],
+     "en": "Can you help me?"
+    },
+    {
+     "type": "fill",
+     "ru": "Мы ___ отдыха́ть.",
+     "hint": "хоте́ть",
+     "answer": [
+      "хоти́м"
+     ],
+     "en": "We want to rest."
+    },
+    {
+     "type": "fill",
+     "ru": "Они́ не ___ прийти́.",
+     "hint": "мочь",
+     "answer": [
+      "мо́гут"
+     ],
+     "en": "They can't come."
+    },
+    {
+     "type": "fill",
+     "ru": "Вы ___ пить ко́фе?",
+     "hint": "хоте́ть",
+     "answer": [
+      "хоти́те"
+     ],
+     "en": "Do you want to drink coffee?"
+    },
+    {
+     "type": "fill",
+     "ru": "Она́ ___ рабо́тать сего́дня.",
+     "hint": "до́лжен",
+     "answer": [
+      "должна́"
+     ],
+     "en": "She has to work today."
+    },
+    {
+     "type": "fill",
+     "ru": "Мы ___ идти́.",
+     "hint": "до́лжен",
+     "answer": [
+      "должны́"
+     ],
+     "en": "We have to go."
+    },
+    {
+     "type": "fill",
+     "ru": "Он ___ пла́вать.",
+     "hint": "уме́ть",
+     "answer": [
+      "уме́ет"
+     ],
+     "en": "He knows how to swim."
+    },
+    {
+     "type": "choose",
+     "ru": "Здесь ___ кури́ть.",
+     "options": [
+      "нельзя́",
+      "до́лжен",
+      "хочу́"
+     ],
+     "answer": "нельзя́",
+     "en": "You can't smoke here."
+    },
+    {
+     "type": "choose",
+     "ru": "___ войти́?",
+     "options": [
+      "Мо́жно",
+      "Ну́жно",
+      "Хо́чет"
+     ],
+     "answer": "Мо́жно",
+     "en": "May I come in?"
+    },
+    {
+     "type": "choose",
+     "ru": "Мне ___ рабо́тать.",
+     "options": [
+      "ну́жно",
+      "хочу́",
+      "могу́"
+     ],
+     "answer": "ну́жно",
+     "en": "I need to work."
+    },
+    {
+     "type": "choose",
+     "ru": "Он не ___ говори́ть.",
+     "options": [
+      "мо́жет",
+      "мо́жешь",
+      "могу́"
+     ],
+     "answer": "мо́жет",
+     "en": "He can't talk."
+    },
+    {
+     "type": "translate",
+     "en": "I want to eat.",
+     "answer": [
+      "Я хочу́ есть."
+     ],
+     "ru": "Я хочу́ есть."
+    },
+    {
+     "type": "translate",
+     "en": "Can I help you? (вам)",
+     "answer": [
+      "Я могу́ вам помо́чь?",
+      "Мо́жно вам помо́чь?"
+     ],
+     "ru": "Я могу́ вам помо́чь?"
+    },
+    {
+     "type": "translate",
+     "en": "You must not do that.",
+     "answer": [
+      "Так де́лать нельзя́.",
+      "Э́то де́лать нельзя́.",
+      "Э́того де́лать нельзя́."
+     ],
+     "ru": "Так де́лать нельзя́."
+    },
+    {
+     "type": "translate",
+     "en": "He has to work.",
+     "answer": [
+      "Он до́лжен рабо́тать."
+     ],
+     "ru": "Он до́лжен рабо́тать."
+    }
+   ]
+  },
+  {
+   "id": "u13",
+   "title": "Going places: идти́, е́хать, ходи́ть, е́здить",
+   "level": "A1",
+   "basedOn": "Szczepanska ch.5 (intro to verbs of motion), ch.3 (accusative of direction), ch.15; Potapova lesson 37; Fourman lessons 19, 33",
+   "explain": [
+    "Russian separates going on foot (идти́, ходи́ть) from going by transport (е́хать, е́здить).",
+    "идти́ / е́хать: one trip in one direction, now: Я иду́ в магази́н.",
+    "ходи́ть / е́здить: repeated trips, round trips, or general ability: Я ча́сто хожу́ в кино́.",
+    "Где? (where, location) takes в/на + prepositional; куда́? (where to) takes в/на + accusative.",
+    "домо́й = (to) home; до́ма = at home.",
+    "Transport: е́хать на авто́бусе, на метро́, на маши́не."
+   ],
+   "tables": [
+    {
+     "caption": "Present tense",
+     "head": [
+      "Person",
+      "идти́",
+      "е́хать",
+      "ходи́ть",
+      "е́здить"
+     ],
+     "rows": [
+      [
+       "я",
+       "иду́",
+       "е́ду",
+       "хожу́",
+       "е́зжу"
+      ],
+      [
+       "ты",
+       "идёшь",
+       "е́дешь",
+       "хо́дишь",
+       "е́здишь"
+      ],
+      [
+       "он / она́",
+       "идёт",
+       "е́дет",
+       "хо́дит",
+       "е́здит"
+      ],
+      [
+       "мы",
+       "идём",
+       "е́дем",
+       "хо́дим",
+       "е́здим"
+      ],
+      [
+       "вы",
+       "идёте",
+       "е́дете",
+       "хо́дите",
+       "е́здите"
+      ],
+      [
+       "они́",
+       "иду́т",
+       "е́дут",
+       "хо́дят",
+       "е́здят"
+      ]
+     ]
+    },
+    {
+     "caption": "Где? vs Куда́?",
+     "head": [
+      "Где? (prepositional)",
+      "Куда́? (accusative)"
+     ],
+     "rows": [
+      [
+       "в шко́ле",
+       "в шко́лу"
+      ],
+      [
+       "на рабо́те",
+       "на рабо́ту"
+      ],
+      [
+       "до́ма",
+       "домо́й"
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "ru": "идти́",
+     "en": "to go (on foot, now)"
+    },
+    {
+     "ru": "е́хать",
+     "en": "to go (by transport, now)"
+    },
+    {
+     "ru": "ходи́ть",
+     "en": "to go (on foot, regularly)"
+    },
+    {
+     "ru": "е́здить",
+     "en": "to go (by transport, regularly)"
+    },
+    {
+     "ru": "куда́",
+     "en": "where to"
+    },
+    {
+     "ru": "домо́й",
+     "en": "home(wards)"
+    },
+    {
+     "ru": "до́ма",
+     "en": "at home"
+    },
+    {
+     "ru": "авто́бус",
+     "en": "bus"
+    },
+    {
+     "ru": "метро́",
+     "en": "metro"
+    },
+    {
+     "ru": "по́езд",
+     "en": "train"
+    },
+    {
+     "ru": "ка́ждый день",
+     "en": "every day"
+    },
+    {
+     "ru": "за́втра",
+     "en": "tomorrow"
+    }
+   ],
+   "drills": [
+    {
+     "type": "fill",
+     "ru": "Сейча́с я ___ в магази́н.",
+     "hint": "идти́",
+     "answer": [
+      "иду́"
+     ],
+     "en": "I'm walking to the shop now."
+    },
+    {
+     "type": "fill",
+     "ru": "Мы ___ в Москву́ на по́езде.",
+     "hint": "е́хать",
+     "answer": [
+      "е́дем"
+     ],
+     "en": "We're going to Moscow by train."
+    },
+    {
+     "type": "fill",
+     "ru": "Ка́ждый день он ___ на рабо́ту.",
+     "hint": "ходи́ть",
+     "answer": [
+      "хо́дит"
+     ],
+     "en": "He walks to work every day."
+    },
+    {
+     "type": "fill",
+     "ru": "Куда́ ты ___?",
+     "hint": "идти́",
+     "answer": [
+      "идёшь"
+     ],
+     "en": "Where are you going?"
+    },
+    {
+     "type": "fill",
+     "ru": "Они́ ча́сто ___ на мо́ре.",
+     "hint": "е́здить",
+     "answer": [
+      "е́здят"
+     ],
+     "en": "They often go to the seaside."
+    },
+    {
+     "type": "fill",
+     "ru": "Я ___ на рабо́ту на авто́бусе.",
+     "hint": "е́здить",
+     "answer": [
+      "е́зжу"
+     ],
+     "en": "I go to work by bus."
+    },
+    {
+     "type": "choose",
+     "ru": "Я иду́ в ___.",
+     "options": [
+      "шко́ле",
+      "шко́лу",
+      "шко́ла"
+     ],
+     "answer": "шко́лу",
+     "en": "I'm going to school."
+    },
+    {
+     "type": "choose",
+     "ru": "Я рабо́таю в ___.",
+     "options": [
+      "шко́ле",
+      "шко́лу",
+      "шко́ла"
+     ],
+     "answer": "шко́ле",
+     "en": "I work at a school."
+    },
+    {
+     "type": "choose",
+     "ru": "___ ты живёшь?",
+     "options": [
+      "Где",
+      "Куда́"
+     ],
+     "answer": "Где",
+     "en": "Where do you live?"
+    },
+    {
+     "type": "choose",
+     "ru": "___ вы е́дете?",
+     "options": [
+      "Где",
+      "Куда́"
+     ],
+     "answer": "Куда́",
+     "en": "Where are you going?"
+    },
+    {
+     "type": "choose",
+     "ru": "Ве́чером я иду́ ___.",
+     "options": [
+      "до́ма",
+      "домо́й"
+     ],
+     "answer": "домо́й",
+     "en": "In the evening I'm going home."
+    },
+    {
+     "type": "choose",
+     "ru": "Он сейча́с ___.",
+     "options": [
+      "до́ма",
+      "домо́й"
+     ],
+     "answer": "до́ма",
+     "en": "He's at home now."
+    },
+    {
+     "type": "translate",
+     "en": "I'm going home.",
+     "answer": [
+      "Я иду́ домо́й.",
+      "Я е́ду домо́й."
+     ],
+     "ru": "Я иду́ домо́й."
+    },
+    {
+     "type": "translate",
+     "en": "Where are you going? (ты, on foot)",
+     "answer": [
+      "Куда́ ты идёшь?"
+     ],
+     "ru": "Куда́ ты идёшь?"
+    },
+    {
+     "type": "translate",
+     "en": "We often go to the theatre.",
+     "answer": [
+      "Мы ча́сто хо́дим в теа́тр."
+     ],
+     "ru": "Мы ча́сто хо́дим в теа́тр."
+    },
+    {
+     "type": "translate",
+     "en": "Tomorrow I'm going to Moscow.",
+     "answer": [
+      "За́втра я е́ду в Москву́."
+     ],
+     "ru": "За́втра я е́ду в Москву́."
+    }
+   ]
+  },
+  {
+   "id": "u14",
+   "title": "Verb aspect",
+   "level": "A2",
+   "basedOn": "Szczepanska ch.9; Potapova lessons 32, 33; Fourman lesson 28",
+   "explain": [
+    "Most verbs come in pairs: imperfective (process, repeated) and perfective (one completed result).",
+    "Imperfective: Я чита́л кни́гу. (I was reading / used to read.)",
+    "Perfective: Я прочита́л кни́гу. (I read it — finished.)",
+    "Perfective verbs have no present tense; their 'present' forms mean future: Я прочита́ю = I will read (finish).",
+    "Pairs are formed by a prefix (де́лать → сде́лать), a suffix change (отвеча́ть → отве́тить) or a different word (говори́ть → сказа́ть).",
+    "Words like ча́сто, всегда́, ка́ждый день point to imperfective; уже́, наконе́ц, вдруг often to perfective."
+   ],
+   "tables": [
+    {
+     "caption": "Common pairs",
+     "head": [
+      "Imperfective",
+      "Perfective",
+      "English"
+     ],
+     "rows": [
+      [
+       "де́лать",
+       "сде́лать",
+       "do"
+      ],
+      [
+       "чита́ть",
+       "прочита́ть",
+       "read"
+      ],
+      [
+       "писа́ть",
+       "написа́ть",
+       "write"
+      ],
+      [
+       "смотре́ть",
+       "посмотре́ть",
+       "watch"
+      ],
+      [
+       "отвеча́ть",
+       "отве́тить",
+       "answer"
+      ],
+      [
+       "покупа́ть",
+       "купи́ть",
+       "buy"
+      ],
+      [
+       "говори́ть",
+       "сказа́ть",
+       "say"
+      ],
+      [
+       "брать",
+       "взять",
+       "take"
+      ],
+      [
+       "дава́ть",
+       "дать",
+       "give"
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "ru": "сде́лать",
+     "en": "to do (pf)"
+    },
+    {
+     "ru": "прочита́ть",
+     "en": "to read (pf)"
+    },
+    {
+     "ru": "написа́ть",
+     "en": "to write (pf)"
+    },
+    {
+     "ru": "посмотре́ть",
+     "en": "to watch (pf)"
+    },
+    {
+     "ru": "купи́ть",
+     "en": "to buy (pf)"
+    },
+    {
+     "ru": "сказа́ть",
+     "en": "to say (pf)"
+    },
+    {
+     "ru": "отве́тить",
+     "en": "to answer (pf)"
+    },
+    {
+     "ru": "взять",
+     "en": "to take (pf)"
+    },
+    {
+     "ru": "дать",
+     "en": "to give (pf)"
+    },
+    {
+     "ru": "уже́",
+     "en": "already"
+    },
+    {
+     "ru": "ещё",
+     "en": "still/yet"
+    },
+    {
+     "ru": "наконе́ц",
+     "en": "finally"
+    },
+    {
+     "ru": "вдруг",
+     "en": "suddenly"
+    },
+    {
+     "ru": "до́лго",
+     "en": "for a long time"
+    },
+    {
+     "ru": "рома́н",
+     "en": "novel"
+    }
+   ],
+   "drills": [
+    {
+     "type": "choose",
+     "ru": "Я ча́сто ___ пи́сьма.",
+     "options": [
+      "писа́л",
+      "написа́л"
+     ],
+     "answer": "писа́л",
+     "en": "I often wrote letters."
+    },
+    {
+     "type": "choose",
+     "ru": "Вчера́ я ___ письмо́ и отпра́вил его́.",
+     "options": [
+      "писа́л",
+      "написа́л"
+     ],
+     "answer": "написа́л",
+     "en": "Yesterday I wrote a letter and sent it."
+    },
+    {
+     "type": "choose",
+     "ru": "Он ___ рома́н це́лый ме́сяц.",
+     "options": [
+      "чита́л",
+      "прочита́л"
+     ],
+     "answer": "чита́л",
+     "en": "He was reading the novel for a whole month."
+    },
+    {
+     "type": "choose",
+     "ru": "Она́ уже́ ___ рома́н.",
+     "options": [
+      "чита́ла",
+      "прочита́ла"
+     ],
+     "answer": "прочита́ла",
+     "en": "She has already finished the novel."
+    },
+    {
+     "type": "choose",
+     "ru": "Ка́ждый день мы ___ хлеб в э́том магази́не.",
+     "options": [
+      "покупа́ем",
+      "ку́пим"
+     ],
+     "answer": "покупа́ем",
+     "en": "We buy bread in this shop every day."
+    },
+    {
+     "type": "choose",
+     "ru": "За́втра я ___ но́вую маши́ну.",
+     "options": [
+      "покупа́ю",
+      "куплю́"
+     ],
+     "answer": "куплю́",
+     "en": "Tomorrow I'll buy a new car."
+    },
+    {
+     "type": "choose",
+     "ru": "Что он ___? — Он сказа́л «да».",
+     "options": [
+      "говори́л",
+      "сказа́л"
+     ],
+     "answer": "сказа́л",
+     "en": "What did he say? — He said 'yes'."
+    },
+    {
+     "type": "choose",
+     "ru": "Он до́лго ___ на вопро́с.",
+     "options": [
+      "отвеча́л",
+      "отве́тил"
+     ],
+     "answer": "отвеча́л",
+     "en": "He took a long time answering the question."
+    },
+    {
+     "type": "choose",
+     "ru": "Наконе́ц она́ ___.",
+     "options": [
+      "отвеча́ла",
+      "отве́тила"
+     ],
+     "answer": "отве́тила",
+     "en": "Finally she answered."
+    },
+    {
+     "type": "fill",
+     "ru": "чита́ть → ___",
+     "hint": "perfective",
+     "answer": [
+      "прочита́ть"
+     ],
+     "en": "to read (complete)"
+    },
+    {
+     "type": "fill",
+     "ru": "де́лать → ___",
+     "hint": "perfective",
+     "answer": [
+      "сде́лать"
+     ],
+     "en": "to do (complete)"
+    },
+    {
+     "type": "fill",
+     "ru": "покупа́ть → ___",
+     "hint": "perfective",
+     "answer": [
+      "купи́ть"
+     ],
+     "en": "to buy (complete)"
+    },
+    {
+     "type": "fill",
+     "ru": "говори́ть → ___",
+     "hint": "perfective",
+     "answer": [
+      "сказа́ть"
+     ],
+     "en": "to say (complete)"
+    },
+    {
+     "type": "translate",
+     "en": "I've already done it.",
+     "answer": [
+      "Я уже́ сде́лал э́то.",
+      "Я уже́ сде́лала э́то.",
+      "Я э́то уже́ сде́лал.",
+      "Я э́то уже́ сде́лала."
+     ],
+     "ru": "Я уже́ сде́лал э́то."
+    },
+    {
+     "type": "translate",
+     "en": "We watched the film. (finished)",
+     "answer": [
+      "Мы посмотре́ли фильм."
+     ],
+     "ru": "Мы посмотре́ли фильм."
+    },
+    {
+     "type": "translate",
+     "en": "He bought bread.",
+     "answer": [
+      "Он купи́л хлеб."
+     ],
+     "ru": "Он купи́л хлеб."
+    }
+   ]
+  },
+  {
+   "id": "u15",
+   "title": "Future tense, imperative and days of the week",
+   "level": "A2",
+   "basedOn": "Szczepanska ch.10; Potapova lessons 19, 30, 39; Fourman lessons 19, 36",
+   "explain": [
+    "Imperfective future = бу́ду, бу́дешь, бу́дет, бу́дем, бу́дете, бу́дут + infinitive: Я бу́ду чита́ть.",
+    "Perfective future = conjugate the perfective verb: Я прочита́ю.",
+    "Imperative: take the они́ form, drop the ending; add -й after a vowel, -и or -ь after a consonant: чита́ют → чита́й, говоря́т → говори́.",
+    "Add -те for вы: чита́йте, говори́те.",
+    "Positive requests often use perfective (Откро́йте окно́); negative ones use imperfective (Не открыва́йте окно́).",
+    "On a day = в + accusative: в понеде́льник, в сре́ду, в суббо́ту."
+   ],
+   "tables": [
+    {
+     "caption": "быть (future)",
+     "head": [
+      "я",
+      "ты",
+      "он / она́",
+      "мы",
+      "вы",
+      "они́"
+     ],
+     "rows": [
+      [
+       "бу́ду",
+       "бу́дешь",
+       "бу́дет",
+       "бу́дем",
+       "бу́дете",
+       "бу́дут"
+      ]
+     ]
+    },
+    {
+     "caption": "Days: 'on Monday' etc.",
+     "head": [
+      "Day",
+      "On that day"
+     ],
+     "rows": [
+      [
+       "понеде́льник",
+       "в понеде́льник"
+      ],
+      [
+       "вто́рник",
+       "во вто́рник"
+      ],
+      [
+       "среда́",
+       "в сре́ду"
+      ],
+      [
+       "четве́рг",
+       "в четве́рг"
+      ],
+      [
+       "пя́тница",
+       "в пя́тницу"
+      ],
+      [
+       "суббо́та",
+       "в суббо́ту"
+      ],
+      [
+       "воскресе́нье",
+       "в воскресе́нье"
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "ru": "бу́ду",
+     "en": "I will (be)"
+    },
+    {
+     "ru": "за́втра",
+     "en": "tomorrow"
+    },
+    {
+     "ru": "послеза́втра",
+     "en": "the day after tomorrow"
+    },
+    {
+     "ru": "неде́ля",
+     "en": "week"
+    },
+    {
+     "ru": "сего́дня",
+     "en": "today"
+    },
+    {
+     "ru": "откры́ть",
+     "en": "to open (pf)"
+    },
+    {
+     "ru": "закры́ть",
+     "en": "to close (pf)"
+    },
+    {
+     "ru": "повтори́ть",
+     "en": "to repeat (pf)"
+    },
+    {
+     "ru": "подожда́ть",
+     "en": "to wait (pf)"
+    },
+    {
+     "ru": "помо́чь",
+     "en": "to help (pf)"
+    },
+    {
+     "ru": "извини́те",
+     "en": "excuse me"
+    },
+    {
+     "ru": "пожа́луйста",
+     "en": "please"
+    }
+   ],
+   "drills": [
+    {
+     "type": "fill",
+     "ru": "За́втра я ___ рабо́тать.",
+     "hint": "быть",
+     "answer": [
+      "бу́ду"
+     ],
+     "en": "Tomorrow I'll be working."
+    },
+    {
+     "type": "fill",
+     "ru": "Что вы ___ де́лать в суббо́ту?",
+     "hint": "быть",
+     "answer": [
+      "бу́дете"
+     ],
+     "en": "What will you be doing on Saturday?"
+    },
+    {
+     "type": "fill",
+     "ru": "Мы ___ отдыха́ть.",
+     "hint": "быть",
+     "answer": [
+      "бу́дем"
+     ],
+     "en": "We will be resting."
+    },
+    {
+     "type": "fill",
+     "ru": "Я ___ письмо́ за́втра.",
+     "hint": "написа́ть",
+     "answer": [
+      "напишу́"
+     ],
+     "en": "I'll write the letter tomorrow."
+    },
+    {
+     "type": "fill",
+     "ru": "___, пожа́луйста. (вы)",
+     "hint": "повтори́ть",
+     "answer": [
+      "Повтори́те"
+     ],
+     "en": "Repeat, please."
+    },
+    {
+     "type": "fill",
+     "ru": "___ окно́, пожа́луйста. (вы)",
+     "hint": "откры́ть",
+     "answer": [
+      "Откро́йте"
+     ],
+     "en": "Open the window, please."
+    },
+    {
+     "type": "fill",
+     "ru": "___! (ты)",
+     "hint": "чита́ть",
+     "answer": [
+      "Чита́й"
+     ],
+     "en": "Read!"
+    },
+    {
+     "type": "fill",
+     "ru": "___ мне, пожа́луйста. (ты)",
+     "hint": "помо́чь",
+     "answer": [
+      "Помоги́"
+     ],
+     "en": "Help me, please."
+    },
+    {
+     "type": "fill",
+     "ru": "Мы встре́тимся в ___.",
+     "hint": "пя́тница",
+     "answer": [
+      "пя́тницу"
+     ],
+     "en": "We'll meet on Friday."
+    },
+    {
+     "type": "fill",
+     "ru": "Я рабо́таю в ___.",
+     "hint": "суббо́та",
+     "answer": [
+      "суббо́ту"
+     ],
+     "en": "I work on Saturday."
+    },
+    {
+     "type": "choose",
+     "ru": "___ мину́ту! (вы)",
+     "options": [
+      "Подожди́те",
+      "Подожда́ть",
+      "Подождёт"
+     ],
+     "answer": "Подожди́те",
+     "en": "Wait a minute!"
+    },
+    {
+     "type": "choose",
+     "ru": "Он ___ звони́ть за́втра.",
+     "options": [
+      "бу́ду",
+      "бу́дет",
+      "бу́дут"
+     ],
+     "answer": "бу́дет",
+     "en": "He will call tomorrow."
+    },
+    {
+     "type": "translate",
+     "en": "I will read.",
+     "answer": [
+      "Я бу́ду чита́ть."
+     ],
+     "ru": "Я бу́ду чита́ть."
+    },
+    {
+     "type": "translate",
+     "en": "Please sit down. (вы)",
+     "answer": [
+      "Сади́тесь, пожа́луйста.",
+      "Сади́тесь пожа́луйста."
+     ],
+     "ru": "Сади́тесь, пожа́луйста."
+    },
+    {
+     "type": "translate",
+     "en": "Don't close the door! (ты)",
+     "answer": [
+      "Не закрыва́й дверь!"
+     ],
+     "ru": "Не закрыва́й дверь!"
+    },
+    {
+     "type": "translate",
+     "en": "See you on Monday.",
+     "answer": [
+      "До понеде́льника.",
+      "Уви́димся в понеде́льник."
+     ],
+     "ru": "До понеде́льника."
+    }
+   ]
+  },
+  {
+   "id": "u16",
+   "title": "The dative case",
+   "level": "A2",
+   "basedOn": "Szczepanska ch.8, ch.11; Potapova lesson 35; Fourman lessons 8, 13, 37",
+   "explain": [
+    "The dative marks the receiver: Я дал кни́гу бра́ту. (to my brother)",
+    "Masculine and neuter: -у/-ю (бра́ту, учи́телю); feminine: -е (ма́ме), -и for -ия and -ь (Мари́и, ма́тери).",
+    "Pronouns: мне, тебе́, ему́, ей, нам, вам, им.",
+    "Liking: Мне нра́вится э́тот фильм. (literally 'this film pleases me')",
+    "Age: Мне два́дцать лет.",
+    "Feelings and need: Мне хо́лодно. Мне ну́жно идти́.",
+    "к + dative = towards / to someone's place: к врачу́; по + dative = along / by: по у́лице, по телефо́ну.",
+    "Verbs taking dative: звони́ть, помога́ть, дава́ть, говори́ть, писа́ть, пока́зывать."
+   ],
+   "tables": [
+    {
+     "caption": "Dative singular",
+     "head": [
+      "Nominative",
+      "Dative"
+     ],
+     "rows": [
+      [
+       "брат",
+       "бра́ту"
+      ],
+      [
+       "учи́тель",
+       "учи́телю"
+      ],
+      [
+       "ма́ма",
+       "ма́ме"
+      ],
+      [
+       "Мари́я",
+       "Мари́и"
+      ],
+      [
+       "мать",
+       "ма́тери"
+      ],
+      [
+       "дочь",
+       "до́чери"
+      ]
+     ]
+    },
+    {
+     "caption": "Pronouns",
+     "head": [
+      "я",
+      "ты",
+      "он",
+      "она́",
+      "мы",
+      "вы",
+      "они́"
+     ],
+     "rows": [
+      [
+       "мне",
+       "тебе́",
+       "ему́",
+       "ей",
+       "нам",
+       "вам",
+       "им"
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "ru": "дава́ть",
+     "en": "to give (даю', даёшь)"
+    },
+    {
+     "ru": "помога́ть",
+     "en": "to help"
+    },
+    {
+     "ru": "звони́ть",
+     "en": "to phone"
+    },
+    {
+     "ru": "пока́зывать",
+     "en": "to show"
+    },
+    {
+     "ru": "нра́виться",
+     "en": "to please"
+    },
+    {
+     "ru": "ну́жно",
+     "en": "need"
+    },
+    {
+     "ru": "хо́лодно",
+     "en": "cold"
+    },
+    {
+     "ru": "жа́рко",
+     "en": "hot"
+    },
+    {
+     "ru": "ску́чно",
+     "en": "boring"
+    },
+    {
+     "ru": "ве́село",
+     "en": "fun"
+    },
+    {
+     "ru": "к",
+     "en": "towards"
+    },
+    {
+     "ru": "по",
+     "en": "along/by"
+    },
+    {
+     "ru": "пода́рок",
+     "en": "present"
+    },
+    {
+     "ru": "лет",
+     "en": "years (age)"
+    }
+   ],
+   "drills": [
+    {
+     "type": "fill",
+     "ru": "Я звоню́ ___.",
+     "hint": "ма́ма",
+     "answer": [
+      "ма́ме"
+     ],
+     "en": "I'm phoning mum."
+    },
+    {
+     "type": "fill",
+     "ru": "Он помога́ет ___.",
+     "hint": "брат",
+     "answer": [
+      "бра́ту"
+     ],
+     "en": "He helps his brother."
+    },
+    {
+     "type": "fill",
+     "ru": "Мы да́ли пода́рок ___.",
+     "hint": "учи́тель",
+     "answer": [
+      "учи́телю"
+     ],
+     "en": "We gave the teacher a present."
+    },
+    {
+     "type": "fill",
+     "ru": "Я иду́ к ___.",
+     "hint": "врач",
+     "answer": [
+      "врачу́"
+     ],
+     "en": "I'm going to the doctor."
+    },
+    {
+     "type": "fill",
+     "ru": "___ нра́вится Москва́.",
+     "hint": "я",
+     "answer": [
+      "Мне"
+     ],
+     "en": "I like Moscow."
+    },
+    {
+     "type": "fill",
+     "ru": "___ два́дцать лет.",
+     "hint": "он",
+     "answer": [
+      "Ему́"
+     ],
+     "en": "He is twenty."
+    },
+    {
+     "type": "fill",
+     "ru": "___ хо́лодно.",
+     "hint": "она́",
+     "answer": [
+      "Ей"
+     ],
+     "en": "She is cold."
+    },
+    {
+     "type": "fill",
+     "ru": "Покажи́те ___ фо́то.",
+     "hint": "мы",
+     "answer": [
+      "нам"
+     ],
+     "en": "Show us the photo."
+    },
+    {
+     "type": "choose",
+     "ru": "Я пишу́ письмо́ ___.",
+     "options": [
+      "сестра́",
+      "сестре́",
+      "сестру́"
+     ],
+     "answer": "сестре́",
+     "en": "I'm writing a letter to my sister."
+    },
+    {
+     "type": "choose",
+     "ru": "Мы гуля́ем по ___.",
+     "options": [
+      "го́род",
+      "го́роду",
+      "го́роде"
+     ],
+     "answer": "го́роду",
+     "en": "We're walking around the city."
+    },
+    {
+     "type": "choose",
+     "ru": "Тебе́ ___ э́та кни́га?",
+     "options": [
+      "нра́вится",
+      "нра́вятся",
+      "нра́вишься"
+     ],
+     "answer": "нра́вится",
+     "en": "Do you like this book?"
+    },
+    {
+     "type": "choose",
+     "ru": "Мне ___ э́ти фи́льмы.",
+     "options": [
+      "нра́вится",
+      "нра́вятся"
+     ],
+     "answer": "нра́вятся",
+     "en": "I like these films."
+    },
+    {
+     "type": "translate",
+     "en": "I'm thirty years old.",
+     "answer": [
+      "Мне три́дцать лет."
+     ],
+     "ru": "Мне три́дцать лет."
+    },
+    {
+     "type": "translate",
+     "en": "Phone me tomorrow. (ты)",
+     "answer": [
+      "Позвони́ мне за́втра.",
+      "Звони́ мне за́втра."
+     ],
+     "ru": "Позвони́ мне за́втра."
+    },
+    {
+     "type": "translate",
+     "en": "Do you like Russian music? (вам)",
+     "answer": [
+      "Вам нра́вится ру́сская му́зыка?"
+     ],
+     "ru": "Вам нра́вится ру́сская му́зыка?"
+    },
+    {
+     "type": "translate",
+     "en": "I need to work.",
+     "answer": [
+      "Мне ну́жно рабо́тать.",
+      "Мне на́до рабо́тать."
+     ],
+     "ru": "Мне ну́жно рабо́тать."
+    }
+   ]
+  },
+  {
+   "id": "u17",
+   "title": "The genitive case (singular)",
+   "level": "A2",
+   "basedOn": "Szczepanska ch.12; Potapova lessons 42, 43, 44; Fourman lessons 5–7, 12, 14",
+   "explain": [
+    "The genitive means 'of': кни́га бра́та = (my) brother's book.",
+    "Masculine and neuter: -а/-я (бра́та, музе́я, мо́ря); feminine: -ы/-и (ма́мы, неде́ли, Росси́и, тетра́ди).",
+    "After г к х ж ч ш щ write -и: кни́га → кни́ги.",
+    "Adjectives: -ого/-его (masc., neut.), -ой/-ей (fem.). The г in -ого is said as в.",
+    "нет + genitive = there isn't / I don't have: У меня́ нет маши́ны.",
+    "Prepositions with genitive: у, из, от, с (from), без, для, до, по́сле, о́коло.",
+    "Amounts: стака́н воды́, кусо́к хле́ба, мно́го вре́мени."
+   ],
+   "tables": [
+    {
+     "caption": "Genitive singular",
+     "head": [
+      "Nominative",
+      "Genitive"
+     ],
+     "rows": [
+      [
+       "брат",
+       "бра́та"
+      ],
+      [
+       "музе́й",
+       "музе́я"
+      ],
+      [
+       "окно́",
+       "окна́"
+      ],
+      [
+       "ма́ма",
+       "ма́мы"
+      ],
+      [
+       "кни́га",
+       "кни́ги"
+      ],
+      [
+       "неде́ля",
+       "неде́ли"
+      ],
+      [
+       "тетра́дь",
+       "тетра́ди"
+      ],
+      [
+       "вре́мя",
+       "вре́мени"
+      ]
+     ]
+    },
+    {
+     "caption": "Pronouns",
+     "head": [
+      "я",
+      "ты",
+      "он",
+      "она́",
+      "мы",
+      "вы",
+      "они́"
+     ],
+     "rows": [
+      [
+       "меня́",
+       "тебя́",
+       "его́ (у него́)",
+       "её (у неё)",
+       "нас",
+       "вас",
+       "их (у них)"
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "ru": "нет",
+     "en": "there isn't"
+    },
+    {
+     "ru": "из",
+     "en": "from (out of)"
+    },
+    {
+     "ru": "от",
+     "en": "from (a person)"
+    },
+    {
+     "ru": "без",
+     "en": "without"
+    },
+    {
+     "ru": "для",
+     "en": "for"
+    },
+    {
+     "ru": "до",
+     "en": "until/before"
+    },
+    {
+     "ru": "по́сле",
+     "en": "after"
+    },
+    {
+     "ru": "о́коло",
+     "en": "near"
+    },
+    {
+     "ru": "стака́н",
+     "en": "glass"
+    },
+    {
+     "ru": "ча́шка",
+     "en": "cup"
+    },
+    {
+     "ru": "кусо́к",
+     "en": "piece"
+    },
+    {
+     "ru": "уро́к",
+     "en": "lesson"
+    },
+    {
+     "ru": "Австра́лия",
+     "en": "Australia"
+    },
+    {
+     "ru": "де́ньги",
+     "en": "money"
+    }
+   ],
+   "drills": [
+    {
+     "type": "fill",
+     "ru": "Э́то кни́га ___.",
+     "hint": "брат",
+     "answer": [
+      "бра́та"
+     ],
+     "en": "This is my brother's book."
+    },
+    {
+     "type": "fill",
+     "ru": "У ___ есть маши́на.",
+     "hint": "оте́ц",
+     "answer": [
+      "отца́"
+     ],
+     "en": "Father has a car."
+    },
+    {
+     "type": "fill",
+     "ru": "У меня́ нет ___.",
+     "hint": "вре́мя",
+     "answer": [
+      "вре́мени"
+     ],
+     "en": "I don't have time."
+    },
+    {
+     "type": "fill",
+     "ru": "Здесь нет ___.",
+     "hint": "библиоте́ка",
+     "answer": [
+      "библиоте́ки"
+     ],
+     "en": "There's no library here."
+    },
+    {
+     "type": "fill",
+     "ru": "Я из ___.",
+     "hint": "Австра́лия",
+     "answer": [
+      "Австра́лии"
+     ],
+     "en": "I'm from Australia."
+    },
+    {
+     "type": "fill",
+     "ru": "Он пришёл из ___.",
+     "hint": "шко́ла",
+     "answer": [
+      "шко́лы"
+     ],
+     "en": "He came from school."
+    },
+    {
+     "type": "fill",
+     "ru": "Э́то пода́рок для ___.",
+     "hint": "ма́ма",
+     "answer": [
+      "ма́мы"
+     ],
+     "en": "This is a present for mum."
+    },
+    {
+     "type": "fill",
+     "ru": "Ко́фе без ___, пожа́луйста.",
+     "hint": "молоко́",
+     "answer": [
+      "молока́"
+     ],
+     "en": "Coffee without milk, please."
+    },
+    {
+     "type": "fill",
+     "ru": "По́сле ___ мы гуля́ли.",
+     "hint": "уро́к",
+     "answer": [
+      "уро́ка"
+     ],
+     "en": "After the lesson we went for a walk."
+    },
+    {
+     "type": "fill",
+     "ru": "Я живу́ о́коло ___.",
+     "hint": "парк",
+     "answer": [
+      "па́рка"
+     ],
+     "en": "I live near the park."
+    },
+    {
+     "type": "choose",
+     "ru": "У неё нет ___.",
+     "options": [
+      "брат",
+      "бра́та",
+      "бра́ту"
+     ],
+     "answer": "бра́та",
+     "en": "She doesn't have a brother."
+    },
+    {
+     "type": "choose",
+     "ru": "Э́то дом ___ сестры́.",
+     "options": [
+      "мой",
+      "моего́",
+      "мое́й"
+     ],
+     "answer": "мое́й",
+     "en": "This is my sister's house."
+    },
+    {
+     "type": "choose",
+     "ru": "Да́йте, пожа́луйста, стака́н ___.",
+     "options": [
+      "вода́",
+      "воды́",
+      "во́ду"
+     ],
+     "answer": "воды́",
+     "en": "A glass of water, please."
+    },
+    {
+     "type": "translate",
+     "en": "I don't have a car.",
+     "answer": [
+      "У меня́ нет маши́ны."
+     ],
+     "ru": "У меня́ нет маши́ны."
+    },
+    {
+     "type": "translate",
+     "en": "I'm from Australia.",
+     "answer": [
+      "Я из Австра́лии."
+     ],
+     "ru": "Я из Австра́лии."
+    },
+    {
+     "type": "translate",
+     "en": "My brother's house.",
+     "answer": [
+      "Дом моего́ бра́та.",
+      "Дом бра́та."
+     ],
+     "ru": "Дом моего́ бра́та."
+    }
+   ]
+  },
+  {
+   "id": "u18",
+   "title": "Numbers, time and prices",
+   "level": "A2",
+   "basedOn": "Szczepanska ch.12 (numbers), ch.13; Potapova lessons 45, 46, 47, 48, 50; Fourman lessons 17, 18, 36",
+   "explain": [
+    "1 (оди́н, одна́, одно́) + nominative singular: оди́н брат, одна́ сестра́.",
+    "2, 3, 4 + genitive singular: два бра́та, две сестры́, три стола́. Use две with feminine nouns.",
+    "5–20 + genitive plural: пять бра́тьев, де́сять рубле́й.",
+    "Compound numbers follow the last word: два́дцать оди́н год, два́дцать два го́да, два́дцать пять лет.",
+    "Years of age: год (1), го́да (2–4), лет (5+).",
+    "Time: Кото́рый час? / Ско́лько вре́мени? — Два часа́. At a time: в + number: в три часа́.",
+    "Prices: Ско́лько сто́ит? — Сто рубле́й."
+   ],
+   "tables": [
+    {
+     "caption": "Numbers",
+     "head": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+     ],
+     "rows": [
+      [
+       "оди́н",
+       "два",
+       "три",
+       "четы́ре",
+       "пять",
+       "шесть",
+       "семь",
+       "во́семь",
+       "де́вять",
+       "де́сять"
+      ]
+     ]
+    },
+    {
+     "caption": "Tens",
+     "head": [
+      "11",
+      "12",
+      "20",
+      "30",
+      "40",
+      "50",
+      "100"
+     ],
+     "rows": [
+      [
+       "оди́ннадцать",
+       "двена́дцать",
+       "два́дцать",
+       "три́дцать",
+       "со́рок",
+       "пятьдеся́т",
+       "сто"
+      ]
+     ]
+    },
+    {
+     "caption": "Noun after a number",
+     "head": [
+      "1",
+      "2–4",
+      "5–20"
+     ],
+     "rows": [
+      [
+       "оди́н час",
+       "два часа́",
+       "пять часо́в"
+      ],
+      [
+       "оди́н рубль",
+       "два рубля́",
+       "пять рубле́й"
+      ],
+      [
+       "оди́н год",
+       "два го́да",
+       "пять лет"
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "ru": "ско́лько",
+     "en": "how much/many"
+    },
+    {
+     "ru": "сто́ить",
+     "en": "to cost"
+    },
+    {
+     "ru": "рубль",
+     "en": "rouble"
+    },
+    {
+     "ru": "час",
+     "en": "hour/o'clock"
+    },
+    {
+     "ru": "мину́та",
+     "en": "minute"
+    },
+    {
+     "ru": "год",
+     "en": "year"
+    },
+    {
+     "ru": "мно́го",
+     "en": "a lot"
+    },
+    {
+     "ru": "ма́ло",
+     "en": "little/few"
+    },
+    {
+     "ru": "не́сколько",
+     "en": "several"
+    },
+    {
+     "ru": "кото́рый",
+     "en": "which"
+    },
+    {
+     "ru": "полови́на",
+     "en": "half"
+    },
+    {
+     "ru": "че́тверть",
+     "en": "quarter"
+    }
+   ],
+   "drills": [
+    {
+     "type": "fill",
+     "ru": "У меня́ два ___.",
+     "hint": "брат",
+     "answer": [
+      "бра́та"
+     ],
+     "en": "I have two brothers."
+    },
+    {
+     "type": "fill",
+     "ru": "Три ___.",
+     "hint": "сестра́",
+     "answer": [
+      "сестры́"
+     ],
+     "en": "Three sisters."
+    },
+    {
+     "type": "fill",
+     "ru": "Мне пять ___.",
+     "hint": "год",
+     "answer": [
+      "лет"
+     ],
+     "en": "I'm five."
+    },
+    {
+     "type": "fill",
+     "ru": "Сейча́с два ___.",
+     "hint": "час",
+     "answer": [
+      "часа́"
+     ],
+     "en": "It's two o'clock."
+    },
+    {
+     "type": "fill",
+     "ru": "Сейча́с пять ___.",
+     "hint": "час",
+     "answer": [
+      "часо́в"
+     ],
+     "en": "It's five o'clock."
+    },
+    {
+     "type": "fill",
+     "ru": "Фильм начина́ется в во́семь ___.",
+     "hint": "час",
+     "answer": [
+      "часо́в"
+     ],
+     "en": "The film starts at eight."
+    },
+    {
+     "type": "fill",
+     "ru": "Э́то сто́ит два ___.",
+     "hint": "рубль",
+     "answer": [
+      "рубля́"
+     ],
+     "en": "It costs two roubles."
+    },
+    {
+     "type": "choose",
+     "ru": "У меня́ ___ сестры́.",
+     "options": [
+      "два",
+      "две"
+     ],
+     "answer": "две",
+     "en": "I have two sisters."
+    },
+    {
+     "type": "choose",
+     "ru": "Э́то сто́ит сто ___.",
+     "options": [
+      "рубль",
+      "рубля́",
+      "рубле́й"
+     ],
+     "answer": "рубле́й",
+     "en": "It costs a hundred roubles."
+    },
+    {
+     "type": "choose",
+     "ru": "Ему́ два́дцать оди́н ___.",
+     "options": [
+      "год",
+      "го́да",
+      "лет"
+     ],
+     "answer": "год",
+     "en": "He is twenty-one."
+    },
+    {
+     "type": "choose",
+     "ru": "Ей три́дцать три ___.",
+     "options": [
+      "год",
+      "го́да",
+      "лет"
+     ],
+     "answer": "го́да",
+     "en": "She is thirty-three."
+    },
+    {
+     "type": "choose",
+     "ru": "У нас мно́го ___.",
+     "options": [
+      "вре́мя",
+      "вре́мени"
+     ],
+     "answer": "вре́мени",
+     "en": "We have a lot of time."
+    },
+    {
+     "type": "translate",
+     "en": "How much does it cost?",
+     "answer": [
+      "Ско́лько э́то сто́ит?",
+      "Ско́лько сто́ит?"
+     ],
+     "ru": "Ско́лько э́то сто́ит?"
+    },
+    {
+     "type": "translate",
+     "en": "What time is it?",
+     "answer": [
+      "Кото́рый час?",
+      "Ско́лько вре́мени?"
+     ],
+     "ru": "Кото́рый час?"
+    },
+    {
+     "type": "translate",
+     "en": "At three o'clock.",
+     "answer": [
+      "В три часа́."
+     ],
+     "ru": "В три часа́."
+    },
+    {
+     "type": "translate",
+     "en": "I'm twenty years old.",
+     "answer": [
+      "Мне два́дцать лет."
+     ],
+     "ru": "Мне два́дцать лет."
+    }
+   ]
+  },
+  {
+   "id": "u19",
+   "title": "The genitive plural",
+   "level": "A2",
+   "basedOn": "Szczepanska ch.12 (introduction), ch.13; Potapova lesson 45; Fourman lessons 15, 16",
+   "explain": [
+    "Needed after 5+, мно́го, ма́ло, ско́лько, не́сколько and нет.",
+    "Hard masculines add -ов: стол → столо́в; -й → -ев: музе́й → музе́ев.",
+    "Masculines in -ь, ж, ч, ш, щ add -ей: слова́рь → словаре́й, врач → враче́й.",
+    "Feminine -а and neuter -о drop the ending: кни́га → книг, сло́во → слов.",
+    "A vowel often appears between final consonants: де́вушка → де́вушек, окно́ → о́кон, сестра́ → сестёр.",
+    "-ия / -ие → -ий: ста́нция → ста́нций, зда́ние → зда́ний; feminine -ь → -ей: тетра́дь → тетра́дей.",
+    "Learn: лю́ди → люде́й, де́ти → дете́й, бра́тья → бра́тьев, друзья́ → друзе́й; пять челове́к; пять лет.",
+    "Adjectives: -ых/-их: мно́го но́вых книг."
+   ],
+   "tables": [
+    {
+     "caption": "Genitive plural",
+     "head": [
+      "Type",
+      "Nominative sg.",
+      "Genitive pl."
+     ],
+     "rows": [
+      [
+       "masc. hard",
+       "студе́нт",
+       "студе́нтов"
+      ],
+      [
+       "masc. -й",
+       "музе́й",
+       "музе́ев"
+      ],
+      [
+       "masc. soft / hush",
+       "врач",
+       "враче́й"
+      ],
+      [
+       "fem. -а",
+       "кни́га",
+       "книг"
+      ],
+      [
+       "neut. -о",
+       "сло́во",
+       "слов"
+      ],
+      [
+       "fleeting vowel",
+       "де́вушка",
+       "де́вушек"
+      ],
+      [
+       "-ия / -ие",
+       "зда́ние",
+       "зда́ний"
+      ],
+      [
+       "fem. -ь",
+       "тетра́дь",
+       "тетра́дей"
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "ru": "студе́нт",
+     "en": "student"
+    },
+    {
+     "ru": "рубль",
+     "en": "rouble"
+    },
+    {
+     "ru": "челове́к",
+     "en": "person"
+    },
+    {
+     "ru": "лю́ди",
+     "en": "people"
+    },
+    {
+     "ru": "де́ти",
+     "en": "children"
+    },
+    {
+     "ru": "друзья́",
+     "en": "friends"
+    },
+    {
+     "ru": "де́ньги",
+     "en": "money"
+    },
+    {
+     "ru": "ста́нция",
+     "en": "station"
+    },
+    {
+     "ru": "зда́ние",
+     "en": "building"
+    },
+    {
+     "ru": "де́вушка",
+     "en": "young woman"
+    },
+    {
+     "ru": "ме́сяц",
+     "en": "month"
+    },
+    {
+     "ru": "неде́ля",
+     "en": "week"
+    },
+    {
+     "ru": "гру́ппа",
+     "en": "group"
+    },
+    {
+     "ru": "биле́т",
+     "en": "ticket"
+    }
+   ],
+   "drills": [
+    {
+     "type": "fill",
+     "ru": "пять ___",
+     "hint": "студе́нт",
+     "answer": [
+      "студе́нтов"
+     ],
+     "en": "five students"
+    },
+    {
+     "type": "fill",
+     "ru": "мно́го ___",
+     "hint": "кни́га",
+     "answer": [
+      "книг"
+     ],
+     "en": "a lot of books"
+    },
+    {
+     "type": "fill",
+     "ru": "де́сять ___",
+     "hint": "рубль",
+     "answer": [
+      "рубле́й"
+     ],
+     "en": "ten roubles"
+    },
+    {
+     "type": "fill",
+     "ru": "Ско́лько ___ в Москве́?",
+     "hint": "музе́й",
+     "answer": [
+      "музе́ев"
+     ],
+     "en": "How many museums are there in Moscow?"
+    },
+    {
+     "type": "fill",
+     "ru": "У меня́ нет ___.",
+     "hint": "де́ньги",
+     "answer": [
+      "де́нег"
+     ],
+     "en": "I have no money."
+    },
+    {
+     "type": "fill",
+     "ru": "шесть ___",
+     "hint": "сло́во",
+     "answer": [
+      "слов"
+     ],
+     "en": "six words"
+    },
+    {
+     "type": "fill",
+     "ru": "Здесь мно́го ___.",
+     "hint": "лю́ди",
+     "answer": [
+      "люде́й"
+     ],
+     "en": "There are a lot of people here."
+    },
+    {
+     "type": "fill",
+     "ru": "У неё пять ___.",
+     "hint": "сестра́",
+     "answer": [
+      "сестёр"
+     ],
+     "en": "She has five sisters."
+    },
+    {
+     "type": "fill",
+     "ru": "семь ___",
+     "hint": "ру́чка",
+     "answer": [
+      "ру́чек"
+     ],
+     "en": "seven pens"
+    },
+    {
+     "type": "fill",
+     "ru": "мно́го ___",
+     "hint": "зда́ние",
+     "answer": [
+      "зда́ний"
+     ],
+     "en": "a lot of buildings"
+    },
+    {
+     "type": "fill",
+     "ru": "мно́го ___ книг",
+     "hint": "но́вый",
+     "answer": [
+      "но́вых"
+     ],
+     "en": "a lot of new books"
+    },
+    {
+     "type": "choose",
+     "ru": "В гру́ппе де́сять ___.",
+     "options": [
+      "челове́к",
+      "челове́ка",
+      "люде́й"
+     ],
+     "answer": "челове́к",
+     "en": "There are ten people in the group."
+    },
+    {
+     "type": "choose",
+     "ru": "У нас мно́го ___.",
+     "options": [
+      "друг",
+      "друзья́",
+      "друзе́й"
+     ],
+     "answer": "друзе́й",
+     "en": "We have a lot of friends."
+    },
+    {
+     "type": "choose",
+     "ru": "Ско́лько у вас ___?",
+     "options": [
+      "де́ти",
+      "дете́й",
+      "ребёнок"
+     ],
+     "answer": "дете́й",
+     "en": "How many children do you have?"
+    },
+    {
+     "type": "translate",
+     "en": "I have five brothers.",
+     "answer": [
+      "У меня́ пять бра́тьев."
+     ],
+     "ru": "У меня́ пять бра́тьев."
+    },
+    {
+     "type": "translate",
+     "en": "How many students?",
+     "answer": [
+      "Ско́лько студе́нтов?"
+     ],
+     "ru": "Ско́лько студе́нтов?"
+    },
+    {
+     "type": "translate",
+     "en": "Five tickets, please.",
+     "answer": [
+      "Пять биле́тов, пожа́луйста."
+     ],
+     "ru": "Пять биле́тов, пожа́луйста."
+    }
+   ]
+  },
+  {
+   "id": "u20",
+   "title": "The instrumental case",
+   "level": "A2",
+   "basedOn": "Szczepanska ch.14; Potapova lessons 37, 38, 48; Fourman lesson 22",
+   "explain": [
+    "с + instrumental = with (together): с дру́гом, с ма́мой.",
+    "Instrumental alone = by means of: писа́ть ру́чкой.",
+    "Jobs and roles after рабо́тать, быть (past/future), стать: Она́ рабо́тает врачо́м.",
+    "Masculine and neuter: -ом/-ем (-ём when stressed); feminine: -ой/-ей; feminine -ь: -ью.",
+    "Pronouns: мной, тобо́й, им, ей, на́ми, ва́ми, и́ми (с ним, с ней, с ни́ми). Use со before мной.",
+    "Location prepositions: над (above), под (under), пе́ред (in front of), за (behind), ме́жду (between).",
+    "Verbs: занима́ться (спо́ртом), интересова́ться (му́зыкой)."
+   ],
+   "tables": [
+    {
+     "caption": "Instrumental singular",
+     "head": [
+      "Nominative",
+      "Instrumental"
+     ],
+     "rows": [
+      [
+       "друг",
+       "дру́гом"
+      ],
+      [
+       "учи́тель",
+       "учи́телем"
+      ],
+      [
+       "слова́рь",
+       "словарём"
+      ],
+      [
+       "молоко́",
+       "молоко́м"
+      ],
+      [
+       "ма́ма",
+       "ма́мой"
+      ],
+      [
+       "неде́ля",
+       "неде́лей"
+      ],
+      [
+       "тетра́дь",
+       "тетра́дью"
+      ]
+     ]
+    },
+    {
+     "caption": "Pronouns",
+     "head": [
+      "я",
+      "ты",
+      "он",
+      "она́",
+      "мы",
+      "вы",
+      "они́"
+     ],
+     "rows": [
+      [
+       "мной",
+       "тобо́й",
+       "им",
+       "ей",
+       "на́ми",
+       "ва́ми",
+       "и́ми"
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "ru": "с",
+     "en": "with"
+    },
+    {
+     "ru": "над",
+     "en": "above"
+    },
+    {
+     "ru": "под",
+     "en": "under"
+    },
+    {
+     "ru": "пе́ред",
+     "en": "in front of"
+    },
+    {
+     "ru": "за",
+     "en": "behind"
+    },
+    {
+     "ru": "ме́жду",
+     "en": "between"
+    },
+    {
+     "ru": "стать",
+     "en": "to become"
+    },
+    {
+     "ru": "занима́ться",
+     "en": "to do (sport, study)"
+    },
+    {
+     "ru": "инжене́р",
+     "en": "engineer"
+    },
+    {
+     "ru": "лимо́н",
+     "en": "lemon"
+    },
+    {
+     "ru": "спорт",
+     "en": "sport"
+    },
+    {
+     "ru": "крова́ть",
+     "en": "bed"
+    },
+    {
+     "ru": "ла́мпа",
+     "en": "lamp"
+    },
+    {
+     "ru": "са́хар",
+     "en": "sugar"
+    }
+   ],
+   "drills": [
+    {
+     "type": "fill",
+     "ru": "Я иду́ в кино́ с ___.",
+     "hint": "друг",
+     "answer": [
+      "дру́гом"
+     ],
+     "en": "I'm going to the cinema with a friend."
+    },
+    {
+     "type": "fill",
+     "ru": "Чай с ___.",
+     "hint": "лимо́н",
+     "answer": [
+      "лимо́ном"
+     ],
+     "en": "Tea with lemon."
+    },
+    {
+     "type": "fill",
+     "ru": "Он пи́шет ___.",
+     "hint": "ру́чка",
+     "answer": [
+      "ру́чкой"
+     ],
+     "en": "He writes with a pen."
+    },
+    {
+     "type": "fill",
+     "ru": "Она́ рабо́тает ___.",
+     "hint": "врач",
+     "answer": [
+      "врачо́м"
+     ],
+     "en": "She works as a doctor."
+    },
+    {
+     "type": "fill",
+     "ru": "Я хочу́ стать ___.",
+     "hint": "учи́тель",
+     "answer": [
+      "учи́телем"
+     ],
+     "en": "I want to become a teacher."
+    },
+    {
+     "type": "fill",
+     "ru": "Мы гуля́ли с ___.",
+     "hint": "ма́ма",
+     "answer": [
+      "ма́мой"
+     ],
+     "en": "We went for a walk with mum."
+    },
+    {
+     "type": "fill",
+     "ru": "Ко́фе с ___.",
+     "hint": "молоко́",
+     "answer": [
+      "молоко́м"
+     ],
+     "en": "Coffee with milk."
+    },
+    {
+     "type": "fill",
+     "ru": "Он занима́ется ___.",
+     "hint": "спорт",
+     "answer": [
+      "спо́ртом"
+     ],
+     "en": "He plays sport."
+    },
+    {
+     "type": "fill",
+     "ru": "Ко́шка под ___.",
+     "hint": "стол",
+     "answer": [
+      "столо́м"
+     ],
+     "en": "The cat is under the table."
+    },
+    {
+     "type": "fill",
+     "ru": "Ла́мпа над ___.",
+     "hint": "крова́ть",
+     "answer": [
+      "крова́тью"
+     ],
+     "en": "The lamp is above the bed."
+    },
+    {
+     "type": "choose",
+     "ru": "Пойдём со ___!",
+     "options": [
+      "я",
+      "мной",
+      "мне"
+     ],
+     "answer": "мной",
+     "en": "Come with me!"
+    },
+    {
+     "type": "choose",
+     "ru": "Я говори́л с ___.",
+     "options": [
+      "он",
+      "ним",
+      "его́"
+     ],
+     "answer": "ним",
+     "en": "I talked with him."
+    },
+    {
+     "type": "choose",
+     "ru": "Мы жи́ли с ___.",
+     "options": [
+      "они́",
+      "и́ми",
+      "ни́ми"
+     ],
+     "answer": "ни́ми",
+     "en": "We lived with them."
+    },
+    {
+     "type": "translate",
+     "en": "I'm going with my sister.",
+     "answer": [
+      "Я иду́ с сестро́й.",
+      "Я е́ду с сестро́й."
+     ],
+     "ru": "Я иду́ с сестро́й."
+    },
+    {
+     "type": "translate",
+     "en": "My father works as an engineer.",
+     "answer": [
+      "Мой оте́ц рабо́тает инжене́ром.",
+      "Па́па рабо́тает инжене́ром."
+     ],
+     "ru": "Мой оте́ц рабо́тает инжене́ром."
+    },
+    {
+     "type": "translate",
+     "en": "Coffee with milk, please.",
+     "answer": [
+      "Ко́фе с молоко́м, пожа́луйста."
+     ],
+     "ru": "Ко́фе с молоко́м, пожа́луйста."
+    }
+   ]
+  },
+  {
+   "id": "u21",
+   "title": "Comparing; this and that; short adjectives",
+   "level": "A2",
+   "basedOn": "Szczepanska ch.4 (demonstratives, comparatives, superlatives, short form); Potapova lessons 23, 24, 26; Fourman lessons 10, 23, 26",
+   "explain": [
+    "Comparative: add -ее to the stem: интере́сный → интере́снее, тёплый → тепле́е.",
+    "Common irregulars: лу́чше, ху́же, бо́льше, ме́ньше, доро́же, деше́вле, ста́рше, моло́же.",
+    "'than' = чем (with a comma), or put the second item in the genitive: Он ста́рше меня́.",
+    "Superlative: са́мый + adjective: са́мый большо́й го́род.",
+    "э́тот (this) and тот (that) agree like adjectives: э́тот, э́та, э́то, э́ти; тот, та, то, те.",
+    "Short adjectives describe a state after the noun: рад, за́нят, гото́в, прав, бо́лен.",
+    "Short forms agree: за́нят, занята́, за́няты; рад, ра́да, ра́ды."
+   ],
+   "tables": [
+    {
+     "caption": "Comparatives",
+     "head": [
+      "Adjective",
+      "Comparative"
+     ],
+     "rows": [
+      [
+       "хоро́ший",
+       "лу́чше"
+      ],
+      [
+       "плохо́й",
+       "ху́же"
+      ],
+      [
+       "большо́й",
+       "бо́льше"
+      ],
+      [
+       "ма́ленький",
+       "ме́ньше"
+      ],
+      [
+       "дорого́й",
+       "доро́же"
+      ],
+      [
+       "дешёвый",
+       "деше́вле"
+      ],
+      [
+       "интере́сный",
+       "интере́снее"
+      ],
+      [
+       "тру́дный",
+       "трудне́е"
+      ]
+     ]
+    },
+    {
+     "caption": "This / that",
+     "head": [
+      "",
+      "Masc.",
+      "Fem.",
+      "Neut.",
+      "Plural"
+     ],
+     "rows": [
+      [
+       "this",
+       "э́тот",
+       "э́та",
+       "э́то",
+       "э́ти"
+      ],
+      [
+       "that",
+       "тот",
+       "та",
+       "то",
+       "те"
+      ]
+     ]
+    },
+    {
+     "caption": "Short forms",
+     "head": [
+      "Masc.",
+      "Fem.",
+      "Plural"
+     ],
+     "rows": [
+      [
+       "рад",
+       "ра́да",
+       "ра́ды"
+      ],
+      [
+       "за́нят",
+       "занята́",
+       "за́няты"
+      ],
+      [
+       "гото́в",
+       "гото́ва",
+       "гото́вы"
+      ],
+      [
+       "прав",
+       "права́",
+       "пра́вы"
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "ru": "чем",
+     "en": "than"
+    },
+    {
+     "ru": "лу́чше",
+     "en": "better"
+    },
+    {
+     "ru": "ху́же",
+     "en": "worse"
+    },
+    {
+     "ru": "бо́льше",
+     "en": "bigger/more"
+    },
+    {
+     "ru": "ме́ньше",
+     "en": "smaller/less"
+    },
+    {
+     "ru": "са́мый",
+     "en": "the most"
+    },
+    {
+     "ru": "э́тот",
+     "en": "this"
+    },
+    {
+     "ru": "тот",
+     "en": "that"
+    },
+    {
+     "ru": "рад",
+     "en": "glad"
+    },
+    {
+     "ru": "за́нят",
+     "en": "busy"
+    },
+    {
+     "ru": "гото́в",
+     "en": "ready"
+    },
+    {
+     "ru": "прав",
+     "en": "right"
+    },
+    {
+     "ru": "тру́дный",
+     "en": "difficult"
+    },
+    {
+     "ru": "лёгкий",
+     "en": "easy"
+    }
+   ],
+   "drills": [
+    {
+     "type": "fill",
+     "ru": "Москва́ ___, чем Петербу́рг.",
+     "hint": "большо́й",
+     "answer": [
+      "бо́льше"
+     ],
+     "en": "Moscow is bigger than St Petersburg."
+    },
+    {
+     "type": "fill",
+     "ru": "Э́та кни́га ___, чем та.",
+     "hint": "интере́сный",
+     "answer": [
+      "интере́снее"
+     ],
+     "en": "This book is more interesting than that one."
+    },
+    {
+     "type": "fill",
+     "ru": "Сего́дня ___, чем вчера́.",
+     "hint": "тёплый",
+     "answer": [
+      "тепле́е"
+     ],
+     "en": "Today is warmer than yesterday."
+    },
+    {
+     "type": "fill",
+     "ru": "Мой брат ___ меня́.",
+     "hint": "ста́рый (age)",
+     "answer": [
+      "ста́рше"
+     ],
+     "en": "My brother is older than me."
+    },
+    {
+     "type": "fill",
+     "ru": "Э́то ___ большо́й го́род в Росси́и.",
+     "hint": "the most",
+     "answer": [
+      "са́мый"
+     ],
+     "en": "This is the biggest city in Russia."
+    },
+    {
+     "type": "fill",
+     "ru": "Ру́сский язы́к ___, чем англи́йский.",
+     "hint": "тру́дный",
+     "answer": [
+      "трудне́е"
+     ],
+     "en": "Russian is harder than English."
+    },
+    {
+     "type": "fill",
+     "ru": "Ко́фе ___, чем чай.",
+     "hint": "дорого́й",
+     "answer": [
+      "доро́же"
+     ],
+     "en": "Coffee is more expensive than tea."
+    },
+    {
+     "type": "choose",
+     "ru": "___ дом наш, а тот — их.",
+     "options": [
+      "Э́тот",
+      "Э́та",
+      "Э́то"
+     ],
+     "answer": "Э́тот",
+     "en": "This house is ours and that one is theirs."
+    },
+    {
+     "type": "choose",
+     "ru": "___ кни́га интере́сная.",
+     "options": [
+      "Э́тот",
+      "Э́та",
+      "Э́ти"
+     ],
+     "answer": "Э́та",
+     "en": "This book is interesting."
+    },
+    {
+     "type": "choose",
+     "ru": "___ де́вушка — моя́ сестра́.",
+     "options": [
+      "Тот",
+      "Та",
+      "Те"
+     ],
+     "answer": "Та",
+     "en": "That girl is my sister."
+    },
+    {
+     "type": "choose",
+     "ru": "Она́ сего́дня ___.",
+     "options": [
+      "за́нят",
+      "занята́",
+      "за́няты"
+     ],
+     "answer": "занята́",
+     "en": "She is busy today."
+    },
+    {
+     "type": "choose",
+     "ru": "Мы ___ вас ви́деть.",
+     "options": [
+      "рад",
+      "ра́да",
+      "ра́ды"
+     ],
+     "answer": "ра́ды",
+     "en": "We're glad to see you."
+    },
+    {
+     "type": "choose",
+     "ru": "Обе́д ___.",
+     "options": [
+      "гото́в",
+      "гото́ва",
+      "гото́вы"
+     ],
+     "answer": "гото́в",
+     "en": "Lunch is ready."
+    },
+    {
+     "type": "translate",
+     "en": "This is the most beautiful city.",
+     "answer": [
+      "Э́то са́мый краси́вый го́род."
+     ],
+     "ru": "Э́то са́мый краси́вый го́род."
+    },
+    {
+     "type": "translate",
+     "en": "I'm busy. (man)",
+     "answer": [
+      "Я за́нят."
+     ],
+     "ru": "Я за́нят."
+    },
+    {
+     "type": "translate",
+     "en": "Better late than never.",
+     "answer": [
+      "Лу́чше по́здно, чем никогда́."
+     ],
+     "ru": "Лу́чше по́здно, чем никогда́."
+    },
+    {
+     "type": "translate",
+     "en": "You are right. (вы)",
+     "answer": [
+      "Вы пра́вы."
+     ],
+     "ru": "Вы пра́вы."
+    }
+   ]
+  },
+  {
+   "id": "u22",
+   "title": "Reflexive verbs and daily routine",
+   "level": "A2",
+   "basedOn": "Potapova lessons 47, 49; Szczepanska ch.7 (everyday activities); Fourman lesson 29",
+   "explain": [
+    "Reflexive verbs end in -ся after a consonant and -сь after a vowel: занима́юсь, занима́ешься.",
+    "-ся can mean 'oneself' (одева́ться), 'each other' (встреча́ться) or nothing obvious (смея́ться, нра́виться).",
+    "-ться and -тся are both said 'tsa'.",
+    "учи́ться = be a student / study somewhere; изуча́ть + accusative = study a subject; занима́ться = do homework, sport, etc.",
+    "Routine verbs: просыпа́ться, встава́ть (встаю́), умыва́ться, одева́ться, за́втракать, обе́дать, у́жинать, ложи́ться спать.",
+    "Things can 'start' and 'end' themselves: Фильм начина́ется. Уро́к конча́ется."
+   ],
+   "tables": [
+    {
+     "caption": "занима́ться / учи́ться",
+     "head": [
+      "Person",
+      "занима́ться",
+      "учи́ться"
+     ],
+     "rows": [
+      [
+       "я",
+       "занима́юсь",
+       "учу́сь"
+      ],
+      [
+       "ты",
+       "занима́ешься",
+       "у́чишься"
+      ],
+      [
+       "он / она́",
+       "занима́ется",
+       "у́чится"
+      ],
+      [
+       "мы",
+       "занима́емся",
+       "у́чимся"
+      ],
+      [
+       "вы",
+       "занима́етесь",
+       "у́читесь"
+      ],
+      [
+       "они́",
+       "занима́ются",
+       "у́чатся"
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "ru": "просыпа́ться",
+     "en": "to wake up"
+    },
+    {
+     "ru": "встава́ть",
+     "en": "to get up"
+    },
+    {
+     "ru": "умыва́ться",
+     "en": "to wash (face)"
+    },
+    {
+     "ru": "одева́ться",
+     "en": "to get dressed"
+    },
+    {
+     "ru": "за́втракать",
+     "en": "to have breakfast"
+    },
+    {
+     "ru": "обе́дать",
+     "en": "to have lunch"
+    },
+    {
+     "ru": "у́жинать",
+     "en": "to have dinner"
+    },
+    {
+     "ru": "ложи́ться спать",
+     "en": "to go to bed"
+    },
+    {
+     "ru": "начина́ться",
+     "en": "to begin"
+    },
+    {
+     "ru": "конча́ться",
+     "en": "to end"
+    },
+    {
+     "ru": "встреча́ться",
+     "en": "to meet"
+    },
+    {
+     "ru": "называ́ться",
+     "en": "to be called"
+    },
+    {
+     "ru": "смея́ться",
+     "en": "to laugh"
+    },
+    {
+     "ru": "изуча́ть",
+     "en": "to study (a subject)"
+    }
+   ],
+   "drills": [
+    {
+     "type": "fill",
+     "ru": "Я ___ в семь часо́в.",
+     "hint": "просыпа́ться",
+     "answer": [
+      "просыпа́юсь"
+     ],
+     "en": "I wake up at seven."
+    },
+    {
+     "type": "fill",
+     "ru": "Ты ___ спо́ртом?",
+     "hint": "занима́ться",
+     "answer": [
+      "занима́ешься"
+     ],
+     "en": "Do you play sport?"
+    },
+    {
+     "type": "fill",
+     "ru": "Она́ ___ в университе́те.",
+     "hint": "учи́ться",
+     "answer": [
+      "у́чится"
+     ],
+     "en": "She studies at university."
+    },
+    {
+     "type": "fill",
+     "ru": "Мы ___ в кафе́.",
+     "hint": "встреча́ться",
+     "answer": [
+      "встреча́емся"
+     ],
+     "en": "We meet at a cafe."
+    },
+    {
+     "type": "fill",
+     "ru": "Фильм ___ в во́семь.",
+     "hint": "начина́ться",
+     "answer": [
+      "начина́ется"
+     ],
+     "en": "The film starts at eight."
+    },
+    {
+     "type": "fill",
+     "ru": "Как ___ э́та у́лица?",
+     "hint": "называ́ться",
+     "answer": [
+      "называ́ется"
+     ],
+     "en": "What is this street called?"
+    },
+    {
+     "type": "fill",
+     "ru": "Они́ ___ и иду́т на рабо́ту.",
+     "hint": "одева́ться",
+     "answer": [
+      "одева́ются"
+     ],
+     "en": "They get dressed and go to work."
+    },
+    {
+     "type": "fill",
+     "ru": "Вчера́ я ___ спать по́здно. (man)",
+     "hint": "ложи́ться",
+     "answer": [
+      "ложи́лся"
+     ],
+     "en": "Yesterday I went to bed late."
+    },
+    {
+     "type": "fill",
+     "ru": "Уро́к ___ в два часа́.",
+     "hint": "конча́ться",
+     "answer": [
+      "конча́ется"
+     ],
+     "en": "The lesson ends at two."
+    },
+    {
+     "type": "fill",
+     "ru": "Когда́ ты ___?",
+     "hint": "у́жинать",
+     "answer": [
+      "у́жинаешь"
+     ],
+     "en": "When do you have dinner?"
+    },
+    {
+     "type": "choose",
+     "ru": "Я ___ ру́сский язы́к.",
+     "options": [
+      "изуча́ю",
+      "учу́сь"
+     ],
+     "answer": "изуча́ю",
+     "en": "I'm studying Russian."
+    },
+    {
+     "type": "choose",
+     "ru": "Я ___ в шко́ле.",
+     "options": [
+      "изуча́ю",
+      "учу́сь"
+     ],
+     "answer": "учу́сь",
+     "en": "I go to school."
+    },
+    {
+     "type": "choose",
+     "ru": "Де́ти ___.",
+     "options": [
+      "смею́тся",
+      "смеётся",
+      "смея́ться"
+     ],
+     "answer": "смею́тся",
+     "en": "The children are laughing."
+    },
+    {
+     "type": "translate",
+     "en": "I get up at seven.",
+     "answer": [
+      "Я встаю́ в семь часо́в.",
+      "Я встаю́ в семь."
+     ],
+     "ru": "Я встаю́ в семь часо́в."
+    },
+    {
+     "type": "translate",
+     "en": "Where do you study? (ты)",
+     "answer": [
+      "Где ты у́чишься?"
+     ],
+     "ru": "Где ты у́чишься?"
+    },
+    {
+     "type": "translate",
+     "en": "What is this street called?",
+     "answer": [
+      "Как называ́ется э́та у́лица?"
+     ],
+     "ru": "Как называ́ется э́та у́лица?"
+    }
+   ]
+  },
+  {
+   "id": "u23",
+   "title": "Prefixed verbs of motion",
+   "level": "B1",
+   "basedOn": "Szczepanska ch.15; Potapova lessons 40, 42; Fourman lessons 32, 33",
+   "explain": [
+    "Prefixes add direction: при- arrive, у- leave, в(о)- enter, вы- exit, пере- cross, под(о)- approach, про- pass.",
+    "Prefix + идти́ / е́хать = perfective: прийти́, уе́хать.",
+    "Prefix + ходи́ть / -езжа́ть = imperfective: приходи́ть, уезжа́ть.",
+    "Note the spelling: при- + идти́ = прийти́ (приду́, пришёл); у- + идти́ = уйти́ (уйду́, ушёл).",
+    "вы- takes the stress in perfectives: вы́йти, вы́шел.",
+    "Prepositions match: в/на + acc (into), из/с + gen (out of), к + dat (up to), от + gen (away from), че́рез + acc (across)."
+   ],
+   "tables": [
+    {
+     "caption": "Prefixes",
+     "head": [
+      "Prefix",
+      "Meaning",
+      "On foot (pf)",
+      "By transport (pf)"
+     ],
+     "rows": [
+      [
+       "при-",
+       "arrive",
+       "прийти́",
+       "прие́хать"
+      ],
+      [
+       "у-",
+       "leave",
+       "уйти́",
+       "уе́хать"
+      ],
+      [
+       "в(о)-",
+       "enter",
+       "войти́",
+       "въе́хать"
+      ],
+      [
+       "вы-",
+       "exit",
+       "вы́йти",
+       "вы́ехать"
+      ],
+      [
+       "пере-",
+       "cross",
+       "перейти́",
+       "перее́хать"
+      ],
+      [
+       "под(о)-",
+       "approach",
+       "подойти́",
+       "подъе́хать"
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "ru": "прийти́",
+     "en": "to arrive (on foot)"
+    },
+    {
+     "ru": "прие́хать",
+     "en": "to arrive (by transport)"
+    },
+    {
+     "ru": "уйти́",
+     "en": "to leave (on foot)"
+    },
+    {
+     "ru": "уе́хать",
+     "en": "to leave (by transport)"
+    },
+    {
+     "ru": "войти́",
+     "en": "to enter"
+    },
+    {
+     "ru": "вы́йти",
+     "en": "to go out"
+    },
+    {
+     "ru": "перейти́",
+     "en": "to cross"
+    },
+    {
+     "ru": "подойти́",
+     "en": "to approach"
+    },
+    {
+     "ru": "приходи́ть",
+     "en": "to come (regularly)"
+    },
+    {
+     "ru": "че́рез",
+     "en": "across/through"
+    },
+    {
+     "ru": "дверь",
+     "en": "door"
+    }
+   ],
+   "drills": [
+    {
+     "type": "fill",
+     "ru": "Он ___ домо́й в шесть.",
+     "hint": "прийти́ (past)",
+     "answer": [
+      "пришёл"
+     ],
+     "en": "He came home at six."
+    },
+    {
+     "type": "fill",
+     "ru": "Когда́ ты ___?",
+     "hint": "прийти́ (future)",
+     "answer": [
+      "придёшь"
+     ],
+     "en": "When will you come?"
+    },
+    {
+     "type": "fill",
+     "ru": "Она́ уже́ ___.",
+     "hint": "уйти́ (past)",
+     "answer": [
+      "ушла́"
+     ],
+     "en": "She has already left."
+    },
+    {
+     "type": "fill",
+     "ru": "___ в ко́мнату, пожа́луйста. (вы)",
+     "hint": "войти́",
+     "answer": [
+      "Войди́те",
+      "Входи́те"
+     ],
+     "en": "Come into the room, please."
+    },
+    {
+     "type": "fill",
+     "ru": "Мы ___ из до́ма в во́семь.",
+     "hint": "вы́йти (past)",
+     "answer": [
+      "вы́шли"
+     ],
+     "en": "We left the house at eight."
+    },
+    {
+     "type": "fill",
+     "ru": "Мы ___ у́лицу.",
+     "hint": "перейти́ (past)",
+     "answer": [
+      "перешли́"
+     ],
+     "en": "We crossed the street."
+    },
+    {
+     "type": "fill",
+     "ru": "За́втра к нам ___ ба́бушка.",
+     "hint": "прие́хать",
+     "answer": [
+      "прие́дет"
+     ],
+     "en": "Tomorrow grandma is coming to visit us."
+    },
+    {
+     "type": "choose",
+     "ru": "Он ___ к окну́.",
+     "options": [
+      "подошёл",
+      "ушёл",
+      "вы́шел"
+     ],
+     "answer": "подошёл",
+     "en": "He went up to the window."
+    },
+    {
+     "type": "choose",
+     "ru": "Ка́ждый день она́ ___ домо́й в пять.",
+     "options": [
+      "прихо́дит",
+      "придёт"
+     ],
+     "answer": "прихо́дит",
+     "en": "Every day she comes home at five."
+    },
+    {
+     "type": "choose",
+     "ru": "Мой брат ___ в Ло́ндон.",
+     "options": [
+      "уе́хал",
+      "ушёл"
+     ],
+     "answer": "уе́хал",
+     "en": "My brother has left for London."
+    },
+    {
+     "type": "choose",
+     "ru": "Он вы́шел ___ ко́мнаты.",
+     "options": [
+      "из",
+      "в",
+      "к"
+     ],
+     "answer": "из",
+     "en": "He went out of the room."
+    },
+    {
+     "type": "choose",
+     "ru": "Мы подошли́ ___ две́ри.",
+     "options": [
+      "к",
+      "из",
+      "в"
+     ],
+     "answer": "к",
+     "en": "We went up to the door."
+    },
+    {
+     "type": "translate",
+     "en": "Come in! (вы)",
+     "answer": [
+      "Входи́те!",
+      "Войди́те!"
+     ],
+     "ru": "Входи́те!"
+    },
+    {
+     "type": "translate",
+     "en": "When will you arrive? (вы, by transport)",
+     "answer": [
+      "Когда́ вы прие́дете?"
+     ],
+     "ru": "Когда́ вы прие́дете?"
+    },
+    {
+     "type": "translate",
+     "en": "He has left. (on foot)",
+     "answer": [
+      "Он ушёл."
+     ],
+     "ru": "Он ушёл."
+    },
+    {
+     "type": "translate",
+     "en": "We crossed the street.",
+     "answer": [
+      "Мы перешли́ у́лицу.",
+      "Мы перешли́ че́рез у́лицу."
+     ],
+     "ru": "Мы перешли́ у́лицу."
+    }
+   ]
+  },
+  {
+   "id": "u24",
+   "title": "Plural cases and the six cases together",
+   "level": "B1",
+   "basedOn": "Szczepanska ch.16, ch.17 (overview); Potapova lesson 50 (cases with prepositions, summary); Fourman lessons 5, 22, 30, 31",
+   "explain": [
+    "Plural endings are the same for all genders: prepositional -ах/-ях, dative -ам/-ям, instrumental -ами/-ями.",
+    "Adjectives: -ых/-их (prepositional), -ым/-им (dative), -ыми/-ими (instrumental).",
+    "Learn: детьми́, людьми́ (instrumental).",
+    "Six cases, six questions: кто/что, кого́/что, кого́/чего́, кому́/чему́, кем/чем, о ком/о чём.",
+    "Choose the case from the verb or preposition, then the ending from the noun's type.",
+    "Next steps after this unit: participles (чита́ющий, прочи́танный) and gerunds (чита́я) appear mostly in writing — learn to recognise them through reading."
+   ],
+   "tables": [
+    {
+     "caption": "Plural endings",
+     "head": [
+      "Case",
+      "Noun",
+      "Adjective",
+      "Example"
+     ],
+     "rows": [
+      [
+       "Prepositional",
+       "-ах / -ях",
+       "-ых / -их",
+       "в больши́х города́х"
+      ],
+      [
+       "Dative",
+       "-ам / -ям",
+       "-ым / -им",
+       "но́вым студе́нтам"
+      ],
+      [
+       "Instrumental",
+       "-ами / -ями",
+       "-ыми / -ими",
+       "с хоро́шими друзья́ми"
+      ]
+     ]
+    },
+    {
+     "caption": "Case questions",
+     "head": [
+      "Case",
+      "People",
+      "Things",
+      "Main uses"
+     ],
+     "rows": [
+      [
+       "Nominative",
+       "кто",
+       "что",
+       "subject"
+      ],
+      [
+       "Accusative",
+       "кого́",
+       "что",
+       "object; в/на + direction"
+      ],
+      [
+       "Genitive",
+       "кого́",
+       "чего́",
+       "of; нет; numbers 2+; из, у, без"
+      ],
+      [
+       "Dative",
+       "кому́",
+       "чему́",
+       "to someone; к, по; age; нра́виться"
+      ],
+      [
+       "Instrumental",
+       "кем",
+       "чем",
+       "with; by means of; jobs"
+      ],
+      [
+       "Prepositional",
+       "о ком",
+       "о чём",
+       "в/на location; о"
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "ru": "роди́тели",
+     "en": "parents"
+    },
+    {
+     "ru": "го́ры",
+     "en": "mountains"
+    },
+    {
+     "ru": "фи́льмы",
+     "en": "films"
+    },
+    {
+     "ru": "пода́рки",
+     "en": "presents"
+    },
+    {
+     "ru": "разгова́ривать",
+     "en": "to talk"
+    },
+    {
+     "ru": "познако́миться",
+     "en": "to get to know"
+    },
+    {
+     "ru": "помога́ть",
+     "en": "to help"
+    },
+    {
+     "ru": "ду́мать",
+     "en": "to think"
+    },
+    {
+     "ru": "кого́",
+     "en": "whom"
+    },
+    {
+     "ru": "кому́",
+     "en": "to whom"
+    },
+    {
+     "ru": "кем",
+     "en": "by/with whom"
+    },
+    {
+     "ru": "ком",
+     "en": "whom (prep.)"
+    }
+   ],
+   "drills": [
+    {
+     "type": "fill",
+     "ru": "Мы говори́ли о ___.",
+     "hint": "фи́льмы",
+     "answer": [
+      "фи́льмах"
+     ],
+     "en": "We talked about films."
+    },
+    {
+     "type": "fill",
+     "ru": "Я звоню́ ___.",
+     "hint": "друзья́",
+     "answer": [
+      "друзья́м"
+     ],
+     "en": "I'm phoning my friends."
+    },
+    {
+     "type": "fill",
+     "ru": "Она́ гуля́ет с ___.",
+     "hint": "де́ти",
+     "answer": [
+      "детьми́"
+     ],
+     "en": "She is out walking with the children."
+    },
+    {
+     "type": "fill",
+     "ru": "В ___ мно́го люде́й.",
+     "hint": "города́",
+     "answer": [
+      "города́х"
+     ],
+     "en": "There are a lot of people in cities."
+    },
+    {
+     "type": "fill",
+     "ru": "Мы ходи́ли по ___.",
+     "hint": "у́лицы",
+     "answer": [
+      "у́лицам"
+     ],
+     "en": "We walked along the streets."
+    },
+    {
+     "type": "fill",
+     "ru": "Я познако́мился с ___ студе́нтами.",
+     "hint": "но́вый",
+     "answer": [
+      "но́выми"
+     ],
+     "en": "I met the new students."
+    },
+    {
+     "type": "fill",
+     "ru": "Он пи́шет ___.",
+     "hint": "роди́тели",
+     "answer": [
+      "роди́телям"
+     ],
+     "en": "He writes to his parents."
+    },
+    {
+     "type": "fill",
+     "ru": "Они́ живу́т в ___.",
+     "hint": "го́ры",
+     "answer": [
+      "гора́х"
+     ],
+     "en": "They live in the mountains."
+    },
+    {
+     "type": "choose",
+     "ru": "Учи́тель говори́т со ___.",
+     "options": [
+      "студе́нты",
+      "студе́нтами",
+      "студе́нтам"
+     ],
+     "answer": "студе́нтами",
+     "en": "The teacher is talking with the students."
+    },
+    {
+     "type": "choose",
+     "ru": "Пода́рки ___.",
+     "options": [
+      "де́ти",
+      "де́тям",
+      "детьми́"
+     ],
+     "answer": "де́тям",
+     "en": "Presents for the children."
+    },
+    {
+     "type": "choose",
+     "ru": "Мы ду́маем о ___.",
+     "options": [
+      "роди́телях",
+      "роди́телям",
+      "роди́телями"
+     ],
+     "answer": "роди́телях",
+     "en": "We're thinking about our parents."
+    },
+    {
+     "type": "choose",
+     "ru": "О ___ вы говори́те?",
+     "options": [
+      "кто",
+      "ком",
+      "кого́"
+     ],
+     "answer": "ком",
+     "en": "Who are you talking about?"
+    },
+    {
+     "type": "choose",
+     "ru": "___ вы ви́дели?",
+     "options": [
+      "Кто",
+      "Кого́",
+      "Кому́"
+     ],
+     "answer": "Кого́",
+     "en": "Whom did you see?"
+    },
+    {
+     "type": "choose",
+     "ru": "___ ты пи́шешь? — Ру́чкой.",
+     "options": [
+      "Чем",
+      "Что",
+      "Чего́"
+     ],
+     "answer": "Чем",
+     "en": "What are you writing with? — A pen."
+    },
+    {
+     "type": "translate",
+     "en": "I'm talking with friends.",
+     "answer": [
+      "Я говорю́ с друзья́ми.",
+      "Я разгова́риваю с друзья́ми."
+     ],
+     "ru": "Я говорю́ с друзья́ми."
+    },
+    {
+     "type": "translate",
+     "en": "We help the children.",
+     "answer": [
+      "Мы помога́ем де́тям."
+     ],
+     "ru": "Мы помога́ем де́тям."
+    },
+    {
+     "type": "translate",
+     "en": "In big cities.",
+     "answer": [
+      "В больши́х города́х."
+     ],
+     "ru": "В больши́х города́х."
+    }
+   ]
+  }
+ ]
+}
