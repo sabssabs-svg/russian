@@ -337,6 +337,32 @@
   const mins = (d, m) => Math.floor(((P.time[d] || {})[m] || 0) / 60);
 
   /* ---------- Speech out ---------- */
+  /* ---------- Recorded clips (standalone build ships data/audio) ---------- */
+  const Clips = {
+    set: null, a: null,
+    key(t) {   // two 32-bit FNV-1a hashes of the UTF-8 text; matches build/make_audio.py
+      const b = new TextEncoder().encode(t); let h1 = 0x811c9dc5, h2 = 0x2b992ddf;
+      for (const x of b) { h1 = Math.imul(h1 ^ x, 16777619) >>> 0; h2 = Math.imul(h2 ^ x, 16777619) >>> 0; }
+      return h1.toString(16).padStart(8, '0') + h2.toString(16).padStart(8, '0');
+    },
+    async init() { try { const r = await fetch('data/audio/index.json'); if (r.ok) this.set = new Set(await r.json()); } catch (e) {} Diag.log('recorded clips: ' + (this.set ? this.set.size : 'none')); },
+    has(lines) { return !!this.set && lines.every(l => this.set.has(this.key(l))); },
+    stop() { if (this.a) { try { this.a.pause(); } catch (e) {} this.a = null; } },
+    play(lines, onLine, rate, isCurrent) {
+      return new Promise(res => {
+        let i = 0;
+        const next = () => {
+          if (!isCurrent() || i >= lines.length) return res();
+          const a = new Audio('data/audio/' + this.key(lines[i]) + '.mp3'); this.a = a;
+          a.playbackRate = rate; onLine && onLine(i);
+          a.onended = () => { i++; next(); };
+          a.onerror = () => { Diag.log('clip error: ' + lines[i].slice(0, 30)); res('err'); };
+          a.play().then(() => Diag.log('clip play: ' + lines[i].slice(0, 30))).catch(e => { Diag.log('clip blocked: ' + e.name); res('err'); });
+        };
+        next();
+      });
+    }
+  };
   const Voice = {
     t: null, cb: null, seq: 0, ruVoice: null, mode: '', lastKey: '', lastAt: 0,
     async init() {
@@ -352,7 +378,7 @@
     },
     rate() { return SET.slow ? 0.75 : (state.rate || 1); },
     useClaude() { return !!this.t && (SET.claudeVoice || !this.ruVoice); },
-    stop() { this.seq++; this.busy(null); try { this.t && this.mode === 'claude' && this.t.stop(); } catch (e) {} try { window.speechSynthesis && speechSynthesis.cancel(); } catch (e) {} this.mode = ''; },
+    stop() { this.seq++; this.busy(null); Clips.stop(); try { this.t && this.mode === 'claude' && this.t.stop(); } catch (e) {} try { window.speechSynthesis && speechSynthesis.cancel(); } catch (e) {} this.mode = ''; },
     // Mark the element being spoken so a slow start is visible
     busy(el) { if (this.el) this.el.classList.remove('speaking'); this.el = el || null; if (el) el.classList.add('speaking'); },
     // lines: array of strings. onLine(i) fires as each starts. el: element to mark. Resolves when finished.
@@ -365,6 +391,12 @@
       this.lastKey = key; this.lastAt = now;
       const my = ++this.seq; this.cb = onLine || null; this.busy(el);
       const done = () => { if (my === this.seq) this.busy(null); };
+      if (!SET.claudeVoice && Clips.has(lines)) {
+        try { window.speechSynthesis && speechSynthesis.cancel(); } catch (e) {} Clips.stop();
+        this.mode = 'clip';
+        const r = await Clips.play(lines, onLine, this.rate(), () => my === this.seq);
+        if (r !== 'err' || my !== this.seq) return done();
+      }
       if (this.useClaude()) {
         try { window.speechSynthesis && speechSynthesis.cancel(); } catch (e) {}
         this.mode = 'claude';
@@ -428,6 +460,7 @@
       ['Running as', STANDALONE ? (matchMedia('(display-mode: standalone)').matches ? 'installed app' : 'website') : 'inside Claude'],
       ['Phone voices', vs.length ? vs.length + ' in total' : 'none reported yet'],
       ['Russian voices', ru.length ? ru.map(v => v.name + ' (' + v.lang + (v.localService ? ', on device' : ', online') + ')').join('; ') : 'NONE'],
+      ['Recorded clips', Clips.set ? Clips.set.size + ' (used first)' : 'none'],
       ['Voice used', Voice.useClaude() ? 'Claude voice' : (Voice.ruVoice ? Voice.ruVoice.name : 'none')],
       ['Speech recognition', Ear.dict ? 'Claude dictation' : (Ear.SR ? 'Chrome recogniser' : 'not available')],
       ['Browser', navigator.userAgent.replace(/^Mozilla\/5\.0 /, '')]
@@ -1412,7 +1445,7 @@
     if (!MODES.some(m => m[0] === state.mode)) state.mode = 'today';
     buildSettings(); applySettings(); render();
     if (STANDALONE && 'serviceWorker' in navigator) { try { navigator.serviceWorker.register('sw.js'); } catch (e) {} }
-    Voice.init(); Ear.init().then(() => { if (!Ear.dict) return; if (state.mode === 'speaking') spkDraw(); else if (state.mode !== 'alphabet' || state.alpha.score === 0) render(); }); cloudInit();
+    Clips.init(); Voice.init(); Ear.init().then(() => { if (!Ear.dict) return; if (state.mode === 'speaking') spkDraw(); else if (state.mode !== 'alphabet' || state.alpha.score === 0) render(); }); cloudInit();
   }
   boot();
   window.RU = { state, P, SET, DATA, Voice, Ear, render, setMode, typeChar };
