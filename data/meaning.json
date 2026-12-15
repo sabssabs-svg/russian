@@ -338,8 +338,8 @@
      "ru": "Дом сестры́ бли́зко.",
      "question": "What is close?",
      "options": [
-      "The sister's house",
-      "The sister"
+      "The sister",
+      "The sister's house"
      ],
      "answer": "The sister's house",
      "en": "My sister's house is close."
@@ -348,8 +348,8 @@
      "ru": "У Ни́ны нет соба́ки.",
      "question": "Does Nina have a dog?",
      "options": [
-      "No",
-      "Yes"
+      "Yes",
+      "No"
      ],
      "answer": "No",
      "en": "Nina hasn't got a dog."
@@ -378,8 +378,8 @@
      "ru": "Здесь ма́ма.",
      "question": "Is Mum here?",
      "options": [
-      "Yes",
-      "No"
+      "No",
+      "Yes"
      ],
      "answer": "Yes",
      "en": "Mum is here."
@@ -388,8 +388,8 @@
      "ru": "Я не ви́жу авто́буса.",
      "question": "Can you see the bus?",
      "options": [
-      "No",
-      "Yes"
+      "Yes",
+      "No"
      ],
      "answer": "No",
      "en": "I can't see the bus."
@@ -438,9 +438,9 @@
      "ru": "У меня́ нет вре́мени.",
      "question": "What is missing?",
      "options": [
-      "Me",
+      "Time",
       "Money",
-      "Time"
+      "Me"
      ],
      "answer": "Time",
      "en": "I haven't got time."
@@ -460,8 +460,8 @@
      "ru": "Ма́ме сын дал цветы́.",
      "question": "Who got the flowers?",
      "options": [
-      "The son",
-      "Mum"
+      "Mum",
+      "The son"
      ],
      "answer": "Mum",
      "en": "The son gave Mum flowers."
@@ -470,8 +470,8 @@
      "ru": "Сы́ну ма́ма дала́ кни́гу.",
      "question": "Who got the book?",
      "options": [
-      "Mum",
-      "The son"
+      "The son",
+      "Mum"
      ],
      "answer": "The son",
      "en": "Mum gave her son a book."
@@ -490,8 +490,8 @@
      "ru": "Сестре́ звони́т брат.",
      "question": "Who is making the call?",
      "options": [
-      "The brother",
-      "The sister"
+      "The sister",
+      "The brother"
      ],
      "answer": "The brother",
      "en": "The brother is phoning his sister."
@@ -500,8 +500,8 @@
      "ru": "Учи́телю Ма́ша написа́ла письмо́.",
      "question": "Who wrote the letter?",
      "options": [
-      "Masha",
-      "The teacher"
+      "The teacher",
+      "Masha"
      ],
      "answer": "Masha",
      "en": "Masha wrote a letter to the teacher."
@@ -510,8 +510,8 @@
      "ru": "Ива́ну помога́ет Оле́г.",
      "question": "Who needs help?",
      "options": [
-      "Ivan",
-      "Oleg"
+      "Oleg",
+      "Ivan"
      ],
      "answer": "Ivan",
      "en": "Oleg is helping Ivan."
@@ -520,8 +520,8 @@
      "ru": "Ива́н помога́ет Оле́гу.",
      "question": "Who needs help?",
      "options": [
-      "Oleg",
-      "Ivan"
+      "Ivan",
+      "Oleg"
      ],
      "answer": "Oleg",
      "en": "Ivan is helping Oleg."
@@ -550,8 +550,8 @@
      "ru": "Ей он подари́л кольцо́.",
      "question": "Who got the ring?",
      "options": [
-      "He",
-      "She"
+      "She",
+      "He"
      ],
      "answer": "She",
      "en": "He gave her a ring."
@@ -560,8 +560,8 @@
      "ru": "Дя́де А́нна купи́ла пода́рок.",
      "question": "Who will receive the present?",
      "options": [
-      "Anna",
-      "The uncle"
+      "The uncle",
+      "Anna"
      ],
      "answer": "The uncle",
      "en": "Anna bought a present for her uncle."
@@ -570,8 +570,8 @@
      "ru": "Де́тям ба́бушка чита́ет ска́зку.",
      "question": "Who is listening?",
      "options": [
-      "Grandma",
-      "The children"
+      "The children",
+      "Grandma"
      ],
      "answer": "The children",
      "en": "Grandma is reading the children a fairy tale."
@@ -601,9 +601,9 @@
      "ru": "Мне хо́лодно.",
      "question": "Who is cold?",
      "options": [
-      "I am",
+      "Someone else",
       "The room is",
-      "Someone else"
+      "I am"
      ],
      "answer": "I am",
      "en": "I'm cold."
@@ -612,8 +612,8 @@
      "ru": "Ему́ ску́чно.",
      "question": "How does he feel?",
      "options": [
-      "Bored",
-      "Boring to others"
+      "Boring to others",
+      "Bored"
      ],
      "answer": "Bored",
      "en": "He's bored."
@@ -632,8 +632,8 @@
      "ru": "Ива́ну нра́вится ма́ма.",
      "question": "Who likes whom?",
      "options": [
-      "Ivan likes Mum.",
-      "Mum likes Ivan."
+      "Mum likes Ivan.",
+      "Ivan likes Mum."
      ],
      "answer": "Ivan likes Mum.",
      "en": "Ivan likes Mum."
@@ -652,8 +652,8 @@
      "ru": "Нам ну́жно идти́.",
      "question": "Who has to go?",
      "options": [
-      "Someone needs us",
-      "We do"
+      "We do",
+      "Someone needs us"
      ],
      "answer": "We do",
      "en": "We have to go."
@@ -672,8 +672,8 @@
      "ru": "Де́тям ве́село.",
      "question": "How are the children?",
      "options": [
-      "Having fun",
-      "Making others laugh"
+      "Making others laugh",
+      "Having fun"
      ],
      "answer": "Having fun",
      "en": "The children are having fun."
@@ -682,8 +682,8 @@
      "ru": "Сестре́ пло́хо.",
      "question": "Who is unwell?",
      "options": [
-      "Someone treated her badly",
-      "The sister"
+      "The sister",
+      "Someone treated her badly"
      ],
      "answer": "The sister",
      "en": "My sister feels unwell."
@@ -702,8 +702,8 @@
      "ru": "Отцу́ на́до рабо́тать.",
      "question": "Who must work?",
      "options": [
-      "Someone, for Father",
-      "Father"
+      "Father",
+      "Someone, for Father"
      ],
      "answer": "Father",
      "en": "Father has to work."
@@ -713,8 +713,8 @@
      "question": "What is said to you?",
      "options": [
       "You may come in.",
-      "You can't come in.",
-      "You must come in."
+      "You must come in.",
+      "You can't come in."
      ],
      "answer": "You may come in.",
      "en": "You may come in."
@@ -784,8 +784,8 @@
      "ru": "Он е́дет на рабо́ту.",
      "question": "What is he doing?",
      "options": [
-      "He is going to work.",
-      "He is at work."
+      "He is at work.",
+      "He is going to work."
      ],
      "answer": "He is going to work.",
      "en": "He's going to work."
@@ -794,8 +794,8 @@
      "ru": "Кни́га на столе́.",
      "question": "Is the book moving?",
      "options": [
-      "No, it is lying on the table",
-      "Yes, someone is putting it there"
+      "Yes, someone is putting it there",
+      "No, it is lying on the table"
      ],
      "answer": "No, it is lying on the table",
      "en": "The book is on the table."
@@ -824,8 +824,8 @@
      "ru": "Мы е́дем в Москву́.",
      "question": "Where are we?",
      "options": [
-      "In Moscow",
-      "On our way to Moscow"
+      "On our way to Moscow",
+      "In Moscow"
      ],
      "answer": "On our way to Moscow",
      "en": "We're going to Moscow."
@@ -834,8 +834,8 @@
      "ru": "Ты был в теа́тре?",
      "question": "What is being asked?",
      "options": [
-      "Are you going to the theatre?",
-      "Have you been to the theatre?"
+      "Have you been to the theatre?",
+      "Are you going to the theatre?"
      ],
      "answer": "Have you been to the theatre?",
      "en": "Were you at the theatre?"
@@ -854,8 +854,8 @@
      "ru": "Ко́шка под крова́тью.",
      "question": "Is the cat moving?",
      "options": [
-      "No, it is under the bed",
-      "It is crawling under the bed"
+      "It is crawling under the bed",
+      "No, it is under the bed"
      ],
      "answer": "No, it is under the bed",
      "en": "The cat is under the bed."
@@ -874,8 +874,8 @@
      "ru": "Я живу́ в Австра́лии.",
      "question": "Live where?",
      "options": [
-      "To Australia",
-      "In Australia"
+      "In Australia",
+      "To Australia"
      ],
      "answer": "In Australia",
      "en": "I live in Australia."
@@ -905,8 +905,8 @@
      "ru": "Он пошёл за хле́бом.",
      "question": "Why did he go out?",
      "options": [
-      "To fetch bread",
-      "Behind the bread"
+      "Behind the bread",
+      "To fetch bread"
      ],
      "answer": "To fetch bread",
      "en": "He's gone out for bread."
@@ -925,8 +925,8 @@
      "ru": "Маши́на за до́мом.",
      "question": "Where is the car?",
      "options": [
-      "Behind the house",
-      "Going behind the house"
+      "Going behind the house",
+      "Behind the house"
      ],
      "answer": "Behind the house",
      "en": "The car is behind the house."
@@ -935,8 +935,8 @@
      "ru": "Он поста́вил маши́ну за дом.",
      "question": "Where did the car go?",
      "options": [
-      "Behind the house (he moved it there)",
-      "It stayed in front"
+      "It stayed in front",
+      "Behind the house (he moved it there)"
      ],
      "answer": "Behind the house (he moved it there)",
      "en": "He parked the car behind the house."
@@ -965,8 +965,8 @@
      "ru": "Он прие́хал из Ло́ндона.",
      "question": "Is he in London now?",
      "options": [
-      "No, he came from London",
-      "Yes"
+      "Yes",
+      "No, he came from London"
      ],
      "answer": "No, he came from London",
      "en": "He has come from London."
@@ -1046,8 +1046,8 @@
      "ru": "Он чита́л кни́гу.",
      "question": "Did he finish the book?",
      "options": [
-      "Yes",
-      "We don't know: he was reading it"
+      "We don't know: he was reading it",
+      "Yes"
      ],
      "answer": "We don't know: he was reading it",
      "en": "He was reading the book."
@@ -1066,8 +1066,8 @@
      "ru": "Ма́ша писа́ла письмо́.",
      "question": "Is the letter ready?",
      "options": [
-      "Not stated: she was busy writing it",
-      "Yes"
+      "Yes",
+      "Not stated: she was busy writing it"
      ],
      "answer": "Not stated: she was busy writing it",
      "en": "Masha was writing a letter."
@@ -1086,8 +1086,8 @@
      "ru": "Мы ужи́нали, когда́ он позвони́л.",
      "question": "What happened during dinner?",
      "options": [
-      "We finished dinner",
-      "He phoned"
+      "He phoned",
+      "We finished dinner"
      ],
      "answer": "He phoned",
      "en": "We were having dinner when he phoned."
@@ -1126,8 +1126,8 @@
      "ru": "Он пил ко́фе и чита́л газе́ту.",
      "question": "Were the two actions at the same time?",
      "options": [
-      "Yes",
-      "No, one after the other"
+      "No, one after the other",
+      "Yes"
      ],
      "answer": "Yes",
      "en": "He was drinking coffee and reading the paper."
@@ -1136,8 +1136,8 @@
      "ru": "Он вы́пил ко́фе и прочита́л газе́ту.",
      "question": "Were the two actions at the same time?",
      "options": [
-      "No, one after the other",
-      "Yes"
+      "Yes",
+      "No, one after the other"
      ],
      "answer": "No, one after the other",
      "en": "He drank his coffee, then read the paper."
@@ -1156,8 +1156,8 @@
      "ru": "Мы стро́или дом три го́да.",
      "question": "Is the house finished?",
      "options": [
-      "Not stated",
-      "Yes"
+      "Yes",
+      "Not stated"
      ],
      "answer": "Not stated",
      "en": "We were building the house for three years."
@@ -1166,8 +1166,8 @@
      "ru": "Мы постро́или дом.",
      "question": "Is the house finished?",
      "options": [
-      "Yes",
-      "Not stated"
+      "Not stated",
+      "Yes"
      ],
      "answer": "Yes",
      "en": "We have built the house."
@@ -1197,8 +1197,8 @@
      "ru": "Он звони́л ма́ме ка́ждый день.",
      "question": "How many times did he phone?",
      "options": [
-      "Many times",
-      "Once"
+      "Once",
+      "Many times"
      ],
      "answer": "Many times",
      "en": "He phoned his mum every day."
@@ -1207,8 +1207,8 @@
      "ru": "Он позвони́л ма́ме.",
      "question": "How many times did he phone?",
      "options": [
-      "Once",
-      "Many times"
+      "Many times",
+      "Once"
      ],
      "answer": "Once",
      "en": "He phoned his mum."
@@ -1267,8 +1267,8 @@
      "ru": "Вдруг он засмея́лся.",
      "question": "What happened?",
      "options": [
-      "He suddenly laughed once",
-      "He laughed every day"
+      "He laughed every day",
+      "He suddenly laughed once"
      ],
      "answer": "He suddenly laughed once",
      "en": "Suddenly he laughed."
@@ -1307,8 +1307,8 @@
      "ru": "Я тебе́ напишу́.",
      "question": "What does напишу́ describe?",
      "options": [
-      "One letter I will write",
-      "Something I do often"
+      "Something I do often",
+      "One letter I will write"
      ],
      "answer": "One letter I will write",
      "en": "I'll write to you."
@@ -1398,8 +1398,8 @@
      "ru": "Мы напи́шем, когда́ прие́дем.",
      "question": "How many messages?",
      "options": [
-      "One every day",
-      "One, on arrival"
+      "One, on arrival",
+      "One every day"
      ],
      "answer": "One, on arrival",
      "en": "We'll write when we arrive."
@@ -1408,8 +1408,8 @@
      "ru": "Я позвоню́ ве́чером.",
      "question": "Present or future?",
      "options": [
-      "Present",
-      "Future"
+      "Future",
+      "Present"
      ],
      "answer": "Future",
      "en": "I'll ring in the evening."
@@ -1490,8 +1490,8 @@
      "ru": "Сади́тесь, пожа́луйста.",
      "question": "What is the speaker doing?",
      "options": [
-      "Inviting you to sit",
-      "Telling you off for sitting"
+      "Telling you off for sitting",
+      "Inviting you to sit"
      ],
      "answer": "Inviting you to sit",
      "en": "Please, have a seat."
@@ -1500,8 +1500,8 @@
      "ru": "Закро́йте дверь, пожа́луйста.",
      "question": "What is wanted?",
      "options": [
-      "Keep closing doors",
-      "The door shut, once"
+      "The door shut, once",
+      "Keep closing doors"
      ],
      "answer": "The door shut, once",
      "en": "Close the door, please."
@@ -1510,8 +1510,8 @@
      "ru": "Не закрыва́йте дверь.",
      "question": "Should you close the door?",
      "options": [
-      "No",
-      "Yes"
+      "Yes",
+      "No"
      ],
      "answer": "No",
      "en": "Don't close the door."
@@ -1520,8 +1520,8 @@
      "ru": "Не упади́!",
      "question": "What is this?",
      "options": [
-      "A warning: careful, you might fall",
-      "An order not to sit"
+      "An order not to sit",
+      "A warning: careful, you might fall"
      ],
      "answer": "A warning: careful, you might fall",
      "en": "Don't fall!"
@@ -1530,8 +1530,8 @@
      "ru": "Не забу́дь ключи́!",
      "question": "What is this?",
      "options": [
-      "A reminder not to forget the keys",
-      "A request to find the keys"
+      "A request to find the keys",
+      "A reminder not to forget the keys"
      ],
      "answer": "A reminder not to forget the keys",
      "en": "Don't forget your keys!"
@@ -1570,8 +1570,8 @@
      "ru": "Не говори́ ему́.",
      "question": "Should you tell him?",
      "options": [
-      "No",
-      "Yes"
+      "Yes",
+      "No"
      ],
      "answer": "No",
      "en": "Don't tell him."
@@ -1580,8 +1580,8 @@
      "ru": "Позвони́ мне за́втра.",
      "question": "How many calls?",
      "options": [
-      "One",
-      "Every day"
+      "Every day",
+      "One"
      ],
      "answer": "One",
      "en": "Ring me tomorrow."
@@ -1590,8 +1590,8 @@
      "ru": "Звони́ мне ча́ще!",
      "question": "How many calls?",
      "options": [
-      "More often, repeatedly",
-      "Just one"
+      "Just one",
+      "More often, repeatedly"
      ],
      "answer": "More often, repeatedly",
      "en": "Ring me more often!"
@@ -1600,8 +1600,8 @@
      "ru": "Возьми́те, пожа́луйста.",
      "question": "What is the speaker doing?",
      "options": [
-      "Asking you to return something",
-      "Handing you something"
+      "Handing you something",
+      "Asking you to return something"
      ],
      "answer": "Handing you something",
      "en": "Here you are, take it."
@@ -1671,8 +1671,8 @@
      "ru": "Ты чита́л «А́нну Каре́нину»?",
      "question": "What is being asked?",
      "options": [
-      "Have you ever read it?",
-      "Have you finished it yet?"
+      "Have you finished it yet?",
+      "Have you ever read it?"
      ],
      "answer": "Have you ever read it?",
      "en": "Have you read \"Anna Karenina\"?"
@@ -1681,8 +1681,8 @@
      "ru": "Ты уже́ прочита́л кни́гу, кото́рую я тебе́ дал?",
      "question": "What is being asked?",
      "options": [
-      "Have you finished it yet?",
-      "Have you ever read it?"
+      "Have you ever read it?",
+      "Have you finished it yet?"
      ],
      "answer": "Have you finished it yet?",
      "en": "Have you finished the book I gave you?"
@@ -1741,8 +1741,8 @@
      "ru": "Он включи́л свет.",
      "question": "Is the light on now?",
      "options": [
-      "Yes",
-      "No"
+      "No",
+      "Yes"
      ],
      "answer": "Yes",
      "en": "He's switched the light on."
@@ -1763,8 +1763,8 @@
      "ru": "Я иду́ в магази́н.",
      "question": "Where am I now?",
      "options": [
-      "On the way to the shop",
-      "Back from the shop"
+      "Back from the shop",
+      "On the way to the shop"
      ],
      "answer": "On the way to the shop",
      "en": "I'm on my way to the shop."
@@ -1813,8 +1813,8 @@
      "ru": "Ма́ма пое́хала на ры́нок.",
      "question": "Is Mum home?",
      "options": [
-      "No",
-      "Yes"
+      "Yes",
+      "No"
      ],
      "answer": "No",
      "en": "Mum has gone to the market."
@@ -1823,8 +1823,8 @@
      "ru": "Он ка́ждый день хо́дит в спортза́л.",
      "question": "One trip or a habit?",
      "options": [
-      "A habit",
-      "One trip"
+      "One trip",
+      "A habit"
      ],
      "answer": "A habit",
      "en": "He goes to the gym every day."
@@ -1843,8 +1843,8 @@
      "ru": "Ребёнок уже́ хо́дит.",
      "question": "What does хо́дит mean here?",
      "options": [
-      "The child is going somewhere",
-      "The child can walk"
+      "The child can walk",
+      "The child is going somewhere"
      ],
      "answer": "The child can walk",
      "en": "The child can already walk."
@@ -1853,8 +1853,8 @@
      "ru": "Мы до́лго ходи́ли по па́рку.",
      "question": "Did we go in one direction?",
      "options": [
-      "No, we walked about",
-      "Yes"
+      "Yes",
+      "No, we walked about"
      ],
      "answer": "No, we walked about",
      "en": "We walked around the park for a long time."
@@ -1873,8 +1873,8 @@
      "ru": "Куда́ ты е́дешь?",
      "question": "What is being asked?",
      "options": [
-      "Where did you go?",
-      "Where are you heading?"
+      "Where are you heading?",
+      "Where did you go?"
      ],
      "answer": "Where are you heading?",
      "en": "Where are you going?"
@@ -1883,8 +1883,8 @@
      "ru": "Самолёт лети́т в Ло́ндон.",
      "question": "What is it doing?",
      "options": [
-      "Flying to London now",
-      "Flying there regularly"
+      "Flying there regularly",
+      "Flying to London now"
      ],
      "answer": "Flying to London now",
      "en": "The plane is flying to London."
@@ -1893,8 +1893,8 @@
      "ru": "Э́тот самолёт лета́ет в Ло́ндон.",
      "question": "What is it doing?",
      "options": [
-      "Is in the air now",
-      "Flies there regularly"
+      "Flies there regularly",
+      "Is in the air now"
      ],
      "answer": "Flies there regularly",
      "en": "This plane flies to London (regularly)."
@@ -1903,7 +1903,7 @@
   },
   {
    "id": "m14",
-   "title": "Long sentences: participles and кото`рый",
+   "title": "Long sentences: participles and кото́рый",
    "level": "B2",
    "explain": [
     "A participle or a кото́рый clause describes a noun; its ending agrees with that noun, so find the noun first.",
@@ -1914,8 +1914,8 @@
      "ru": "Письмо́, напи́санное бра́том, лежи́т на столе́.",
      "question": "Who wrote the letter?",
      "options": [
-      "Someone, for the brother",
-      "The brother"
+      "The brother",
+      "Someone, for the brother"
      ],
      "answer": "The brother",
      "en": "The letter written by my brother is on the table."
@@ -1924,8 +1924,8 @@
      "ru": "Челове́к, чита́ющий газе́ту, — мой сосе́д.",
      "question": "Who is reading?",
      "options": [
-      "My neighbour",
-      "Someone near my neighbour"
+      "Someone near my neighbour",
+      "My neighbour"
      ],
      "answer": "My neighbour",
      "en": "The man reading the paper is my neighbour."
@@ -1934,8 +1934,8 @@
      "ru": "Де́вушка, кото́рую я ви́дел вчера́, — студе́нтка.",
      "question": "Who saw whom?",
      "options": [
-      "The girl saw me.",
-      "I saw the girl."
+      "I saw the girl.",
+      "The girl saw me."
      ],
      "answer": "I saw the girl.",
      "en": "The girl I saw yesterday is a student."
@@ -2024,8 +2024,8 @@
      "ru": "Го́род, в кото́ром я роди́лся, ма́ленький.",
      "question": "What does в кото́ром refer to?",
      "options": [
-      "Me",
-      "The town"
+      "The town",
+      "Me"
      ],
      "answer": "The town",
      "en": "The town where I was born is small."

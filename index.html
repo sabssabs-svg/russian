@@ -475,17 +475,17 @@
       Diag.log('recorded clips: ' + (this.set ? this.set.size : 'none') + (this.voices ? ' · voices: ' + Object.keys(this.voices).join(', ') : ''));
     },
     // Which voice folder to use: a named voice if it has the clip, else the primary
-    pick(text, voice) { const k = this.key(text); if (voice && this.voices && this.voices[voice] && this.voices[voice].set.has(k)) return voice; if (this.voices) return this.voices[this.primary] && this.voices[this.primary].set.has(k) ? this.primary : null; return this.set && this.set.has(k) ? '' : null; },
-    url(text, voice) { const v = this.pick(text, voice); return v === null ? null : 'data/audio/' + (v ? v + '/' : '') + this.key(text) + '.mp3'; },
+    pick(text, voice, ks) { const k = this.key(ks ? text.normalize('NFC') : text); if (voice && this.voices && this.voices[voice] && this.voices[voice].set.has(k)) return voice; if (this.voices) return this.voices[this.primary] && this.voices[this.primary].set.has(k) ? this.primary : null; return this.set && this.set.has(k) ? '' : null; },
+    url(text, voice, ks) { const v = this.pick(text, voice, ks); return v === null ? null : 'data/audio/' + (v ? v + '/' : '') + this.key(ks ? text.normalize('NFC') : text) + '.mp3'; },
     extraVoices() { return this.voices ? Object.keys(this.voices) : []; },
-    has(lines, voices) { return lines.every((l, i) => this.pick(l, voices && voices[i]) !== null); },
+    has(lines, voices, ks) { return lines.every((l, i) => this.pick(l, voices && voices[i], ks) !== null); },
     stop() { if (this.a) { try { this.a.pause(); } catch (e) {} this.a = null; } },
-    play(lines, onLine, rate, isCurrent, voices) {
+    play(lines, onLine, rate, isCurrent, voices, ks) {
       return new Promise(res => {
         let i = 0;
         const next = () => {
           if (!isCurrent() || i >= lines.length) return res();
-          const a = new Audio(this.url(lines[i], voices && voices[i])); this.a = a;
+          const a = new Audio(this.url(lines[i], voices && voices[i], ks)); this.a = a;
           a.playbackRate = rate; onLine && onLine(i);
           a.onended = () => { i++; next(); };
           a.onerror = () => { Diag.log('clip error: ' + lines[i].slice(0, 30)); res('err'); };
@@ -515,18 +515,20 @@
     busy(el) { if (this.el) this.el.classList.remove('speaking'); this.el = el || null; if (el) el.classList.add('speaking'); },
     // lines: array of strings. onLine(i) fires as each starts. el: element to mark. Resolves when finished.
     async say(lines, onLine, el, opts) {
+      const raw = lines;
       lines = [].concat(lines).map(s => C.stripStress(s).replace(/[A-Za-z→?]*[A-Za-z→][A-Za-z→?]*/g, ' ').replace(/\s+/g, ' ').trim()).filter(s => /[а-яё]/i.test(s));
       if (!lines.length) return;
       // Ignore a repeat of the same request within a moment (double taps, tap + auto-speak)
-      const key = lines.join('|'), now = performance.now();
+      const key = [].concat(raw).join('|'), now = performance.now();
       if (key === this.lastKey && now - this.lastAt < 700) return;
       this.lastKey = key; this.lastAt = now;
       const my = ++this.seq; this.cb = onLine || null; this.busy(el);
       const done = () => { if (my === this.seq) this.busy(null); };
-      if (!SET.claudeVoice && Clips.has(lines, opts && opts.voices)) {
+      const marked = opts && opts.keepStress ? [].concat(raw) : null;
+      if (!SET.claudeVoice && Clips.has(marked || lines, opts && opts.voices, !!marked)) {
         try { window.speechSynthesis && speechSynthesis.cancel(); } catch (e) {} Clips.stop();
         this.mode = 'clip';
-        const r = await Clips.play(lines, onLine, this.rate(), () => my === this.seq, opts && opts.voices);
+        const r = await Clips.play(marked || lines, onLine, this.rate(), () => my === this.seq, opts && opts.voices, !!marked);
         if (r !== 'err' || my !== this.seq) return done();
       }
       if (this.useClaude()) {
@@ -1611,7 +1613,7 @@
     earDraw(); if (state.started) earPlay();
   }
   // A different voice each time (high-variability training)
-  function earPlay() { const E = state.ear, it = E.items[E.idx]; if (!it) return; const vs = Clips.extraVoices().filter(v => Clips.pick(it.ru, v) === v); Voice.lastKey = ''; Voice.say(it.ru, null, null, { voices: [vs.length ? vs[Math.floor(Math.random() * vs.length)] : null] }); }
+  function earPlay() { const E = state.ear, it = E.items[E.idx]; if (!it) return; const vs = Clips.extraVoices().filter(v => Clips.pick(it.ru, v, true) === v); Voice.lastKey = ''; Voice.say(it.ru, null, null, { keepStress: true, voices: [vs.length ? vs[Math.floor(Math.random() * vs.length)] : null] }); }
   function earDraw() {
     const E = state.ear, set = DATA.ear.sets[E.set], it = E.items[E.idx], st = $('stage'); st.innerHTML = '';
     counter(`Right: ${E.ok} / ${E.idx + (E.chosen ? 1 : 0)}`);
@@ -1621,13 +1623,13 @@
     card.innerHTML = `<div class="sub" style="margin-top:0">Which word did you hear?</div>`;
     const row = document.createElement('div'); row.className = 'row opts';
     it.opts.forEach((o, i) => {
-      const b = document.createElement('button'); b.lang = 'ru'; b.style.fontSize = '24px'; b.innerHTML = `<small>${i + 1}</small>&nbsp;${esc(stressAware(o))}`;
-      if (E.chosen) b.className = C.norm(o) === C.norm(it.ru) ? 'ok' : (o === E.chosen ? 'bad' : '');
+      const b = document.createElement('button'); b.lang = 'ru'; b.style.fontSize = '24px'; b.innerHTML = `<small>${i + 1}</small>&nbsp;${esc(o)}`;
+      if (E.chosen) b.className = o === it.ru ? 'ok' : (o === E.chosen ? 'bad' : '');
       b.addEventListener('click', () => {
-        if (E.chosen) { Voice.lastKey = ''; Voice.say(o); return; }   // after answering, tap either to compare
-        E.chosen = o; const ok = C.norm(o) === C.norm(it.ru); if (ok) E.ok++;
+        if (E.chosen) { Voice.lastKey = ''; Voice.say(o, null, null, { keepStress: true }); return; }   // after answering, tap either to compare
+        E.chosen = o; const ok = o === it.ru; if (ok) E.ok++;
         P.ear = P.ear || {}; const r = P.ear[set.id] = P.ear[set.id] || { ok: 0, n: 0 }; r.n++; if (ok) r.ok++; save();
-        fb(ok ? 'Right.' : 'It was ' + stressAware(it.ru) + (it.en ? ' (' + it.en + ')' : '') + '. Tap each word to compare.', ok ? 'good' : 'bad');
+        fb(ok ? 'Right.' : 'It was ' + it.ru + (it.en ? ' (' + it.en + ')' : '') + '. Tap each word to compare.', ok ? 'good' : 'bad');
         earDraw();
       });
       row.appendChild(b);

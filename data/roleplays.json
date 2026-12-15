@@ -1,0 +1,1101 @@
+{
+ "about": "Goal-based role-play scenarios for a chatbot partner. Original writing for this app.",
+ "items": [
+  {
+   "id": "r01",
+   "title": "Meeting someone new",
+   "level": "A1",
+   "goal": "Say hello, give your name, ask the other person's name and say where you are from.",
+   "role": "Ни́на, a student you meet at a party",
+   "opening": {
+    "ru": "Приве́т! Я Ни́на. А как тебя́ зову́т?",
+    "en": "Hi! I'm Nina. And what's your name?"
+   },
+   "targets": [
+    {
+     "ru": "Меня́ зову́т …",
+     "en": "My name is …"
+    },
+    {
+     "ru": "А тебя́?",
+     "en": "And you?"
+    },
+    {
+     "ru": "Я из Австра́лии.",
+     "en": "I'm from Australia."
+    },
+    {
+     "ru": "О́чень прия́тно.",
+     "en": "Nice to meet you."
+    },
+    {
+     "ru": "Отку́да ты?",
+     "en": "Where are you from?"
+    }
+   ],
+   "success": [
+    "Give your name",
+    "Ask her name or reply to hers",
+    "Say where you are from",
+    "Say \"nice to meet you\""
+   ]
+  },
+  {
+   "id": "r02",
+   "title": "Ordering coffee",
+   "level": "A1",
+   "goal": "Order a coffee and a pastry, ask the price, and pay by card.",
+   "role": "О́льга, a barista in a Moscow café",
+   "opening": {
+    "ru": "Здра́вствуйте! Что вы хоти́те?",
+    "en": "Hello! What would you like?"
+   },
+   "targets": [
+    {
+     "ru": "Мне ко́фе, пожа́луйста.",
+     "en": "A coffee for me, please."
+    },
+    {
+     "ru": "И одну́ бу́лочку.",
+     "en": "And one bun."
+    },
+    {
+     "ru": "Ско́лько сто́ит?",
+     "en": "How much is it?"
+    },
+    {
+     "ru": "Мо́жно ка́ртой?",
+     "en": "Can I pay by card?"
+    },
+    {
+     "ru": "Спаси́бо!",
+     "en": "Thank you!"
+    }
+   ],
+   "success": [
+    "Order a drink",
+    "Order something to eat",
+    "Ask the price",
+    "Pay by card",
+    "Say thank you"
+   ]
+  },
+  {
+   "id": "r03",
+   "title": "At the market",
+   "level": "A1",
+   "goal": "Buy a kilo of apples and some bread; ask how much they cost and say you have no change.",
+   "role": "Гали́на Петро́вна, a stallholder at a market",
+   "opening": {
+    "ru": "До́брый день! Я́блоки сего́дня о́чень хоро́шие!",
+    "en": "Good afternoon! The apples are very good today!"
+   },
+   "targets": [
+    {
+     "ru": "Да́йте, пожа́луйста, кило́ я́блок.",
+     "en": "A kilo of apples, please."
+    },
+    {
+     "ru": "Ско́лько сто́ит хлеб?",
+     "en": "How much is the bread?"
+    },
+    {
+     "ru": "Э́то всё.",
+     "en": "That's everything."
+    },
+    {
+     "ru": "У меня́ нет ме́лочи.",
+     "en": "I haven't got any change."
+    }
+   ],
+   "success": [
+    "Ask for a kilo of apples",
+    "Ask the price of bread",
+    "Buy the bread too",
+    "Say you have no change"
+   ]
+  },
+  {
+   "id": "r04",
+   "title": "Asking the way",
+   "level": "A1",
+   "goal": "Find out where the metro station is, how far it is, and whether you should go left or right.",
+   "role": "Серге́й, a passer-by in the street",
+   "opening": {
+    "ru": "Да, слу́шаю вас.",
+    "en": "Yes, how can I help?"
+   },
+   "targets": [
+    {
+     "ru": "Извини́те, где метро́?",
+     "en": "Excuse me, where is the metro?"
+    },
+    {
+     "ru": "Э́то далеко́?",
+     "en": "Is it far?"
+    },
+    {
+     "ru": "Нале́во и́ли напра́во?",
+     "en": "Left or right?"
+    },
+    {
+     "ru": "Пря́мо.",
+     "en": "Straight ahead."
+    },
+    {
+     "ru": "Спаси́бо большо́е!",
+     "en": "Thank you very much!"
+    }
+   ],
+   "success": [
+    "Ask politely where the metro is",
+    "Ask if it is far",
+    "Check left or right",
+    "Thank him"
+   ]
+  },
+  {
+   "id": "r05",
+   "title": "My family",
+   "level": "A1",
+   "goal": "Tell your new friend about your family: who they are, their names and what they do.",
+   "role": "Ди́ма, a new friend",
+   "opening": {
+    "ru": "У тебя́ больша́я семья́?",
+    "en": "Have you got a big family?"
+   },
+   "targets": [
+    {
+     "ru": "У меня́ есть брат и сестра́.",
+     "en": "I have a brother and a sister."
+    },
+    {
+     "ru": "Его́ зову́т …",
+     "en": "His name is …"
+    },
+    {
+     "ru": "Она́ рабо́тает в больни́це.",
+     "en": "She works in a hospital."
+    },
+    {
+     "ru": "Мой па́па — учи́тель.",
+     "en": "My dad is a teacher."
+    },
+    {
+     "ru": "А у тебя́?",
+     "en": "And you?"
+    }
+   ],
+   "success": [
+    "Name at least two family members",
+    "Say what one of them does",
+    "Ask about his family"
+   ]
+  },
+  {
+   "id": "r06",
+   "title": "Buying a train ticket",
+   "level": "A1",
+   "goal": "Buy one ticket to Tver for tomorrow morning, ask the time of departure and the platform.",
+   "role": "Татья́на, a ticket clerk at a Moscow station",
+   "opening": {
+    "ru": "Сле́дующий! Куда́ вам?",
+    "en": "Next! Where to?"
+   },
+   "targets": [
+    {
+     "ru": "Оди́н биле́т до Твери́, пожа́луйста.",
+     "en": "One ticket to Tver, please."
+    },
+    {
+     "ru": "На за́втра, у́тром.",
+     "en": "For tomorrow morning."
+    },
+    {
+     "ru": "Во ско́лько по́езд?",
+     "en": "What time is the train?"
+    },
+    {
+     "ru": "С како́й платфо́рмы?",
+     "en": "From which platform?"
+    },
+    {
+     "ru": "Туда́ и обра́тно.",
+     "en": "Return."
+    }
+   ],
+   "success": [
+    "Say where you are going",
+    "Say the day and time of day",
+    "Ask the departure time",
+    "Ask which platform"
+   ]
+  },
+  {
+   "id": "r07",
+   "title": "Making small talk about the weather",
+   "level": "A1",
+   "goal": "Chat with your neighbour about today's weather and tomorrow's forecast.",
+   "role": "Бори́с Миха́йлович, your neighbour",
+   "opening": {
+    "ru": "До́брое у́тро! Хо́лодно сего́дня, пра́вда?",
+    "en": "Good morning! Cold today, isn't it?"
+   },
+   "targets": [
+    {
+     "ru": "Да, о́чень хо́лодно.",
+     "en": "Yes, very cold."
+    },
+    {
+     "ru": "Идёт снег.",
+     "en": "It's snowing."
+    },
+    {
+     "ru": "А за́втра бу́дет тепле́е?",
+     "en": "Will it be warmer tomorrow?"
+    },
+    {
+     "ru": "Я люблю́ зи́му.",
+     "en": "I love winter."
+    }
+   ],
+   "success": [
+    "Agree or disagree about today's weather",
+    "Ask about tomorrow",
+    "Say what weather you like"
+   ]
+  },
+  {
+   "id": "r08",
+   "title": "At the doctor's",
+   "level": "A2",
+   "goal": "Explain that you have a headache and a temperature, say since when, and ask what to take.",
+   "role": "Андре́й Ива́нович, a doctor",
+   "opening": {
+    "ru": "Сади́тесь. Что у вас боли́т?",
+    "en": "Have a seat. What is hurting?"
+   },
+   "targets": [
+    {
+     "ru": "У меня́ боли́т голова́.",
+     "en": "I've got a headache."
+    },
+    {
+     "ru": "У меня́ температу́ра.",
+     "en": "I've got a temperature."
+    },
+    {
+     "ru": "С понеде́льника.",
+     "en": "Since Monday."
+    },
+    {
+     "ru": "Что мне принима́ть?",
+     "en": "What should I take?"
+    },
+    {
+     "ru": "Ско́лько раз в день?",
+     "en": "How many times a day?"
+    }
+   ],
+   "success": [
+    "Describe two symptoms",
+    "Say since when",
+    "Ask what to take",
+    "Ask how often"
+   ]
+  },
+  {
+   "id": "r09",
+   "title": "Booking a hotel room",
+   "level": "A2",
+   "goal": "Book a single room for three nights from Friday, ask whether breakfast is included and what time check-out is.",
+   "role": "Еле́на, a hotel receptionist",
+   "opening": {
+    "ru": "Гости́ница «Не́вский», здра́вствуйте!",
+    "en": "Hotel Nevsky, hello!"
+   },
+   "targets": [
+    {
+     "ru": "Я хочу́ заброни́ровать но́мер.",
+     "en": "I'd like to book a room."
+    },
+    {
+     "ru": "Одноме́стный но́мер на три но́чи.",
+     "en": "A single room for three nights."
+    },
+    {
+     "ru": "С пя́тницы.",
+     "en": "From Friday."
+    },
+    {
+     "ru": "За́втрак включён?",
+     "en": "Is breakfast included?"
+    },
+    {
+     "ru": "Во ско́лько ну́жно освободи́ть но́мер?",
+     "en": "What time is check-out?"
+    }
+   ],
+   "success": [
+    "Ask for a single room",
+    "Give the dates (three nights from Friday)",
+    "Ask about breakfast",
+    "Ask the check-out time"
+   ]
+  },
+  {
+   "id": "r10",
+   "title": "Weekend plans",
+   "level": "A2",
+   "goal": "Invite your friend to the cinema on Saturday, agree a time and a place to meet.",
+   "role": "Ка́тя, your friend",
+   "opening": {
+    "ru": "Приве́т! Что ты де́лаешь в выходны́е?",
+    "en": "Hi! What are you doing at the weekend?"
+   },
+   "targets": [
+    {
+     "ru": "Пойдём в кино́ в суббо́ту?",
+     "en": "Shall we go to the cinema on Saturday?"
+    },
+    {
+     "ru": "Во ско́лько тебе́ удо́бно?",
+     "en": "What time suits you?"
+    },
+    {
+     "ru": "Дава́й встре́тимся у метро́.",
+     "en": "Let's meet by the metro."
+    },
+    {
+     "ru": "Договори́лись!",
+     "en": "It's a deal!"
+    }
+   ],
+   "success": [
+    "Invite her to the cinema",
+    "Name the day",
+    "Agree a time",
+    "Agree a meeting place"
+   ]
+  },
+  {
+   "id": "r11",
+   "title": "Talking about the weekend",
+   "level": "A2",
+   "goal": "Tell your colleague what you did last weekend (at least three things) and ask about theirs.",
+   "role": "Макси́м, a colleague",
+   "opening": {
+    "ru": "Ну как выходны́е? Что де́лал?",
+    "en": "So how was the weekend? What did you get up to?"
+   },
+   "targets": [
+    {
+     "ru": "В суббо́ту я ходи́л в парк.",
+     "en": "On Saturday I went to the park."
+    },
+    {
+     "ru": "Я встре́тился с друзья́ми.",
+     "en": "I met up with friends."
+    },
+    {
+     "ru": "В воскресе́нье я отдыха́л до́ма.",
+     "en": "On Sunday I rested at home."
+    },
+    {
+     "ru": "А ты что де́лал?",
+     "en": "And what did you do?"
+    }
+   ],
+   "success": [
+    "Say at least three things you did",
+    "Use the past tense correctly for your gender",
+    "Ask about his weekend"
+   ]
+  },
+  {
+   "id": "r12",
+   "title": "Shopping for clothes",
+   "level": "A2",
+   "goal": "Find a jacket in your size, ask to try it on, and say it is too big; ask for a smaller one.",
+   "role": "Све́та, a shop assistant",
+   "opening": {
+    "ru": "Вам помо́чь?",
+    "en": "Can I help you?"
+   },
+   "targets": [
+    {
+     "ru": "Я ищу́ ку́ртку.",
+     "en": "I'm looking for a jacket."
+    },
+    {
+     "ru": "Мо́жно приме́рить?",
+     "en": "Can I try it on?"
+    },
+    {
+     "ru": "Мой разме́р — пятьдеся́т.",
+     "en": "My size is fifty."
+    },
+    {
+     "ru": "Она́ мне велика́.",
+     "en": "It's too big for me."
+    },
+    {
+     "ru": "Есть поме́ньше?",
+     "en": "Have you got a smaller one?"
+    }
+   ],
+   "success": [
+    "Say what you are looking for",
+    "Give your size",
+    "Ask to try it on",
+    "Say it is too big and ask for a smaller one"
+   ]
+  },
+  {
+   "id": "r13",
+   "title": "Phoning to reschedule",
+   "level": "A2",
+   "goal": "Ring your tutor, apologise, say you can't come on Wednesday and agree a new day.",
+   "role": "А́нна Серге́евна, your Russian tutor",
+   "opening": {
+    "ru": "Алло́! Слу́шаю.",
+    "en": "Hello! Speaking."
+   },
+   "targets": [
+    {
+     "ru": "Э́то … Извини́те, пожа́луйста.",
+     "en": "It's … I'm very sorry."
+    },
+    {
+     "ru": "В сре́ду я не смогу́.",
+     "en": "I won't be able to come on Wednesday."
+    },
+    {
+     "ru": "Мо́жно в четве́рг?",
+     "en": "Could we do Thursday?"
+    },
+    {
+     "ru": "Вам удо́бно?",
+     "en": "Does that suit you?"
+    }
+   ],
+   "success": [
+    "Say who is calling",
+    "Apologise",
+    "Say you can't come on Wednesday",
+    "Agree a new day"
+   ]
+  },
+  {
+   "id": "r14",
+   "title": "At the pharmacy",
+   "level": "A2",
+   "goal": "Ask for something for a sore throat, check whether it is suitable for adults and how to take it.",
+   "role": "Людми́ла, a pharmacist",
+   "opening": {
+    "ru": "Слу́шаю вас.",
+    "en": "Yes, what can I do for you?"
+   },
+   "targets": [
+    {
+     "ru": "У вас есть что́-нибудь от го́рла?",
+     "en": "Have you got anything for a sore throat?"
+    },
+    {
+     "ru": "Э́то для взро́слых?",
+     "en": "Is it for adults?"
+    },
+    {
+     "ru": "Как принима́ть?",
+     "en": "How should I take it?"
+    },
+    {
+     "ru": "По́сле еды́?",
+     "en": "After meals?"
+    }
+   ],
+   "success": [
+    "Explain the problem",
+    "Ask for a remedy",
+    "Ask how to take it"
+   ]
+  },
+  {
+   "id": "r15",
+   "title": "Ordering dinner in a restaurant",
+   "level": "A2",
+   "goal": "Ask for the menu, order a soup and a main, ask what the waiter recommends and ask for the bill.",
+   "role": "Па́вел, a waiter",
+   "opening": {
+    "ru": "До́брый ве́чер! Вот меню́. Что бу́дете пить?",
+    "en": "Good evening! Here is the menu. What will you have to drink?"
+   },
+   "targets": [
+    {
+     "ru": "Мне, пожа́луйста, во́ду без га́за.",
+     "en": "Still water for me, please."
+    },
+    {
+     "ru": "Что вы посове́туете?",
+     "en": "What would you recommend?"
+    },
+    {
+     "ru": "Я возьму́ борщ.",
+     "en": "I'll have the borscht."
+    },
+    {
+     "ru": "Принеси́те, пожа́луйста, счёт.",
+     "en": "Could I have the bill, please?"
+    }
+   ],
+   "success": [
+    "Order a drink",
+    "Ask for a recommendation",
+    "Order a starter and a main",
+    "Ask for the bill"
+   ]
+  },
+  {
+   "id": "r16",
+   "title": "At the post office",
+   "level": "A2",
+   "goal": "Send a parcel to London, ask how much it costs and how long it will take.",
+   "role": "Ве́ра, a post office clerk",
+   "opening": {
+    "ru": "Что вы хоти́те отпра́вить?",
+    "en": "What would you like to send?"
+   },
+   "targets": [
+    {
+     "ru": "Я хочу́ отпра́вить посы́лку в Ло́ндон.",
+     "en": "I'd like to send a parcel to London."
+    },
+    {
+     "ru": "Ско́лько э́то бу́дет сто́ить?",
+     "en": "How much will it cost?"
+    },
+    {
+     "ru": "Ско́лько идёт посы́лка?",
+     "en": "How long does a parcel take?"
+    },
+    {
+     "ru": "Где ну́жно написа́ть а́дрес?",
+     "en": "Where do I write the address?"
+    }
+   ],
+   "success": [
+    "Say what you are sending and where",
+    "Ask the price",
+    "Ask how long it takes"
+   ]
+  },
+  {
+   "id": "r17",
+   "title": "Taxi ride",
+   "level": "A2",
+   "goal": "Tell the driver where to go, ask how long it will take and ask to stop by the entrance.",
+   "role": "Руста́м, a taxi driver",
+   "opening": {
+    "ru": "До́брый день! Куда́ е́дем?",
+    "en": "Good afternoon! Where are we going?"
+   },
+   "targets": [
+    {
+     "ru": "На вокза́л, пожа́луйста.",
+     "en": "To the station, please."
+    },
+    {
+     "ru": "Ско́лько е́хать?",
+     "en": "How long is the drive?"
+    },
+    {
+     "ru": "Мы опа́здываем.",
+     "en": "We're running late."
+    },
+    {
+     "ru": "Останови́те, пожа́луйста, у вхо́да.",
+     "en": "Stop by the entrance, please."
+    }
+   ],
+   "success": [
+    "Give the destination",
+    "Ask how long it takes",
+    "Ask him to stop at the right place"
+   ]
+  },
+  {
+   "id": "r18",
+   "title": "Hobbies",
+   "level": "A2",
+   "goal": "Tell your language partner what you do in your free time and find one hobby you share.",
+   "role": "Ле́на, an online language partner",
+   "opening": {
+    "ru": "Что ты лю́бишь де́лать в свобо́дное вре́мя?",
+    "en": "What do you like doing in your free time?"
+   },
+   "targets": [
+    {
+     "ru": "Я люблю́ чита́ть.",
+     "en": "I like reading."
+    },
+    {
+     "ru": "Я занима́юсь спо́ртом.",
+     "en": "I do sport."
+    },
+    {
+     "ru": "Я игра́ю на пиани́но.",
+     "en": "I play the piano."
+    },
+    {
+     "ru": "А ты?",
+     "en": "And you?"
+    },
+    {
+     "ru": "Мне то́же нра́вится …",
+     "en": "I like … too."
+    }
+   ],
+   "success": [
+    "Name two hobbies",
+    "Ask about hers",
+    "Find one you share"
+   ]
+  },
+  {
+   "id": "r19",
+   "title": "Borrowing from a neighbour",
+   "level": "A2",
+   "goal": "Ask your neighbour to lend you a drill, explain why, and say when you will give it back.",
+   "role": "Гали́на, your neighbour",
+   "opening": {
+    "ru": "А, приве́т! Что ну́жно?",
+    "en": "Oh, hi! What do you need?"
+   },
+   "targets": [
+    {
+     "ru": "Мо́жно взять у тебя́ дрель?",
+     "en": "Can I borrow your drill?"
+    },
+    {
+     "ru": "Мне ну́жно пове́сить по́лку.",
+     "en": "I need to put up a shelf."
+    },
+    {
+     "ru": "Я верну́ за́втра.",
+     "en": "I'll give it back tomorrow."
+    },
+    {
+     "ru": "Ты меня́ о́чень вы́ручила!",
+     "en": "You've really helped me out!"
+    }
+   ],
+   "success": [
+    "Ask to borrow the drill",
+    "Explain why",
+    "Say when you will return it",
+    "Thank her"
+   ]
+  },
+  {
+   "id": "r20",
+   "title": "Renting a flat",
+   "level": "B1",
+   "goal": "Ask the landlord about the rent, bills, the deposit and when you can move in; arrange a viewing.",
+   "role": "Ви́ктор Па́влович, a landlord",
+   "opening": {
+    "ru": "Здра́вствуйте! Вы по объявле́нию?",
+    "en": "Hello! Are you calling about the advert?"
+   },
+   "targets": [
+    {
+     "ru": "Да, по объявле́нию о кварти́ре.",
+     "en": "Yes, about the flat."
+    },
+    {
+     "ru": "Ско́лько сто́ит в ме́сяц?",
+     "en": "How much is it per month?"
+    },
+    {
+     "ru": "Коммуна́льные услу́ги включены́?",
+     "en": "Are the bills included?"
+    },
+    {
+     "ru": "Ну́жен зало́г?",
+     "en": "Is a deposit needed?"
+    },
+    {
+     "ru": "Когда́ мо́жно посмотре́ть кварти́ру?",
+     "en": "When can I see the flat?"
+    }
+   ],
+   "success": [
+    "Ask the monthly rent",
+    "Ask about bills",
+    "Ask about a deposit",
+    "Arrange a viewing"
+   ]
+  },
+  {
+   "id": "r21",
+   "title": "A lost bag",
+   "level": "B1",
+   "goal": "Report that you left your bag on the bus, describe it and its contents, and leave your phone number.",
+   "role": "Ири́на, at the lost property office",
+   "opening": {
+    "ru": "Бюро́ нахо́док. Что у вас случи́лось?",
+    "en": "Lost property. What happened?"
+   },
+   "targets": [
+    {
+     "ru": "Я забы́л су́мку в авто́бусе.",
+     "en": "I left my bag on the bus."
+    },
+    {
+     "ru": "Она́ чёрная, ко́жаная.",
+     "en": "It's black, made of leather."
+    },
+    {
+     "ru": "Там был ноутбу́к и па́спорт.",
+     "en": "There was a laptop and a passport in it."
+    },
+    {
+     "ru": "Мой но́мер телефо́на …",
+     "en": "My phone number is …"
+    },
+    {
+     "ru": "Позвони́те мне, пожа́луйста.",
+     "en": "Please ring me."
+    }
+   ],
+   "success": [
+    "Say where and when you lost the bag",
+    "Describe the bag",
+    "List what was inside",
+    "Leave your contact details"
+   ]
+  },
+  {
+   "id": "r22",
+   "title": "Complaining in a hotel",
+   "level": "B1",
+   "goal": "Complain politely that the room is cold and the shower doesn't work; ask for another room.",
+   "role": "Артём, the hotel duty manager",
+   "opening": {
+    "ru": "До́брый ве́чер. Чем могу́ помо́чь?",
+    "en": "Good evening. How can I help?"
+   },
+   "targets": [
+    {
+     "ru": "У меня́ в но́мере о́чень хо́лодно.",
+     "en": "My room is very cold."
+    },
+    {
+     "ru": "Душ не рабо́тает.",
+     "en": "The shower doesn't work."
+    },
+    {
+     "ru": "Мо́жно друго́й но́мер?",
+     "en": "Could I have another room?"
+    },
+    {
+     "ru": "Я бу́ду о́чень благода́рен.",
+     "en": "I'd be very grateful."
+    }
+   ],
+   "success": [
+    "Describe two problems",
+    "Stay polite",
+    "Ask for a solution",
+    "Agree what will happen next"
+   ]
+  },
+  {
+   "id": "r23",
+   "title": "A job interview",
+   "level": "B1",
+   "goal": "Answer questions about your experience, say why you want the job and ask one question about the role.",
+   "role": "О́льга Никола́евна, a hiring manager",
+   "opening": {
+    "ru": "Расскажи́те, пожа́луйста, немно́го о себе́.",
+    "en": "Tell me a little about yourself, please."
+   },
+   "targets": [
+    {
+     "ru": "Я рабо́таю в больни́це три го́да.",
+     "en": "I've been working in a hospital for three years."
+    },
+    {
+     "ru": "Я отвеча́ю за …",
+     "en": "I'm responsible for …"
+    },
+    {
+     "ru": "Мне интере́сна э́та рабо́та, потому́ что …",
+     "en": "I'm interested in this job because …"
+    },
+    {
+     "ru": "Мо́жно зада́ть вопро́с?",
+     "en": "May I ask a question?"
+    }
+   ],
+   "success": [
+    "Describe your current job",
+    "Give one reason you want the job",
+    "Ask a question about the role"
+   ]
+  },
+  {
+   "id": "r24",
+   "title": "Talking about your city",
+   "level": "B1",
+   "goal": "Describe your home city to a visitor: size, weather, what to see and what you like about it.",
+   "role": "Ю́лия, a visitor planning a trip",
+   "opening": {
+    "ru": "Я хочу́ пое́хать в твой го́род. Како́й он?",
+    "en": "I want to visit your city. What is it like?"
+   },
+   "targets": [
+    {
+     "ru": "Э́то большо́й го́род на берегу́ мо́ря.",
+     "en": "It's a big city on the coast."
+    },
+    {
+     "ru": "Ле́том там жа́рко.",
+     "en": "It's hot there in summer."
+    },
+    {
+     "ru": "Обяза́тельно посмотри́…",
+     "en": "Make sure you see …"
+    },
+    {
+     "ru": "Мне нра́вится, что …",
+     "en": "What I like is that …"
+    }
+   ],
+   "success": [
+    "Describe the city's size and location",
+    "Mention the weather",
+    "Recommend one place to see",
+    "Say what you like about it"
+   ]
+  },
+  {
+   "id": "r25",
+   "title": "A cancelled flight",
+   "level": "B1",
+   "goal": "Find out why your flight was cancelled, ask for the next flight and ask about a hotel or meal voucher.",
+   "role": "Дени́с, an airline desk agent",
+   "opening": {
+    "ru": "Ваш рейс отменён из-за пого́ды. Чем могу́ помо́чь?",
+    "en": "Your flight has been cancelled because of the weather. How can I help?"
+   },
+   "targets": [
+    {
+     "ru": "Когда́ сле́дующий рейс?",
+     "en": "When is the next flight?"
+    },
+    {
+     "ru": "Мо́жно пересе́сть на друго́й рейс?",
+     "en": "Can I change to another flight?"
+    },
+    {
+     "ru": "Вы предоставля́ете гости́ницу?",
+     "en": "Do you provide a hotel?"
+    },
+    {
+     "ru": "Мне ну́жно быть в Ло́ндоне за́втра.",
+     "en": "I need to be in London tomorrow."
+    }
+   ],
+   "success": [
+    "Ask about the next flight",
+    "Get rebooked",
+    "Ask what the airline will provide"
+   ]
+  },
+  {
+   "id": "r26",
+   "title": "Opening a bank account",
+   "level": "B1",
+   "goal": "Open an account: say what documents you have, ask about fees and how to get a card.",
+   "role": "Мари́на, a bank employee",
+   "opening": {
+    "ru": "Здра́вствуйте. Вы хоти́те откры́ть счёт?",
+    "en": "Hello. Would you like to open an account?"
+   },
+   "targets": [
+    {
+     "ru": "Да, я хочу́ откры́ть счёт.",
+     "en": "Yes, I'd like to open an account."
+    },
+    {
+     "ru": "Вот мой па́спорт.",
+     "en": "Here is my passport."
+    },
+    {
+     "ru": "Ско́лько сто́ит обслу́живание?",
+     "en": "How much is the account fee?"
+    },
+    {
+     "ru": "Когда́ бу́дет гото́ва ка́рта?",
+     "en": "When will the card be ready?"
+    }
+   ],
+   "success": [
+    "Say what you want",
+    "Show your documents",
+    "Ask about fees",
+    "Ask about the card"
+   ]
+  },
+  {
+   "id": "r27",
+   "title": "Discussing a film",
+   "level": "B1",
+   "goal": "Tell your friend about a film you saw: what it was about, what you liked and whether you'd recommend it.",
+   "role": "Его́р, a friend who loves cinema",
+   "opening": {
+    "ru": "Ты вчера́ смотре́л но́вый фильм? Как тебе́?",
+    "en": "Did you see the new film yesterday? What did you think?"
+   },
+   "targets": [
+    {
+     "ru": "Фильм о том, как …",
+     "en": "The film is about how …"
+    },
+    {
+     "ru": "Мне понра́вилось, что …",
+     "en": "I liked that …"
+    },
+    {
+     "ru": "Актёры игра́ли о́чень хорошо́.",
+     "en": "The actors were very good."
+    },
+    {
+     "ru": "Сове́тую посмотре́ть.",
+     "en": "I recommend seeing it."
+    }
+   ],
+   "success": [
+    "Say what the film was about",
+    "Give one thing you liked or disliked",
+    "Give your recommendation"
+   ]
+  },
+  {
+   "id": "r28",
+   "title": "Debating city vs country life",
+   "level": "B2",
+   "goal": "Argue whether it is better to live in a city or the country; give two reasons and answer one objection.",
+   "role": "Влади́мир, a friend who loves the countryside",
+   "opening": {
+    "ru": "По-мо́ему, в дере́вне жить гора́здо лу́чше, чем в го́роде. Ты согла́сен?",
+    "en": "I think living in the country is much better than in the city. Do you agree?"
+   },
+   "targets": [
+    {
+     "ru": "Я не совсе́м согла́сен.",
+     "en": "I don't quite agree."
+    },
+    {
+     "ru": "Во-пе́рвых, …",
+     "en": "Firstly, …"
+    },
+    {
+     "ru": "С одно́й стороны́… с друго́й стороны́…",
+     "en": "On the one hand… on the other hand…"
+    },
+    {
+     "ru": "Зато́ в го́роде…",
+     "en": "But on the other hand, in the city…"
+    },
+    {
+     "ru": "Ты прав, но…",
+     "en": "You're right, but…"
+    }
+   ],
+   "success": [
+    "State your opinion",
+    "Give two reasons",
+    "Respond to one of his arguments",
+    "Use at least one linking phrase"
+   ]
+  },
+  {
+   "id": "r29",
+   "title": "Giving advice",
+   "level": "B2",
+   "goal": "Your friend can't sleep and is stressed at work; find out more and give three pieces of advice.",
+   "role": "Ната́ша, a stressed friend",
+   "opening": {
+    "ru": "Я уже́ неде́лю пло́хо сплю. Не зна́ю, что де́лать.",
+    "en": "I've been sleeping badly for a week. I don't know what to do."
+   },
+   "targets": [
+    {
+     "ru": "Что случи́лось?",
+     "en": "What's happened?"
+    },
+    {
+     "ru": "Тебе́ сто́ит …",
+     "en": "You should …"
+    },
+    {
+     "ru": "На твоём ме́сте я бы …",
+     "en": "If I were you I would …"
+    },
+    {
+     "ru": "Попро́буй …",
+     "en": "Try …"
+    },
+    {
+     "ru": "Не волну́йся.",
+     "en": "Don't worry."
+    }
+   ],
+   "success": [
+    "Ask about the cause",
+    "Give three different pieces of advice",
+    "Use бы at least once"
+   ]
+  },
+  {
+   "id": "r30",
+   "title": "Planning a trip together",
+   "level": "B2",
+   "goal": "Plan a three-day trip to St Petersburg with a friend: agree dates, transport, where to stay and a budget.",
+   "role": "Стас, a friend",
+   "opening": {
+    "ru": "Дава́й в ма́е съе́здим в Петербу́рг! Как ты на э́то смо́тришь?",
+    "en": "Let's go to St Petersburg in May! What do you think?"
+   },
+   "targets": [
+    {
+     "ru": "Отли́чная иде́я!",
+     "en": "Great idea!"
+    },
+    {
+     "ru": "Как мы туда́ дое́дем?",
+     "en": "How shall we get there?"
+    },
+    {
+     "ru": "Лу́чше на по́езде, потому́ что …",
+     "en": "The train is better because …"
+    },
+    {
+     "ru": "Где мы бу́дем жить?",
+     "en": "Where will we stay?"
+    },
+    {
+     "ru": "Ско́лько мы мо́жем потра́тить?",
+     "en": "How much can we spend?"
+    }
+   ],
+   "success": [
+    "Agree dates",
+    "Choose transport and give a reason",
+    "Decide on accommodation",
+    "Agree a budget"
+   ]
+  }
+ ]
+}
