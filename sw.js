@@ -1,5 +1,5 @@
 // Offline support: try the network first (so updates arrive), fall back to the saved copy.
-const CACHE = 'ru-a09c262bfd';
+const CACHE = 'ru-a8c89cd5f9';
 const FILES = ['./', 'index.html', 'core.js', 'phonetic.js', 'data/alphabet.json', 'data/vocab.json', 'data/units.json', 'data/listening.json', 'icon-192.png', 'manifest.webmanifest'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())); });

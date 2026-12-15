@@ -443,7 +443,7 @@
     const b = $('chkBtns');
     b.appendChild(btn(ICON.spk + ' Test Russian voice', 'Say a Russian phrase', () => { Diag.log('— test voice'); Voice.lastKey = ''; Voice.say('Привет! Как дела?'); }));
     b.appendChild(btn(ICON.spk + ' Test English voice', 'Checks that any sound comes out', () => { Diag.log('— test English voice'); try { speechSynthesis.cancel(); speechSynthesis.resume(); const u = new SpeechSynthesisUtterance('Testing, one, two, three.'); u.lang = 'en-AU'; u.onstart = () => Diag.log('tts start (English)'); u.onend = () => Diag.log('tts end (English)'); u.onerror = e => Diag.log('tts error (English): ' + e.error); speechSynthesis.speak(u); } catch (e) { Diag.log('tts exception: ' + e.message); } }));
-    if (Ear.available()) { const m = btn(ICON.mic + ' Test microphone', 'Say “привет”', () => { Diag.log('— test mic: say “привет”'); Ear.start({ state: () => fb('Listening… say “привет”.'), partial: t => fb('… ' + t), final: a => fb('Heard: ' + a.join(' / '), 'good'), end: e => { if (e) fb(earMsg(e), 'bad'); } }); }); m.className = 'micb'; b.appendChild(m); }
+    if (Ear.available()) { const m = btn(ICON.mic + ' Test microphone', 'Say “привет” (pree-VYET, hi)', () => { Diag.log('— test mic'); Ear.start({ state: () => fb('Listening… say “привет” (pree-VYET, “hi”). Any word will do for this test.'), partial: t => fb('… ' + t), final: a => fb('Microphone works. Heard: ' + a.join(' / '), 'good'), end: e => { if (e) fb(earMsg(e), 'bad'); } }); }); m.className = 'micb'; b.appendChild(m); }
     Diag.log('voices: ' + vs.length + ', Russian: ' + ru.length);
     actions([{ label: 'Back', on: () => setMode('today') }]);
   }
