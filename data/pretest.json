@@ -1,0 +1,1974 @@
+{
+ "u01": [
+  {
+   "q": "How many letters does the Russian alphabet have?",
+   "options": [
+    "26",
+    "33",
+    "40"
+   ],
+   "answer": "33",
+   "why": "33: ten vowels, 21 consonants and two signs (ь, ъ)."
+  },
+  {
+   "q": "Which Russian letter sounds like English \"m\"?",
+   "options": [
+    "м",
+    "т",
+    "н"
+   ],
+   "answer": "м",
+   "why": "м = m. Careful: Russian т is \"t\" and н is \"n\"."
+  },
+  {
+   "q": "The Russian letter Р sounds like…",
+   "options": [
+    "English \"p\"",
+    "a rolled \"r\"",
+    "English \"b\""
+   ],
+   "answer": "a rolled \"r\"",
+   "why": "Р is a tapped or rolled r; Russian п is the \"p\"."
+  },
+  {
+   "q": "What does ь (the soft sign) say on its own?",
+   "options": [
+    "Nothing: it softens the consonant before it",
+    "\"y\" as in \"yes\"",
+    "\"uh\""
+   ],
+   "answer": "Nothing: it softens the consonant before it",
+   "why": "ь has no sound of its own; it makes the consonant before it soft."
+  }
+ ],
+ "u02": [
+  {
+   "q": "How do you say \"a house\" and \"the house\" in Russian?",
+   "options": [
+    "Both are just дом",
+    "а дом / зе дом",
+    "дом-а / дом-зе"
+   ],
+   "answer": "Both are just дом",
+   "why": "Russian has no articles: дом is a house or the house."
+  },
+  {
+   "q": "Guess the gender of ко́мната (room).",
+   "options": [
+    "masculine",
+    "feminine",
+    "neuter"
+   ],
+   "answer": "feminine",
+   "why": "Nouns ending in -а/-я are usually feminine."
+  },
+  {
+   "q": "Guess the gender of окно́ (window).",
+   "options": [
+    "masculine",
+    "feminine",
+    "neuter"
+   ],
+   "answer": "neuter",
+   "why": "Nouns ending in -о/-е are neuter."
+  },
+  {
+   "q": "How might Russian say \"This is my brother\"?",
+   "options": [
+    "Э́то есть мой брат.",
+    "Э́то мой брат.",
+    "Э́то бу́ду мой брат."
+   ],
+   "answer": "Э́то мой брат.",
+   "why": "In the present tense \"is\" is simply left out."
+  }
+ ],
+ "u03": [
+  {
+   "q": "\"мы\" means…",
+   "options": [
+    "I",
+    "we",
+    "you"
+   ],
+   "answer": "we",
+   "why": "мы = we. я = I, ты/вы = you."
+  },
+  {
+   "q": "Which \"you\" would you use with your new boss?",
+   "options": [
+    "ты",
+    "вы"
+   ],
+   "answer": "вы",
+   "why": "вы is polite (and plural); ты is for friends, family and children."
+  },
+  {
+   "q": "\"моя́ ма́ма\" — why моя́ and not мой?",
+   "options": [
+    "Because ма́ма is feminine",
+    "Because it is plural",
+    "Because it's polite"
+   ],
+   "answer": "Because ма́ма is feminine",
+   "why": "Possessives agree with the noun: мой брат, моя́ ма́ма, моё окно́."
+  },
+  {
+   "q": "Guess: \"his book\" =",
+   "options": [
+    "его́ кни́га",
+    "его́ая кни́га",
+    "он кни́га"
+   ],
+   "answer": "его́ кни́га",
+   "why": "его́, её and их never change, whatever the noun."
+  }
+ ],
+ "u04": [
+  {
+   "q": "стол = table. Guess \"tables\".",
+   "options": [
+    "столы́",
+    "столс",
+    "столи́ст"
+   ],
+   "answer": "столы́",
+   "why": "Most masculine and feminine nouns add -ы (or -и) in the plural."
+  },
+  {
+   "q": "ко́мната = room. Guess \"rooms\".",
+   "options": [
+    "ко́мнатс",
+    "ко́мнаты",
+    "ко́мнато"
+   ],
+   "answer": "ко́мнаты",
+   "why": "Feminine -а → -ы."
+  },
+  {
+   "q": "окно́ = window. Guess \"windows\".",
+   "options": [
+    "о́кна",
+    "окны́",
+    "окно́с"
+   ],
+   "answer": "о́кна",
+   "why": "Neuter -о → -а (and the stress often moves)."
+  },
+  {
+   "q": "кни́га = book. Guess \"books\".",
+   "options": [
+    "кни́гы",
+    "кни́ги",
+    "кни́га"
+   ],
+   "answer": "кни́ги",
+   "why": "After г, к, х, ж, ш, ч, щ write -и, never -ы."
+  }
+ ],
+ "u05": [
+  {
+   "q": "чита́ть = to read. Guess \"I read\".",
+   "options": [
+    "я чита́ю",
+    "я чита́ть",
+    "я чита́ла"
+   ],
+   "answer": "я чита́ю",
+   "why": "Drop -ть and add -ю for \"I\"."
+  },
+  {
+   "q": "Guess \"you (ты) read\".",
+   "options": [
+    "ты чита́ю",
+    "ты чита́ешь",
+    "ты чита́ет"
+   ],
+   "answer": "ты чита́ешь",
+   "why": "The ты-ending is -ешь."
+  },
+  {
+   "q": "Guess \"they read\".",
+   "options": [
+    "они́ чита́ет",
+    "они́ чита́ют",
+    "они́ чита́ем"
+   ],
+   "answer": "они́ чита́ют",
+   "why": "они́ takes -ют (or -ут)."
+  },
+  {
+   "q": "Which word is \"we know\"?",
+   "options": [
+    "мы зна́ем",
+    "мы зна́ете",
+    "мы зна́ю"
+   ],
+   "answer": "мы зна́ем",
+   "why": "мы takes -ем: зна́ем, де́лаем, чита́ем."
+  }
+ ],
+ "u06": [
+  {
+   "q": "говори́ть = to speak. Guess \"he speaks\".",
+   "options": [
+    "говори́ет",
+    "говори́т",
+    "говори́ешь"
+   ],
+   "answer": "говори́т",
+   "why": "-ить verbs take -ит for он/она́."
+  },
+  {
+   "q": "Guess \"they speak\".",
+   "options": [
+    "говори́ют",
+    "говоря́т",
+    "говори́ут"
+   ],
+   "answer": "говоря́т",
+   "why": "Second-conjugation verbs take -ят (or -ат) in the plural."
+  },
+  {
+   "q": "люби́ть = to love. Which form is \"I love\"?",
+   "options": [
+    "лю́бю",
+    "люблю́",
+    "любю́л"
+   ],
+   "answer": "люблю́",
+   "why": "Verbs with б, п, в, м, ф before -ить add л in the я-form."
+  },
+  {
+   "q": "\"Do you speak Russian?\" — which looks right?",
+   "options": [
+    "Вы говори́те по-ру́сски?",
+    "Вы говори́ть ру́сский?"
+   ],
+   "answer": "Вы говори́те по-ру́сски?",
+   "why": "по-ру́сски = in Russian; говори́те is the вы-form."
+  }
+ ],
+ "u07": [
+  {
+   "q": "\"a new book\" =",
+   "options": [
+    "но́вый кни́га",
+    "но́вая кни́га",
+    "но́вое кни́га"
+   ],
+   "answer": "но́вая кни́га",
+   "why": "Adjectives agree: -ый for masculine, -ая feminine, -ое neuter."
+  },
+  {
+   "q": "\"a big window\" =",
+   "options": [
+    "большо́й окно́",
+    "большо́е окно́",
+    "больша́я окно́"
+   ],
+   "answer": "большо́е окно́",
+   "why": "окно́ is neuter, so -ое."
+  },
+  {
+   "q": "Guess \"new books\".",
+   "options": [
+    "но́вые кни́ги",
+    "но́вая кни́ги",
+    "но́вый кни́ги"
+   ],
+   "answer": "но́вые кни́ги",
+   "why": "All plural adjectives end in -ые (or -ие)."
+  },
+  {
+   "q": "How do you ask \"Which house?\"",
+   "options": [
+    "Како́й дом?",
+    "Что дом?",
+    "Кто дом?"
+   ],
+   "answer": "Како́й дом?",
+   "why": "како́й = which, what kind of."
+  }
+ ],
+ "u08": [
+  {
+   "q": "\"I'm reading a book.\" Pick the ending.",
+   "options": [
+    "Я чита́ю кни́га.",
+    "Я чита́ю кни́гу.",
+    "Я чита́ю кни́ги."
+   ],
+   "answer": "Я чита́ю кни́гу.",
+   "why": "A feminine object changes -а → -у."
+  },
+  {
+   "q": "\"I see the house.\" Pick one.",
+   "options": [
+    "Я ви́жу дом.",
+    "Я ви́жу до́му.",
+    "Я ви́жу до́ма."
+   ],
+   "answer": "Я ви́жу дом.",
+   "why": "Inanimate masculine objects don't change."
+  },
+  {
+   "q": "\"I know your brother.\" Pick one.",
+   "options": [
+    "Я зна́ю твой брат.",
+    "Я зна́ю твоего́ бра́та."
+   ],
+   "answer": "Я зна́ю твоего́ бра́та.",
+   "why": "People and animals (animate) masculine add -а in the object form."
+  },
+  {
+   "q": "Who loves whom? \"Ма́му лю́бит па́па.\"",
+   "options": [
+    "Mum loves Dad.",
+    "Dad loves Mum."
+   ],
+   "answer": "Dad loves Mum.",
+   "why": "The -у ending marks ма́му as the object, wherever it stands."
+  }
+ ],
+ "u09": [
+  {
+   "q": "\"in Moscow\" =",
+   "options": [
+    "в Москва́",
+    "в Москве́",
+    "в Москву́"
+   ],
+   "answer": "в Москве́",
+   "why": "Location: в + an ending in -е."
+  },
+  {
+   "q": "\"at work\" =",
+   "options": [
+    "на рабо́те",
+    "в рабо́та",
+    "на рабо́ту"
+   ],
+   "answer": "на рабо́те",
+   "why": "Some places take на: на рабо́те, на по́чте, на конце́рте."
+  },
+  {
+   "q": "\"about my brother\" =",
+   "options": [
+    "о мой брат",
+    "о моём бра́те",
+    "про бра́та мой"
+   ],
+   "answer": "о моём бра́те",
+   "why": "о + the same -е case means \"about\"."
+  },
+  {
+   "q": "Which word asks \"where?\" (at what place)",
+   "options": [
+    "куда́",
+    "где",
+    "когда́"
+   ],
+   "answer": "где",
+   "why": "где = where (at); куда́ = where to."
+  }
+ ],
+ "u10": [
+  {
+   "q": "чита́ть → \"he read\" =",
+   "options": [
+    "он чита́л",
+    "он чита́ет",
+    "он чита́ть"
+   ],
+   "answer": "он чита́л",
+   "why": "Drop -ть, add -л."
+  },
+  {
+   "q": "\"she read\" =",
+   "options": [
+    "она́ чита́л",
+    "она́ чита́ла",
+    "она́ чита́ли"
+   ],
+   "answer": "она́ чита́ла",
+   "why": "Feminine adds -а: чита́ла."
+  },
+  {
+   "q": "\"they read (past)\" =",
+   "options": [
+    "они́ чита́ла",
+    "они́ чита́ли"
+   ],
+   "answer": "они́ чита́ли",
+   "why": "Plural -ли for all genders."
+  },
+  {
+   "q": "Does Russian past tense change for \"I\" and \"you\"?",
+   "options": [
+    "Yes, like the present",
+    "No, only for gender and number"
+   ],
+   "answer": "No, only for gender and number",
+   "why": "я чита́л / я чита́ла: the form follows gender, not person."
+  }
+ ],
+ "u11": [
+  {
+   "q": "How does Russian say \"I have a brother\"?",
+   "options": [
+    "Я име́ю бра́та.",
+    "У меня́ есть брат.",
+    "Мне брат."
+   ],
+   "answer": "У меня́ есть брат.",
+   "why": "Literally \"at me there is a brother\"."
+  },
+  {
+   "q": "\"Have you got a car?\"",
+   "options": [
+    "У тебя́ есть маши́на?",
+    "Ты есть маши́на?",
+    "Тебя́ маши́на?"
+   ],
+   "answer": "У тебя́ есть маши́на?",
+   "why": "у + тебя́ (you) + есть."
+  },
+  {
+   "q": "\"Do you have time?\" — the answer \"Yes, I do\" could be…",
+   "options": [
+    "Да, есть.",
+    "Да, име́ю.",
+    "Да, я."
+   ],
+   "answer": "Да, есть.",
+   "why": "A short yes: Да, есть."
+  },
+  {
+   "q": "Guess: \"Anna has a cat.\"",
+   "options": [
+    "У А́нны есть ко́шка.",
+    "У А́нна есть ко́шка."
+   ],
+   "answer": "У А́нны есть ко́шка.",
+   "why": "After у the name changes: А́нна → А́нны."
+  }
+ ],
+ "u12": [
+  {
+   "q": "\"I want\" =",
+   "options": [
+    "я хочу́",
+    "я хоте́ть",
+    "я хо́чет"
+   ],
+   "answer": "я хочу́",
+   "why": "хоте́ть is irregular: хочу́, хо́чешь, хо́чет…"
+  },
+  {
+   "q": "\"Can I come in?\"",
+   "options": [
+    "Мо́жно войти́?",
+    "Хочу́ войти́?",
+    "Ну́жно войти́?"
+   ],
+   "answer": "Мо́жно войти́?",
+   "why": "мо́жно = it's allowed, may I."
+  },
+  {
+   "q": "\"I must go.\"",
+   "options": [
+    "Я до́лжен идти́.",
+    "Я хочу́ идти́.",
+    "Я могу́ идти́."
+   ],
+   "answer": "Я до́лжен идти́.",
+   "why": "до́лжен (должна́ for a woman) = must."
+  },
+  {
+   "q": "\"He can (is able to) swim.\"",
+   "options": [
+    "Он уме́ет пла́вать.",
+    "Он хо́чет пла́вать."
+   ],
+   "answer": "Он уме́ет пла́вать.",
+   "why": "уме́ть = know how to."
+  }
+ ],
+ "u13": [
+  {
+   "q": "\"I'm going (walking) home now.\"",
+   "options": [
+    "Я иду́ домо́й.",
+    "Я е́ду домо́й.",
+    "Я хожу́ домо́й."
+   ],
+   "answer": "Я иду́ домо́й.",
+   "why": "идти́ = go on foot, one direction, now."
+  },
+  {
+   "q": "\"I'm going to Moscow by train.\"",
+   "options": [
+    "Я иду́ в Москву́.",
+    "Я е́ду в Москву́."
+   ],
+   "answer": "Я е́ду в Москву́.",
+   "why": "е́хать = go by transport."
+  },
+  {
+   "q": "\"I go to the gym every day.\"",
+   "options": [
+    "Я иду́ в спортза́л ка́ждый день.",
+    "Я хожу́ в спортза́л ка́ждый день."
+   ],
+   "answer": "Я хожу́ в спортза́л ка́ждый день.",
+   "why": "Habits use ходи́ть / е́здить."
+  },
+  {
+   "q": "\"Where are you going?\"",
+   "options": [
+    "Куда́ ты идёшь?",
+    "Где ты идёшь?"
+   ],
+   "answer": "Куда́ ты идёшь?",
+   "why": "With motion verbs \"where to\" is куда́."
+  }
+ ],
+ "u14": [
+  {
+   "q": "\"He read the whole book (finished it).\"",
+   "options": [
+    "Он чита́л всю кни́гу.",
+    "Он прочита́л всю кни́гу."
+   ],
+   "answer": "Он прочита́л всю кни́гу.",
+   "why": "The prefix про- marks the completed, perfective action."
+  },
+  {
+   "q": "\"I read every evening.\"",
+   "options": [
+    "Я чита́ю ка́ждый ве́чер.",
+    "Я прочита́ю ка́ждый ве́чер."
+   ],
+   "answer": "Я чита́ю ка́ждый ве́чер.",
+   "why": "Repeated actions use the imperfective."
+  },
+  {
+   "q": "Which pair is two aspects of one verb?",
+   "options": [
+    "де́лать / сде́лать",
+    "де́лать / говори́ть",
+    "сде́лать / говори́ть"
+   ],
+   "answer": "де́лать / сде́лать",
+   "why": "Many perfectives just add a prefix: де́лать → сде́лать."
+  },
+  {
+   "q": "\"We were watching a film when he called.\"",
+   "options": [
+    "Мы посмотре́ли фильм, когда́ он позвони́л.",
+    "Мы смотре́ли фильм, когда́ он позвони́л."
+   ],
+   "answer": "Мы смотре́ли фильм, когда́ он позвони́л.",
+   "why": "The background, ongoing action is imperfective."
+  }
+ ],
+ "u15": [
+  {
+   "q": "\"I will work.\"",
+   "options": [
+    "Я рабо́таю.",
+    "Я бу́ду рабо́тать.",
+    "Я был рабо́тать."
+   ],
+   "answer": "Я бу́ду рабо́тать.",
+   "why": "бу́ду + infinitive = will (be) doing."
+  },
+  {
+   "q": "\"I'll write the letter (and finish it) tomorrow.\"",
+   "options": [
+    "Я напишу́ письмо́ за́втра.",
+    "Я бу́ду написа́ть письмо́ за́втра."
+   ],
+   "answer": "Я напишу́ письмо́ за́втра.",
+   "why": "A perfective's present-tense forms are its future."
+  },
+  {
+   "q": "\"Read!\" (to a friend)",
+   "options": [
+    "Чита́й!",
+    "Чита́ть!",
+    "Чита́ешь!"
+   ],
+   "answer": "Чита́й!",
+   "why": "Imperative = present stem + -й (or -и)."
+  },
+  {
+   "q": "\"on Monday\" =",
+   "options": [
+    "в понеде́льник",
+    "на понеде́льнике",
+    "понеде́льник"
+   ],
+   "answer": "в понеде́льник",
+   "why": "Days: в + the accusative."
+  }
+ ],
+ "u16": [
+  {
+   "q": "\"I gave the book to my brother.\"",
+   "options": [
+    "Я дал кни́гу брат.",
+    "Я дал кни́гу бра́ту.",
+    "Я дал кни́гу бра́та."
+   ],
+   "answer": "Я дал кни́гу бра́ту.",
+   "why": "The receiver takes the dative: -у for masculine."
+  },
+  {
+   "q": "\"to Mum\" (I'm phoning Mum)",
+   "options": [
+    "Я звоню́ ма́ме.",
+    "Я звоню́ ма́му."
+   ],
+   "answer": "Я звоню́ ма́ме.",
+   "why": "Feminine dative -е: ма́ме."
+  },
+  {
+   "q": "\"I'm cold.\"",
+   "options": [
+    "Я холо́дный.",
+    "Мне хо́лодно."
+   ],
+   "answer": "Мне хо́лодно.",
+   "why": "Feelings: dative + -о word (lit. \"to me it is cold\")."
+  },
+  {
+   "q": "\"I like this film.\"",
+   "options": [
+    "Я нра́влюсь э́тот фильм.",
+    "Мне нра́вится э́тот фильм."
+   ],
+   "answer": "Мне нра́вится э́тот фильм.",
+   "why": "нра́виться: the liked thing is the subject, the liker is dative."
+  }
+ ],
+ "u17": [
+  {
+   "q": "\"my brother's book\"",
+   "options": [
+    "кни́га бра́та",
+    "бра́та кни́га",
+    "брат кни́га"
+   ],
+   "answer": "кни́га бра́та",
+   "why": "The owner follows in the genitive: бра́та = of the brother."
+  },
+  {
+   "q": "\"There's no bread.\"",
+   "options": [
+    "Нет хле́ба.",
+    "Нет хлеб.",
+    "Не хлеб."
+   ],
+   "answer": "Нет хле́ба.",
+   "why": "нет + genitive."
+  },
+  {
+   "q": "\"a cup of tea\"",
+   "options": [
+    "ча́шка чай",
+    "ча́шка ча́я"
+   ],
+   "answer": "ча́шка ча́я",
+   "why": "\"Of\" = genitive."
+  },
+  {
+   "q": "\"from Moscow\"",
+   "options": [
+    "из Москвы́",
+    "из Москва́",
+    "из Москве́"
+   ],
+   "answer": "из Москвы́",
+   "why": "из, от, у, без, для take the genitive."
+  }
+ ],
+ "u18": [
+  {
+   "q": "\"two brothers\"",
+   "options": [
+    "два бра́тья",
+    "два бра́та",
+    "два бра́тов"
+   ],
+   "answer": "два бра́та",
+   "why": "After 2, 3, 4: genitive singular."
+  },
+  {
+   "q": "\"How much does it cost?\"",
+   "options": [
+    "Ско́лько э́то сто́ит?",
+    "Как мно́го э́то?"
+   ],
+   "answer": "Ско́лько э́то сто́ит?",
+   "why": "ско́лько = how much / how many."
+  },
+  {
+   "q": "\"It's three o'clock.\"",
+   "options": [
+    "Сейча́с три часа́.",
+    "Сейча́с три час.",
+    "Сейча́с три часо́в."
+   ],
+   "answer": "Сейча́с три часа́.",
+   "why": "2–4 + часа́; 5+ + часо́в."
+  },
+  {
+   "q": "\"one book\"",
+   "options": [
+    "оди́н кни́га",
+    "одна́ кни́га",
+    "одно́ кни́га"
+   ],
+   "answer": "одна́ кни́га",
+   "why": "оди́н agrees: одна́ with a feminine noun."
+  }
+ ],
+ "u19": [
+  {
+   "q": "\"five books\"",
+   "options": [
+    "пять кни́ги",
+    "пять книг",
+    "пять кни́га"
+   ],
+   "answer": "пять книг",
+   "why": "5 and above take the genitive plural; feminine -а often just drops."
+  },
+  {
+   "q": "\"many people\"",
+   "options": [
+    "мно́го люде́й",
+    "мно́го лю́ди"
+   ],
+   "answer": "мно́го люде́й",
+   "why": "мно́го + genitive plural."
+  },
+  {
+   "q": "\"five tables\"",
+   "options": [
+    "пять столы́",
+    "пять столо́в"
+   ],
+   "answer": "пять столо́в",
+   "why": "Masculine genitive plural often adds -ов."
+  },
+  {
+   "q": "\"There are no tickets.\"",
+   "options": [
+    "Нет биле́тов.",
+    "Нет биле́ты."
+   ],
+   "answer": "Нет биле́тов.",
+   "why": "нет + genitive plural."
+  }
+ ],
+ "u20": [
+  {
+   "q": "\"coffee with milk\"",
+   "options": [
+    "ко́фе с молоко́",
+    "ко́фе с молоко́м"
+   ],
+   "answer": "ко́фе с молоко́м",
+   "why": "с (with) + instrumental: -ом."
+  },
+  {
+   "q": "\"I write with a pen.\"",
+   "options": [
+    "Я пишу́ ру́чкой.",
+    "Я пишу́ с ру́чкой."
+   ],
+   "answer": "Я пишу́ ру́чкой.",
+   "why": "The tool is instrumental with no preposition."
+  },
+  {
+   "q": "\"He works as a teacher.\"",
+   "options": [
+    "Он рабо́тает учи́телем.",
+    "Он рабо́тает как учи́тель."
+   ],
+   "answer": "Он рабо́тает учи́телем.",
+   "why": "Jobs and roles after рабо́тать, стать, быть take the instrumental."
+  },
+  {
+   "q": "\"I'm interested in music.\"",
+   "options": [
+    "Я интересу́юсь му́зыка.",
+    "Я интересу́юсь му́зыкой."
+   ],
+   "answer": "Я интересу́юсь му́зыкой.",
+   "why": "Some verbs take the instrumental: интересова́ться, занима́ться."
+  }
+ ],
+ "u21": [
+  {
+   "q": "\"Moscow is bigger than Tula.\"",
+   "options": [
+    "Москва́ бо́льше, чем Ту́ла.",
+    "Москва́ бо́лее больша́я Ту́лы."
+   ],
+   "answer": "Москва́ бо́льше, чем Ту́ла.",
+   "why": "бо́льше = bigger, more; чем = than."
+  },
+  {
+   "q": "\"warmer\"",
+   "options": [
+    "тёплый",
+    "тепле́е",
+    "тёплое"
+   ],
+   "answer": "тепле́е",
+   "why": "The comparative adds -ее to the stem."
+  },
+  {
+   "q": "\"this house and that house\"",
+   "options": [
+    "э́тот дом и тот дом",
+    "э́то дом и то дом"
+   ],
+   "answer": "э́тот дом и тот дом",
+   "why": "э́тот = this, тот = that; both agree like adjectives."
+  },
+  {
+   "q": "\"He is busy.\"",
+   "options": [
+    "Он за́нятый.",
+    "Он за́нят."
+   ],
+   "answer": "Он за́нят.",
+   "why": "Short adjectives (за́нят, гото́в, рад) are used after the subject."
+  }
+ ],
+ "u22": [
+  {
+   "q": "\"I get up at seven.\"",
+   "options": [
+    "Я встава́ю в семь.",
+    "Я встаю́ в семь."
+   ],
+   "answer": "Я встаю́ в семь.",
+   "why": "встава́ть: встаю́, встаёшь… The stem loses -ва-."
+  },
+  {
+   "q": "\"I wash (myself).\"",
+   "options": [
+    "Я мо́ю.",
+    "Я мо́юсь."
+   ],
+   "answer": "Я мо́юсь.",
+   "why": "-ся/-сь turns the action back on the subject."
+  },
+  {
+   "q": "\"We meet (each other) on Fridays.\"",
+   "options": [
+    "Мы встреча́емся по пя́тницам.",
+    "Мы встреча́ем по пя́тницам."
+   ],
+   "answer": "Мы встреча́емся по пя́тницам.",
+   "why": "-ся can mean \"each other\"."
+  },
+  {
+   "q": "\"The lesson begins at nine.\"",
+   "options": [
+    "Уро́к начина́ет в де́вять.",
+    "Уро́к начина́ется в де́вять."
+   ],
+   "answer": "Уро́к начина́ется в де́вять.",
+   "why": "When nobody does the starting, use the -ся verb."
+  }
+ ],
+ "u23": [
+  {
+   "q": "\"He came in (entered) the room.\"",
+   "options": [
+    "Он вошёл в ко́мнату.",
+    "Он вы́шел в ко́мнату."
+   ],
+   "answer": "Он вошёл в ко́мнату.",
+   "why": "в(о)- = into; вы- = out of."
+  },
+  {
+   "q": "\"She has left (gone away).\"",
+   "options": [
+    "Она́ ушла́.",
+    "Она́ пришла́."
+   ],
+   "answer": "Она́ ушла́.",
+   "why": "у- = away; при- = arriving."
+  },
+  {
+   "q": "\"The bus has arrived.\"",
+   "options": [
+    "Авто́бус прие́хал.",
+    "Авто́бус уе́хал."
+   ],
+   "answer": "Авто́бус прие́хал.",
+   "why": "при- = arrival."
+  },
+  {
+   "q": "\"We crossed the road.\"",
+   "options": [
+    "Мы перешли́ у́лицу.",
+    "Мы вы́шли у́лицу."
+   ],
+   "answer": "Мы перешли́ у́лицу.",
+   "why": "пере́- = across."
+  }
+ ],
+ "u24": [
+  {
+   "q": "\"in the cities\"",
+   "options": [
+    "в города́х",
+    "в города́м"
+   ],
+   "answer": "в города́х",
+   "why": "Plural prepositional: -ах/-ях for every gender."
+  },
+  {
+   "q": "\"with friends\"",
+   "options": [
+    "с друзья́ми",
+    "с друзья́х",
+    "с друзья́м"
+   ],
+   "answer": "с друзья́ми",
+   "why": "Plural instrumental: -ами/-ями."
+  },
+  {
+   "q": "\"to the children\" (dative)",
+   "options": [
+    "де́тям",
+    "де́тях",
+    "детьми́"
+   ],
+   "answer": "де́тям",
+   "why": "Plural dative: -ам/-ям."
+  },
+  {
+   "q": "How many cases does Russian have?",
+   "options": [
+    "four",
+    "six",
+    "eight"
+   ],
+   "answer": "six",
+   "why": "Nominative, accusative, genitive, dative, instrumental, prepositional."
+  }
+ ],
+ "u25": [
+  {
+   "q": "A host says \"Сади́тесь!\" What does it mean?",
+   "options": [
+    "Please, sit down (an invitation)",
+    "Sit down now, or else!"
+   ],
+   "answer": "Please, sit down (an invitation)",
+   "why": "Imperfective imperatives often invite or encourage."
+  },
+  {
+   "q": "\"Don't open the window!\"",
+   "options": [
+    "Не открыва́й окно́!",
+    "Не откро́й окно́!"
+   ],
+   "answer": "Не открыва́й окно́!",
+   "why": "A ban is normally imperfective after не."
+  },
+  {
+   "q": "\"Mind you don't fall!\" (a warning)",
+   "options": [
+    "Не упади́!",
+    "Не па́дай!"
+   ],
+   "answer": "Не упади́!",
+   "why": "Не + perfective warns against an accident."
+  },
+  {
+   "q": "\"Close the door, please.\" (once)",
+   "options": [
+    "Закро́йте дверь, пожа́луйста.",
+    "Закрыва́йте дверь, пожа́луйста."
+   ],
+   "answer": "Закро́йте дверь, пожа́луйста.",
+   "why": "One concrete result = perfective."
+  }
+ ],
+ "u26": [
+  {
+   "q": "\"I'm flying to London tomorrow.\"",
+   "options": [
+    "За́втра я лечу́ в Ло́ндон.",
+    "За́втра я лета́ю в Ло́ндон."
+   ],
+   "answer": "За́втра я лечу́ в Ло́ндон.",
+   "why": "One trip in one direction = the one-way verb."
+  },
+  {
+   "q": "\"Birds fly.\" (in general)",
+   "options": [
+    "Пти́цы летя́т.",
+    "Пти́цы лета́ют."
+   ],
+   "answer": "Пти́цы лета́ют.",
+   "why": "Ability and general motion take the multidirectional verb."
+  },
+  {
+   "q": "\"Last year we went to Spain (and came back).\"",
+   "options": [
+    "В про́шлом году́ мы е́здили в Испа́нию.",
+    "В про́шлом году́ мы е́хали в Испа́нию."
+   ],
+   "answer": "В про́шлом году́ мы е́здили в Испа́нию.",
+   "why": "A completed round trip = multidirectional past."
+  },
+  {
+   "q": "\"She is carrying a bag.\" (right now)",
+   "options": [
+    "Она́ несёт су́мку.",
+    "Она́ но́сит су́мку."
+   ],
+   "answer": "Она́ несёт су́мку.",
+   "why": "нести́ = carry in one direction, now."
+  }
+ ],
+ "u27": [
+  {
+   "q": "\"He is hungry.\"",
+   "options": [
+    "Он голо́дный сейча́с.",
+    "Он го́лоден."
+   ],
+   "answer": "Он го́лоден.",
+   "why": "States after the subject often use short forms."
+  },
+  {
+   "q": "\"She was ill.\"",
+   "options": [
+    "Она́ была́ больна́.",
+    "Она́ была́ больна́я."
+   ],
+   "answer": "Она́ была́ больна́.",
+   "why": "Short form, feminine -а."
+  },
+  {
+   "q": "\"This dress is too big for me.\"",
+   "options": [
+    "Э́то пла́тье мне велико́.",
+    "Э́то пла́тье мне большо́е."
+   ],
+   "answer": "Э́то пла́тье мне велико́.",
+   "why": "вели́к/мал = too big/too small; only short forms."
+  },
+  {
+   "q": "\"Are you ready?\"",
+   "options": [
+    "Вы гото́вы?",
+    "Вы гото́вые?"
+   ],
+   "answer": "Вы гото́вы?",
+   "why": "The polite вы takes the plural short form."
+  }
+ ],
+ "u28": [
+  {
+   "q": "\"more expensive\"",
+   "options": [
+    "дороге́е",
+    "доро́же"
+   ],
+   "answer": "доро́же",
+   "why": "Some comparatives change the last consonant: дорого́й → доро́же."
+  },
+  {
+   "q": "\"the most interesting book\"",
+   "options": [
+    "са́мая интере́сная кни́га",
+    "бо́лее интере́сная кни́га"
+   ],
+   "answer": "са́мая интере́сная кни́га",
+   "why": "са́мый + adjective = the most."
+  },
+  {
+   "q": "\"older than my brother\"",
+   "options": [
+    "ста́рше чем мой брат",
+    "ста́рше моего́ бра́та"
+   ],
+   "answer": "ста́рше моего́ бра́та",
+   "why": "After a comparative, the genitive can replace чем."
+  },
+  {
+   "q": "\"better\"",
+   "options": [
+    "хоро́шее",
+    "лу́чше"
+   ],
+   "answer": "лу́чше",
+   "why": "Irregular: хоро́ший → лу́чше, плохо́й → ху́же."
+  }
+ ],
+ "u29": [
+  {
+   "q": "\"in May\"",
+   "options": [
+    "в ма́е",
+    "в май",
+    "на ма́е"
+   ],
+   "answer": "в ма́е",
+   "why": "Months take в + prepositional."
+  },
+  {
+   "q": "\"on Wednesday\"",
+   "options": [
+    "в сре́ду",
+    "в среде́"
+   ],
+   "answer": "в сре́ду",
+   "why": "Days take в + accusative."
+  },
+  {
+   "q": "\"last week\"",
+   "options": [
+    "в про́шлую неде́лю",
+    "на про́шлой неде́ле"
+   ],
+   "answer": "на про́шлой неде́ле",
+   "why": "Weeks take на + prepositional."
+  },
+  {
+   "q": "\"Today is the fifth of May.\"",
+   "options": [
+    "Сего́дня пя́тое ма́я.",
+    "Сего́дня пять май."
+   ],
+   "answer": "Сего́дня пя́тое ма́я.",
+   "why": "Date = neuter ordinal + month in the genitive."
+  }
+ ],
+ "u30": [
+  {
+   "q": "\"Someone called (I don't know who).\"",
+   "options": [
+    "Кто́-то звони́л.",
+    "Кто́-нибудь звони́л."
+   ],
+   "answer": "Кто́-то звони́л.",
+   "why": "-то = a definite someone the speaker can't name."
+  },
+  {
+   "q": "\"Did anyone call?\"",
+   "options": [
+    "Кто́-то звони́л?",
+    "Кто́-нибудь звони́л?"
+   ],
+   "answer": "Кто́-нибудь звони́л?",
+   "why": "In questions use -нибудь."
+  },
+  {
+   "q": "\"Nobody called.\"",
+   "options": [
+    "Никто́ не звони́л.",
+    "Никто́ звони́л."
+   ],
+   "answer": "Никто́ не звони́л.",
+   "why": "Russian keeps не with никто́, ничего́, никогда́."
+  },
+  {
+   "q": "\"I've never been there.\"",
+   "options": [
+    "Я никогда́ там не был.",
+    "Я когда́-нибудь там не был."
+   ],
+   "answer": "Я никогда́ там не был.",
+   "why": "Double negatives are normal."
+  }
+ ],
+ "u31": [
+  {
+   "q": "\"the house that I bought\"",
+   "options": [
+    "дом, кото́рый я купи́л",
+    "дом, что я купи́л",
+    "дом я купи́л"
+   ],
+   "answer": "дом, кото́рый я купи́л",
+   "why": "кото́рый = which, that; marked off by a comma."
+  },
+  {
+   "q": "\"the girl whom I saw\"",
+   "options": [
+    "де́вушка, кото́рая я ви́дел",
+    "де́вушка, кото́рую я ви́дел"
+   ],
+   "answer": "де́вушка, кото́рую я ви́дел",
+   "why": "кото́рый takes its case from its own clause: here an object."
+  },
+  {
+   "q": "\"the friend I phoned\"",
+   "options": [
+    "друг, кото́рому я звони́л",
+    "друг, кото́рого я звони́л"
+   ],
+   "answer": "друг, кото́рому я звони́л",
+   "why": "звони́ть takes the dative."
+  },
+  {
+   "q": "\"the man whose son…\"",
+   "options": [
+    "челове́к, чей сын…",
+    "челове́к, кото́рый сын…"
+   ],
+   "answer": "челове́к, чей сын…",
+   "why": "чей = whose."
+  }
+ ],
+ "u32": [
+  {
+   "q": "\"He said that he would come.\"",
+   "options": [
+    "Он сказа́л, что придёт.",
+    "Он сказа́л, что́бы пришёл."
+   ],
+   "answer": "Он сказа́л, что придёт.",
+   "why": "что reports a fact."
+  },
+  {
+   "q": "\"I want you to come.\"",
+   "options": [
+    "Я хочу́, что ты придёшь.",
+    "Я хочу́, что́бы ты пришёл."
+   ],
+   "answer": "Я хочу́, что́бы ты пришёл.",
+   "why": "A wish about someone else = что́бы + past form."
+  },
+  {
+   "q": "\"I came to help.\"",
+   "options": [
+    "Я пришёл, что́бы помо́чь.",
+    "Я пришёл, что помо́чь."
+   ],
+   "answer": "Я пришёл, что́бы помо́чь.",
+   "why": "Purpose with the same subject: что́бы + infinitive."
+  },
+  {
+   "q": "\"Tell him to call me.\"",
+   "options": [
+    "Скажи́ ему́, что́бы он мне позвони́л.",
+    "Скажи́ ему́ позвони́т мне."
+   ],
+   "answer": "Скажи́ ему́, что́бы он мне позвони́л.",
+   "why": "A reported request = что́бы + past."
+  }
+ ],
+ "u33": [
+  {
+   "q": "\"He went out of the house.\"",
+   "options": [
+    "Он вы́шел из до́ма.",
+    "Он вошёл из до́ма."
+   ],
+   "answer": "Он вы́шел из до́ма.",
+   "why": "вы- = out."
+  },
+  {
+   "q": "\"We'll drop in to see you.\"",
+   "options": [
+    "Мы зайдём к вам.",
+    "Мы уйдём к вам."
+   ],
+   "answer": "Мы зайдём к вам.",
+   "why": "за- = drop in, call by."
+  },
+  {
+   "q": "\"She walked up to the window.\"",
+   "options": [
+    "Она́ подошла́ к окну́.",
+    "Она́ отошла́ к окну́."
+   ],
+   "answer": "Она́ подошла́ к окну́.",
+   "why": "под(о)- = approach."
+  },
+  {
+   "q": "\"The plane has taken off.\"",
+   "options": [
+    "Самолёт взлете́л.",
+    "Самолёт прилете́л."
+   ],
+   "answer": "Самолёт взлете́л.",
+   "why": "вз- = up."
+  }
+ ],
+ "u34": [
+  {
+   "q": "\"Bring me some water.\"",
+   "options": [
+    "Принеси́ мне воды́.",
+    "Унеси́ мне воды́."
+   ],
+   "answer": "Принеси́ мне воды́.",
+   "why": "при- + нести́ = bring."
+  },
+  {
+   "q": "\"Who will take the children to school (by car)?\"",
+   "options": [
+    "Кто отвезёт дете́й в шко́лу?",
+    "Кто отнесёт дете́й в шко́лу?"
+   ],
+   "answer": "Кто отвезёт дете́й в шко́лу?",
+   "why": "везти́ = by transport; нести́ = carrying by hand."
+  },
+  {
+   "q": "\"Time flies.\"",
+   "options": [
+    "Вре́мя лети́т.",
+    "Вре́мя лета́ет."
+   ],
+   "answer": "Вре́мя лети́т.",
+   "why": "Figurative motion uses fixed verbs, here the one-way one."
+  },
+  {
+   "q": "\"He's lucky.\"",
+   "options": [
+    "Ему́ везёт.",
+    "Он везёт."
+   ],
+   "answer": "Ему́ везёт.",
+   "why": "Idiom: везти́ (кому́) = to be lucky."
+  }
+ ],
+ "u35": [
+  {
+   "q": "\"with five friends\"",
+   "options": [
+    "с пять друзья́ми",
+    "с пятью́ друзья́ми"
+   ],
+   "answer": "с пятью́ друзья́ми",
+   "why": "Numbers change case too: пять → пятью́."
+  },
+  {
+   "q": "\"two of us went\"",
+   "options": [
+    "Нас бы́ло дво́е.",
+    "Нас бы́ло два."
+   ],
+   "answer": "Нас бы́ло дво́е.",
+   "why": "Collective numerals (дво́е, тро́е) count people as a group."
+  },
+  {
+   "q": "\"about two brothers\"",
+   "options": [
+    "о два бра́та",
+    "о двух бра́тьях"
+   ],
+   "answer": "о двух бра́тьях",
+   "why": "Outside the nominative, the noun goes plural and agrees."
+  },
+  {
+   "q": "\"three children\"",
+   "options": [
+    "три ребёнка",
+    "тро́е дете́й"
+   ],
+   "answer": "тро́е дете́й",
+   "why": "Children are often counted with collective numerals."
+  }
+ ],
+ "u36": [
+  {
+   "q": "\"If it rains, we'll stay home.\"",
+   "options": [
+    "Е́сли бу́дет дождь, мы оста́немся до́ма.",
+    "Е́сли идёт дождь, мы оста́немся до́ма."
+   ],
+   "answer": "Е́сли бу́дет дождь, мы оста́немся до́ма.",
+   "why": "Russian uses the future after е́сли for the future."
+  },
+  {
+   "q": "\"If I had money, I'd buy a house.\"",
+   "options": [
+    "Е́сли бы у меня́ бы́ли де́ньги, я бы купи́л дом.",
+    "Е́сли у меня́ бу́дут де́ньги, я купи́л дом."
+   ],
+   "answer": "Е́сли бы у меня́ бы́ли де́ньги, я бы купи́л дом.",
+   "why": "Unreal = бы + past in both halves."
+  },
+  {
+   "q": "\"I would like coffee.\"",
+   "options": [
+    "Я бы вы́пил ко́фе.",
+    "Я бу́ду пить ко́фе."
+   ],
+   "answer": "Я бы вы́пил ко́фе.",
+   "why": "бы + past softens a wish."
+  },
+  {
+   "q": "\"Would you help me?\"",
+   "options": [
+    "Вы не могли́ бы мне помо́чь?",
+    "Вы мо́жете бы мне помо́чь?"
+   ],
+   "answer": "Вы не могли́ бы мне помо́чь?",
+   "why": "A polite request: не могли́ бы вы…"
+  }
+ ],
+ "u37": [
+  {
+   "q": "She said: «Я уста́ла». →",
+   "options": [
+    "Она́ сказа́ла, что уста́ла.",
+    "Она́ сказа́ла, что она́ была́ уста́ла."
+   ],
+   "answer": "Она́ сказа́ла, что уста́ла.",
+   "why": "Russian keeps the original tense."
+  },
+  {
+   "q": "He said: «Я приду́». →",
+   "options": [
+    "Он сказа́л, что придёт.",
+    "Он сказа́л, что пришёл бы."
+   ],
+   "answer": "Он сказа́л, что придёт.",
+   "why": "The future stays future."
+  },
+  {
+   "q": "\"He asked whether I was coming.\"",
+   "options": [
+    "Он спроси́л, приду́ ли я.",
+    "Он спроси́л, е́сли я приду́."
+   ],
+   "answer": "Он спроси́л, приду́ ли я.",
+   "why": "Yes/no questions are reported with ли."
+  },
+  {
+   "q": "\"She asked me to wait.\"",
+   "options": [
+    "Она́ попроси́ла меня́ подожда́ть.",
+    "Она́ попроси́ла, что я жду."
+   ],
+   "answer": "Она́ попроси́ла меня́ подожда́ть.",
+   "why": "попроси́ть + infinitive."
+  }
+ ],
+ "u38": [
+  {
+   "q": "Я бою́сь соба́к (I’m afraid of dogs). Which case is соба́к?",
+   "options": [
+    "Genitive",
+    "Accusative",
+    "Dative"
+   ],
+   "answer": "Genitive",
+   "why": "боя́ться takes the genitive."
+  },
+  {
+   "q": "\"I'll help my friend.\"",
+   "options": [
+    "Я помогу́ дру́гу.",
+    "Я помогу́ дру́га."
+   ],
+   "answer": "Я помогу́ дру́гу.",
+   "why": "помога́ть takes the dative."
+  },
+  {
+   "q": "\"She does sport.\"",
+   "options": [
+    "Она́ занима́ется спо́ртом.",
+    "Она́ занима́ется спорт."
+   ],
+   "answer": "Она́ занима́ется спо́ртом.",
+   "why": "занима́ться + instrumental."
+  },
+  {
+   "q": "\"Wait for me!\"",
+   "options": [
+    "Подожди́ меня́!",
+    "Подожди́ для меня́!"
+   ],
+   "answer": "Подожди́ меня́!",
+   "why": "ждать takes a direct object; no \"for\"."
+  }
+ ],
+ "u39": [
+  {
+   "q": "\"The bridge is being built.\"",
+   "options": [
+    "Мост стро́ится.",
+    "Мост стро́ит."
+   ],
+   "answer": "Мост стро́ится.",
+   "why": "-ся on an imperfective can make a passive."
+  },
+  {
+   "q": "\"The shop opens at nine.\"",
+   "options": [
+    "Магази́н открыва́ется в де́вять.",
+    "Магази́н открыва́ет в де́вять."
+   ],
+   "answer": "Магази́н открыва́ется в де́вять.",
+   "why": "A change of state uses -ся."
+  },
+  {
+   "q": "\"The house was built in 1990.\"",
+   "options": [
+    "Дом был постро́ен в 1990 году́.",
+    "Дом постро́ился в 1990 году́."
+   ],
+   "answer": "Дом был постро́ен в 1990 году́.",
+   "why": "A finished passive uses the short participle."
+  },
+  {
+   "q": "\"They kissed (each other).\"",
+   "options": [
+    "Они́ поцелова́лись.",
+    "Они́ поцелова́ли."
+   ],
+   "answer": "Они́ поцелова́лись.",
+   "why": "-ся can be reciprocal."
+  }
+ ],
+ "u40": [
+  {
+   "q": "\"It's getting dark.\"",
+   "options": [
+    "Темне́ет.",
+    "Оно́ темне́ет."
+   ],
+   "answer": "Темне́ет.",
+   "why": "Impersonal sentences have no subject."
+  },
+  {
+   "q": "\"I'm bored.\"",
+   "options": [
+    "Мне ску́чно.",
+    "Я ску́чный."
+   ],
+   "answer": "Мне ску́чно.",
+   "why": "Dative + -о word. (Я ску́чный = I'm boring!)"
+  },
+  {
+   "q": "\"You may not smoke here.\"",
+   "options": [
+    "Здесь нельзя́ кури́ть.",
+    "Здесь не мо́жно кури́ть."
+   ],
+   "answer": "Здесь нельзя́ кури́ть.",
+   "why": "нельзя́ = it's not allowed."
+  },
+  {
+   "q": "\"The road was covered with snow.\"",
+   "options": [
+    "Доро́гу занесло́ сне́гом.",
+    "Доро́га занесла́ снег."
+   ],
+   "answer": "Доро́гу занесло́ сне́гом.",
+   "why": "Forces of nature often appear in impersonal sentences."
+  }
+ ],
+ "u41": [
+  {
+   "q": "чита́ющий челове́к means…",
+   "options": [
+    "a person who is reading",
+    "a person who was read",
+    "a person who reads books for a living"
+   ],
+   "answer": "a person who is reading",
+   "why": "-ющий/-ящий = who is doing."
+  },
+  {
+   "q": "\"the student who wrote the letter\"",
+   "options": [
+    "студе́нт, написа́вший письмо́",
+    "студе́нт, напи́санный письмо́"
+   ],
+   "answer": "студе́нт, написа́вший письмо́",
+   "why": "-вший = who did."
+  },
+  {
+   "q": "Where do you mainly meet participles?",
+   "options": [
+    "In writing",
+    "In casual speech"
+   ],
+   "answer": "In writing",
+   "why": "Speakers prefer кото́рый clauses."
+  },
+  {
+   "q": "говоря́щий попуга́й =",
+   "options": [
+    "a talking parrot",
+    "a parrot being talked to"
+   ],
+   "answer": "a talking parrot",
+   "why": "Active: the noun does the action."
+  }
+ ],
+ "u42": [
+  {
+   "q": "\"a read book\" (one that has been read)",
+   "options": [
+    "прочи́танная кни́га",
+    "прочита́вшая кни́га"
+   ],
+   "answer": "прочи́танная кни́га",
+   "why": "-нный = done to the noun."
+  },
+  {
+   "q": "\"The shop is closed.\"",
+   "options": [
+    "Магази́н закры́т.",
+    "Магази́н закры́вший."
+   ],
+   "answer": "Магази́н закры́т.",
+   "why": "Short passive participle as the predicate."
+  },
+  {
+   "q": "люби́мый фильм =",
+   "options": [
+    "favourite film",
+    "loving film"
+   ],
+   "answer": "favourite film",
+   "why": "люби́мый = (being) loved."
+  },
+  {
+   "q": "\"Dear colleagues\" (formal letter)",
+   "options": [
+    "Уважа́емые колле́ги",
+    "Уважа́ющие колле́ги"
+   ],
+   "answer": "Уважа́емые колле́ги",
+   "why": "уважа́емый = respected."
+  }
+ ],
+ "u43": [
+  {
+   "q": "\"Reading the letter, she smiled.\"",
+   "options": [
+    "Чита́я письмо́, она́ улыба́лась.",
+    "Чита́ла письмо́, она́ улыба́лась."
+   ],
+   "answer": "Чита́я письмо́, она́ улыба́лась.",
+   "why": "-я gerund = while doing."
+  },
+  {
+   "q": "\"Having read the letter, she left.\"",
+   "options": [
+    "Прочита́в письмо́, она́ ушла́.",
+    "Чита́я письмо́, она́ ушла́."
+   ],
+   "answer": "Прочита́в письмо́, она́ ушла́.",
+   "why": "-в gerund = after doing."
+  },
+  {
+   "q": "Do gerunds change for gender or number?",
+   "options": [
+    "No",
+    "Yes"
+   ],
+   "answer": "No",
+   "why": "A gerund never changes."
+  },
+  {
+   "q": "Who does the action of a gerund?",
+   "options": [
+    "The subject of the main verb",
+    "Anyone in the sentence"
+   ],
+   "answer": "The subject of the main verb",
+   "why": "\"Walking home, it started raining\" is wrong in Russian too."
+  }
+ ],
+ "u44": [
+  {
+   "q": "писа́ть = write. Guess писа́тель.",
+   "options": [
+    "writer",
+    "letter",
+    "written"
+   ],
+   "answer": "writer",
+   "why": "-тель = a person who does it."
+  },
+  {
+   "q": "дом → до́мик. What does до́мик mean?",
+   "options": [
+    "a little house",
+    "a big house",
+    "a homely person"
+   ],
+   "answer": "a little house",
+   "why": "-ик is a diminutive."
+  },
+  {
+   "q": "говори́ть = speak; заговори́ть =",
+   "options": [
+    "start speaking",
+    "stop speaking",
+    "speak again"
+   ],
+   "answer": "start speaking",
+   "why": "за- often means \"start\"."
+  },
+  {
+   "q": "переписа́ть =",
+   "options": [
+    "rewrite",
+    "write down",
+    "describe"
+   ],
+   "answer": "rewrite",
+   "why": "пере́- = re-, over again."
+  }
+ ],
+ "u45": [
+  {
+   "q": "Which answers \"Who came?\"",
+   "options": [
+    "Ма́ша пришла́.",
+    "Пришла́ Ма́ша."
+   ],
+   "answer": "Пришла́ Ма́ша.",
+   "why": "New information goes at the end."
+  },
+  {
+   "q": "Which answers \"What did Masha do?\"",
+   "options": [
+    "Ма́ша пришла́.",
+    "Пришла́ Ма́ша."
+   ],
+   "answer": "Ма́ша пришла́.",
+   "why": "The known topic first, the new part last."
+  },
+  {
+   "q": "\"In the room was a table.\" Natural order?",
+   "options": [
+    "В ко́мнате был стол.",
+    "Стол был в ко́мнате."
+   ],
+   "answer": "В ко́мнате был стол.",
+   "why": "Introducing something new: place first, new thing last."
+  },
+  {
+   "q": "Ма́шу встре́тил Ива́н. Who met whom?",
+   "options": [
+    "Ivan met Masha.",
+    "Masha met Ivan."
+   ],
+   "answer": "Ivan met Masha.",
+   "why": "The ending of Ма́шу marks the object; word order shows emphasis."
+  }
+ ],
+ "u46": [
+  {
+   "q": "Я же говори́л! means…",
+   "options": [
+    "I told you so!",
+    "I said the same thing.",
+    "Did I say that?"
+   ],
+   "answer": "I told you so!",
+   "why": "же adds emphasis or reproach."
+  },
+  {
+   "q": "Ведь ты обеща́л! means…",
+   "options": [
+    "But you promised, you know!",
+    "Did you promise?"
+   ],
+   "answer": "But you promised, you know!",
+   "why": "ведь appeals to what both people know."
+  },
+  {
+   "q": "тот же челове́к",
+   "options": [
+    "the same person",
+    "that person too"
+   ],
+   "answer": "the same person",
+   "why": "тот же = the same."
+  },
+  {
+   "q": "\"Well, all right then.\"",
+   "options": [
+    "Ну, ла́дно.",
+    "Вот, ла́дно."
+   ],
+   "answer": "Ну, ла́дно.",
+   "why": "ну = well…"
+  }
+ ],
+ "u47": [
+  {
+   "q": "\"щас\" is a fast-speech form of…",
+   "options": [
+    "сейча́с",
+    "ещё",
+    "часы́"
+   ],
+   "answer": "сейча́с",
+   "why": "Recognise it, but don't write it."
+  },
+  {
+   "q": "\"Ты куда́? — В магази́н.\" What is left out?",
+   "options": [
+    "The verb",
+    "The subject"
+   ],
+   "answer": "The verb",
+   "why": "Speech drops what context supplies (идёшь, иду́)."
+  },
+  {
+   "q": "\"Мне ко́фе.\" in a café =",
+   "options": [
+    "I'll have a coffee.",
+    "I like coffee.",
+    "Coffee is mine."
+   ],
+   "answer": "I'll have a coffee.",
+   "why": "Short orders leave out the verb."
+  },
+  {
+   "q": "\"здра́сте\" is short for…",
+   "options": [
+    "здра́вствуйте",
+    "до свида́ния",
+    "спаси́бо"
+   ],
+   "answer": "здра́вствуйте",
+   "why": "Colloquial greeting."
+  }
+ ],
+ "u48": [
+  {
+   "q": "Formal style prefers…",
+   "options": [
+    "nouns (реше́ние вопро́са)",
+    "verbs (реши́ть вопро́с)"
+   ],
+   "answer": "nouns (реше́ние вопро́са)",
+   "why": "Verbal nouns carry the action."
+  },
+  {
+   "q": "\"in connection with the project\" (formal)",
+   "options": [
+    "в свя́зи с прое́ктом",
+    "из-за прое́кта"
+   ],
+   "answer": "в свя́зи с прое́ктом",
+   "why": "Fixed formal prepositions: в свя́зи с, в тече́ние, в це́лях."
+  },
+  {
+   "q": "\"Dear Sir or Madam\" (letter)",
+   "options": [
+    "Уважа́емые да́мы и господа́",
+    "Приве́т всем"
+   ],
+   "answer": "Уважа́емые да́мы и господа́",
+   "why": "уважа́емый is the formal opening."
+  },
+  {
+   "q": "In formal writing, \"is\" is often…",
+   "options": [
+    "явля́ется",
+    "есть",
+    "бу́дет"
+   ],
+   "answer": "явля́ется",
+   "why": "явля́ться + instrumental = to be."
+  }
+ ],
+ "u49": [
+  {
+   "q": "Old books wrote домъ. What is ъ there?",
+   "options": [
+    "An old spelling that is not pronounced",
+    "A sound like \"uh\""
+   ],
+   "answer": "An old spelling that is not pronounced",
+   "why": "Before 1918, ъ was written after final hard consonants."
+  },
+  {
+   "q": "In older Russian ѣ sounds like…",
+   "options": [
+    "е",
+    "ы",
+    "о"
+   ],
+   "answer": "е",
+   "why": "ѣ (yat) was replaced by е."
+  },
+  {
+   "q": "\"Сей\" in a 19th-century text means…",
+   "options": [
+    "this",
+    "that",
+    "every"
+   ],
+   "answer": "this",
+   "why": "сей = э́тот (bookish, old)."
+  },
+  {
+   "q": "\"и́бо\" (bookish) means…",
+   "options": [
+    "for, because",
+    "and also"
+   ],
+   "answer": "for, because",
+   "why": "и́бо = потому́ что."
+  }
+ ],
+ "u50": [
+  {
+   "q": "Is there a comma before что in \"Я зна́ю что он прав\"?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "answer": "Yes",
+   "why": "Every subordinate clause is marked off by commas."
+  },
+  {
+   "q": "Comma before а and но?",
+   "options": [
+    "Always",
+    "Never"
+   ],
+   "answer": "Always",
+   "why": "А and но always take a comma."
+  },
+  {
+   "q": "Comma in \"Я люблю́ чай и ко́фе\"?",
+   "options": [
+    "No",
+    "Yes, before и"
+   ],
+   "answer": "No",
+   "why": "и joining two words needs no comma."
+  },
+  {
+   "q": "How are quotations marked in Russian print?",
+   "options": [
+    "«ёлочки»",
+    "\"English quotes\""
+   ],
+   "answer": "«ёлочки»",
+   "why": "Russian uses «guillemets»."
+  }
+ ]
+}

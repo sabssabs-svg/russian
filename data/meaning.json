@@ -1,0 +1,2046 @@
+{
+ "about": "Meaning-first (structured input) drills: understand the ending before producing it. Original sentences for this app.",
+ "sets": [
+  {
+   "id": "m01",
+   "title": "Who does what to whom?",
+   "level": "A1",
+   "explain": [
+    "Russian word order is free: the ending, not the position, shows who does the action.",
+    "Nominative (ма́ма, па́па) = the doer; accusative (ма́му, па́пу) = the one the action is done to. Read the ending before you decide."
+   ],
+   "items": [
+    {
+     "ru": "Ма́му лю́бит сын.",
+     "question": "Who loves whom?",
+     "options": [
+      "The son loves Mum.",
+      "Mum loves the son."
+     ],
+     "answer": "The son loves Mum.",
+     "en": "The son loves Mum."
+    },
+    {
+     "ru": "Па́па ви́дит дочь.",
+     "question": "Who sees whom?",
+     "options": [
+      "The daughter sees Dad.",
+      "Dad sees his daughter."
+     ],
+     "answer": "Dad sees his daughter.",
+     "en": "Dad sees his daughter."
+    },
+    {
+     "ru": "Па́пу ви́дит дочь.",
+     "question": "Who sees whom?",
+     "options": [
+      "The daughter sees Dad.",
+      "Dad sees the daughter."
+     ],
+     "answer": "The daughter sees Dad.",
+     "en": "The daughter sees Dad."
+    },
+    {
+     "ru": "Сестру́ ждёт брат.",
+     "question": "Who is waiting?",
+     "options": [
+      "The sister",
+      "The brother"
+     ],
+     "answer": "The brother",
+     "en": "The brother is waiting for his sister."
+    },
+    {
+     "ru": "Сестра́ ждёт бра́та.",
+     "question": "Who is waiting?",
+     "options": [
+      "The brother",
+      "The sister"
+     ],
+     "answer": "The sister",
+     "en": "The sister is waiting for her brother."
+    },
+    {
+     "ru": "Учи́теля зна́ет Ни́на.",
+     "question": "Who knows whom?",
+     "options": [
+      "The teacher knows Nina.",
+      "Nina knows the teacher."
+     ],
+     "answer": "Nina knows the teacher.",
+     "en": "Nina knows the teacher."
+    },
+    {
+     "ru": "Ко́шку и́щет соба́ка.",
+     "question": "Who is looking for whom?",
+     "options": [
+      "The dog is looking for the cat.",
+      "The cat is looking for the dog."
+     ],
+     "answer": "The dog is looking for the cat.",
+     "en": "The dog is looking for the cat."
+    },
+    {
+     "ru": "Ко́шка и́щет соба́ку.",
+     "question": "Who is looking for whom?",
+     "options": [
+      "The dog is looking for the cat.",
+      "The cat is looking for the dog."
+     ],
+     "answer": "The cat is looking for the dog.",
+     "en": "The cat is looking for the dog."
+    },
+    {
+     "ru": "Ива́на спра́шивает А́нна.",
+     "question": "Who is asking the question?",
+     "options": [
+      "Ivan",
+      "Anna"
+     ],
+     "answer": "Anna",
+     "en": "Anna is asking Ivan."
+    },
+    {
+     "ru": "Подру́гу встре́тила Ма́ша.",
+     "question": "Who met whom?",
+     "options": [
+      "Her friend met Masha.",
+      "Masha met her friend."
+     ],
+     "answer": "Masha met her friend.",
+     "en": "Masha met her friend."
+    },
+    {
+     "ru": "Ба́бушку целу́ет внук.",
+     "question": "Who is kissing whom?",
+     "options": [
+      "Grandma is kissing her grandson.",
+      "The grandson is kissing his grandma."
+     ],
+     "answer": "The grandson is kissing his grandma.",
+     "en": "The grandson is kissing his grandma."
+    },
+    {
+     "ru": "Ба́бушка целу́ет вну́ка.",
+     "question": "Who is kissing whom?",
+     "options": [
+      "Grandma is kissing her grandson.",
+      "The grandson is kissing his grandma."
+     ],
+     "answer": "Grandma is kissing her grandson.",
+     "en": "Grandma is kissing her grandson."
+    },
+    {
+     "ru": "Его́ лю́бит она́.",
+     "question": "Who loves whom?",
+     "options": [
+      "She loves him.",
+      "He loves her."
+     ],
+     "answer": "She loves him.",
+     "en": "She loves him."
+    },
+    {
+     "ru": "Её зна́ет он.",
+     "question": "Who knows whom?",
+     "options": [
+      "She knows him.",
+      "He knows her."
+     ],
+     "answer": "He knows her.",
+     "en": "He knows her."
+    },
+    {
+     "ru": "Врача́ позва́ла медсестра́.",
+     "question": "Who called whom?",
+     "options": [
+      "The doctor called the nurse.",
+      "The nurse called the doctor."
+     ],
+     "answer": "The nurse called the doctor.",
+     "en": "The nurse called the doctor."
+    }
+   ]
+  },
+  {
+   "id": "m02",
+   "title": "Doer, tool or role? Instrumental vs nominative",
+   "level": "A2",
+   "explain": [
+    "The instrumental (-ом, -ой, -ами) marks the tool, the companion (с + instr.) or the role someone has (стать, быть, рабо́тать + instr.).",
+    "The nominative is still the doer, wherever it stands in the sentence."
+   ],
+   "items": [
+    {
+     "ru": "Ру́чкой пи́шет Ма́ша.",
+     "question": "What is the pen doing in this sentence?",
+     "options": [
+      "It is writing.",
+      "Masha writes with it."
+     ],
+     "answer": "Masha writes with it.",
+     "en": "Masha writes with a pen."
+    },
+    {
+     "ru": "Врачо́м ста́ла сестра́.",
+     "question": "Who became a doctor?",
+     "options": [
+      "The sister",
+      "Nobody: the doctor became a sister"
+     ],
+     "answer": "The sister",
+     "en": "My sister became a doctor."
+    },
+    {
+     "ru": "Учи́телем рабо́тает Оле́г.",
+     "question": "What is Oleg's job?",
+     "options": [
+      "He works for a teacher",
+      "Teacher"
+     ],
+     "answer": "Teacher",
+     "en": "Oleg works as a teacher."
+    },
+    {
+     "ru": "Оле́г рабо́тает с учи́телем.",
+     "question": "What is Oleg's job here?",
+     "options": [
+      "Teacher",
+      "We don't know: he works with a teacher"
+     ],
+     "answer": "We don't know: he works with a teacher",
+     "en": "Oleg works with a teacher."
+    },
+    {
+     "ru": "С па́пой гуля́ет сын.",
+     "question": "Who is out walking?",
+     "options": [
+      "Only Dad",
+      "Only the son",
+      "The son and his dad"
+     ],
+     "answer": "The son and his dad",
+     "en": "The son is out walking with his dad."
+    },
+    {
+     "ru": "Ножо́м ре́жет хлеб ба́бушка.",
+     "question": "Who is cutting the bread?",
+     "options": [
+      "Grandma",
+      "The knife"
+     ],
+     "answer": "Grandma",
+     "en": "Grandma is cutting the bread with a knife."
+    },
+    {
+     "ru": "Дру́гом он счита́ет Ива́на.",
+     "question": "What does he think of Ivan?",
+     "options": [
+      "That Ivan has a friend",
+      "That Ivan is a friend"
+     ],
+     "answer": "That Ivan is a friend",
+     "en": "He considers Ivan a friend."
+    },
+    {
+     "ru": "Краси́вым был го́род.",
+     "question": "What is described?",
+     "options": [
+      "Someone beautiful was in town.",
+      "The town was beautiful."
+     ],
+     "answer": "The town was beautiful.",
+     "en": "The town was beautiful."
+    },
+    {
+     "ru": "Мне ста́ло ску́чно с ни́ми.",
+     "question": "What does с ни́ми tell you?",
+     "options": [
+      "Who was bored",
+      "Who I was with"
+     ],
+     "answer": "Who I was with",
+     "en": "I got bored with them."
+    },
+    {
+     "ru": "Он пое́хал на рабо́ту авто́бусом.",
+     "question": "How did he travel?",
+     "options": [
+      "He took the bus to work for someone",
+      "By bus",
+      "With a bus driver"
+     ],
+     "answer": "By bus",
+     "en": "He went to work by bus."
+    },
+    {
+     "ru": "Ма́ма горди́тся до́черью.",
+     "question": "Who is proud?",
+     "options": [
+      "Mum",
+      "The daughter"
+     ],
+     "answer": "Mum",
+     "en": "Mum is proud of her daughter."
+    },
+    {
+     "ru": "Сестро́й горди́тся брат.",
+     "question": "Who is proud?",
+     "options": [
+      "The brother",
+      "The sister"
+     ],
+     "answer": "The brother",
+     "en": "The brother is proud of his sister."
+    },
+    {
+     "ru": "Он был студе́нтом.",
+     "question": "When was he a student?",
+     "options": [
+      "Now",
+      "In the past"
+     ],
+     "answer": "In the past",
+     "en": "He was a student."
+    }
+   ]
+  },
+  {
+   "id": "m03",
+   "title": "Whose? Who hasn’t got it? Genitive",
+   "level": "A2",
+   "explain": [
+    "A noun in the genitive (-а/-я, -ы/-и) after another noun means \"of\": кни́га бра́та = the brother’s book.",
+    "нет + genitive = there isn’t, someone hasn’t got: У меня́ нет вре́мени."
+   ],
+   "items": [
+    {
+     "ru": "Э́то маши́на бра́та.",
+     "question": "Whose car is it?",
+     "options": [
+      "It is a car called Brother",
+      "The brother's"
+     ],
+     "answer": "The brother's",
+     "en": "This is my brother's car."
+    },
+    {
+     "ru": "Э́то брат маши́ны?",
+     "question": "Does this sentence make sense?",
+     "options": [
+      "No: it means \"the brother of the car\"",
+      "Yes: it means \"the car's brother is here\""
+     ],
+     "answer": "No: it means \"the brother of the car\"",
+     "en": "\"Is this the car's brother?\" (nonsense)"
+    },
+    {
+     "ru": "Дом сестры́ бли́зко.",
+     "question": "What is close?",
+     "options": [
+      "The sister's house",
+      "The sister"
+     ],
+     "answer": "The sister's house",
+     "en": "My sister's house is close."
+    },
+    {
+     "ru": "У Ни́ны нет соба́ки.",
+     "question": "Does Nina have a dog?",
+     "options": [
+      "No",
+      "Yes"
+     ],
+     "answer": "No",
+     "en": "Nina hasn't got a dog."
+    },
+    {
+     "ru": "У соба́ки нет до́ма.",
+     "question": "Who hasn't got something?",
+     "options": [
+      "The house: it has no dog",
+      "The dog: it has no home"
+     ],
+     "answer": "The dog: it has no home",
+     "en": "The dog has no home."
+    },
+    {
+     "ru": "Здесь нет ма́мы.",
+     "question": "Is Mum here?",
+     "options": [
+      "No",
+      "Yes"
+     ],
+     "answer": "No",
+     "en": "Mum isn't here."
+    },
+    {
+     "ru": "Здесь ма́ма.",
+     "question": "Is Mum here?",
+     "options": [
+      "Yes",
+      "No"
+     ],
+     "answer": "Yes",
+     "en": "Mum is here."
+    },
+    {
+     "ru": "Я не ви́жу авто́буса.",
+     "question": "Can you see the bus?",
+     "options": [
+      "No",
+      "Yes"
+     ],
+     "answer": "No",
+     "en": "I can't see the bus."
+    },
+    {
+     "ru": "Друг отца́ живёт в Ло́ндоне.",
+     "question": "Who lives in London?",
+     "options": [
+      "Father",
+      "Father's friend"
+     ],
+     "answer": "Father's friend",
+     "en": "Father's friend lives in London."
+    },
+    {
+     "ru": "Оте́ц дру́га живёт в Ло́ндоне.",
+     "question": "Who lives in London?",
+     "options": [
+      "The friend",
+      "The friend's father"
+     ],
+     "answer": "The friend's father",
+     "en": "My friend's father lives in London."
+    },
+    {
+     "ru": "Ко́мната до́чери ма́ленькая.",
+     "question": "What is small?",
+     "options": [
+      "The daughter's room",
+      "The daughter"
+     ],
+     "answer": "The daughter's room",
+     "en": "The daughter's room is small."
+    },
+    {
+     "ru": "Вчера́ не́ было дождя́.",
+     "question": "Did it rain yesterday?",
+     "options": [
+      "No",
+      "Yes"
+     ],
+     "answer": "No",
+     "en": "There was no rain yesterday."
+    },
+    {
+     "ru": "У меня́ нет вре́мени.",
+     "question": "What is missing?",
+     "options": [
+      "Me",
+      "Money",
+      "Time"
+     ],
+     "answer": "Time",
+     "en": "I haven't got time."
+    }
+   ]
+  },
+  {
+   "id": "m04",
+   "title": "Who receives? Dative",
+   "level": "A2",
+   "explain": [
+    "The dative (-у/-ю, -е, -ам) marks the person something is given, told or sent to.",
+    "Look for the dative ending, not the position: Ма́ме дал цветы́ сын = the son gave flowers to Mum."
+   ],
+   "items": [
+    {
+     "ru": "Ма́ме сын дал цветы́.",
+     "question": "Who got the flowers?",
+     "options": [
+      "The son",
+      "Mum"
+     ],
+     "answer": "Mum",
+     "en": "The son gave Mum flowers."
+    },
+    {
+     "ru": "Сы́ну ма́ма дала́ кни́гу.",
+     "question": "Who got the book?",
+     "options": [
+      "Mum",
+      "The son"
+     ],
+     "answer": "The son",
+     "en": "Mum gave her son a book."
+    },
+    {
+     "ru": "Бра́ту звони́т сестра́.",
+     "question": "Who is making the call?",
+     "options": [
+      "The sister",
+      "The brother"
+     ],
+     "answer": "The sister",
+     "en": "The sister is phoning her brother."
+    },
+    {
+     "ru": "Сестре́ звони́т брат.",
+     "question": "Who is making the call?",
+     "options": [
+      "The brother",
+      "The sister"
+     ],
+     "answer": "The brother",
+     "en": "The brother is phoning his sister."
+    },
+    {
+     "ru": "Учи́телю Ма́ша написа́ла письмо́.",
+     "question": "Who wrote the letter?",
+     "options": [
+      "Masha",
+      "The teacher"
+     ],
+     "answer": "Masha",
+     "en": "Masha wrote a letter to the teacher."
+    },
+    {
+     "ru": "Ива́ну помога́ет Оле́г.",
+     "question": "Who needs help?",
+     "options": [
+      "Ivan",
+      "Oleg"
+     ],
+     "answer": "Ivan",
+     "en": "Oleg is helping Ivan."
+    },
+    {
+     "ru": "Ива́н помога́ет Оле́гу.",
+     "question": "Who needs help?",
+     "options": [
+      "Oleg",
+      "Ivan"
+     ],
+     "answer": "Oleg",
+     "en": "Ivan is helping Oleg."
+    },
+    {
+     "ru": "Дру́гу я показа́л фо́то.",
+     "question": "Who saw the photo?",
+     "options": [
+      "My friend",
+      "Only me"
+     ],
+     "answer": "My friend",
+     "en": "I showed the photo to my friend."
+    },
+    {
+     "ru": "Ему́ она́ ничего́ не сказа́ла.",
+     "question": "Who said nothing?",
+     "options": [
+      "She",
+      "He"
+     ],
+     "answer": "She",
+     "en": "She said nothing to him."
+    },
+    {
+     "ru": "Ей он подари́л кольцо́.",
+     "question": "Who got the ring?",
+     "options": [
+      "He",
+      "She"
+     ],
+     "answer": "She",
+     "en": "He gave her a ring."
+    },
+    {
+     "ru": "Дя́де А́нна купи́ла пода́рок.",
+     "question": "Who will receive the present?",
+     "options": [
+      "Anna",
+      "The uncle"
+     ],
+     "answer": "The uncle",
+     "en": "Anna bought a present for her uncle."
+    },
+    {
+     "ru": "Де́тям ба́бушка чита́ет ска́зку.",
+     "question": "Who is listening?",
+     "options": [
+      "Grandma",
+      "The children"
+     ],
+     "answer": "The children",
+     "en": "Grandma is reading the children a fairy tale."
+    },
+    {
+     "ru": "Сосе́дям мы отда́ли стол.",
+     "question": "Who has the table now?",
+     "options": [
+      "We do",
+      "The neighbours"
+     ],
+     "answer": "The neighbours",
+     "en": "We gave the table to the neighbours."
+    }
+   ]
+  },
+  {
+   "id": "m05",
+   "title": "Who feels it? Dative experiencers",
+   "level": "A2",
+   "explain": [
+    "Russian often puts the person who feels or needs something in the dative: Мне хо́лодно = I’m cold (lit. \"to me it is cold\").",
+    "With нра́виться the thing liked is the nominative subject: Мне нра́вится Ива́н = I like Ivan (Ivan pleases me)."
+   ],
+   "items": [
+    {
+     "ru": "Мне хо́лодно.",
+     "question": "Who is cold?",
+     "options": [
+      "I am",
+      "The room is",
+      "Someone else"
+     ],
+     "answer": "I am",
+     "en": "I'm cold."
+    },
+    {
+     "ru": "Ему́ ску́чно.",
+     "question": "How does he feel?",
+     "options": [
+      "Bored",
+      "Boring to others"
+     ],
+     "answer": "Bored",
+     "en": "He's bored."
+    },
+    {
+     "ru": "Ма́ме нра́вится Ива́н.",
+     "question": "Who likes whom?",
+     "options": [
+      "Mum likes Ivan.",
+      "Ivan likes Mum."
+     ],
+     "answer": "Mum likes Ivan.",
+     "en": "Mum likes Ivan."
+    },
+    {
+     "ru": "Ива́ну нра́вится ма́ма.",
+     "question": "Who likes whom?",
+     "options": [
+      "Ivan likes Mum.",
+      "Mum likes Ivan."
+     ],
+     "answer": "Ivan likes Mum.",
+     "en": "Ivan likes Mum."
+    },
+    {
+     "ru": "Ей нра́вятся ко́шки.",
+     "question": "Who likes what?",
+     "options": [
+      "She likes cats.",
+      "Cats like her."
+     ],
+     "answer": "She likes cats.",
+     "en": "She likes cats."
+    },
+    {
+     "ru": "Нам ну́жно идти́.",
+     "question": "Who has to go?",
+     "options": [
+      "Someone needs us",
+      "We do"
+     ],
+     "answer": "We do",
+     "en": "We have to go."
+    },
+    {
+     "ru": "Бра́ту два́дцать лет.",
+     "question": "How old is the brother?",
+     "options": [
+      "He has 20 friends",
+      "20"
+     ],
+     "answer": "20",
+     "en": "My brother is twenty."
+    },
+    {
+     "ru": "Де́тям ве́село.",
+     "question": "How are the children?",
+     "options": [
+      "Having fun",
+      "Making others laugh"
+     ],
+     "answer": "Having fun",
+     "en": "The children are having fun."
+    },
+    {
+     "ru": "Сестре́ пло́хо.",
+     "question": "Who is unwell?",
+     "options": [
+      "Someone treated her badly",
+      "The sister"
+     ],
+     "answer": "The sister",
+     "en": "My sister feels unwell."
+    },
+    {
+     "ru": "Мне ка́жется, что он прав.",
+     "question": "Whose opinion is it?",
+     "options": [
+      "Mine",
+      "His"
+     ],
+     "answer": "Mine",
+     "en": "It seems to me that he is right."
+    },
+    {
+     "ru": "Отцу́ на́до рабо́тать.",
+     "question": "Who must work?",
+     "options": [
+      "Someone, for Father",
+      "Father"
+     ],
+     "answer": "Father",
+     "en": "Father has to work."
+    },
+    {
+     "ru": "Тебе́ мо́жно войти́.",
+     "question": "What is said to you?",
+     "options": [
+      "You may come in.",
+      "You can't come in.",
+      "You must come in."
+     ],
+     "answer": "You may come in.",
+     "en": "You may come in."
+    },
+    {
+     "ru": "Ему́ нельзя́ кури́ть.",
+     "question": "Can he smoke?",
+     "options": [
+      "No, it is not allowed",
+      "Yes"
+     ],
+     "answer": "No, it is not allowed",
+     "en": "He isn't allowed to smoke."
+    },
+    {
+     "ru": "Им бы́ло жа́рко.",
+     "question": "When were they hot?",
+     "options": [
+      "Now",
+      "In the past"
+     ],
+     "answer": "In the past",
+     "en": "They were hot."
+    }
+   ]
+  },
+  {
+   "id": "m06",
+   "title": "Where is it, or where to? Location vs direction",
+   "level": "A1",
+   "explain": [
+    "в / на + prepositional (-е) = where something is: в шко́ле (at school).",
+    "в / на + accusative (-у, or no change) = where something is going: в шко́лу (to school). Verbs like идти́, е́хать, класть point to direction."
+   ],
+   "items": [
+    {
+     "ru": "Она́ в шко́ле.",
+     "question": "Where is she?",
+     "options": [
+      "On her way to school",
+      "At school"
+     ],
+     "answer": "At school",
+     "en": "She's at school."
+    },
+    {
+     "ru": "Она́ идёт в шко́лу.",
+     "question": "Where is she now?",
+     "options": [
+      "On her way to school",
+      "At school"
+     ],
+     "answer": "On her way to school",
+     "en": "She's walking to school."
+    },
+    {
+     "ru": "Он на рабо́те.",
+     "question": "What is he doing?",
+     "options": [
+      "He is at work.",
+      "He is going to work."
+     ],
+     "answer": "He is at work.",
+     "en": "He's at work."
+    },
+    {
+     "ru": "Он е́дет на рабо́ту.",
+     "question": "What is he doing?",
+     "options": [
+      "He is going to work.",
+      "He is at work."
+     ],
+     "answer": "He is going to work.",
+     "en": "He's going to work."
+    },
+    {
+     "ru": "Кни́га на столе́.",
+     "question": "Is the book moving?",
+     "options": [
+      "No, it is lying on the table",
+      "Yes, someone is putting it there"
+     ],
+     "answer": "No, it is lying on the table",
+     "en": "The book is on the table."
+    },
+    {
+     "ru": "Положи́ кни́гу на стол.",
+     "question": "What should you do?",
+     "options": [
+      "Put the book on the table",
+      "Leave the book on the table"
+     ],
+     "answer": "Put the book on the table",
+     "en": "Put the book on the table."
+    },
+    {
+     "ru": "Мы в Москве́.",
+     "question": "Where are we?",
+     "options": [
+      "In Moscow",
+      "Going to Moscow"
+     ],
+     "answer": "In Moscow",
+     "en": "We're in Moscow."
+    },
+    {
+     "ru": "Мы е́дем в Москву́.",
+     "question": "Where are we?",
+     "options": [
+      "In Moscow",
+      "On our way to Moscow"
+     ],
+     "answer": "On our way to Moscow",
+     "en": "We're going to Moscow."
+    },
+    {
+     "ru": "Ты был в теа́тре?",
+     "question": "What is being asked?",
+     "options": [
+      "Are you going to the theatre?",
+      "Have you been to the theatre?"
+     ],
+     "answer": "Have you been to the theatre?",
+     "en": "Were you at the theatre?"
+    },
+    {
+     "ru": "В теа́тр? Нет, сего́дня не могу́.",
+     "question": "What is the speaker turning down?",
+     "options": [
+      "Going to the theatre",
+      "Being at the theatre now"
+     ],
+     "answer": "Going to the theatre",
+     "en": "To the theatre? No, I can't today."
+    },
+    {
+     "ru": "Ко́шка под крова́тью.",
+     "question": "Is the cat moving?",
+     "options": [
+      "No, it is under the bed",
+      "It is crawling under the bed"
+     ],
+     "answer": "No, it is under the bed",
+     "en": "The cat is under the bed."
+    },
+    {
+     "ru": "Ко́шка бежи́т под крова́ть.",
+     "question": "Where is the cat going?",
+     "options": [
+      "Under the bed",
+      "Out from under the bed"
+     ],
+     "answer": "Under the bed",
+     "en": "The cat is running under the bed."
+    },
+    {
+     "ru": "Я живу́ в Австра́лии.",
+     "question": "Live where?",
+     "options": [
+      "To Australia",
+      "In Australia"
+     ],
+     "answer": "In Australia",
+     "en": "I live in Australia."
+    },
+    {
+     "ru": "Я лечу́ в Австра́лию.",
+     "question": "Fly where?",
+     "options": [
+      "Inside Australia",
+      "To Australia"
+     ],
+     "answer": "To Australia",
+     "en": "I'm flying to Australia."
+    }
+   ]
+  },
+  {
+   "id": "m07",
+   "title": "Same preposition, different case",
+   "level": "B1",
+   "explain": [
+    "Some prepositions change meaning with the case: за + accusative = (to) behind, for; за + instrumental = (at) behind, to fetch.",
+    "с + genitive = off, down from; с + instrumental = with. из + genitive = out of. Read the ending."
+   ],
+   "items": [
+    {
+     "ru": "Он пошёл за хле́бом.",
+     "question": "Why did he go out?",
+     "options": [
+      "To fetch bread",
+      "Behind the bread"
+     ],
+     "answer": "To fetch bread",
+     "en": "He's gone out for bread."
+    },
+    {
+     "ru": "Спаси́бо за хлеб.",
+     "question": "What is the thanks for?",
+     "options": [
+      "The bread",
+      "Fetching bread later"
+     ],
+     "answer": "The bread",
+     "en": "Thanks for the bread."
+    },
+    {
+     "ru": "Маши́на за до́мом.",
+     "question": "Where is the car?",
+     "options": [
+      "Behind the house",
+      "Going behind the house"
+     ],
+     "answer": "Behind the house",
+     "en": "The car is behind the house."
+    },
+    {
+     "ru": "Он поста́вил маши́ну за дом.",
+     "question": "Where did the car go?",
+     "options": [
+      "Behind the house (he moved it there)",
+      "It stayed in front"
+     ],
+     "answer": "Behind the house (he moved it there)",
+     "en": "He parked the car behind the house."
+    },
+    {
+     "ru": "Мы спусти́лись с горы́.",
+     "question": "Which way did they go?",
+     "options": [
+      "Down, off the mountain",
+      "Up the mountain with someone"
+     ],
+     "answer": "Down, off the mountain",
+     "en": "We came down the mountain."
+    },
+    {
+     "ru": "Мы гуля́ли с Ни́ной.",
+     "question": "Who was there?",
+     "options": [
+      "Only Nina",
+      "We and Nina"
+     ],
+     "answer": "We and Nina",
+     "en": "We went for a walk with Nina."
+    },
+    {
+     "ru": "Он прие́хал из Ло́ндона.",
+     "question": "Is he in London now?",
+     "options": [
+      "No, he came from London",
+      "Yes"
+     ],
+     "answer": "No, he came from London",
+     "en": "He has come from London."
+    },
+    {
+     "ru": "Он прие́хал в Ло́ндон.",
+     "question": "Is he in London now?",
+     "options": [
+      "Yes, he arrived there",
+      "No, he left"
+     ],
+     "answer": "Yes, he arrived there",
+     "en": "He has arrived in London."
+    },
+    {
+     "ru": "Я ви́жу его́ над реко́й.",
+     "question": "Where is he?",
+     "options": [
+      "Above the river",
+      "Going over the river"
+     ],
+     "answer": "Above the river",
+     "en": "I can see him above the river."
+    },
+    {
+     "ru": "Письмо́ от ма́мы.",
+     "question": "Who sent the letter?",
+     "options": [
+      "Mum",
+      "Someone, to Mum"
+     ],
+     "answer": "Mum",
+     "en": "A letter from Mum."
+    },
+    {
+     "ru": "Письмо́ ма́ме.",
+     "question": "Who will get the letter?",
+     "options": [
+      "Someone, from Mum",
+      "Mum"
+     ],
+     "answer": "Mum",
+     "en": "A letter to Mum."
+    },
+    {
+     "ru": "Я сиде́л ме́жду бра́том и сестро́й.",
+     "question": "Where was I?",
+     "options": [
+      "With my brother but not my sister",
+      "Between my brother and my sister"
+     ],
+     "answer": "Between my brother and my sister",
+     "en": "I sat between my brother and my sister."
+    },
+    {
+     "ru": "Он уе́хал на неде́лю.",
+     "question": "What does на неде́лю tell you?",
+     "options": [
+      "How long he plans to be away",
+      "When he left"
+     ],
+     "answer": "How long he plans to be away",
+     "en": "He's gone away for a week."
+    }
+   ]
+  },
+  {
+   "id": "m08",
+   "title": "Did it get finished? Process vs result",
+   "level": "A2",
+   "explain": [
+    "Imperfective past (чита́л) names the activity: what was going on, without saying whether it was finished.",
+    "Perfective past (прочита́л) reports a result: the job was completed."
+   ],
+   "items": [
+    {
+     "ru": "Он чита́л кни́гу.",
+     "question": "Did he finish the book?",
+     "options": [
+      "Yes",
+      "We don't know: he was reading it"
+     ],
+     "answer": "We don't know: he was reading it",
+     "en": "He was reading the book."
+    },
+    {
+     "ru": "Он прочита́л кни́гу.",
+     "question": "Did he finish the book?",
+     "options": [
+      "Yes",
+      "We don't know"
+     ],
+     "answer": "Yes",
+     "en": "He read (finished) the book."
+    },
+    {
+     "ru": "Ма́ша писа́ла письмо́.",
+     "question": "Is the letter ready?",
+     "options": [
+      "Not stated: she was busy writing it",
+      "Yes"
+     ],
+     "answer": "Not stated: she was busy writing it",
+     "en": "Masha was writing a letter."
+    },
+    {
+     "ru": "Ма́ша написа́ла письмо́.",
+     "question": "Is the letter ready?",
+     "options": [
+      "Yes",
+      "Not stated"
+     ],
+     "answer": "Yes",
+     "en": "Masha has written the letter."
+    },
+    {
+     "ru": "Мы ужи́нали, когда́ он позвони́л.",
+     "question": "What happened during dinner?",
+     "options": [
+      "We finished dinner",
+      "He phoned"
+     ],
+     "answer": "He phoned",
+     "en": "We were having dinner when he phoned."
+    },
+    {
+     "ru": "Я реша́л зада́чу час, но не реши́л.",
+     "question": "Did I solve the problem?",
+     "options": [
+      "No",
+      "Yes"
+     ],
+     "answer": "No",
+     "en": "I worked on the problem for an hour but didn't solve it."
+    },
+    {
+     "ru": "Она́ сде́лала уро́ки.",
+     "question": "Can she go out to play?",
+     "options": [
+      "Yes, the homework is done",
+      "No, she is still doing it"
+     ],
+     "answer": "Yes, the homework is done",
+     "en": "She has done her homework."
+    },
+    {
+     "ru": "Она́ де́лала уро́ки два часа́.",
+     "question": "What does два часа́ describe?",
+     "options": [
+      "How long the activity lasted",
+      "When it was finished"
+     ],
+     "answer": "How long the activity lasted",
+     "en": "She did homework for two hours."
+    },
+    {
+     "ru": "Он пил ко́фе и чита́л газе́ту.",
+     "question": "Were the two actions at the same time?",
+     "options": [
+      "Yes",
+      "No, one after the other"
+     ],
+     "answer": "Yes",
+     "en": "He was drinking coffee and reading the paper."
+    },
+    {
+     "ru": "Он вы́пил ко́фе и прочита́л газе́ту.",
+     "question": "Were the two actions at the same time?",
+     "options": [
+      "No, one after the other",
+      "Yes"
+     ],
+     "answer": "No, one after the other",
+     "en": "He drank his coffee, then read the paper."
+    },
+    {
+     "ru": "Кто откры́л окно́?",
+     "question": "What is the speaker noticing?",
+     "options": [
+      "Someone was trying to open it",
+      "The window is open now"
+     ],
+     "answer": "The window is open now",
+     "en": "Who opened the window? (It's open.)"
+    },
+    {
+     "ru": "Мы стро́или дом три го́да.",
+     "question": "Is the house finished?",
+     "options": [
+      "Not stated",
+      "Yes"
+     ],
+     "answer": "Not stated",
+     "en": "We were building the house for three years."
+    },
+    {
+     "ru": "Мы постро́или дом.",
+     "question": "Is the house finished?",
+     "options": [
+      "Yes",
+      "Not stated"
+     ],
+     "answer": "Yes",
+     "en": "We have built the house."
+    },
+    {
+     "ru": "Ты уже́ съел суп?",
+     "question": "What is being asked?",
+     "options": [
+      "Do you often eat soup?",
+      "Is the soup finished?"
+     ],
+     "answer": "Is the soup finished?",
+     "en": "Have you finished your soup?"
+    }
+   ]
+  },
+  {
+   "id": "m09",
+   "title": "Once or again and again?",
+   "level": "A2",
+   "explain": [
+    "Imperfective = repeated or habitual action: ка́ждый день, всегда́, ча́сто, обы́чно.",
+    "Perfective = one single, complete event: вчера́ ве́чером, вдруг, оди́н раз."
+   ],
+   "items": [
+    {
+     "ru": "Он звони́л ма́ме ка́ждый день.",
+     "question": "How many times did he phone?",
+     "options": [
+      "Many times",
+      "Once"
+     ],
+     "answer": "Many times",
+     "en": "He phoned his mum every day."
+    },
+    {
+     "ru": "Он позвони́л ма́ме.",
+     "question": "How many times did he phone?",
+     "options": [
+      "Once",
+      "Many times"
+     ],
+     "answer": "Once",
+     "en": "He phoned his mum."
+    },
+    {
+     "ru": "Я покупа́л хлеб в э́том магази́не.",
+     "question": "How often?",
+     "options": [
+      "Regularly, as a habit",
+      "Once"
+     ],
+     "answer": "Regularly, as a habit",
+     "en": "I used to buy bread in this shop."
+    },
+    {
+     "ru": "Я купи́л хлеб в э́том магази́не.",
+     "question": "How often?",
+     "options": [
+      "Regularly",
+      "Once"
+     ],
+     "answer": "Once",
+     "en": "I bought bread in this shop."
+    },
+    {
+     "ru": "Она́ всегда́ опа́здывала.",
+     "question": "Is this one event?",
+     "options": [
+      "No, it kept happening",
+      "Yes"
+     ],
+     "answer": "No, it kept happening",
+     "en": "She was always late."
+    },
+    {
+     "ru": "Сего́дня она́ опозда́ла.",
+     "question": "Is this one event?",
+     "options": [
+      "Yes",
+      "No, it kept happening"
+     ],
+     "answer": "Yes",
+     "en": "She was late today."
+    },
+    {
+     "ru": "Ле́том мы ча́сто купа́лись.",
+     "question": "How often did we swim?",
+     "options": [
+      "Once",
+      "Often"
+     ],
+     "answer": "Often",
+     "en": "In summer we often went swimming."
+    },
+    {
+     "ru": "Вдруг он засмея́лся.",
+     "question": "What happened?",
+     "options": [
+      "He suddenly laughed once",
+      "He laughed every day"
+     ],
+     "answer": "He suddenly laughed once",
+     "en": "Suddenly he laughed."
+    },
+    {
+     "ru": "Ка́ждое у́тро он встаёт в семь.",
+     "question": "Is this a habit?",
+     "options": [
+      "Yes",
+      "No"
+     ],
+     "answer": "Yes",
+     "en": "Every morning he gets up at seven."
+    },
+    {
+     "ru": "За́втра он вста́нет в семь.",
+     "question": "Is this a habit?",
+     "options": [
+      "No, a single event tomorrow",
+      "Yes"
+     ],
+     "answer": "No, a single event tomorrow",
+     "en": "Tomorrow he'll get up at seven."
+    },
+    {
+     "ru": "Я ча́сто тебе́ пишу́.",
+     "question": "What does пишу́ describe?",
+     "options": [
+      "Repeated writing",
+      "One finished letter"
+     ],
+     "answer": "Repeated writing",
+     "en": "I often write to you."
+    },
+    {
+     "ru": "Я тебе́ напишу́.",
+     "question": "What does напишу́ describe?",
+     "options": [
+      "One letter I will write",
+      "Something I do often"
+     ],
+     "answer": "One letter I will write",
+     "en": "I'll write to you."
+    },
+    {
+     "ru": "Он иногда́ забыва́ет ключи́.",
+     "question": "How often does he forget?",
+     "options": [
+      "Only once",
+      "Sometimes"
+     ],
+     "answer": "Sometimes",
+     "en": "He sometimes forgets his keys."
+    },
+    {
+     "ru": "Он забы́л ключи́.",
+     "question": "What is the situation now?",
+     "options": [
+      "He hasn't got his keys",
+      "He forgets keys often"
+     ],
+     "answer": "He hasn't got his keys",
+     "en": "He's forgotten his keys."
+    }
+   ]
+  },
+  {
+   "id": "m10",
+   "title": "The future: will do it, or will be doing it?",
+   "level": "A2",
+   "explain": [
+    "бу́ду + imperfective infinitive = will be doing, will do regularly: Я бу́ду рабо́тать.",
+    "Perfective verb with present-tense endings = will get it done: Я сде́лаю. There is no бу́ду with a perfective."
+   ],
+   "items": [
+    {
+     "ru": "Я бу́ду чита́ть весь ве́чер.",
+     "question": "What is promised?",
+     "options": [
+      "An evening spent reading",
+      "Finishing a book"
+     ],
+     "answer": "An evening spent reading",
+     "en": "I'll be reading all evening."
+    },
+    {
+     "ru": "Я прочита́ю кни́гу за́втра.",
+     "question": "What is promised?",
+     "options": [
+      "The book will be finished tomorrow",
+      "Some reading tomorrow"
+     ],
+     "answer": "The book will be finished tomorrow",
+     "en": "I'll read the book tomorrow."
+    },
+    {
+     "ru": "Он сде́лает э́то.",
+     "question": "Present or future?",
+     "options": [
+      "Future",
+      "Present"
+     ],
+     "answer": "Future",
+     "en": "He'll do it."
+    },
+    {
+     "ru": "Он де́лает э́то.",
+     "question": "Present or future?",
+     "options": [
+      "Present",
+      "Future"
+     ],
+     "answer": "Present",
+     "en": "He is doing it."
+    },
+    {
+     "ru": "Мы бу́дем писа́ть ка́ждую неде́лю.",
+     "question": "How often?",
+     "options": [
+      "Once",
+      "Every week"
+     ],
+     "answer": "Every week",
+     "en": "We'll write every week."
+    },
+    {
+     "ru": "Мы напи́шем, когда́ прие́дем.",
+     "question": "How many messages?",
+     "options": [
+      "One every day",
+      "One, on arrival"
+     ],
+     "answer": "One, on arrival",
+     "en": "We'll write when we arrive."
+    },
+    {
+     "ru": "Я позвоню́ ве́чером.",
+     "question": "Present or future?",
+     "options": [
+      "Present",
+      "Future"
+     ],
+     "answer": "Future",
+     "en": "I'll ring in the evening."
+    },
+    {
+     "ru": "Ты бу́дешь ко́фе?",
+     "question": "What is being offered?",
+     "options": [
+      "A coffee to finish",
+      "Coffee (will you have some?)"
+     ],
+     "answer": "Coffee (will you have some?)",
+     "en": "Would you like coffee?"
+    },
+    {
+     "ru": "Она́ ку́пит биле́ты.",
+     "question": "Present or future?",
+     "options": [
+      "Present",
+      "Future"
+     ],
+     "answer": "Future",
+     "en": "She'll buy the tickets."
+    },
+    {
+     "ru": "Она́ покупа́ет биле́ты.",
+     "question": "Present or future?",
+     "options": [
+      "Future",
+      "Present"
+     ],
+     "answer": "Present",
+     "en": "She is buying the tickets."
+    },
+    {
+     "ru": "Я бу́ду ждать тебя́.",
+     "question": "What is promised?",
+     "options": [
+      "I'll finish waiting soon",
+      "I'll wait, for as long as it takes"
+     ],
+     "answer": "I'll wait, for as long as it takes",
+     "en": "I'll be waiting for you."
+    },
+    {
+     "ru": "Я реша́ю, а ты ждёшь.",
+     "question": "When?",
+     "options": [
+      "Now",
+      "Later"
+     ],
+     "answer": "Now",
+     "en": "I'm deciding, and you're waiting."
+    },
+    {
+     "ru": "Я решу́, что де́лать.",
+     "question": "When?",
+     "options": [
+      "Now: I'm deciding",
+      "Later: I'll decide"
+     ],
+     "answer": "Later: I'll decide",
+     "en": "I'll decide what to do."
+    }
+   ]
+  },
+  {
+   "id": "m11",
+   "title": "Do it, or don’t? Aspect in imperatives",
+   "level": "B1",
+   "explain": [
+    "Perfective imperative = a request for one concrete result: Закро́йте окно́.",
+    "Imperfective imperative = an invitation, go-ahead or urging (Сади́тесь!), and almost always after не: Не открыва́йте!",
+    "Не + perfective (Не упади́!) is a warning about something that might happen by accident."
+   ],
+   "items": [
+    {
+     "ru": "Сади́тесь, пожа́луйста.",
+     "question": "What is the speaker doing?",
+     "options": [
+      "Inviting you to sit",
+      "Telling you off for sitting"
+     ],
+     "answer": "Inviting you to sit",
+     "en": "Please, have a seat."
+    },
+    {
+     "ru": "Закро́йте дверь, пожа́луйста.",
+     "question": "What is wanted?",
+     "options": [
+      "Keep closing doors",
+      "The door shut, once"
+     ],
+     "answer": "The door shut, once",
+     "en": "Close the door, please."
+    },
+    {
+     "ru": "Не закрыва́йте дверь.",
+     "question": "Should you close the door?",
+     "options": [
+      "No",
+      "Yes"
+     ],
+     "answer": "No",
+     "en": "Don't close the door."
+    },
+    {
+     "ru": "Не упади́!",
+     "question": "What is this?",
+     "options": [
+      "A warning: careful, you might fall",
+      "An order not to sit"
+     ],
+     "answer": "A warning: careful, you might fall",
+     "en": "Don't fall!"
+    },
+    {
+     "ru": "Не забу́дь ключи́!",
+     "question": "What is this?",
+     "options": [
+      "A reminder not to forget the keys",
+      "A request to find the keys"
+     ],
+     "answer": "A reminder not to forget the keys",
+     "en": "Don't forget your keys!"
+    },
+    {
+     "ru": "Проходи́те!",
+     "question": "When is this said?",
+     "options": [
+      "To tell someone to go away",
+      "To invite a guest in"
+     ],
+     "answer": "To invite a guest in",
+     "en": "Come in!"
+    },
+    {
+     "ru": "Расскажи́, что случи́лось.",
+     "question": "What is wanted?",
+     "options": [
+      "Regular reports",
+      "One account of what happened"
+     ],
+     "answer": "One account of what happened",
+     "en": "Tell me what happened."
+    },
+    {
+     "ru": "Расска́зывай!",
+     "question": "What is the tone?",
+     "options": [
+      "Go on, tell me (urging)",
+      "Don't tell me"
+     ],
+     "answer": "Go on, tell me (urging)",
+     "en": "Go on, tell me!"
+    },
+    {
+     "ru": "Не говори́ ему́.",
+     "question": "Should you tell him?",
+     "options": [
+      "No",
+      "Yes"
+     ],
+     "answer": "No",
+     "en": "Don't tell him."
+    },
+    {
+     "ru": "Позвони́ мне за́втра.",
+     "question": "How many calls?",
+     "options": [
+      "One",
+      "Every day"
+     ],
+     "answer": "One",
+     "en": "Ring me tomorrow."
+    },
+    {
+     "ru": "Звони́ мне ча́ще!",
+     "question": "How many calls?",
+     "options": [
+      "More often, repeatedly",
+      "Just one"
+     ],
+     "answer": "More often, repeatedly",
+     "en": "Ring me more often!"
+    },
+    {
+     "ru": "Возьми́те, пожа́луйста.",
+     "question": "What is the speaker doing?",
+     "options": [
+      "Asking you to return something",
+      "Handing you something"
+     ],
+     "answer": "Handing you something",
+     "en": "Here you are, take it."
+    },
+    {
+     "ru": "Не опозда́й!",
+     "question": "What is this?",
+     "options": [
+      "A ban on coming at all",
+      "A warning not to be late"
+     ],
+     "answer": "A warning not to be late",
+     "en": "Don't be late!"
+    }
+   ]
+  },
+  {
+   "id": "m12",
+   "title": "Has it been undone? Past imperfective for \"there and back\"",
+   "level": "B1",
+   "explain": [
+    "An imperfective past can report an action whose result has since been undone: Ко мне приходи́л брат = my brother came (and has left).",
+    "Ты чита́л э́ту кни́гу? asks about experience (\"have you ever read it?\"), not a result."
+   ],
+   "items": [
+    {
+     "ru": "Ко мне приходи́л брат.",
+     "question": "Is the brother still here?",
+     "options": [
+      "No, he came and went",
+      "Yes"
+     ],
+     "answer": "No, he came and went",
+     "en": "My brother came to see me (and has gone)."
+    },
+    {
+     "ru": "Ко мне пришёл брат.",
+     "question": "Is the brother still here?",
+     "options": [
+      "Yes, he has arrived",
+      "No"
+     ],
+     "answer": "Yes, he has arrived",
+     "en": "My brother has come to see me."
+    },
+    {
+     "ru": "Кто́-то открыва́л окно́.",
+     "question": "Is the window open now?",
+     "options": [
+      "No, but someone opened it earlier",
+      "Yes"
+     ],
+     "answer": "No, but someone opened it earlier",
+     "en": "Someone had the window open."
+    },
+    {
+     "ru": "Кто́-то откры́л окно́.",
+     "question": "Is the window open now?",
+     "options": [
+      "Yes",
+      "No"
+     ],
+     "answer": "Yes",
+     "en": "Someone has opened the window."
+    },
+    {
+     "ru": "Ты чита́л «А́нну Каре́нину»?",
+     "question": "What is being asked?",
+     "options": [
+      "Have you ever read it?",
+      "Have you finished it yet?"
+     ],
+     "answer": "Have you ever read it?",
+     "en": "Have you read \"Anna Karenina\"?"
+    },
+    {
+     "ru": "Ты уже́ прочита́л кни́гу, кото́рую я тебе́ дал?",
+     "question": "What is being asked?",
+     "options": [
+      "Have you finished it yet?",
+      "Have you ever read it?"
+     ],
+     "answer": "Have you finished it yet?",
+     "en": "Have you finished the book I gave you?"
+    },
+    {
+     "ru": "Я брал у него́ слова́рь.",
+     "question": "Have I still got the dictionary?",
+     "options": [
+      "No, I borrowed it and gave it back",
+      "Yes"
+     ],
+     "answer": "No, I borrowed it and gave it back",
+     "en": "I borrowed his dictionary (and returned it)."
+    },
+    {
+     "ru": "Я взял у него́ слова́рь.",
+     "question": "Have I still got the dictionary?",
+     "options": [
+      "Yes",
+      "No"
+     ],
+     "answer": "Yes",
+     "en": "I've borrowed his dictionary."
+    },
+    {
+     "ru": "Вы смотре́ли э́тот фильм?",
+     "question": "What is being asked?",
+     "options": [
+      "Have you seen this film?",
+      "Did you finish watching it?"
+     ],
+     "answer": "Have you seen this film?",
+     "en": "Have you seen this film?"
+    },
+    {
+     "ru": "Мне звони́ли?",
+     "question": "What is being asked?",
+     "options": [
+      "Did anyone ring for me?",
+      "Was I the one ringing?"
+     ],
+     "answer": "Did anyone ring for me?",
+     "en": "Did anyone call for me?"
+    },
+    {
+     "ru": "Он включа́л свет.",
+     "question": "Is the light on now?",
+     "options": [
+      "No",
+      "Yes"
+     ],
+     "answer": "No",
+     "en": "He had the light on (it's off again)."
+    },
+    {
+     "ru": "Он включи́л свет.",
+     "question": "Is the light on now?",
+     "options": [
+      "Yes",
+      "No"
+     ],
+     "answer": "Yes",
+     "en": "He's switched the light on."
+    }
+   ]
+  },
+  {
+   "id": "m13",
+   "title": "One way, or there and back? Verbs of motion",
+   "level": "B1",
+   "explain": [
+    "идти́/е́хать (one-way) = moving in one direction, now or on a single trip.",
+    "ходи́ть/е́здить (multidirectional) = habits and round trips: Вчера́ я ходи́л в кино́ = I went to the cinema (and came back).",
+    "пошёл/пое́хал = has set off, so is not here now."
+   ],
+   "items": [
+    {
+     "ru": "Я иду́ в магази́н.",
+     "question": "Where am I now?",
+     "options": [
+      "On the way to the shop",
+      "Back from the shop"
+     ],
+     "answer": "On the way to the shop",
+     "en": "I'm on my way to the shop."
+    },
+    {
+     "ru": "Я ходи́л в магази́н.",
+     "question": "Where am I now?",
+     "options": [
+      "Still at the shop",
+      "Back home"
+     ],
+     "answer": "Back home",
+     "en": "I went to the shop (and I'm back)."
+    },
+    {
+     "ru": "Он пошёл в магази́н.",
+     "question": "Is he home?",
+     "options": [
+      "No, he has gone to the shop",
+      "Yes"
+     ],
+     "answer": "No, he has gone to the shop",
+     "en": "He's gone to the shop."
+    },
+    {
+     "ru": "Ле́том мы е́здили в Ита́лию.",
+     "question": "Are we in Italy now?",
+     "options": [
+      "No, we went and came back",
+      "Yes"
+     ],
+     "answer": "No, we went and came back",
+     "en": "In summer we went to Italy."
+    },
+    {
+     "ru": "Мы е́дем в Ита́лию.",
+     "question": "Where are we now?",
+     "options": [
+      "Travelling to Italy",
+      "Back from Italy"
+     ],
+     "answer": "Travelling to Italy",
+     "en": "We're going to Italy."
+    },
+    {
+     "ru": "Ма́ма пое́хала на ры́нок.",
+     "question": "Is Mum home?",
+     "options": [
+      "No",
+      "Yes"
+     ],
+     "answer": "No",
+     "en": "Mum has gone to the market."
+    },
+    {
+     "ru": "Он ка́ждый день хо́дит в спортза́л.",
+     "question": "One trip or a habit?",
+     "options": [
+      "A habit",
+      "One trip"
+     ],
+     "answer": "A habit",
+     "en": "He goes to the gym every day."
+    },
+    {
+     "ru": "Он сейча́с идёт в спортза́л.",
+     "question": "One trip or a habit?",
+     "options": [
+      "A habit",
+      "One trip"
+     ],
+     "answer": "One trip",
+     "en": "He's walking to the gym now."
+    },
+    {
+     "ru": "Ребёнок уже́ хо́дит.",
+     "question": "What does хо́дит mean here?",
+     "options": [
+      "The child is going somewhere",
+      "The child can walk"
+     ],
+     "answer": "The child can walk",
+     "en": "The child can already walk."
+    },
+    {
+     "ru": "Мы до́лго ходи́ли по па́рку.",
+     "question": "Did we go in one direction?",
+     "options": [
+      "No, we walked about",
+      "Yes"
+     ],
+     "answer": "No, we walked about",
+     "en": "We walked around the park for a long time."
+    },
+    {
+     "ru": "Куда́ ты е́здил на выходны́е?",
+     "question": "What is being asked?",
+     "options": [
+      "Where are you heading?",
+      "Where did you go (and come back from)?"
+     ],
+     "answer": "Where did you go (and come back from)?",
+     "en": "Where did you go at the weekend?"
+    },
+    {
+     "ru": "Куда́ ты е́дешь?",
+     "question": "What is being asked?",
+     "options": [
+      "Where did you go?",
+      "Where are you heading?"
+     ],
+     "answer": "Where are you heading?",
+     "en": "Where are you going?"
+    },
+    {
+     "ru": "Самолёт лети́т в Ло́ндон.",
+     "question": "What is it doing?",
+     "options": [
+      "Flying to London now",
+      "Flying there regularly"
+     ],
+     "answer": "Flying to London now",
+     "en": "The plane is flying to London."
+    },
+    {
+     "ru": "Э́тот самолёт лета́ет в Ло́ндон.",
+     "question": "What is it doing?",
+     "options": [
+      "Is in the air now",
+      "Flies there regularly"
+     ],
+     "answer": "Flies there regularly",
+     "en": "This plane flies to London (regularly)."
+    }
+   ]
+  },
+  {
+   "id": "m14",
+   "title": "Long sentences: participles and кото`рый",
+   "level": "B2",
+   "explain": [
+    "A participle or a кото́рый clause describes a noun; its ending agrees with that noun, so find the noun first.",
+    "Active participles (-щий, -вший) = the noun does the action; passive ones (-нный, -тый) = the action is done to the noun."
+   ],
+   "items": [
+    {
+     "ru": "Письмо́, напи́санное бра́том, лежи́т на столе́.",
+     "question": "Who wrote the letter?",
+     "options": [
+      "Someone, for the brother",
+      "The brother"
+     ],
+     "answer": "The brother",
+     "en": "The letter written by my brother is on the table."
+    },
+    {
+     "ru": "Челове́к, чита́ющий газе́ту, — мой сосе́д.",
+     "question": "Who is reading?",
+     "options": [
+      "My neighbour",
+      "Someone near my neighbour"
+     ],
+     "answer": "My neighbour",
+     "en": "The man reading the paper is my neighbour."
+    },
+    {
+     "ru": "Де́вушка, кото́рую я ви́дел вчера́, — студе́нтка.",
+     "question": "Who saw whom?",
+     "options": [
+      "The girl saw me.",
+      "I saw the girl."
+     ],
+     "answer": "I saw the girl.",
+     "en": "The girl I saw yesterday is a student."
+    },
+    {
+     "ru": "Де́вушка, кото́рая меня́ ви́дела, — студе́нтка.",
+     "question": "Who saw whom?",
+     "options": [
+      "I saw the girl.",
+      "The girl saw me."
+     ],
+     "answer": "The girl saw me.",
+     "en": "The girl who saw me is a student."
+    },
+    {
+     "ru": "Дом, постро́енный в 1900 году́, ещё стои́т.",
+     "question": "Is the house still there?",
+     "options": [
+      "Yes",
+      "No"
+     ],
+     "answer": "Yes",
+     "en": "The house built in 1900 is still standing."
+    },
+    {
+     "ru": "Друг, кото́рому я звони́л, не отве́тил.",
+     "question": "Who made the call?",
+     "options": [
+      "My friend did",
+      "I did"
+     ],
+     "answer": "I did",
+     "en": "The friend I rang didn't answer."
+    },
+    {
+     "ru": "Студе́нт, сдав экза́мен, пое́хал домо́й.",
+     "question": "What happened first?",
+     "options": [
+      "He went home",
+      "He passed the exam"
+     ],
+     "answer": "He passed the exam",
+     "en": "Having passed his exam, the student went home."
+    },
+    {
+     "ru": "Чита́я письмо́, она́ улыба́лась.",
+     "question": "When did she smile?",
+     "options": [
+      "After reading it",
+      "While reading the letter"
+     ],
+     "answer": "While reading the letter",
+     "en": "She smiled as she read the letter."
+    },
+    {
+     "ru": "Расска́з, кото́рый нам прочита́л учи́тель, был смешно́й.",
+     "question": "Who read the story aloud?",
+     "options": [
+      "The teacher",
+      "We did"
+     ],
+     "answer": "The teacher",
+     "en": "The story the teacher read to us was funny."
+    },
+    {
+     "ru": "Кни́гу, забы́тую в авто́бусе, нашёл води́тель.",
+     "question": "Who found the book?",
+     "options": [
+      "The passenger who forgot it",
+      "The driver"
+     ],
+     "answer": "The driver",
+     "en": "The driver found the book left on the bus."
+    },
+    {
+     "ru": "Челове́к, потеря́вший ключи́, ждёт у две́ри.",
+     "question": "What is the man's problem?",
+     "options": [
+      "Someone took his keys",
+      "He has lost his keys"
+     ],
+     "answer": "He has lost his keys",
+     "en": "The man who lost his keys is waiting at the door."
+    },
+    {
+     "ru": "Го́род, в кото́ром я роди́лся, ма́ленький.",
+     "question": "What does в кото́ром refer to?",
+     "options": [
+      "Me",
+      "The town"
+     ],
+     "answer": "The town",
+     "en": "The town where I was born is small."
+    },
+    {
+     "ru": "Пе́сню, люби́мую все́ми, пе́ли до утра́.",
+     "question": "Who loves the song?",
+     "options": [
+      "Everybody",
+      "Nobody, it was sung all night"
+     ],
+     "answer": "Everybody",
+     "en": "They sang the song everyone loves until morning."
+    }
+   ]
+  }
+ ]
+}

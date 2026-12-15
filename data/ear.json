@@ -1,0 +1,2926 @@
+{
+ "about": "High-variability ear training: hear one word, pick it from the options. Original word lists for this app.",
+ "sets": [
+  {
+   "id": "hard-soft",
+   "title": "Hard or soft consonant?",
+   "level": "A1",
+   "contrast": [
+    "hard",
+    "soft"
+   ],
+   "explain": [
+    "A soft consonant is said with the middle of the tongue raised towards the roof of the mouth, as if a faint \"y\" were blended in: мать ends in a soft т.",
+    "Listen to the very end of the word and to the vowel after the consonant: я, ё, ю, е, и and ь mark softness."
+   ],
+   "pairs": 32,
+   "items": [
+    {
+     "ru": "мат",
+     "opts": [
+      "мат",
+      "мать"
+     ],
+     "en": "checkmate"
+    },
+    {
+     "ru": "мать",
+     "opts": [
+      "мат",
+      "мать"
+     ],
+     "en": "mother"
+    },
+    {
+     "ru": "брат",
+     "opts": [
+      "брат",
+      "брать"
+     ],
+     "en": "brother"
+    },
+    {
+     "ru": "брать",
+     "opts": [
+      "брат",
+      "брать"
+     ],
+     "en": "to take"
+    },
+    {
+     "ru": "ел",
+     "opts": [
+      "ел",
+      "ель"
+     ],
+     "en": "ate (he)"
+    },
+    {
+     "ru": "ель",
+     "opts": [
+      "ел",
+      "ель"
+     ],
+     "en": "fir tree"
+    },
+    {
+     "ru": "вес",
+     "opts": [
+      "вес",
+      "весь"
+     ],
+     "en": "weight"
+    },
+    {
+     "ru": "весь",
+     "opts": [
+      "вес",
+      "весь"
+     ],
+     "en": "all, the whole"
+    },
+    {
+     "ru": "был",
+     "opts": [
+      "был",
+      "быль"
+     ],
+     "en": "was (he)"
+    },
+    {
+     "ru": "быль",
+     "opts": [
+      "был",
+      "быль"
+     ],
+     "en": "true story"
+    },
+    {
+     "ru": "лук",
+     "opts": [
+      "лук",
+      "люк"
+     ],
+     "en": "onion"
+    },
+    {
+     "ru": "люк",
+     "opts": [
+      "лук",
+      "люк"
+     ],
+     "en": "hatch, manhole"
+    },
+    {
+     "ru": "мал",
+     "opts": [
+      "мал",
+      "мял"
+     ],
+     "en": "too small"
+    },
+    {
+     "ru": "мял",
+     "opts": [
+      "мал",
+      "мял"
+     ],
+     "en": "crumpled (he)"
+    },
+    {
+     "ru": "нос",
+     "opts": [
+      "нос",
+      "нёс"
+     ],
+     "en": "nose"
+    },
+    {
+     "ru": "нёс",
+     "opts": [
+      "нос",
+      "нёс"
+     ],
+     "en": "was carrying (he)"
+    },
+    {
+     "ru": "стал",
+     "opts": [
+      "стал",
+      "сталь"
+     ],
+     "en": "became (he)"
+    },
+    {
+     "ru": "сталь",
+     "opts": [
+      "стал",
+      "сталь"
+     ],
+     "en": "steel"
+    },
+    {
+     "ru": "у́гол",
+     "opts": [
+      "у́гол",
+      "у́голь"
+     ],
+     "en": "corner"
+    },
+    {
+     "ru": "у́голь",
+     "opts": [
+      "у́гол",
+      "у́голь"
+     ],
+     "en": "coal"
+    },
+    {
+     "ru": "дан",
+     "opts": [
+      "дан",
+      "дань"
+     ],
+     "en": "given"
+    },
+    {
+     "ru": "дань",
+     "opts": [
+      "дан",
+      "дань"
+     ],
+     "en": "tribute"
+    },
+    {
+     "ru": "кров",
+     "opts": [
+      "кров",
+      "кровь"
+     ],
+     "en": "shelter, roof"
+    },
+    {
+     "ru": "кровь",
+     "opts": [
+      "кров",
+      "кровь"
+     ],
+     "en": "blood"
+    },
+    {
+     "ru": "вон",
+     "opts": [
+      "вон",
+      "вонь"
+     ],
+     "en": "over there"
+    },
+    {
+     "ru": "вонь",
+     "opts": [
+      "вон",
+      "вонь"
+     ],
+     "en": "stink"
+    },
+    {
+     "ru": "по́лка",
+     "opts": [
+      "по́лка",
+      "по́лька"
+     ],
+     "en": "shelf"
+    },
+    {
+     "ru": "по́лька",
+     "opts": [
+      "по́лка",
+      "по́лька"
+     ],
+     "en": "polka; Polish woman"
+    },
+    {
+     "ru": "ба́нка",
+     "opts": [
+      "ба́нка",
+      "ба́нька"
+     ],
+     "en": "jar, tin"
+    },
+    {
+     "ru": "ба́нька",
+     "opts": [
+      "ба́нка",
+      "ба́нька"
+     ],
+     "en": "little bathhouse"
+    },
+    {
+     "ru": "га́лка",
+     "opts": [
+      "га́лка",
+      "га́лька"
+     ],
+     "en": "jackdaw"
+    },
+    {
+     "ru": "га́лька",
+     "opts": [
+      "га́лка",
+      "га́лька"
+     ],
+     "en": "pebbles"
+    },
+    {
+     "ru": "ток",
+     "opts": [
+      "ток",
+      "тёк"
+     ],
+     "en": "electric current"
+    },
+    {
+     "ru": "тёк",
+     "opts": [
+      "ток",
+      "тёк"
+     ],
+     "en": "was flowing"
+    },
+    {
+     "ru": "рад",
+     "opts": [
+      "рад",
+      "ряд"
+     ],
+     "en": "glad"
+    },
+    {
+     "ru": "ряд",
+     "opts": [
+      "рад",
+      "ряд"
+     ],
+     "en": "row"
+    },
+    {
+     "ru": "сад",
+     "opts": [
+      "сад",
+      "сядь"
+     ],
+     "en": "garden"
+    },
+    {
+     "ru": "сядь",
+     "opts": [
+      "сад",
+      "сядь"
+     ],
+     "en": "sit down!"
+    },
+    {
+     "ru": "мол",
+     "opts": [
+      "мол",
+      "моль"
+     ],
+     "en": "pier"
+    },
+    {
+     "ru": "моль",
+     "opts": [
+      "мол",
+      "моль"
+     ],
+     "en": "moth"
+    },
+    {
+     "ru": "цел",
+     "opts": [
+      "цел",
+      "цель"
+     ],
+     "en": "intact"
+    },
+    {
+     "ru": "цель",
+     "opts": [
+      "цел",
+      "цель"
+     ],
+     "en": "goal"
+    },
+    {
+     "ru": "пыл",
+     "opts": [
+      "пыл",
+      "пыль"
+     ],
+     "en": "passion, ardour"
+    },
+    {
+     "ru": "пыль",
+     "opts": [
+      "пыл",
+      "пыль"
+     ],
+     "en": "dust"
+    },
+    {
+     "ru": "шест",
+     "opts": [
+      "шест",
+      "шесть"
+     ],
+     "en": "pole"
+    },
+    {
+     "ru": "шесть",
+     "opts": [
+      "шест",
+      "шесть"
+     ],
+     "en": "six"
+    },
+    {
+     "ru": "воз",
+     "opts": [
+      "воз",
+      "вёз"
+     ],
+     "en": "cart"
+    },
+    {
+     "ru": "вёз",
+     "opts": [
+      "воз",
+      "вёз"
+     ],
+     "en": "was driving, carrying (he)"
+    },
+    {
+     "ru": "жар",
+     "opts": [
+      "жар",
+      "жарь"
+     ],
+     "en": "heat, fever"
+    },
+    {
+     "ru": "жарь",
+     "opts": [
+      "жар",
+      "жарь"
+     ],
+     "en": "fry!"
+    },
+    {
+     "ru": "сел",
+     "opts": [
+      "сел",
+      "сель"
+     ],
+     "en": "sat down (he)"
+    },
+    {
+     "ru": "сель",
+     "opts": [
+      "сел",
+      "сель"
+     ],
+     "en": "mudflow"
+    },
+    {
+     "ru": "хор",
+     "opts": [
+      "хор",
+      "хорь"
+     ],
+     "en": "choir"
+    },
+    {
+     "ru": "хорь",
+     "opts": [
+      "хор",
+      "хорь"
+     ],
+     "en": "polecat"
+    },
+    {
+     "ru": "дал",
+     "opts": [
+      "дал",
+      "даль"
+     ],
+     "en": "gave (he)"
+    },
+    {
+     "ru": "даль",
+     "opts": [
+      "дал",
+      "даль"
+     ],
+     "en": "distance"
+    },
+    {
+     "ru": "ров",
+     "opts": [
+      "ров",
+      "рёв"
+     ],
+     "en": "ditch, moat"
+    },
+    {
+     "ru": "рёв",
+     "opts": [
+      "ров",
+      "рёв"
+     ],
+     "en": "roar"
+    },
+    {
+     "ru": "мел",
+     "opts": [
+      "мел",
+      "мель"
+     ],
+     "en": "chalk"
+    },
+    {
+     "ru": "мель",
+     "opts": [
+      "мел",
+      "мель"
+     ],
+     "en": "shallows"
+    },
+    {
+     "ru": "ест",
+     "opts": [
+      "ест",
+      "есть"
+     ],
+     "en": "eats"
+    },
+    {
+     "ru": "есть",
+     "opts": [
+      "ест",
+      "есть"
+     ],
+     "en": "to eat; there is"
+    },
+    {
+     "ru": "стан",
+     "opts": [
+      "стан",
+      "стань"
+     ],
+     "en": "camp; figure"
+    },
+    {
+     "ru": "стань",
+     "opts": [
+      "стан",
+      "стань"
+     ],
+     "en": "stand! become!"
+    }
+   ]
+  },
+  {
+   "id": "y-i",
+   "title": "ы or и?",
+   "level": "A1",
+   "contrast": [
+    "ы",
+    "и"
+   ],
+   "explain": [
+    "ы has no English match: say \"i\" in \"bit\" with the tongue pulled back and the lips spread, a little like the \"i\" in \"kit\" said far back.",
+    "и is a clear \"ee\". After и the consonant before it is soft; after ы it is hard."
+   ],
+   "pairs": 20,
+   "items": [
+    {
+     "ru": "был",
+     "opts": [
+      "был",
+      "бил"
+     ],
+     "en": "was (he)"
+    },
+    {
+     "ru": "бил",
+     "opts": [
+      "был",
+      "бил"
+     ],
+     "en": "hit, was beating (he)"
+    },
+    {
+     "ru": "мыл",
+     "opts": [
+      "мыл",
+      "мил"
+     ],
+     "en": "washed (he)"
+    },
+    {
+     "ru": "мил",
+     "opts": [
+      "мыл",
+      "мил"
+     ],
+     "en": "sweet, dear"
+    },
+    {
+     "ru": "выл",
+     "opts": [
+      "выл",
+      "вил"
+     ],
+     "en": "howled (he)"
+    },
+    {
+     "ru": "вил",
+     "opts": [
+      "выл",
+      "вил"
+     ],
+     "en": "twisted, wove (he)"
+    },
+    {
+     "ru": "пыл",
+     "opts": [
+      "пыл",
+      "пил"
+     ],
+     "en": "passion, ardour"
+    },
+    {
+     "ru": "пил",
+     "opts": [
+      "пыл",
+      "пил"
+     ],
+     "en": "drank (he)"
+    },
+    {
+     "ru": "быть",
+     "opts": [
+      "быть",
+      "бить"
+     ],
+     "en": "to be"
+    },
+    {
+     "ru": "бить",
+     "opts": [
+      "быть",
+      "бить"
+     ],
+     "en": "to beat"
+    },
+    {
+     "ru": "выть",
+     "opts": [
+      "выть",
+      "вить"
+     ],
+     "en": "to howl"
+    },
+    {
+     "ru": "вить",
+     "opts": [
+      "выть",
+      "вить"
+     ],
+     "en": "to twist, weave"
+    },
+    {
+     "ru": "мы́ло",
+     "opts": [
+      "мы́ло",
+      "ми́ло"
+     ],
+     "en": "soap"
+    },
+    {
+     "ru": "ми́ло",
+     "opts": [
+      "мы́ло",
+      "ми́ло"
+     ],
+     "en": "nicely, sweetly"
+    },
+    {
+     "ru": "бы́ли",
+     "opts": [
+      "бы́ли",
+      "би́ли"
+     ],
+     "en": "were"
+    },
+    {
+     "ru": "би́ли",
+     "opts": [
+      "бы́ли",
+      "би́ли"
+     ],
+     "en": "beat, hit (they)"
+    },
+    {
+     "ru": "вы́ли",
+     "opts": [
+      "вы́ли",
+      "ви́ли"
+     ],
+     "en": "howled (they)"
+    },
+    {
+     "ru": "ви́ли",
+     "opts": [
+      "вы́ли",
+      "ви́ли"
+     ],
+     "en": "wove (they)"
+    },
+    {
+     "ru": "забы́л",
+     "opts": [
+      "забы́л",
+      "заби́л"
+     ],
+     "en": "forgot (he)"
+    },
+    {
+     "ru": "заби́л",
+     "opts": [
+      "забы́л",
+      "заби́л"
+     ],
+     "en": "scored, hammered in (he)"
+    },
+    {
+     "ru": "забы́ть",
+     "opts": [
+      "забы́ть",
+      "заби́ть"
+     ],
+     "en": "to forget"
+    },
+    {
+     "ru": "заби́ть",
+     "opts": [
+      "забы́ть",
+      "заби́ть"
+     ],
+     "en": "to score, to hammer in"
+    },
+    {
+     "ru": "мы́шка",
+     "opts": [
+      "мы́шка",
+      "ми́шка"
+     ],
+     "en": "little mouse; computer mouse"
+    },
+    {
+     "ru": "ми́шка",
+     "opts": [
+      "мы́шка",
+      "ми́шка"
+     ],
+     "en": "teddy bear"
+    },
+    {
+     "ru": "мы",
+     "opts": [
+      "мы",
+      "ми"
+     ],
+     "en": "we"
+    },
+    {
+     "ru": "ми",
+     "opts": [
+      "мы",
+      "ми"
+     ],
+     "en": "mi (the note)"
+    },
+    {
+     "ru": "добы́л",
+     "opts": [
+      "добы́л",
+      "доби́л"
+     ],
+     "en": "obtained, mined (he)"
+    },
+    {
+     "ru": "доби́л",
+     "opts": [
+      "добы́л",
+      "доби́л"
+     ],
+     "en": "finished off (he)"
+    },
+    {
+     "ru": "ды́ма",
+     "opts": [
+      "ды́ма",
+      "Ди́ма"
+     ],
+     "en": "of smoke"
+    },
+    {
+     "ru": "Ди́ма",
+     "opts": [
+      "ды́ма",
+      "Ди́ма"
+     ],
+     "en": "Dima (name)"
+    },
+    {
+     "ru": "ты́кать",
+     "opts": [
+      "ты́кать",
+      "ти́кать"
+     ],
+     "en": "to poke"
+    },
+    {
+     "ru": "ти́кать",
+     "opts": [
+      "ты́кать",
+      "ти́кать"
+     ],
+     "en": "to tick"
+    },
+    {
+     "ru": "пыли́ть",
+     "opts": [
+      "пыли́ть",
+      "пили́ть"
+     ],
+     "en": "to raise dust"
+    },
+    {
+     "ru": "пили́ть",
+     "opts": [
+      "пыли́ть",
+      "пили́ть"
+     ],
+     "en": "to saw"
+    },
+    {
+     "ru": "пыта́ть",
+     "opts": [
+      "пыта́ть",
+      "пита́ть"
+     ],
+     "en": "to torture"
+    },
+    {
+     "ru": "пита́ть",
+     "opts": [
+      "пыта́ть",
+      "пита́ть"
+     ],
+     "en": "to feed, nourish"
+    },
+    {
+     "ru": "быт",
+     "opts": [
+      "быт",
+      "бит"
+     ],
+     "en": "everyday life"
+    },
+    {
+     "ru": "бит",
+     "opts": [
+      "быт",
+      "бит"
+     ],
+     "en": "beaten"
+    },
+    {
+     "ru": "забыва́ть",
+     "opts": [
+      "забыва́ть",
+      "забива́ть"
+     ],
+     "en": "to forget (often)"
+    },
+    {
+     "ru": "забива́ть",
+     "opts": [
+      "забыва́ть",
+      "забива́ть"
+     ],
+     "en": "to hammer in"
+    }
+   ]
+  },
+  {
+   "id": "sh-shch",
+   "title": "ш or щ?",
+   "level": "A2",
+   "contrast": [
+    "ш",
+    "щ"
+   ],
+   "explain": [
+    "ш is hard and low, the tongue curled back: think of \"sh\" said with a deep, hollow sound.",
+    "щ is long and soft, said with the tongue high and the lips spread: a long \"sh\" as in \"fresh sheets\" said quickly, with a \"y\" quality."
+   ],
+   "pairs": 8,
+   "items": [
+    {
+     "ru": "шит",
+     "opts": [
+      "шит",
+      "щит"
+     ],
+     "en": "sewn"
+    },
+    {
+     "ru": "щит",
+     "opts": [
+      "шит",
+      "щит"
+     ],
+     "en": "shield"
+    },
+    {
+     "ru": "шёлк",
+     "opts": [
+      "шёлк",
+      "щёлк"
+     ],
+     "en": "silk"
+    },
+    {
+     "ru": "щёлк",
+     "opts": [
+      "шёлк",
+      "щёлк"
+     ],
+     "en": "click!"
+    },
+    {
+     "ru": "шей",
+     "opts": [
+      "шей",
+      "щей"
+     ],
+     "en": "sew!"
+    },
+    {
+     "ru": "щей",
+     "opts": [
+      "шей",
+      "щей"
+     ],
+     "en": "of cabbage soup"
+    },
+    {
+     "ru": "ча́ша",
+     "opts": [
+      "ча́ша",
+      "ча́ща"
+     ],
+     "en": "bowl, cup"
+    },
+    {
+     "ru": "ча́ща",
+     "opts": [
+      "ча́ша",
+      "ча́ща"
+     ],
+     "en": "thicket"
+    },
+    {
+     "ru": "плюш",
+     "opts": [
+      "плюш",
+      "плющ"
+     ],
+     "en": "plush (fabric)"
+    },
+    {
+     "ru": "плющ",
+     "opts": [
+      "плюш",
+      "плющ"
+     ],
+     "en": "ivy"
+    },
+    {
+     "ru": "прошу́",
+     "opts": [
+      "прошу́",
+      "прощу́"
+     ],
+     "en": "I ask, please"
+    },
+    {
+     "ru": "прощу́",
+     "opts": [
+      "прошу́",
+      "прощу́"
+     ],
+     "en": "I will forgive"
+    },
+    {
+     "ru": "пишу́",
+     "opts": [
+      "пишу́",
+      "пищу́"
+     ],
+     "en": "I write"
+    },
+    {
+     "ru": "пищу́",
+     "opts": [
+      "пишу́",
+      "пищу́"
+     ],
+     "en": "I squeak"
+    },
+    {
+     "ru": "клёш",
+     "opts": [
+      "клёш",
+      "клещ"
+     ],
+     "en": "flared (trousers)"
+    },
+    {
+     "ru": "клещ",
+     "opts": [
+      "клёш",
+      "клещ"
+     ],
+     "en": "tick (insect)"
+    }
+   ]
+  },
+  {
+   "id": "zh-sh",
+   "title": "ж or ш?",
+   "level": "A2",
+   "contrast": [
+    "ж",
+    "ш"
+   ],
+   "explain": [
+    "ж is the voiced partner of ш: the same hard, low sound with the voice buzzing, like the \"s\" in \"pleasure\" said further back.",
+    "Trap: at the end of a word ж loses its voice and sounds like ш (нож sounds like \"nosh\"), so these pairs only differ before a vowel."
+   ],
+   "pairs": 11,
+   "items": [
+    {
+     "ru": "жар",
+     "opts": [
+      "жар",
+      "шар"
+     ],
+     "en": "heat, fever"
+    },
+    {
+     "ru": "шар",
+     "opts": [
+      "жар",
+      "шар"
+     ],
+     "en": "ball, sphere"
+    },
+    {
+     "ru": "жить",
+     "opts": [
+      "жить",
+      "шить"
+     ],
+     "en": "to live"
+    },
+    {
+     "ru": "шить",
+     "opts": [
+      "жить",
+      "шить"
+     ],
+     "en": "to sew"
+    },
+    {
+     "ru": "жил",
+     "opts": [
+      "жил",
+      "шил"
+     ],
+     "en": "lived (he)"
+    },
+    {
+     "ru": "шил",
+     "opts": [
+      "жил",
+      "шил"
+     ],
+     "en": "sewed (he)"
+    },
+    {
+     "ru": "жи́ла",
+     "opts": [
+      "жи́ла",
+      "ши́ла"
+     ],
+     "en": "vein"
+    },
+    {
+     "ru": "ши́ла",
+     "opts": [
+      "жи́ла",
+      "ши́ла"
+     ],
+     "en": "sewed (she)"
+    },
+    {
+     "ru": "жи́ли",
+     "opts": [
+      "жи́ли",
+      "ши́ли"
+     ],
+     "en": "lived (they)"
+    },
+    {
+     "ru": "ши́ли",
+     "opts": [
+      "жи́ли",
+      "ши́ли"
+     ],
+     "en": "sewed (they)"
+    },
+    {
+     "ru": "жест",
+     "opts": [
+      "жест",
+      "шест"
+     ],
+     "en": "gesture"
+    },
+    {
+     "ru": "шест",
+     "opts": [
+      "жест",
+      "шест"
+     ],
+     "en": "pole"
+    },
+    {
+     "ru": "жаль",
+     "opts": [
+      "жаль",
+      "шаль"
+     ],
+     "en": "pity, a shame"
+    },
+    {
+     "ru": "шаль",
+     "opts": [
+      "жаль",
+      "шаль"
+     ],
+     "en": "shawl"
+    },
+    {
+     "ru": "жесть",
+     "opts": [
+      "жесть",
+      "шесть"
+     ],
+     "en": "tin plate"
+    },
+    {
+     "ru": "шесть",
+     "opts": [
+      "жесть",
+      "шесть"
+     ],
+     "en": "six"
+    },
+    {
+     "ru": "зажи́ть",
+     "opts": [
+      "зажи́ть",
+      "заши́ть"
+     ],
+     "en": "to heal up"
+    },
+    {
+     "ru": "заши́ть",
+     "opts": [
+      "зажи́ть",
+      "заши́ть"
+     ],
+     "en": "to sew up"
+    },
+    {
+     "ru": "пожи́ть",
+     "opts": [
+      "пожи́ть",
+      "поши́ть"
+     ],
+     "en": "to live (for a while)"
+    },
+    {
+     "ru": "поши́ть",
+     "opts": [
+      "пожи́ть",
+      "поши́ть"
+     ],
+     "en": "to tailor, make (clothes)"
+    },
+    {
+     "ru": "прожи́ть",
+     "opts": [
+      "прожи́ть",
+      "проши́ть"
+     ],
+     "en": "to live through"
+    },
+    {
+     "ru": "проши́ть",
+     "opts": [
+      "прожи́ть",
+      "проши́ть"
+     ],
+     "en": "to stitch through"
+    }
+   ]
+  },
+  {
+   "id": "stress",
+   "title": "Which syllable is stressed?",
+   "level": "A2",
+   "contrast": [
+    "first",
+    "later"
+   ],
+   "explain": [
+    "Russian stress is heard mainly in the vowel: a stressed о is a full \"o\", an unstressed о shrinks to \"a\" or \"uh\" (вода́ sounds like \"vuh-DAH\").",
+    "So the same letters can be two different words: за́мок (castle) and замо́к (lock). Listen for the one clear, long vowel."
+   ],
+   "pairs": 34,
+   "items": [
+    {
+     "ru": "за́мок",
+     "opts": [
+      "за́мок",
+      "замо́к"
+     ],
+     "en": "castle"
+    },
+    {
+     "ru": "замо́к",
+     "opts": [
+      "за́мок",
+      "замо́к"
+     ],
+     "en": "lock"
+    },
+    {
+     "ru": "му́ка",
+     "opts": [
+      "му́ка",
+      "мука́"
+     ],
+     "en": "torment"
+    },
+    {
+     "ru": "мука́",
+     "opts": [
+      "му́ка",
+      "мука́"
+     ],
+     "en": "flour"
+    },
+    {
+     "ru": "пла́чу",
+     "opts": [
+      "пла́чу",
+      "плачу́"
+     ],
+     "en": "I cry"
+    },
+    {
+     "ru": "плачу́",
+     "opts": [
+      "пла́чу",
+      "плачу́"
+     ],
+     "en": "I pay"
+    },
+    {
+     "ru": "о́рган",
+     "opts": [
+      "о́рган",
+      "орга́н"
+     ],
+     "en": "organ (of the body)"
+    },
+    {
+     "ru": "орга́н",
+     "opts": [
+      "о́рган",
+      "орга́н"
+     ],
+     "en": "pipe organ"
+    },
+    {
+     "ru": "а́тлас",
+     "opts": [
+      "а́тлас",
+      "атла́с"
+     ],
+     "en": "atlas"
+    },
+    {
+     "ru": "атла́с",
+     "opts": [
+      "а́тлас",
+      "атла́с"
+     ],
+     "en": "satin"
+    },
+    {
+     "ru": "хло́пок",
+     "opts": [
+      "хло́пок",
+      "хлопо́к"
+     ],
+     "en": "cotton"
+    },
+    {
+     "ru": "хлопо́к",
+     "opts": [
+      "хло́пок",
+      "хлопо́к"
+     ],
+     "en": "clap"
+    },
+    {
+     "ru": "бе́лки",
+     "opts": [
+      "бе́лки",
+      "белки́"
+     ],
+     "en": "squirrels"
+    },
+    {
+     "ru": "белки́",
+     "opts": [
+      "бе́лки",
+      "белки́"
+     ],
+     "en": "proteins"
+    },
+    {
+     "ru": "ду́хи",
+     "opts": [
+      "ду́хи",
+      "духи́"
+     ],
+     "en": "spirits"
+    },
+    {
+     "ru": "духи́",
+     "opts": [
+      "ду́хи",
+      "духи́"
+     ],
+     "en": "perfume"
+    },
+    {
+     "ru": "ви́на",
+     "opts": [
+      "ви́на",
+      "вина́"
+     ],
+     "en": "wines"
+    },
+    {
+     "ru": "вина́",
+     "opts": [
+      "ви́на",
+      "вина́"
+     ],
+     "en": "guilt"
+    },
+    {
+     "ru": "сто́ит",
+     "opts": [
+      "сто́ит",
+      "стои́т"
+     ],
+     "en": "costs"
+    },
+    {
+     "ru": "стои́т",
+     "opts": [
+      "сто́ит",
+      "стои́т"
+     ],
+     "en": "stands"
+    },
+    {
+     "ru": "ру́ки",
+     "opts": [
+      "ру́ки",
+      "руки́"
+     ],
+     "en": "hands"
+    },
+    {
+     "ru": "руки́",
+     "opts": [
+      "ру́ки",
+      "руки́"
+     ],
+     "en": "of the hand"
+    },
+    {
+     "ru": "но́ги",
+     "opts": [
+      "но́ги",
+      "ноги́"
+     ],
+     "en": "legs, feet"
+    },
+    {
+     "ru": "ноги́",
+     "opts": [
+      "но́ги",
+      "ноги́"
+     ],
+     "en": "of the leg"
+    },
+    {
+     "ru": "до́ма",
+     "opts": [
+      "до́ма",
+      "дома́"
+     ],
+     "en": "at home"
+    },
+    {
+     "ru": "дома́",
+     "opts": [
+      "до́ма",
+      "дома́"
+     ],
+     "en": "houses"
+    },
+    {
+     "ru": "бе́рега",
+     "opts": [
+      "бе́рега",
+      "берега́"
+     ],
+     "en": "of the shore"
+    },
+    {
+     "ru": "берега́",
+     "opts": [
+      "бе́рега",
+      "берега́"
+     ],
+     "en": "shores"
+    },
+    {
+     "ru": "гла́за",
+     "opts": [
+      "гла́за",
+      "глаза́"
+     ],
+     "en": "of the eye"
+    },
+    {
+     "ru": "глаза́",
+     "opts": [
+      "гла́за",
+      "глаза́"
+     ],
+     "en": "eyes"
+    },
+    {
+     "ru": "го́рода",
+     "opts": [
+      "го́рода",
+      "города́"
+     ],
+     "en": "of the city"
+    },
+    {
+     "ru": "города́",
+     "opts": [
+      "го́рода",
+      "города́"
+     ],
+     "en": "cities"
+    },
+    {
+     "ru": "ле́са",
+     "opts": [
+      "ле́са",
+      "леса́"
+     ],
+     "en": "of the forest"
+    },
+    {
+     "ru": "леса́",
+     "opts": [
+      "ле́са",
+      "леса́"
+     ],
+     "en": "forests"
+    },
+    {
+     "ru": "сло́ва",
+     "opts": [
+      "сло́ва",
+      "слова́"
+     ],
+     "en": "of the word"
+    },
+    {
+     "ru": "слова́",
+     "opts": [
+      "сло́ва",
+      "слова́"
+     ],
+     "en": "words"
+    },
+    {
+     "ru": "мо́ря",
+     "opts": [
+      "мо́ря",
+      "моря́"
+     ],
+     "en": "of the sea"
+    },
+    {
+     "ru": "моря́",
+     "opts": [
+      "мо́ря",
+      "моря́"
+     ],
+     "en": "seas"
+    },
+    {
+     "ru": "по́ля",
+     "opts": [
+      "по́ля",
+      "поля́"
+     ],
+     "en": "of the field"
+    },
+    {
+     "ru": "поля́",
+     "opts": [
+      "по́ля",
+      "поля́"
+     ],
+     "en": "fields"
+    },
+    {
+     "ru": "у́же",
+     "opts": [
+      "у́же",
+      "уже́"
+     ],
+     "en": "narrower"
+    },
+    {
+     "ru": "уже́",
+     "opts": [
+      "у́же",
+      "уже́"
+     ],
+     "en": "already"
+    },
+    {
+     "ru": "по́лки",
+     "opts": [
+      "по́лки",
+      "полки́"
+     ],
+     "en": "shelves"
+    },
+    {
+     "ru": "полки́",
+     "opts": [
+      "по́лки",
+      "полки́"
+     ],
+     "en": "regiments"
+    },
+    {
+     "ru": "кру́жки",
+     "opts": [
+      "кру́жки",
+      "кружки́"
+     ],
+     "en": "mugs"
+    },
+    {
+     "ru": "кружки́",
+     "opts": [
+      "кру́жки",
+      "кружки́"
+     ],
+     "en": "little circles; clubs"
+    },
+    {
+     "ru": "и́рис",
+     "opts": [
+      "и́рис",
+      "ири́с"
+     ],
+     "en": "iris (flower)"
+    },
+    {
+     "ru": "ири́с",
+     "opts": [
+      "и́рис",
+      "ири́с"
+     ],
+     "en": "toffee"
+    },
+    {
+     "ru": "па́рить",
+     "opts": [
+      "па́рить",
+      "пари́ть"
+     ],
+     "en": "to steam"
+    },
+    {
+     "ru": "пари́ть",
+     "opts": [
+      "па́рить",
+      "пари́ть"
+     ],
+     "en": "to soar"
+    },
+    {
+     "ru": "по́том",
+     "opts": [
+      "по́том",
+      "пото́м"
+     ],
+     "en": "with sweat"
+    },
+    {
+     "ru": "пото́м",
+     "opts": [
+      "по́том",
+      "пото́м"
+     ],
+     "en": "later, then"
+    },
+    {
+     "ru": "пра́ва",
+     "opts": [
+      "пра́ва",
+      "права́"
+     ],
+     "en": "of the right (in law)"
+    },
+    {
+     "ru": "права́",
+     "opts": [
+      "пра́ва",
+      "права́"
+     ],
+     "en": "rights; driving licence"
+    },
+    {
+     "ru": "че́рти",
+     "opts": [
+      "че́рти",
+      "черти́"
+     ],
+     "en": "devils"
+    },
+    {
+     "ru": "черти́",
+     "opts": [
+      "че́рти",
+      "черти́"
+     ],
+     "en": "draw (a line)!"
+    },
+    {
+     "ru": "тру́сы",
+     "opts": [
+      "тру́сы",
+      "трусы́"
+     ],
+     "en": "cowards"
+    },
+    {
+     "ru": "трусы́",
+     "opts": [
+      "тру́сы",
+      "трусы́"
+     ],
+     "en": "underpants"
+    },
+    {
+     "ru": "па́ром",
+     "opts": [
+      "па́ром",
+      "паро́м"
+     ],
+     "en": "with steam"
+    },
+    {
+     "ru": "паро́м",
+     "opts": [
+      "па́ром",
+      "паро́м"
+     ],
+     "en": "ferry"
+    },
+    {
+     "ru": "по́ра",
+     "opts": [
+      "по́ра",
+      "пора́"
+     ],
+     "en": "pore"
+    },
+    {
+     "ru": "пора́",
+     "opts": [
+      "по́ра",
+      "пора́"
+     ],
+     "en": "it's time"
+    },
+    {
+     "ru": "засыпа́ть",
+     "opts": [
+      "засыпа́ть",
+      "засы́пать"
+     ],
+     "en": "to fall asleep"
+    },
+    {
+     "ru": "засы́пать",
+     "opts": [
+      "засыпа́ть",
+      "засы́пать"
+     ],
+     "en": "to fill in, cover (with sand)"
+    },
+    {
+     "ru": "це́лую",
+     "opts": [
+      "це́лую",
+      "целу́ю"
+     ],
+     "en": "whole (fem. acc.)"
+    },
+    {
+     "ru": "целу́ю",
+     "opts": [
+      "це́лую",
+      "целу́ю"
+     ],
+     "en": "I kiss"
+    },
+    {
+     "ru": "жа́ркое",
+     "opts": [
+      "жа́ркое",
+      "жарко́е"
+     ],
+     "en": "hot (neuter)"
+    },
+    {
+     "ru": "жарко́е",
+     "opts": [
+      "жа́ркое",
+      "жарко́е"
+     ],
+     "en": "roast (dish)"
+    }
+   ]
+  },
+  {
+   "id": "r-l",
+   "title": "р or л?",
+   "level": "A1",
+   "contrast": [
+    "р",
+    "л"
+   ],
+   "explain": [
+    "р is a tapped or rolled tip of the tongue, as in Scottish English. It is never the English \"r\".",
+    "л is \"dark\": the back of the tongue is raised, as in English \"full\". Soft ль is lighter, as in \"million\"."
+   ],
+   "pairs": 22,
+   "items": [
+    {
+     "ru": "рак",
+     "opts": [
+      "рак",
+      "лак"
+     ],
+     "en": "crayfish; cancer"
+    },
+    {
+     "ru": "лак",
+     "opts": [
+      "рак",
+      "лак"
+     ],
+     "en": "varnish"
+    },
+    {
+     "ru": "рад",
+     "opts": [
+      "рад",
+      "лад"
+     ],
+     "en": "glad"
+    },
+    {
+     "ru": "лад",
+     "opts": [
+      "рад",
+      "лад"
+     ],
+     "en": "harmony"
+    },
+    {
+     "ru": "рот",
+     "opts": [
+      "рот",
+      "лот"
+     ],
+     "en": "mouth"
+    },
+    {
+     "ru": "лот",
+     "opts": [
+      "рот",
+      "лот"
+     ],
+     "en": "lot (at auction)"
+    },
+    {
+     "ru": "рук",
+     "opts": [
+      "рук",
+      "лук"
+     ],
+     "en": "of the hands"
+    },
+    {
+     "ru": "лук",
+     "opts": [
+      "рук",
+      "лук"
+     ],
+     "en": "onion"
+    },
+    {
+     "ru": "ром",
+     "opts": [
+      "ром",
+      "лом"
+     ],
+     "en": "rum"
+    },
+    {
+     "ru": "лом",
+     "opts": [
+      "ром",
+      "лом"
+     ],
+     "en": "crowbar"
+    },
+    {
+     "ru": "рис",
+     "opts": [
+      "рис",
+      "лис"
+     ],
+     "en": "rice"
+    },
+    {
+     "ru": "лис",
+     "opts": [
+      "рис",
+      "лис"
+     ],
+     "en": "of the foxes"
+    },
+    {
+     "ru": "ра́ма",
+     "opts": [
+      "ра́ма",
+      "ла́ма"
+     ],
+     "en": "frame"
+    },
+    {
+     "ru": "ла́ма",
+     "opts": [
+      "ра́ма",
+      "ла́ма"
+     ],
+     "en": "llama"
+    },
+    {
+     "ru": "ров",
+     "opts": [
+      "ров",
+      "лов"
+     ],
+     "en": "ditch, moat"
+    },
+    {
+     "ru": "лов",
+     "opts": [
+      "ров",
+      "лов"
+     ],
+     "en": "catch (of fish)"
+    },
+    {
+     "ru": "ра́мпа",
+     "opts": [
+      "ра́мпа",
+      "ла́мпа"
+     ],
+     "en": "footlights"
+    },
+    {
+     "ru": "ла́мпа",
+     "opts": [
+      "ра́мпа",
+      "ла́мпа"
+     ],
+     "en": "lamp"
+    },
+    {
+     "ru": "рай",
+     "opts": [
+      "рай",
+      "лай"
+     ],
+     "en": "paradise"
+    },
+    {
+     "ru": "лай",
+     "opts": [
+      "рай",
+      "лай"
+     ],
+     "en": "barking"
+    },
+    {
+     "ru": "кора́",
+     "opts": [
+      "кора́",
+      "кола́"
+     ],
+     "en": "bark (of a tree)"
+    },
+    {
+     "ru": "кола́",
+     "opts": [
+      "кора́",
+      "кола́"
+     ],
+     "en": "of the stake"
+    },
+    {
+     "ru": "гора́",
+     "opts": [
+      "гора́",
+      "гола́"
+     ],
+     "en": "mountain"
+    },
+    {
+     "ru": "гола́",
+     "opts": [
+      "гора́",
+      "гола́"
+     ],
+     "en": "bare, naked (she)"
+    },
+    {
+     "ru": "ме́ра",
+     "opts": [
+      "ме́ра",
+      "ме́ла"
+     ],
+     "en": "measure"
+    },
+    {
+     "ru": "ме́ла",
+     "opts": [
+      "ме́ра",
+      "ме́ла"
+     ],
+     "en": "of chalk"
+    },
+    {
+     "ru": "пар",
+     "opts": [
+      "пар",
+      "пал"
+     ],
+     "en": "steam"
+    },
+    {
+     "ru": "пал",
+     "opts": [
+      "пар",
+      "пал"
+     ],
+     "en": "fell (he)"
+    },
+    {
+     "ru": "вор",
+     "opts": [
+      "вор",
+      "вол"
+     ],
+     "en": "thief"
+    },
+    {
+     "ru": "вол",
+     "opts": [
+      "вор",
+      "вол"
+     ],
+     "en": "ox"
+    },
+    {
+     "ru": "дар",
+     "opts": [
+      "дар",
+      "дал"
+     ],
+     "en": "gift"
+    },
+    {
+     "ru": "дал",
+     "opts": [
+      "дар",
+      "дал"
+     ],
+     "en": "gave (he)"
+    },
+    {
+     "ru": "стар",
+     "opts": [
+      "стар",
+      "стал"
+     ],
+     "en": "old"
+    },
+    {
+     "ru": "стал",
+     "opts": [
+      "стар",
+      "стал"
+     ],
+     "en": "became (he)"
+    },
+    {
+     "ru": "кран",
+     "opts": [
+      "кран",
+      "клан"
+     ],
+     "en": "tap; crane"
+    },
+    {
+     "ru": "клан",
+     "opts": [
+      "кран",
+      "клан"
+     ],
+     "en": "clan"
+    },
+    {
+     "ru": "бар",
+     "opts": [
+      "бар",
+      "бал"
+     ],
+     "en": "bar (for drinks)"
+    },
+    {
+     "ru": "бал",
+     "opts": [
+      "бар",
+      "бал"
+     ],
+     "en": "ball (dance)"
+    },
+    {
+     "ru": "мор",
+     "opts": [
+      "мор",
+      "мол"
+     ],
+     "en": "plague"
+    },
+    {
+     "ru": "мол",
+     "opts": [
+      "мор",
+      "мол"
+     ],
+     "en": "pier"
+    },
+    {
+     "ru": "ко́рка",
+     "opts": [
+      "ко́рка",
+      "ко́лка"
+     ],
+     "en": "crust"
+    },
+    {
+     "ru": "ко́лка",
+     "opts": [
+      "ко́рка",
+      "ко́лка"
+     ],
+     "en": "chopping (wood)"
+    },
+    {
+     "ru": "по́рка",
+     "opts": [
+      "по́рка",
+      "по́лка"
+     ],
+     "en": "flogging"
+    },
+    {
+     "ru": "по́лка",
+     "opts": [
+      "по́рка",
+      "по́лка"
+     ],
+     "en": "shelf"
+    }
+   ]
+  },
+  {
+   "id": "ts-s",
+   "title": "ц or с?",
+   "level": "A2",
+   "contrast": [
+    "ц",
+    "с"
+   ],
+   "explain": [
+    "ц is \"ts\" as in \"cats\", always hard, even before и and е.",
+    "с is a plain hissing \"s\". Listen for the little \"t\" at the start of ц."
+   ],
+   "pairs": 7,
+   "items": [
+    {
+     "ru": "цель",
+     "opts": [
+      "цель",
+      "сель"
+     ],
+     "en": "goal"
+    },
+    {
+     "ru": "сель",
+     "opts": [
+      "цель",
+      "сель"
+     ],
+     "en": "mudflow"
+    },
+    {
+     "ru": "цвет",
+     "opts": [
+      "цвет",
+      "свет"
+     ],
+     "en": "colour"
+    },
+    {
+     "ru": "свет",
+     "opts": [
+      "цвет",
+      "свет"
+     ],
+     "en": "light"
+    },
+    {
+     "ru": "лица́",
+     "opts": [
+      "лица́",
+      "лиса́"
+     ],
+     "en": "of the face"
+    },
+    {
+     "ru": "лиса́",
+     "opts": [
+      "лица́",
+      "лиса́"
+     ],
+     "en": "fox"
+    },
+    {
+     "ru": "лиц",
+     "opts": [
+      "лиц",
+      "лис"
+     ],
+     "en": "of the faces"
+    },
+    {
+     "ru": "лис",
+     "opts": [
+      "лиц",
+      "лис"
+     ],
+     "en": "of the foxes"
+    },
+    {
+     "ru": "овца́",
+     "opts": [
+      "овца́",
+      "овса́"
+     ],
+     "en": "sheep"
+    },
+    {
+     "ru": "овса́",
+     "opts": [
+      "овца́",
+      "овса́"
+     ],
+     "en": "of oats"
+    },
+    {
+     "ru": "цел",
+     "opts": [
+      "цел",
+      "сел"
+     ],
+     "en": "intact"
+    },
+    {
+     "ru": "сел",
+     "opts": [
+      "цел",
+      "сел"
+     ],
+     "en": "sat down (he)"
+    },
+    {
+     "ru": "цела́",
+     "opts": [
+      "цела́",
+      "села́"
+     ],
+     "en": "intact (she)"
+    },
+    {
+     "ru": "села́",
+     "opts": [
+      "цела́",
+      "села́"
+     ],
+     "en": "of the village"
+    }
+   ]
+  },
+  {
+   "id": "kh-k",
+   "title": "х or к?",
+   "level": "A1",
+   "contrast": [
+    "х",
+    "к"
+   ],
+   "explain": [
+    "х is a rough breath at the back of the mouth, as in Scottish \"loch\". There is no stop of the air.",
+    "к is a short stop like English \"k\", but without the puff of air after it."
+   ],
+   "pairs": 15,
+   "items": [
+    {
+     "ru": "хорь",
+     "opts": [
+      "хорь",
+      "корь"
+     ],
+     "en": "polecat"
+    },
+    {
+     "ru": "корь",
+     "opts": [
+      "хорь",
+      "корь"
+     ],
+     "en": "measles"
+    },
+    {
+     "ru": "ход",
+     "opts": [
+      "ход",
+      "код"
+     ],
+     "en": "move; motion"
+    },
+    {
+     "ru": "код",
+     "opts": [
+      "ход",
+      "код"
+     ],
+     "en": "code"
+    },
+    {
+     "ru": "хит",
+     "opts": [
+      "хит",
+      "кит"
+     ],
+     "en": "hit (song)"
+    },
+    {
+     "ru": "кит",
+     "opts": [
+      "хит",
+      "кит"
+     ],
+     "en": "whale"
+    },
+    {
+     "ru": "хлоп",
+     "opts": [
+      "хлоп",
+      "клоп"
+     ],
+     "en": "clap!"
+    },
+    {
+     "ru": "клоп",
+     "opts": [
+      "хлоп",
+      "клоп"
+     ],
+     "en": "bedbug"
+    },
+    {
+     "ru": "хрен",
+     "opts": [
+      "хрен",
+      "крен"
+     ],
+     "en": "horseradish"
+    },
+    {
+     "ru": "крен",
+     "opts": [
+      "хрен",
+      "крен"
+     ],
+     "en": "tilt, list (of a ship)"
+    },
+    {
+     "ru": "мух",
+     "opts": [
+      "мух",
+      "мук"
+     ],
+     "en": "of the flies"
+    },
+    {
+     "ru": "мук",
+     "opts": [
+      "мух",
+      "мук"
+     ],
+     "en": "of the torments"
+    },
+    {
+     "ru": "пух",
+     "opts": [
+      "пух",
+      "пук"
+     ],
+     "en": "down, fluff"
+    },
+    {
+     "ru": "пук",
+     "opts": [
+      "пух",
+      "пук"
+     ],
+     "en": "bunch"
+    },
+    {
+     "ru": "сух",
+     "opts": [
+      "сух",
+      "сук"
+     ],
+     "en": "dry"
+    },
+    {
+     "ru": "сук",
+     "opts": [
+      "сух",
+      "сук"
+     ],
+     "en": "bough"
+    },
+    {
+     "ru": "тих",
+     "opts": [
+      "тих",
+      "тик"
+     ],
+     "en": "quiet"
+    },
+    {
+     "ru": "тик",
+     "opts": [
+      "тих",
+      "тик"
+     ],
+     "en": "tic; teak"
+    },
+    {
+     "ru": "лих",
+     "opts": [
+      "лих",
+      "лик"
+     ],
+     "en": "dashing"
+    },
+    {
+     "ru": "лик",
+     "opts": [
+      "лих",
+      "лик"
+     ],
+     "en": "face (in an icon)"
+    },
+    {
+     "ru": "мох",
+     "opts": [
+      "мох",
+      "мок"
+     ],
+     "en": "moss"
+    },
+    {
+     "ru": "мок",
+     "opts": [
+      "мох",
+      "мок"
+     ],
+     "en": "was getting wet (he)"
+    },
+    {
+     "ru": "бух",
+     "opts": [
+      "бух",
+      "бук"
+     ],
+     "en": "thud!"
+    },
+    {
+     "ru": "бук",
+     "opts": [
+      "бух",
+      "бук"
+     ],
+     "en": "beech"
+    },
+    {
+     "ru": "мах",
+     "opts": [
+      "мах",
+      "мак"
+     ],
+     "en": "swing, stroke"
+    },
+    {
+     "ru": "мак",
+     "opts": [
+      "мах",
+      "мак"
+     ],
+     "en": "poppy"
+    },
+    {
+     "ru": "хиты́",
+     "opts": [
+      "хиты́",
+      "киты́"
+     ],
+     "en": "hits (songs)"
+    },
+    {
+     "ru": "киты́",
+     "opts": [
+      "хиты́",
+      "киты́"
+     ],
+     "en": "whales"
+    },
+    {
+     "ru": "му́ха",
+     "opts": [
+      "му́ха",
+      "му́ка"
+     ],
+     "en": "fly (insect)"
+    },
+    {
+     "ru": "му́ка",
+     "opts": [
+      "му́ха",
+      "му́ка"
+     ],
+     "en": "torment"
+    }
+   ]
+  },
+  {
+   "id": "e-e",
+   "title": "е or э?",
+   "level": "A2",
+   "contrast": [
+    "е",
+    "э"
+   ],
+   "explain": [
+    "At the start of a word е is \"ye\" (ель = \"yel\"), while э is a plain \"e\" (эль = \"el\").",
+    "After a consonant е makes it soft (мер), but э keeps it hard (мэр). Real minimal pairs are few, so this set is short."
+   ],
+   "pairs": 4,
+   "items": [
+    {
+     "ru": "ель",
+     "opts": [
+      "ель",
+      "эль"
+     ],
+     "en": "fir tree"
+    },
+    {
+     "ru": "эль",
+     "opts": [
+      "ель",
+      "эль"
+     ],
+     "en": "ale"
+    },
+    {
+     "ru": "ем",
+     "opts": [
+      "ем",
+      "эм"
+     ],
+     "en": "I eat"
+    },
+    {
+     "ru": "эм",
+     "opts": [
+      "ем",
+      "эм"
+     ],
+     "en": "em (the letter м)"
+    },
+    {
+     "ru": "мер",
+     "opts": [
+      "мер",
+      "мэр"
+     ],
+     "en": "of measures"
+    },
+    {
+     "ru": "мэр",
+     "opts": [
+      "мер",
+      "мэр"
+     ],
+     "en": "mayor"
+    },
+    {
+     "ru": "те",
+     "opts": [
+      "те",
+      "тэ"
+     ],
+     "en": "those"
+    },
+    {
+     "ru": "тэ",
+     "opts": [
+      "те",
+      "тэ"
+     ],
+     "en": "te (the letter т)"
+    }
+   ]
+  },
+  {
+   "id": "stress-place",
+   "title": "Hear the stress: which syllable?",
+   "level": "A1",
+   "contrast": [
+    "syllable 1",
+    "syllable 2",
+    "syllable 3"
+   ],
+   "explain": [
+    "Pick the spelling with the mark on the syllable you heard. Only one option is a real pronunciation.",
+    "The stressed vowel is longer and clearer; the others are reduced (о and а before the stress sound like \"uh\")."
+   ],
+   "pairs": 0,
+   "items": [
+    {
+     "ru": "молоко́",
+     "opts": [
+      "мо́локо",
+      "моло́ко",
+      "молоко́"
+     ],
+     "en": "milk"
+    },
+    {
+     "ru": "вода́",
+     "opts": [
+      "во́да",
+      "вода́"
+     ],
+     "en": "water"
+    },
+    {
+     "ru": "хорошо́",
+     "opts": [
+      "хо́рошо",
+      "хоро́шо",
+      "хорошо́"
+     ],
+     "en": "well, good"
+    },
+    {
+     "ru": "спаси́бо",
+     "opts": [
+      "спа́сибо",
+      "спаси́бо",
+      "спасибо́"
+     ],
+     "en": "thank you"
+    },
+    {
+     "ru": "пожа́луйста",
+     "opts": [
+      "по́жалуйста",
+      "пожа́луйста",
+      "пожалу́йста",
+      "пожалуйста́"
+     ],
+     "en": "please"
+    },
+    {
+     "ru": "до́ма",
+     "opts": [
+      "до́ма",
+      "дома́"
+     ],
+     "en": "at home"
+    },
+    {
+     "ru": "сего́дня",
+     "opts": [
+      "се́годня",
+      "сего́дня",
+      "сегодня́"
+     ],
+     "en": "today"
+    },
+    {
+     "ru": "ко́мната",
+     "opts": [
+      "ко́мната",
+      "комна́та",
+      "комната́"
+     ],
+     "en": "room"
+    },
+    {
+     "ru": "магази́н",
+     "opts": [
+      "ма́газин",
+      "мага́зин",
+      "магази́н"
+     ],
+     "en": "shop"
+    },
+    {
+     "ru": "го́род",
+     "opts": [
+      "го́род",
+      "горо́д"
+     ],
+     "en": "city, town"
+    },
+    {
+     "ru": "доро́га",
+     "opts": [
+      "до́рога",
+      "доро́га",
+      "дорога́"
+     ],
+     "en": "road"
+    },
+    {
+     "ru": "голова́",
+     "opts": [
+      "го́лова",
+      "голо́ва",
+      "голова́"
+     ],
+     "en": "head"
+    },
+    {
+     "ru": "ру́сский",
+     "opts": [
+      "ру́сский",
+      "русски́й"
+     ],
+     "en": "Russian"
+    },
+    {
+     "ru": "краси́вый",
+     "opts": [
+      "кра́сивый",
+      "краси́вый",
+      "красивы́й"
+     ],
+     "en": "beautiful"
+    },
+    {
+     "ru": "вопро́с",
+     "opts": [
+      "во́прос",
+      "вопро́с"
+     ],
+     "en": "question"
+    },
+    {
+     "ru": "пого́да",
+     "opts": [
+      "по́года",
+      "пого́да",
+      "погода́"
+     ],
+     "en": "weather"
+    },
+    {
+     "ru": "университе́т",
+     "opts": [
+      "у́ниверситет",
+      "уни́верситет",
+      "униве́рситет",
+      "универси́тет",
+      "университе́т"
+     ],
+     "en": "university"
+    },
+    {
+     "ru": "рабо́та",
+     "opts": [
+      "ра́бота",
+      "рабо́та",
+      "работа́"
+     ],
+     "en": "work"
+    },
+    {
+     "ru": "сестра́",
+     "opts": [
+      "се́стра",
+      "сестра́"
+     ],
+     "en": "sister"
+    },
+    {
+     "ru": "де́вушка",
+     "opts": [
+      "де́вушка",
+      "деву́шка",
+      "девушка́"
+     ],
+     "en": "young woman"
+    },
+    {
+     "ru": "о́чень",
+     "opts": [
+      "о́чень",
+      "оче́нь"
+     ],
+     "en": "very"
+    },
+    {
+     "ru": "говори́ть",
+     "opts": [
+      "го́ворить",
+      "гово́рить",
+      "говори́ть"
+     ],
+     "en": "to speak"
+    },
+    {
+     "ru": "понима́ть",
+     "opts": [
+      "по́нимать",
+      "пони́мать",
+      "понима́ть"
+     ],
+     "en": "to understand"
+    },
+    {
+     "ru": "сло́во",
+     "opts": [
+      "сло́во",
+      "слово́"
+     ],
+     "en": "word"
+    },
+    {
+     "ru": "окно́",
+     "opts": [
+      "о́кно",
+      "окно́"
+     ],
+     "en": "window"
+    },
+    {
+     "ru": "ры́ба",
+     "opts": [
+      "ры́ба",
+      "рыба́"
+     ],
+     "en": "fish"
+    },
+    {
+     "ru": "дере́вня",
+     "opts": [
+      "де́ревня",
+      "дере́вня",
+      "деревня́"
+     ],
+     "en": "village"
+    },
+    {
+     "ru": "молодо́й",
+     "opts": [
+      "мо́лодой",
+      "моло́дой",
+      "молодо́й"
+     ],
+     "en": "young"
+    },
+    {
+     "ru": "каранда́ш",
+     "opts": [
+      "ка́рандаш",
+      "кара́ндаш",
+      "каранда́ш"
+     ],
+     "en": "pencil"
+    },
+    {
+     "ru": "соба́ка",
+     "opts": [
+      "со́бака",
+      "соба́ка",
+      "собака́"
+     ],
+     "en": "dog"
+    },
+    {
+     "ru": "зима́",
+     "opts": [
+      "зи́ма",
+      "зима́"
+     ],
+     "en": "winter"
+    },
+    {
+     "ru": "весна́",
+     "opts": [
+      "ве́сна",
+      "весна́"
+     ],
+     "en": "spring"
+    },
+    {
+     "ru": "о́сень",
+     "opts": [
+      "о́сень",
+      "осе́нь"
+     ],
+     "en": "autumn"
+    },
+    {
+     "ru": "ле́то",
+     "opts": [
+      "ле́то",
+      "лето́"
+     ],
+     "en": "summer"
+    },
+    {
+     "ru": "по́мнить",
+     "opts": [
+      "по́мнить",
+      "помни́ть"
+     ],
+     "en": "to remember"
+    },
+    {
+     "ru": "холо́дный",
+     "opts": [
+      "хо́лодный",
+      "холо́дный",
+      "холодны́й"
+     ],
+     "en": "cold"
+    }
+   ]
+  }
+ ]
+}

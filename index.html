@@ -10,96 +10,113 @@
 <meta name="theme-color" content="#ffffff">
 <meta name="claude:search" content="A plain black-and-white Russian self-study tool. Modes: Today (daily plan with tracked minutes), Alphabet (letter recognition with sound), Words (spaced-repetition flashcards from a frequency list), Grammar (units ordered after two beginner textbooks, with notes, ending tables and drills), Listening (read-along and dictation of open-licence sentences and public-domain stories), Speaking (read aloud with voice recognition). Every line can show Cyrillic, English and phonetic text, each switched on or off; an on-screen Cyrillic keyboard.">
 <style>
+  :root { --bg:#fff; --ink:#111; --g1:#f6f6f6; --g2:#efefef; --g3:#e3e3e3; --g4:#d6d6d6; --g5:#c2c2c2; --g6:#a3a3a3; --g7:#828282; --g8:#5e5e5e; --g9:#3a3a3a;
+    --good:#1a7f37; --bad:#c00; --goodbg:#d9f0df; --badbg:#f8d4d4; --hint:#dbe6f7; --hint2:#6b8fc4; --veil:rgba(255,255,255,0.85); --shadow:rgba(0,0,0,0.10); color-scheme: light; }
+  body.dark { --bg:#121212; --ink:#ececec; --g1:#1a1a1a; --g2:#222; --g3:#2b2b2b; --g4:#363636; --g5:#454545; --g6:#5f5f5f; --g7:#828282; --g8:#a6a6a6; --g9:#cdcdcd;
+    --good:#5fd38a; --bad:#ff6b6b; --goodbg:#163221; --badbg:#3a1717; --hint:#1d2b40; --hint2:#7aa2e0; --veil:rgba(18,18,18,0.88); --shadow:rgba(0,0,0,0.5); color-scheme: dark; }
+  body.hc { --ink:#000; --g1:#fff; --g2:#f0f0f0; --g3:#e0e0e0; --g4:#000; --g5:#000; --g6:#000; --g7:#000; --g8:#000; --g9:#000; --good:#005a1e; --bad:#a00000; }
+  body.hc.dark { --bg:#000; --ink:#fff; --g1:#000; --g2:#151515; --g3:#262626; --g4:#fff; --g5:#fff; --g6:#fff; --g7:#fff; --g8:#fff; --g9:#fff; --good:#7dffa8; --bad:#ff8080; }
+  body.hc .line, body.hc .key, body.hc button { font-weight: 500; }
+  body.hc .ph, body.hc .meta, body.hc .sub { color: var(--ink); }
+  html, body { transition: background-color .15s; }
+  /* finer greys */
+  .bar { background: var(--g1); }
+  .card { border-color: var(--g6) !important; }
+  .notes h2 { color: var(--ink); }
+  .meta { color: var(--g8); }
+  button:active { background: var(--g3); }
+  hr { border-color: var(--g4); }
+
   * { box-sizing: border-box; }
-  html, body { margin: 0; background: #fff; color: #000; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  html, body { margin: 0; background: var(--bg); color: var(--ink); font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
   html { touch-action: manipulation; -webkit-text-size-adjust: 100%; -webkit-tap-highlight-color: transparent; }
   body { padding: 16px; }
-  #app { max-width: 1000px; margin: 0 auto; border: 1px solid #000; }
-  .bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 8px 10px; border-bottom: 1px solid #000; font-size: 14px; }
+  #app { max-width: 1000px; margin: 0 auto; border: 1px solid var(--ink); }
+  .bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 8px 10px; border-bottom: 1px solid var(--ink); font-size: 14px; }
   .bar label { display: flex; align-items: center; gap: 4px; }
-  select, button { font: inherit; padding: 2px 6px; border: 1px solid #000; border-radius: 0; background: #fff; color: #000; min-height: 28px; }
+  select, button { font: inherit; padding: 2px 6px; border: 1px solid var(--ink); border-radius: 0; background: var(--bg); color: var(--ink); min-height: 28px; }
   select { max-width: 240px; }
   button { cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 4px; }
-  button:hover, select:hover { background: #f2f2f2; }
-  button:disabled { color: #aaa; border-color: #aaa; cursor: default; background: #fff; }
-  button[aria-pressed="true"] { background: #e6e6e6; }
+  button:hover, select:hover { background: var(--g2); }
+  button:disabled { color: var(--g6); border-color: var(--g6); cursor: default; background: var(--bg); }
+  button[aria-pressed="true"] { background: var(--g3); }
   button svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.6; }
   #counter { margin-left: auto; white-space: nowrap; }
   .hide { display: none !important; }
   #ctx { display: contents; }
 
-  .menu { position: absolute; top: 100%; left: 0; z-index: 20; background: #fff; border: 1px solid #000; min-width: 170px; margin-top: -1px; padding: 2px 0; }
+  .menu { position: absolute; top: 100%; left: 0; z-index: 20; background: var(--bg); border: 1px solid var(--ink); min-width: 170px; margin-top: -1px; padding: 2px 0; }
   .menu .item { padding: 6px 12px; cursor: pointer; white-space: nowrap; display: flex; justify-content: space-between; gap: 16px; }
-  .menu .item:hover { background: #eee; }
+  .menu .item:hover { background: var(--g2); }
   .menu .item.sel { font-weight: 600; }
-  .menu hr { border: 0; border-top: 1px solid #ccc; margin: 2px 0; }
+  .menu hr { border: 0; border-top: 1px solid var(--g5); margin: 2px 0; }
   #modeWrap, #setWrap { position: relative; }
   #modeBtn { min-width: 130px; justify-content: space-between; }
   #setBtn { min-width: 32px; }
   #setMenu { left: auto; right: 0; padding: 6px 0; min-width: 250px; }
   #setMenu label { display: flex; align-items: center; gap: 8px; padding: 5px 12px; cursor: pointer; white-space: nowrap; }
-  #setMenu label:hover { background: #eee; }
-  #setMenu input { width: 16px; height: 16px; margin: 0; accent-color: #000; }
-  #setMenu .note { font-size: 12px; color: #666; padding: 6px 12px 2px; white-space: normal; }
-  #setMenu .head { font-size: 12px; color: #666; padding: 6px 12px 2px; border-top: 1px solid #ccc; margin-top: 4px; }
+  #setMenu label:hover { background: var(--g2); }
+  #setMenu input { width: 16px; height: 16px; margin: 0; accent-color: var(--ink); }
+  #setMenu .note { font-size: 12px; color: var(--g8); padding: 6px 12px 2px; white-space: normal; }
+  #setMenu .head { font-size: 12px; color: var(--g8); padding: 6px 12px 2px; border-top: 1px solid var(--g5); margin-top: 4px; }
   #setMenu .head:first-child { border-top: 0; margin-top: 0; }
   .profrow { display: flex; gap: 6px; padding: 4px 12px 6px; }
   .profrow button { flex: 1; }
-  #profTag { font-size: 13px; color: #555; }
+  #profTag { font-size: 13px; color: var(--g8); }
 
   #main { padding: 16px 10px 10px; display: flex; flex-direction: column; align-items: center; min-height: 340px; }
   #stage { width: 100%; max-width: 720px; }
-  #msg { padding: 40px; color: #666; text-align: center; }
+  #msg { padding: 40px; color: var(--g8); text-align: center; }
 
   /* Three text layers: Cyrillic, phonetic, English */
   .line { padding: 4px 6px; cursor: pointer; border-left: 3px solid transparent; }
-  .line:hover { background: #f7f7f7; }
-  .line.now { border-left-color: #000; background: #f2f2f2; }
-  .speaking { outline: 1px dashed #888; outline-offset: 2px; }
+  .line:hover { background: var(--g1); }
+  .line.now { border-left-color: var(--ink); background: var(--g2); }
+  .speaking { outline: 1px dashed var(--g7); outline-offset: 2px; }
   .cy { font-size: 20px; }
-  .ph { font-size: 14px; color: #555; font-style: italic; }
-  .en { font-size: 14px; color: #333; }
+  .ph { font-size: 14px; color: var(--g8); font-style: italic; }
+  .en { font-size: 14px; color: var(--g9); }
   body.no-cy .line:not(.peek) .cy, body.no-ph .line:not(.peek) .ph, body.no-en .line:not(.peek) .en { display: none; }
   .line .conceal { display: none !important; }
-  .line.empty::after { content: "(tap to show)"; color: #aaa; font-size: 13px; }
+  .line.empty::after { content: "(tap to show)"; color: var(--g6); font-size: 13px; }
   body:not(.no-cy) .line.empty::after, .line.peek.empty::after { content: none; }
 
   .big .cy { font-size: 40px; }
   .big .ph { font-size: 18px; }
   .big .en { font-size: 18px; }
-  .card { border: 1px solid #000; padding: 18px 12px; text-align: center; margin: 4px auto; max-width: 560px; }
+  .card { border: 1px solid var(--ink); padding: 18px 12px; text-align: center; margin: 4px auto; max-width: 560px; }
   .card .line { border-left: 0; }
-  .sub { font-size: 12px; color: #666; margin-top: 8px; }
+  .sub { font-size: 12px; color: var(--g8); margin-top: 8px; }
   .row { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 12px; }
   .row button { min-width: 72px; min-height: 36px; }
-  .row button small { color: #666; font-size: 11px; }
+  .row button small { color: var(--g8); font-size: 11px; }
   .opts button { min-width: 120px; font-size: 18px; }
-  .opts button.ok { background: #c9ebd1; }
-  .opts button.bad { background: #f6c9c9; }
+  .opts button.ok { background: var(--goodbg); }
+  .opts button.bad { background: var(--badbg); }
 
   /* Alphabet */
   #letters { display: flex; justify-content: center; gap: 22px; flex-wrap: wrap; }
   .letter { text-align: center; min-width: 110px; }
   .letter .glyph { font-size: 72px; line-height: 1.1; cursor: pointer; }
-  .letter.done .glyph { color: #aaa; }
+  .letter.done .glyph { color: var(--g6); }
   .letter.target .glyph { text-decoration: underline; text-underline-offset: 10px; text-decoration-thickness: 2px; }
-  .letter.wrong .glyph { color: #c00; }
-  .letter .glyph.q { color: #bbb; }
-  .letter .info { cursor: default; border-bottom: 1px solid #ddd; margin-bottom: 4px; }
+  .letter.wrong .glyph { color: var(--bad); }
+  .letter .glyph.q { color: var(--g5); }
+  .letter .info { cursor: default; border-bottom: 1px solid var(--g4); margin-bottom: 4px; }
   .letter .info:hover { background: none; }
   .letter { max-width: 200px; }
   .chart { display: grid; grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); gap: 6px; }
-  .chart .cell { border: 1px solid #000; padding: 6px 4px; text-align: center; cursor: pointer; }
-  .chart .cell:hover { background: #f2f2f2; }
+  .chart .cell { border: 1px solid var(--ink); padding: 6px 4px; text-align: center; cursor: pointer; }
+  .chart .cell:hover { background: var(--g2); }
   .chart .cell.learned { border-width: 3px; }
   #aprog { width: 100%; max-width: 720px; margin-top: 14px; text-align: center; }
-  #aprog .cap { font-size: 12px; color: #555; margin: 3px 0; }
+  #aprog .cap { font-size: 12px; color: var(--g8); margin: 3px 0; }
   #aprog .cells { display: flex; flex-wrap: wrap; gap: 2px; justify-content: center; }
-  #aprog .cells span { width: 19px; height: 22px; border: 1px solid #000; font-size: 12px; line-height: 20px; }
-  #aprog .r1 { background: #ddd; } #aprog .r2 { background: #999; } #aprog .r3 { background: #000; color: #fff; }
+  #aprog .cells span { width: 19px; height: 22px; border: 1px solid var(--ink); font-size: 12px; line-height: 20px; }
+  #aprog .r1 { background: var(--g4); } #aprog .r2 { background: var(--g6); } #aprog .r3 { background: var(--ink); color: var(--bg); }
   .chart .g { font-size: 30px; }
-  .chart .n { font-size: 12px; color: #555; }
-  .chart .s { font-size: 11px; color: #333; }
+  .chart .n { font-size: 12px; color: var(--g8); }
+  .chart .s { font-size: 11px; color: var(--g9); }
   body.no-ph .chart .n, body.no-en .chart .s { display: none; }
 
   /* Grammar notes */
@@ -107,82 +124,95 @@
   .notes ul { margin: 0 0 10px; padding-left: 20px; }
   .notes li { margin: 3px 0; }
   table.t { border-collapse: collapse; margin: 6px 0 12px; font-size: 15px; }
-  table.t caption { text-align: left; font-size: 13px; color: #555; padding-bottom: 3px; }
-  table.t th, table.t td { border: 1px solid #000; padding: 3px 8px; text-align: left; }
-  table.t th { background: #f2f2f2; font-weight: 600; }
+  table.t caption { text-align: left; font-size: 13px; color: var(--g8); padding-bottom: 3px; }
+  table.t th, table.t td { border: 1px solid var(--ink); padding: 3px 8px; text-align: left; }
+  table.t th { background: var(--g2); font-weight: 600; }
   .tscroll { overflow-x: auto; }
   .wlist { columns: 2 220px; column-gap: 20px; }
   .wlist .line { break-inside: avoid; }
   .wlist .cy { font-size: 17px; }
-  .meta { font-size: 12px; color: #666; margin: 2px 0 10px; }
+  .meta { font-size: 12px; color: var(--g8); margin: 2px 0 10px; }
 
   /* Answer box (like the letter box) */
-  #answer { margin-top: 12px; min-width: 220px; max-width: 100%; min-height: 52px; padding: 6px 12px; border: 1px solid #000; display: flex; align-items: center; justify-content: center; font-size: 26px; flex-wrap: wrap; }
-  #answer.wrong { background: #fdd; }
-  #answer.right { background: #dff3e4; }
-  #answer .caret { display: inline-block; width: 2px; height: 1.1em; background: #000; margin-left: 1px; animation: blink 1s steps(1) infinite; }
-  #answer .ph-hint { color: #aaa; font-size: 16px; }
+  #answer { margin-top: 12px; min-width: 220px; max-width: 100%; min-height: 52px; padding: 6px 12px; border: 1px solid var(--ink); display: flex; align-items: center; justify-content: center; font-size: 26px; flex-wrap: wrap; }
+  #answer.wrong { background: var(--badbg); }
+  #answer.right { background: var(--goodbg); }
+  #answer .caret { display: inline-block; width: 2px; height: 1.1em; background: var(--ink); margin-left: 1px; animation: blink 1s steps(1) infinite; }
+  #answer .ph-hint { color: var(--g6); font-size: 16px; }
   @keyframes blink { 50% { opacity: 0; } }
   #fb { min-height: 22px; margin-top: 6px; font-size: 15px; text-align: center; }
-  #fb.bad { color: #c00; } #fb.good { color: #1a7f37; }
-  .w-ok { color: #1a7f37; } .w-bad { color: #c00; text-decoration: underline; }
-  .heard { font-size: 13px; color: #555; margin-top: 6px; }
+  #fb.bad { color: var(--bad); } #fb.good { color: var(--good); }
+  .w-ok { color: var(--good); } .w-bad { color: var(--bad); text-decoration: underline; }
+  .heard { font-size: 13px; color: var(--g8); margin-top: 6px; }
   #actions { margin-top: 4px; }
 
   /* Today */
   .plan { width: 100%; border-collapse: collapse; font-size: 15px; }
-  .plan td { border-bottom: 1px solid #ddd; padding: 8px 4px; }
-  .bar-out { width: 140px; height: 10px; border: 1px solid #000; display: inline-block; vertical-align: middle; }
-  .bar-in { height: 100%; background: #000; }
-  .plan .done { color: #1a7f37; }
-  .ring { width: var(--s); height: var(--s); border-radius: 50%; background: conic-gradient(#000 calc(var(--p) * 1%), #e2e2e2 0); display: grid; place-items: center; flex: none; }
-  .ring .rc { width: 74%; height: 74%; border-radius: 50%; background: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1.1; }
+  .plan td { border-bottom: 1px solid var(--g4); padding: 8px 4px; }
+  .bar-out { width: 140px; height: 10px; border: 1px solid var(--ink); display: inline-block; vertical-align: middle; }
+  .bar-in { height: 100%; background: var(--ink); }
+  .plan .done { color: var(--good); }
+  .ring { width: var(--s); height: var(--s); border-radius: 50%; background: conic-gradient(var(--ink) calc(var(--p) * 1%), var(--g3) 0); display: grid; place-items: center; flex: none; }
+  .ring .rc { width: 74%; height: 74%; border-radius: 50%; background: var(--bg); display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1.1; }
   .ring .rc b { font-size: calc(var(--s) * 0.22); }
-  .ring .rc small { font-size: calc(var(--s) * 0.15); color: #555; }
-  .rl, .rn { font-size: 11px; text-align: center; color: #333; }
-  .rn { color: #777; }
+  .ring .rc small { font-size: calc(var(--s) * 0.15); color: var(--g8); }
+  .rl, .rn { font-size: 11px; text-align: center; color: var(--g9); }
+  .rn { color: var(--g7); }
   .path { display: flex; flex-direction: column; gap: 8px; }
-  .lvl { border: 1px solid #bbb; padding: 8px 10px; display: flex; gap: 14px; align-items: center; }
-  .lvl.cur { border: 2px solid #000; }
+  .lvl { border: 1px solid var(--g5); padding: 8px 10px; display: flex; gap: 14px; align-items: center; }
+  .lvl.cur { border: 2px solid var(--ink); }
   .lbody { flex: 1; min-width: 0; }
   .lvl .lh { font-size: 16px; }
   .minis { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 6px; }
   .mini { display: flex; flex-direction: column; align-items: center; }
   .inl { display: inline-flex; vertical-align: middle; }
-  .days { display: flex; gap: 3px; height: 60px; align-items: flex-end; border-bottom: 1px solid #000; }
+  .days { display: flex; gap: 3px; height: 60px; align-items: flex-end; border-bottom: 1px solid var(--ink); }
   .days span { flex: 1; height: 100%; display: flex; align-items: flex-end; }
-  .days i { display: block; width: 100%; background: #000; min-height: 1px; }
+  .days i { display: block; width: 100%; background: var(--ink); min-height: 1px; }
+  .habit { border: 1px solid var(--g5); background: var(--g1); padding: 8px 10px; margin: 10px 0; display: flex; flex-direction: column; gap: 8px; align-items: flex-start; }
+  .planrow { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: 15px; }
+  .planrow input { font: inherit; border: 1px solid var(--g7); background: var(--bg); color: var(--ink); padding: 3px 6px; max-width: 150px; }
+  .nudge { border-left: 3px solid var(--ink); padding: 2px 8px; }
+  .chat { display: flex; flex-direction: column; gap: 6px; margin: 10px 0; }
+  .chat .line { max-width: 85%; border: 1px solid var(--g5); border-radius: 10px; }
+  .chat .bot { align-self: flex-start; background: var(--g1); }
+  .chat .me { align-self: flex-end; background: var(--g3); }
+  .chat .fix { align-self: flex-end; font-size: 13px; color: var(--g8); max-width: 85%; }
+  form.say { display: flex; gap: 6px; }
+  form.say input { flex: 1; font: inherit; font-size: 18px; padding: 6px 8px; border: 1px solid var(--ink); background: var(--bg); color: var(--ink); }
+  .checks { list-style: none; padding-left: 0; }
+  .checks .got { color: var(--good); }
   .kv { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 14px; margin: 10px 0; }
 
   /* Mic */
-  #micBtn.on, .micb.on { background: #c00; color: #fff; border-color: #c00; }
+  #micBtn.on, .micb.on { background: var(--bad); color: #fff; border-color: var(--bad); }
 
   /* Cyrillic keyboard */
   #kbFrame { position: relative; margin: 18px auto 4px; padding: 6px; border: 1px dashed transparent; }
-  #kbFrame:hover, #kbFrame.resizing { border-color: #888; }
+  #kbFrame:hover, #kbFrame.resizing { border-color: var(--g7); }
   #keyboard { user-select: none; touch-action: manipulation; display: flex; flex-direction: column; gap: 4px; align-items: center; }
   .krow { display: flex; gap: 4px; }
-  .key { border: 1px solid #000; display: flex; flex-direction: column; align-items: center; justify-content: center; cursor: pointer; border-radius: 3px; background: #fff; position: relative; }
+  .key { border: 1px solid var(--ink); display: flex; flex-direction: column; align-items: center; justify-content: center; cursor: pointer; border-radius: 3px; background: var(--bg); position: relative; }
   .key .l { font-size: 1.15em; line-height: 1; }
-  .key .kc { position: absolute; right: 3px; bottom: 1px; font-size: 0.55em; color: #888; display: none; }
+  .key .kc { position: absolute; right: 3px; bottom: 1px; font-size: 0.55em; color: var(--g7); display: none; }
   .labels .key .kc { display: block; }
   .anim .key { transition: transform 60ms, background-color 120ms; }
-  .key.down { background: #ddd; }
+  .key.down { background: var(--g4); }
   .anim .key.down { transform: translateY(1px); }
-  .key.target { background: #cfe0ff; box-shadow: inset 0 -5px 0 #6b93d6; }
-  .key.ok { background: #c9ebd1; }
-  .key.bad { background: #f6c9c9; }
+  .key.target { background: var(--hint); box-shadow: inset 0 -5px 0 var(--hint2); }
+  .key.ok { background: var(--goodbg); }
+  .key.bad { background: var(--badbg); }
   .key.wide .l { font-size: 0.8em; }
   .grip { position: absolute; right: -1px; bottom: -1px; width: 16px; height: 16px; cursor: nwse-resize; touch-action: none; z-index: 5; opacity: 0.6;
-          background: linear-gradient(135deg, transparent 50%, #888 50%, #888 58%, transparent 58%, transparent 70%, #888 70%, #888 78%, transparent 78%); }
-  #legend { font-size: 11px; color: #555; text-align: center; margin-top: 4px; }
-  #footer { font-size: 10px; color: #777; padding: 6px 10px; border-top: 1px solid #000; }
+          background: linear-gradient(135deg, transparent 50%, var(--g7) 50%, var(--g7) 58%, transparent 58%, transparent 70%, var(--g7) 70%, var(--g7) 78%, transparent 78%); }
+  #legend { font-size: 11px; color: var(--g8); text-align: center; margin-top: 4px; }
+  #footer { font-size: 10px; color: var(--g7); padding: 6px 10px; border-top: 1px solid var(--ink); }
   #footer a { color: inherit; }
-  #sayBar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 25; background: #fff; border-top: 2px solid #000; padding: 6px 10px calc(6px + env(safe-area-inset-bottom)); box-shadow: 0 -2px 8px rgba(0,0,0,0.08); }
+  #sayBar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 25; background: var(--bg); border-top: 2px solid var(--ink); padding: 6px 10px calc(6px + env(safe-area-inset-bottom)); box-shadow: 0 -2px 8px var(--shadow); }
   body.sb-on { padding-bottom: 170px; }
   .sbRow { max-width: 1000px; margin: 0 auto; display: flex; gap: 10px; align-items: center; }
   .sbText { flex: 1; min-width: 0; display: grid; grid-template-columns: auto 1fr; gap: 0 8px; align-items: baseline; }
-  .sbLab { font-size: 11px; color: #666; }
+  .sbLab { font-size: 11px; color: var(--g8); }
   #sbTarget .cy, #sbHeard .cy { font-size: 19px; }
   #sbHeard { min-height: 22px; }
   #sbHeard .score { font-size: 13px; font-weight: 600; margin-left: 6px; }
@@ -190,8 +220,28 @@
   .sbBtns button { min-width: 64px; min-height: 40px; }
   #sbMic { min-height: 52px; }
   #sbClose { min-height: 26px; font-size: 12px; }
-  #start { position: fixed; inset: 0; background: rgba(255,255,255,0.85); display: flex; align-items: center; justify-content: center; font-size: 18px; cursor: pointer; z-index: 30; }
-  #start span { border: 1px solid #000; background: #fff; padding: 14px 20px; }
+  .tw { cursor: pointer; border-radius: 2px; }
+  .tw:hover { background: var(--g3); }
+  body.no-tap .tw { cursor: inherit; }
+  #wordPop { position: fixed; inset: 0; z-index: 40; background: var(--veil); display: flex; align-items: flex-end; justify-content: center; }
+  .wpCard { position: relative; background: var(--bg); color: var(--ink); border: 2px solid var(--ink); border-bottom: 0; width: 100%; max-width: 620px; max-height: 78vh; overflow: auto; padding: 14px 16px calc(16px + env(safe-area-inset-bottom)); box-shadow: 0 -4px 18px var(--shadow); }
+  @media (min-width: 700px) { #wordPop { align-items: center; } .wpCard { border-bottom: 2px solid var(--ink); } }
+  #wpClose { position: absolute; top: 8px; right: 8px; min-width: 36px; }
+  .wpEntry + .wpEntry { border-top: 1px solid var(--g4); margin-top: 12px; padding-top: 10px; }
+  .wpHead { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; padding-right: 40px; }
+  .wpWord { font-size: 34px; }
+  .wpEn { font-size: 18px; margin: 6px 0; }
+  .wpNote { font-size: 14px; background: var(--g2); border-left: 3px solid var(--g7); padding: 4px 8px; margin: 6px 0; }
+  .wpForms { font-size: 14px; color: var(--g9); margin: 4px 0; }
+  .wpLab { font-size: 12px; color: var(--g8); margin: 10px 0 2px; text-transform: none; }
+  .tag { font-size: 12px; border: 1px solid var(--ink); padding: 1px 6px; border-radius: 10px; }
+  .tag-slang { background: var(--ink); color: var(--bg); }
+  .tag-colloquial { background: var(--g3); }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .chip { border: 1px solid var(--g6); padding: 2px 8px; border-radius: 12px; color: var(--ink); text-decoration: none; }
+  .wlink { color: var(--ink); }
+  #start { position: fixed; inset: 0; background: var(--veil); display: flex; align-items: center; justify-content: center; font-size: 18px; cursor: pointer; z-index: 30; }
+  #start span { border: 1px solid var(--ink); background: var(--bg); padding: 14px 20px; }
 
   @media (pointer: coarse) {
     body { padding: 6px; }
@@ -202,7 +252,7 @@
     .menu .item { padding: 10px 14px; font-size: 16px; }
     #main { padding: 10px 4px 8px; }
     .grip { width: 30px; height: 30px; }
-    #kbFrame { border-color: #ccc; margin-top: 12px; }
+    #kbFrame { border-color: var(--g5); margin-top: 12px; }
     #counter { font-size: 16px; }
   }
   @media (max-width: 600px) {
@@ -237,6 +287,9 @@
     <div id="kbFrame" class="hide"><div id="keyboard"></div><div id="kbGrip" class="grip" title="Drag to resize the keys (double-click to reset)"></div></div>
     <div id="legend"></div>
   </div>
+</div>
+<div id="wordPop" class="hide" role="dialog" aria-label="Dictionary">
+  <div class="wpCard"><button id="wpClose" title="Close">✕</button><div id="wpBody"></div></div>
 </div>
 <div id="sayBar" class="hide" aria-live="polite">
   <div class="sbRow">
@@ -285,6 +338,9 @@
     ['en', 'English', true],
     ['stress', 'Stress marks (а́)', true],
     ['translit', 'Plain transliteration instead of phonetic', false],
+    ['#', 'Display'],
+    ['dark', 'Dark (night) mode', false],
+    ['hc', 'High contrast', false],
     ['#', 'Sound'],
     ['auto', 'Speak automatically', true],
     ['slow', 'Slower speech', false],
@@ -298,10 +354,14 @@
     ['#', 'Course'],
     ['alphaDone', 'I already know the alphabet', false],
     ['sayBar', 'Floating pronunciation bar', true],
-    ['legend', 'Key legend under keyboard', !TOUCH]
+    ['legend', 'Key legend under keyboard', !TOUCH],
+    ['tapWords', 'Tap a word for its dictionary entry', true]
   ];
   const SET = Object.assign(Object.fromEntries(SETTINGS.filter(s => s[0] !== '#').map(([k, , d]) => [k, d])), store.get('settings', {}));
   function applySettings() {
+    document.body.classList.toggle('dark', !!SET.dark);
+    document.body.classList.toggle('no-tap', !SET.tapWords);
+    document.body.classList.toggle('hc', !!SET.hc);
     document.body.classList.toggle('no-cy', !SET.cy);
     document.body.classList.toggle('no-ph', !SET.ph);
     document.body.classList.toggle('no-en', !SET.en);
@@ -315,7 +375,7 @@
     $('setMenu').innerHTML = `<div class="head">Profile</div><div class="profrow">${PROFILES.map(p => `<button data-prof="${p}" aria-pressed="${p === PROFILE}">${p}</button>`).join('')}</div>` + SETTINGS.map(([k, label]) => k === '#' ? `<div class="head">${label}</div>` :
       `<label><input type="checkbox" data-k="${k}"${SET[k] ? ' checked' : ''}>${label}</label>`).join('') +
       '<div class="note">Tap any line to show all three layers for it and hear it. Drag the dashed corner to resize the keys.</div>' +
-      '<label id="chkLink" style="border-top:1px solid #ccc;margin-top:4px">🔧 Sound & microphone check</label>' +
+      '<label id="chkLink" style="border-top:1px solid var(--g5);margin-top:4px">🔧 Sound & microphone check</label>' +
       '<label id="credLink">📚 Credits & references</label>';
     $('credLink').addEventListener('click', () => { $('setMenu').classList.add('hide'); state.mode = 'credits'; render(); });
     $('setMenu').querySelectorAll('[data-prof]').forEach(b => b.addEventListener('click', () => {
@@ -402,15 +462,30 @@
       for (const x of b) { h1 = Math.imul(h1 ^ x, 16777619) >>> 0; h2 = Math.imul(h2 ^ x, 16777619) >>> 0; }
       return h1.toString(16).padStart(8, '0') + h2.toString(16).padStart(8, '0');
     },
-    async init() { try { const r = await fetch('data/audio/index.json'); if (r.ok) this.set = new Set(await r.json()); } catch (e) {} Diag.log('recorded clips: ' + (this.set ? this.set.size : 'none')); },
-    has(lines) { return !!this.set && lines.every(l => this.set.has(this.key(l))); },
+    voices: null, primary: null, second: null,
+    async init() {
+      try {
+        const r = await fetch('data/audio/index.json');
+        if (r.ok) {
+          const j = await r.json();
+          if (Array.isArray(j)) this.set = new Set(j);
+          else { this.voices = {}; for (const v in j.voices) this.voices[v] = Object.assign({}, j.voices[v], { set: new Set(j.voices[v].keys) }); this.primary = j.primary; this.second = j.second; this.set = this.voices[this.primary] ? this.voices[this.primary].set : null; }
+        }
+      } catch (e) {}
+      Diag.log('recorded clips: ' + (this.set ? this.set.size : 'none') + (this.voices ? ' · voices: ' + Object.keys(this.voices).join(', ') : ''));
+    },
+    // Which voice folder to use: a named voice if it has the clip, else the primary
+    pick(text, voice) { const k = this.key(text); if (voice && this.voices && this.voices[voice] && this.voices[voice].set.has(k)) return voice; if (this.voices) return this.voices[this.primary] && this.voices[this.primary].set.has(k) ? this.primary : null; return this.set && this.set.has(k) ? '' : null; },
+    url(text, voice) { const v = this.pick(text, voice); return v === null ? null : 'data/audio/' + (v ? v + '/' : '') + this.key(text) + '.mp3'; },
+    extraVoices() { return this.voices ? Object.keys(this.voices) : []; },
+    has(lines, voices) { return lines.every((l, i) => this.pick(l, voices && voices[i]) !== null); },
     stop() { if (this.a) { try { this.a.pause(); } catch (e) {} this.a = null; } },
-    play(lines, onLine, rate, isCurrent) {
+    play(lines, onLine, rate, isCurrent, voices) {
       return new Promise(res => {
         let i = 0;
         const next = () => {
           if (!isCurrent() || i >= lines.length) return res();
-          const a = new Audio('data/audio/' + this.key(lines[i]) + '.mp3'); this.a = a;
+          const a = new Audio(this.url(lines[i], voices && voices[i])); this.a = a;
           a.playbackRate = rate; onLine && onLine(i);
           a.onended = () => { i++; next(); };
           a.onerror = () => { Diag.log('clip error: ' + lines[i].slice(0, 30)); res('err'); };
@@ -439,7 +514,7 @@
     // Mark the element being spoken so a slow start is visible
     busy(el) { if (this.el) this.el.classList.remove('speaking'); this.el = el || null; if (el) el.classList.add('speaking'); },
     // lines: array of strings. onLine(i) fires as each starts. el: element to mark. Resolves when finished.
-    async say(lines, onLine, el) {
+    async say(lines, onLine, el, opts) {
       lines = [].concat(lines).map(s => C.stripStress(s).replace(/[A-Za-z→?]*[A-Za-z→][A-Za-z→?]*/g, ' ').replace(/\s+/g, ' ').trim()).filter(s => /[а-яё]/i.test(s));
       if (!lines.length) return;
       // Ignore a repeat of the same request within a moment (double taps, tap + auto-speak)
@@ -448,10 +523,10 @@
       this.lastKey = key; this.lastAt = now;
       const my = ++this.seq; this.cb = onLine || null; this.busy(el);
       const done = () => { if (my === this.seq) this.busy(null); };
-      if (!SET.claudeVoice && Clips.has(lines)) {
+      if (!SET.claudeVoice && Clips.has(lines, opts && opts.voices)) {
         try { window.speechSynthesis && speechSynthesis.cancel(); } catch (e) {} Clips.stop();
         this.mode = 'clip';
-        const r = await Clips.play(lines, onLine, this.rate(), () => my === this.seq);
+        const r = await Clips.play(lines, onLine, this.rate(), () => my === this.seq, opts && opts.voices);
         if (r !== 'err' || my !== this.seq) return done();
       }
       if (this.useClaude()) {
@@ -528,7 +603,7 @@
       (STANDALONE && !ru.length ? '<li><b>No Russian voice.</b> Phone Settings → General management → Text-to-speech → Preferred engine: <b>Speech Services by Google</b> → ⚙ → Install voice data → <b>Russian</b>. Then close and reopen this app.</li>' : '') +
       '<li>Silent? Turn up the <b>media</b> volume (press a volume key, then the ⋯ or ▾ on the volume bar). Silent mode does not mute media, but media volume at zero does.</li>' +
       '<li>“Nothing heard”? Phone Settings → Apps → <b>Google</b> → Permissions → allow <b>Microphone</b>. Chrome’s recogniser runs through the Google app.</li>' +
-      '</ul><div class="row" id="chkBtns"></div><div class="meta">Event log (screenshot this if something fails):</div><pre id="diagLog" style="font-size:12px;white-space:pre-wrap;border:1px solid #000;padding:6px;min-height:120px;text-align:left"></pre>';
+      '</ul><div class="row" id="chkBtns"></div><div class="meta">Event log (screenshot this if something fails):</div><pre id="diagLog" style="font-size:12px;white-space:pre-wrap;border:1px solid var(--ink);padding:6px;min-height:120px;text-align:left"></pre>';
     st.appendChild(box);
     const b = $('chkBtns');
     b.appendChild(btn(ICON.spk + ' Test Russian voice', 'Say a Russian phrase', () => { Diag.log('— test voice'); Voice.lastKey = ''; Voice.say('Привет! Как дела?'); }));
@@ -588,6 +663,89 @@
   $('sbListen').addEventListener('click', () => SayBar.ru && Voice.say(SayBar.ru));
   $('sbMic').addEventListener('click', () => SayBar.listen());
   $('sbClose').addEventListener('click', () => { SayBar.closed = true; $('sayBar').classList.add('hide'); document.body.classList.remove('sb-on'); fb('Pronunciation bar hidden. Turn it back on in ⚙ (Floating pronunciation bar).'); SET.sayBar = false; store.set('settings', SET); buildSettings(); });
+
+  /* ---------- Dictionary card (tap a word) ---------- */
+  const Dict = {
+    lem: null, forms: null, loading: null,
+    load() {
+      if (this.loading) return this.loading;
+      this.loading = (async () => {
+        let d = await loadJSON('data/dict.json');
+        if (!d) { const [c, f] = await Promise.all([loadJSON('data/dict-core.json'), loadJSON('data/dict-forms.json')]); if (c) d = { lemmas: c.lemmas || c, forms: (f && (f.forms || f)) || {} }; }
+        this.lem = (d && d.lemmas) || {}; this.forms = (d && d.forms) || {};
+      })();
+      return this.loading;
+    },
+    key: w => C.stripStress(w).toLowerCase().replace(/[^а-яё-]/g, ''),
+    // returns list of entries {lemmaKey, e, viaForm}
+    find(word) {
+      const k = this.key(word), out = [], seen = new Set();
+      const push = (lk, via) => { if (seen.has(lk)) return; const e = this.lem && this.lem[lk]; if (e) { seen.add(lk); out.push({ lk, e, via }); } };
+      push(k); push(k.replace(/ё/g, 'е'));
+      const f = this.forms && (this.forms[k] || this.forms[k.replace(/ё/g, 'е')]);
+      [].concat(f || []).forEach(lk => push(lk, k));
+      if (!out.length) {   // fall back to the word list and unit words
+        const h = heardDict()[C.norm(word)];
+        if (h) out.push({ lk: k, e: { ru: h.ru, en: h.en }, via: null });
+      }
+      return out;
+    }
+  };
+  const REG = { slang: 'Slang', colloquial: 'Casual / spoken', bookish: 'Bookish / formal', archaic: 'Old-fashioned' };
+  const POS = { noun: 'noun', verb: 'verb', adj: 'adjective', adv: 'adverb', pron: 'pronoun', prep: 'preposition', conj: 'conjunction', num: 'number', particle: 'particle', phrase: 'phrase', interj: 'interjection' };
+  function vocabEntry(ru) { const k = C.norm(ru); return DATA.vocab ? DATA.vocab.words.find(w => C.norm(w.ru) === k) : null; }
+  async function openWord(word, history) {
+    history = history || [];
+    const pop = $('wordPop'), body = $('wpBody');
+    pop.classList.remove('hide'); document.body.classList.add('wp-on');
+    body.innerHTML = `<div class="meta">Looking up “${esc(word)}”…</div>`;
+    await Dict.load();
+    const hits = Dict.find(word);
+    body.innerHTML = '';
+    if (history.length) body.appendChild(btn(ICON.prev + ' ' + esc(history[history.length - 1]), 'Back', () => openWord(history[history.length - 1], history.slice(0, -1))));
+    if (!hits.length) {
+      body.insertAdjacentHTML('beforeend', `<div class="wpHead"><span class="wpWord" lang="ru">${esc(word)}</span></div><div class="meta">Not in the offline dictionary yet (it may be a name or a rare form).</div>`);
+      const b = btn(ICON.spk + ' Hear it', 'Hear it', () => Voice.say(word)); body.appendChild(b); return;
+    }
+    hits.slice(0, 3).forEach(({ lk, e, via }, idx) => {
+      const sec = document.createElement('div'); sec.className = 'wpEntry';
+      const tags = [POS[e.pos] || e.pos, e.g ? ({ m: 'masculine', f: 'feminine', n: 'neuter', pl: 'plural only' }[e.g] || e.g) : '', e.aspect ? (e.aspect === 'pf' ? 'perfective' : 'imperfective') : ''].filter(Boolean).join(' · ');
+      sec.innerHTML = `<div class="wpHead"><span class="wpWord" lang="ru">${esc(show(e.ru))}</span><button class="wpSpk" title="Hear it">${ICON.spk}</button>${e.reg && REG[e.reg] ? `<span class="tag tag-${esc(e.reg)}">${REG[e.reg]}</span>` : ''}</div>
+        <div class="ph">${esc(phon(e.ru))}</div>
+        ${via && via !== lk ? `<div class="meta">You tapped <b lang="ru">${esc(via)}</b>, a form of this word.</div>` : ''}
+        ${tags ? `<div class="meta">${esc(tags)}</div>` : ''}
+        <div class="wpEn">${esc(e.en || '')}</div>
+        ${e.note ? `<div class="wpNote">${esc(e.note)}</div>` : ''}
+        ${e.pair ? `<div class="meta">Aspect partner: <a href="#" class="wlink" data-w="${esc(e.pair)}" lang="ru">${esc(show(e.pair))}</a></div>` : ''}
+        ${e.forms ? `<div class="wpForms" lang="ru">${esc(show(e.forms))}</div>` : ''}`;
+      sec.querySelector('.wpSpk').addEventListener('click', ev => { ev.stopPropagation(); Voice.lastKey = ''; Voice.say(e.ru, null, ev.currentTarget); });
+      if (e.ex && e.ex.length) { const h = document.createElement('div'); h.className = 'wpLab'; h.textContent = 'In use'; sec.appendChild(h); e.ex.slice(0, 3).forEach(x => sec.appendChild(line(x.ru, x.en))); }
+      const chips = (lab, arr) => { if (!arr || !arr.length) return; const h = document.createElement('div'); h.className = 'wpLab'; h.textContent = lab; sec.appendChild(h); const c = document.createElement('div'); c.className = 'chips'; c.innerHTML = arr.slice(0, 10).map(w => `<a href="#" class="wlink chip" data-w="${esc(w)}" lang="ru">${esc(show(w))}</a>`).join(''); sec.appendChild(c); };
+      chips('Similar words', e.syn); chips('Opposites', e.ant);
+      const v = vocabEntry(e.ru);
+      if (v) {
+        const c = P.cards[v.id];
+        const row = document.createElement('div'); row.className = 'row'; row.style.justifyContent = 'flex-start';
+        row.innerHTML = `<span class="meta">${esc(v.level)} word · ${c ? (c.ivl >= 21 ? 'known' : 'learning, next review ' + (c.due <= today() ? 'today' : 'in ' + (c.due - today()) + ' d')) : 'not in your reviews yet'}</span>`;
+        if (!c) row.appendChild(btn('+ Add to my words', 'Start reviewing this word', () => { P.cards[v.id] = Object.assign(C.newCard(), { due: today() }); save(); fb('Added to your words: ' + C.stripStress(v.ru), 'good'); openWord(word, history); }));
+        sec.appendChild(row);
+      }
+      body.appendChild(sec);
+      if (idx === 0 && SET.auto) { Voice.lastKey = ''; Voice.say(e.ru); }
+    });
+    body.querySelectorAll('.wlink').forEach(a => a.addEventListener('click', ev => { ev.preventDefault(); ev.stopPropagation(); openWord(a.dataset.w, history.concat([word])); }));
+  }
+  function closeWord() { $('wordPop').classList.add('hide'); document.body.classList.remove('wp-on'); }
+  // Wrap each Russian word in a tappable span
+  function wordSpans(text) {
+    return esc(text).replace(/[А-Яа-яЁё́]+(?:-[А-Яа-яЁё́]+)*/g, m => `<span class="tw">${m}</span>`);
+  }
+  document.addEventListener('click', e => {
+    const w = e.target.closest && e.target.closest('.tw');
+    if (!w || !SET.tapWords) return;
+    e.stopPropagation(); e.preventDefault();
+    openWord(w.textContent);
+  }, true);
 
   /* ---------- Credits & references ---------- */
   async function renderCredits() {
@@ -687,11 +845,11 @@
   };
 
   /* ---------- Data ---------- */
-  const DATA = { alphabet: null, vocab: null, units: null, listening: null };
+  const DATA = { alphabet: null, vocab: null, units: null, listening: null, ear: null, meaning: null, pretest: null, roleplays: null };
   async function loadJSON(p) { try { const r = await fetch(p); if (!r.ok) throw 0; return await r.json(); } catch (e) { return null; } }
 
   /* ---------- State ---------- */
-  const MODES = [['today', 'Today'], ['progress', 'Progress'], ['alphabet', 'Alphabet'], ['words', 'Words'], ['grammar', 'Grammar'], ['listening', 'Listening'], ['speaking', 'Speaking']];
+  const MODES = [['today', 'Today'], ['progress', 'Progress'], ['alphabet', 'Alphabet'], ['words', 'Words'], ['grammar', 'Grammar'], ['listening', 'Listening'], ['speaking', 'Speaking'], ['ear', 'Ear training'], ['roleplay', 'Conversation']];
   const state = Object.assign({ mode: 'today', started: false, input: '', kbWanted: false, rate: 1,
     alpha: { task: 'see', set: 'all', count: 1, letters: [], idx: 0, score: 0, wrong: false, review: false, missed: [] },
     words: { dir: 'ru-en', newPer: 10, queue: [], cur: null, revealed: false, doneToday: 0, typedOk: null },
@@ -733,7 +891,7 @@
     opts = opts || {};
     const d = document.createElement('div');
     d.className = 'line' + (opts.big ? ' big' : '');
-    const cy = ru ? `<div class="cy${opts.hideRu ? ' conceal' : ''}" lang="ru">${esc(show(ru))}</div>` : '';
+    const cy = ru ? `<div class="cy${opts.hideRu ? ' conceal' : ''}" lang="ru">${wordSpans(show(ru))}</div>` : '';
     const p = ru ? phon(ru) : '';
     const ph = p ? `<div class="ph${opts.hidePh || opts.hideRu ? ' conceal' : ''}">${esc(p)}</div>` : '';
     const e = en ? `<div class="en${opts.hideEn ? ' conceal' : ''}">${esc(en)}</div>` : '';
@@ -854,7 +1012,11 @@
     showKeyboard(false); tools([]);
     ctx([]);
     const d = today(), wd = new Date().getDay();
-    const plan = C.planFor(wd, alphabetDone());
+    let plan = C.planFor(wd, alphabetDone());
+    P.short = P.short || {};
+    if (P.short[d]) plan = { label: 'Short day (minimum)', items: [['words', 5]] };   // a minimum day still counts
+    const gd = gramDue().length;
+    if (gd && !P.short[d]) plan = Object.assign({}, plan, { items: plan.items.map(x => x[0] === 'grammar' ? x : x) });
     const st = $('stage'); st.innerHTML = '';
     const box = document.createElement('div'); box.className = 'notes';
     const total = plan.items.reduce((a, [, m]) => a + m, 0);
@@ -868,12 +1030,24 @@
     const due = DATA.vocab ? C.buildQueue(DATA.vocab.words.map(w => w.id), P.cards, d, state.words.newPer, P.newDone.day === d ? P.newDone.n : 0) : { due: [], fresh: [] };
     const learned = Object.keys(P.cards).length;
     const passed = Object.values(P.units).filter(u => u.passed).length;
-    let streak = 0; for (let x = P.days.includes(d) ? d : d - 1; P.days.includes(x); x--) streak++;
+    const week = Array.from({ length: 7 }, (_, i) => d - 6 + i).filter(x => P.days.includes(x)).length;
+    const missedYesterday = !P.days.includes(d - 1) && P.days.some(x => x < d - 1) && !P.days.includes(d);
     const kv = document.createElement('div'); kv.className = 'kv';
     kv.innerHTML = `<span>Time today: <b>${doneMin}</b> / ${total} min</span><span>Words due: <b>${due.due.length}</b> · new: <b>${due.fresh.length}</b></span>` +
-      `<span>Words started: <b>${learned}</b></span><span>Grammar units passed: <b>${passed}</b>${DATA.units ? ' / ' + DATA.units.units.length : ''}</span><span>Streak: <b>${streak}</b> day${streak === 1 ? '' : 's'}</span>`;
+      `<span>Grammar due for review: <b>${gd}</b></span><span>Words started: <b>${learned}</b></span><span>Grammar units passed: <b>${passed}</b>${DATA.units ? ' / ' + DATA.units.units.length : ''}</span><span>Days studied this week: <b>${week}</b> / 7</span>`;
     box.appendChild(kv);
     { const ls = levelStats(), cl = currentLevel(ls); const pr = document.createElement('div'); pr.className = 'kv'; pr.innerHTML = `<span class="inl">${ring(ls[cl].pct, 44, '', '')}</span><span>Working at <b>${cl}</b>: ${ls[cl].pct}% of this level's words, grammar and listening</span>`; const b = btn('See progress', 'All levels', () => setMode('progress')); pr.appendChild(b); box.appendChild(pr); }
+    // Habit: an if-then plan, a minimum day, and "never miss twice"
+    P.plan = P.plan || { cue: '', time: '' };
+    const hb = document.createElement('div'); hb.className = 'habit';
+    hb.innerHTML = (missedYesterday ? '<div class="nudge">You missed yesterday. One missed day doesn’t undo a habit — just don’t miss two in a row. Even 5 minutes today keeps it going.</div>' : '') +
+      `<div class="planrow"><span>My plan: after</span><input id="hbCue" placeholder="e.g. dinner" maxlength="40"><span>at</span><input id="hbTime" type="time"><span>I’ll study Russian.</span></div>`;
+    const sh = btn(P.short[d] ? 'Back to the full plan' : 'Short day: just 5 minutes', 'On busy days a minimum session still counts', () => { if (P.short[d]) delete P.short[d]; else P.short[d] = 1; save(); renderToday(); });
+    hb.appendChild(sh);
+    box.appendChild(hb);
+    hb.querySelector('#hbCue').value = P.plan.cue || ''; hb.querySelector('#hbTime').value = P.plan.time || '';
+    hb.querySelectorAll('input').forEach(i => i.addEventListener('change', () => { P.plan.cue = $('hbCue').value.trim(); P.plan.time = $('hbTime').value; save(); }));
+    if (gd) { const g = btn(`Review ${gd} grammar item${gd > 1 ? 's' : ''}`, 'Spaced, mixed grammar review', () => { state.gram.part = 'mixed'; setMode('grammar'); }); hb.appendChild(g); }
     const ph = document.createElement('div'); ph.className = 'meta';
     ph.innerHTML = 'Minutes count automatically while you practise in each mode. ' +
       (alphabetDone() ? 'Phase: grammar, words and listening, then speaking with a tutor on Fridays.' : 'Phase: weeks 1–2, learn the alphabet before grammar (tick “I already know the alphabet” in settings to skip).');
@@ -1143,7 +1317,7 @@
   }
   function wordsNext() {
     const w = state.words;
-    w.cur = null; w.revealed = false; w.typedOk = null;
+    w.cur = null; w.revealed = false; w.typedOk = null; w.hinted = false;
     const id = w.queue.shift();
     if (id) w.cur = { id, again: w.again && w.again.includes(id) };
     else if (w.again && w.again.length) w.cur = { id: w.again.shift(), again: true };
@@ -1187,7 +1361,7 @@
         ? [{ html: ICON.spk, title: 'Hear it', on: () => Voice.say(x.ru) }, ...sayAction(x.ru, x.en), { label: 'Show answer (Space)', on: wordsReveal }]
         : [{ label: 'Check (Enter)', on: wordsReveal }, { label: "Don't know", on: () => { setInput(''); wordsReveal(); } }]);
     } else {
-      const pv = C.preview(c, today());
+      const pv = C.fsrsPreview(c, today());
       const names = ['Again', 'Hard', 'Good', 'Easy'];
       actions([...sayAction(x.ru, x.en), ...names.map((n, i) => ({ html: `${n}<br><small>${i + 1} · ${pv[i]}</small>`, on: () => wordsRate(i + 1) }))]);
     }
@@ -1197,6 +1371,7 @@
     const x = wordById(w.cur.id);
     if (w.dir === 'en-ru') {
       w.typedOk = C.isCorrect(state.input, [x.ru]);
+      if (!w.typedOk && state.input.trim() && !w.hinted) { w.hinted = true; fb('Not quite. ' + hintFor(state.input, [x.ru]) + ' Try again, or press Check again to see it.', 'bad'); drawInput('wrong'); return; }
       fb(state.input ? (w.typedOk ? 'Correct.' : `You typed “${state.input}”.`) : '', w.typedOk ? 'good' : 'bad');
     }
     w.revealed = true; drawWord();
@@ -1205,7 +1380,7 @@
   function wordsRate(r) {
     const w = state.words; if (!w.cur || !w.revealed) return;
     const d = today(), id = w.cur.id, wasNew = !P.cards[id];
-    const res = C.review(P.cards[id], r, d);
+    const res = C.fsrsReview(P.cards[id], r, d);
     P.cards[id] = res.card;
     if (wasNew) { if (P.newDone.day !== d) P.newDone = { day: d, n: 0 }; P.newDone.n++; }
     xp(wasNew ? 3 : (r === 1 ? 1 : 2));
@@ -1228,13 +1403,16 @@
     g.unit = Math.min(g.unit, DATA.units.units.length - 1);
     ctx([
       select('', unitOpts(), g.unit, v => { g.unit = +v; g.part = 'notes'; saveUI(); renderGrammar(); }),
-      select('', [['notes', 'Notes'], ['drill', 'Drill']], g.part, v => { g.part = v; saveUI(); renderGrammar(); })
+      select('', [['notes', 'Notes'], ['drill', 'Drill'], ['mixed', `Mixed review (${gramDue().length} due)`]].concat(DATA.meaning ? [['meaning', 'Meaning first']] : []), g.part, v => { g.part = v; saveUI(); renderGrammar(); }),
+      g.part === 'meaning' && DATA.meaning ? select('', DATA.meaning.sets.map((x, i) => [i, `${x.level} · ${x.title}`]), g.mset || 0, v => { g.mset = +v; renderGrammar(); }) : null
     ]);
     tools([]);
-    g.part === 'notes' ? gramNotes() : gramStart();
+    if (g.part === 'notes') gramNotes(); else if (g.part === 'mixed') gramMixed(); else if (g.part === 'meaning') meaningStart(); else gramStart();
   }
   function gramNotes() {
     const u = DATA.units.units[state.gram.unit];
+    P.pre = P.pre || {};
+    if (DATA.pretest && DATA.pretest[u.id] && !P.pre[u.id] && !state.gram.skipPre) return pretest(u);
     showKeyboard(false); fb('');
     const st = $('stage'); st.innerHTML = '';
     const box = document.createElement('div'); box.className = 'notes';
@@ -1259,9 +1437,63 @@
   }
   const stressAware = s => (SET.stress ? s : C.stripStress(s));
   function gramStart() {
-    const g = state.gram, u = DATA.units.units[g.unit];
-    g.items = shuffle(u.drills || []); g.idx = 0; g.ok = 0; g.n = 0; g.checked = false; g.chosen = null;
+    const g = state.gram, u = DATA.units.units[g.unit]; g.mode = 'unit';
+    g.items = shuffle((u.drills || []).map((d, i) => Object.assign({}, d, { _id: 'g:' + u.id + ':' + i }))); g.tried = false; g.idx = 0; g.ok = 0; g.n = 0; g.checked = false; g.chosen = null;
     gramDraw();
+  }
+  // All grammar drill items, by id
+  function gramIndex() {
+    if (gramIndex.m) return gramIndex.m;
+    const m = {}; (DATA.units ? DATA.units.units : []).forEach(u => (u.drills || []).forEach((d, i) => { m['g:' + u.id + ':' + i] = Object.assign({}, d, { _id: 'g:' + u.id + ':' + i, _unit: u.title }); }));
+    return (gramIndex.m = m);
+  }
+  const gramDue = () => C.buildMixedReview ? C.buildMixedReview(Object.keys(P.gcards || {}).filter(id => gramIndex()[id]), P.gcards || {}, today(), null) : [];
+  function gramMixed() {
+    const g = state.gram, ids = gramDue().slice(0, 25);
+    g.mode = 'mixed'; g.items = ids.map(id => Object.assign({}, gramIndex()[id])); g.idx = 0; g.ok = 0; g.n = 0; g.checked = false; g.chosen = null; g.tried = false;
+    if (!g.items.length) { showKeyboard(false); SayBar.hide(); $('stage').innerHTML = '<div id="msg">No grammar due for review. Items from every drill you do come back here over the following days and weeks, mixed across units.</div>'; actions([]); counter(''); return; }
+    gramDraw();
+  }
+  /* Meaning first: understand case and aspect before producing them */
+  function meaningStart() {
+    const g = state.gram, set = DATA.meaning.sets[g.mset || 0];
+    g.mi = { set, items: shuffle(set.items), idx: 0, ok: 0, done: false, chosen: null };
+    meaningDraw();
+  }
+  function meaningDraw() {
+    const m = state.gram.mi, it = m.items[m.idx], st = $('stage'); showKeyboard(false); SayBar.hide(); st.innerHTML = '';
+    counter(`Correct: ${m.ok} / ${m.idx + (m.chosen ? 1 : 0)}`);
+    if (!it) { st.innerHTML = `<div id="msg">Set finished: ${m.ok} of ${m.items.length}.</div>`; actions([{ label: 'Again', on: meaningStart }]); return; }
+    if (m.idx === 0 && m.set.explain) { const e = document.createElement('div'); e.className = 'notes'; e.innerHTML = '<ul>' + [].concat(m.set.explain).map(x => `<li>${esc(stressAware(x))}</li>`).join('') + '</ul>'; st.appendChild(e); }
+    const card = document.createElement('div'); card.className = 'card';
+    card.appendChild(line(it.ru, m.chosen ? it.en : null, { big: true, force: !!m.chosen }));
+    const q = document.createElement('div'); q.className = 'sub'; q.style.fontSize = '16px'; q.textContent = it.question; card.appendChild(q);
+    st.appendChild(card);
+    const box = document.createElement('div'); box.className = 'row opts';
+    it.options.forEach((o, i) => {
+      const b = document.createElement('button'); b.innerHTML = `<small>${i + 1}</small>&nbsp;${esc(stressAware(o))}`; b.style.fontSize = '15px';
+      if (m.chosen) b.className = o === it.answer ? 'ok' : (o === m.chosen ? 'bad' : '');
+      b.addEventListener('click', () => { if (m.chosen) return; m.chosen = o; if (o === it.answer) m.ok++; fb(o === it.answer ? 'Correct.' : 'Not this time.' + (it.why ? ' ' + it.why : ''), o === it.answer ? 'good' : 'bad'); Voice.say(it.ru); meaningDraw(); });
+      box.appendChild(b);
+    });
+    st.appendChild(box);
+    actions(m.chosen ? [{ label: 'Next (Enter)', on: () => { m.idx++; m.chosen = null; fb(''); meaningDraw(); } }] : []);
+  }
+  /* Try first: guess before the lesson, then read the explanation */
+  function pretest(u) {
+    const qs = DATA.pretest[u.id], st = $('stage'); showKeyboard(false); SayBar.hide();
+    const T = state.gram.pt = state.gram.pt && state.gram.pt.u === u.id ? state.gram.pt : { u: u.id, i: 0, chosen: null };
+    const q = qs[T.i]; st.innerHTML = '';
+    if (!q) { P.pre[u.id] = today(); save(); state.gram.pt = null; return gramNotes(); }
+    const box = document.createElement('div'); box.className = 'notes';
+    box.innerHTML = `<h2>${esc(u.title)}</h2><div class="meta">Try first (${T.i + 1} of ${qs.length}): guess before the lesson — mistakes here help you learn it.</div>`;
+    const card = document.createElement('div'); card.className = 'card'; card.innerHTML = `<div class="cy" lang="ru" style="font-size:22px">${wordSpans(stressAware(q.q))}</div>`;
+    box.appendChild(card); st.appendChild(box);
+    const row = document.createElement('div'); row.className = 'row opts';
+    q.options.forEach((o, i) => { const b = document.createElement('button'); b.innerHTML = `<small>${i + 1}</small>&nbsp;${esc(stressAware(o))}`; b.style.fontSize = '15px'; if (T.chosen) b.className = o === q.answer ? 'ok' : (o === T.chosen ? 'bad' : ''); b.addEventListener('click', () => { if (T.chosen) return; T.chosen = o; fb((o === q.answer ? 'Good guess. ' : 'Answer: ' + stressAware(q.answer) + '. ') + (q.why || ''), o === q.answer ? 'good' : 'bad'); pretest(u); }); row.appendChild(b); });
+    st.appendChild(row);
+    actions(T.chosen ? [{ label: 'Next', on: () => { T.i++; T.chosen = null; fb(''); pretest(u); } }] : [{ label: 'Skip to the lesson', on: () => { P.pre[u.id] = today(); save(); fb(''); gramNotes(); } }]);
+    counter('Try first');
   }
   function gramItem() { const g = state.gram; return g.items[g.idx]; }
   function gramDraw() {
@@ -1271,7 +1503,7 @@
     if (!it) return gramEnd();
     const card = document.createElement('div'); card.className = 'card';
     const tag = document.createElement('div'); tag.className = 'sub'; tag.style.marginTop = '0';
-    tag.textContent = `${g.idx + 1} of ${g.items.length} · ` + ({ fill: 'Fill the gap', choose: 'Choose', translate: 'Translate into Russian' }[it.type] || '');
+    tag.textContent = `${g.idx + 1} of ${g.items.length} · ` + (g.mode === 'mixed' && it._unit ? it._unit + ' · ' : '') + ({ fill: 'Fill the gap', choose: 'Choose', translate: 'Translate into Russian' }[it.type] || '');
     card.appendChild(tag);
     if (it.type === 'translate') {
       card.appendChild(line(g.checked ? it.ru || [].concat(it.answer)[0] : null, it.en, { big: true, speak: g.checked, force: true }));
@@ -1289,6 +1521,7 @@
         const b = document.createElement('button'); b.lang = 'ru';
         b.innerHTML = `<small>${i + 1}</small>&nbsp;${esc(stressAware(o))}`;
         if (g.checked) b.className = C.norm(o) === C.norm(it.answer) ? 'ok' : (g.chosen === o ? 'bad' : '');
+        else if ((it._crossed || []).includes(o)) { b.className = 'bad'; b.disabled = true; }
         b.addEventListener('click', () => gramChoose(o));
         box.appendChild(b);
       });
@@ -1300,30 +1533,61 @@
         : [{ label: 'Check (Enter)', on: gramCheck }, { label: 'Show answer', on: () => { setInput(''); gramCheck(true); } }]);
     }
   }
+  // A nudge for a wrong typed answer: what is right so far, without giving it away
+  function hintFor(given, answers) {
+    const a = C.norm([].concat(answers)[0]), g = C.norm(given);
+    if (!g) return 'Starts with “' + a.slice(0, 2) + '…”.';
+    let i = 0; while (i < a.length && a[i] === g[i]) i++;
+    const aw = a.split(' '), gw = g.split(' ');
+    if (aw.length !== gw.length) return `The answer has ${aw.length} word${aw.length > 1 ? 's' : ''}.`;
+    const bad = aw.findIndex((w, k) => w !== gw[k]);
+    const w = aw[bad], v = gw[bad] || '';
+    let j = 0; while (j < w.length && w[j] === v[j]) j++;
+    if (j >= Math.max(2, w.length - 3)) return `Nearly — check the ending of “${v}”.`;
+    return `Word ${bad + 1} isn’t right. It starts with “${w.slice(0, Math.max(1, j + 1))}…”.`;
+  }
+  // Every grammar answer also feeds the spaced review: 3 first try, 2 second try, 1 missed
+  function gramRecord(it, rating) {
+    if (!it || !it._id) return;
+    P.gcards = P.gcards || {};
+    const f = C.fsrsReview || C.review;
+    P.gcards[it._id] = f(P.gcards[it._id], rating, today()).card;
+  }
   function gramChoose(o) {
     const g = state.gram, it = gramItem(); if (g.checked) return;
+    const ok = C.norm(o) === C.norm(it.answer);
+    if (!ok && !g.tried) {   // first miss: cross it out and let them try again
+      g.tried = true; it._crossed = (it._crossed || []).concat([o]);
+      fb('Not quite — try again.' + (it.hint ? ' Hint: ' + stressAware(it.hint) : ''), 'bad'); gramDraw(); return;
+    }
     g.chosen = o; g.checked = true; g.n++;
-    const ok = C.norm(o) === C.norm(it.answer); if (ok) g.ok++;
+    gramRecord(it, ok ? (g.tried ? 2 : 3) : 1);
+    if (ok && !g.tried) g.ok++;
     { const lg = LOG(); lg.dN++; if (ok) lg.dOk++; } xp(ok ? 3 : 1);
-    fb(ok ? 'Correct.' : 'Answer: ' + stressAware(it.answer), ok ? 'good' : 'bad');
+    fb(ok ? (g.tried ? 'Correct on the second try.' : 'Correct.') : 'Answer: ' + stressAware(it.answer), ok ? 'good' : 'bad');
     gramDraw();
     Voice.say(it.ru.replace(/_{2,}/, it.answer));
   }
   function gramCheck(giveUp) {
     const g = state.gram, it = gramItem(); if (g.checked) return;
     if (!giveUp && !state.input.trim()) return;
-    g.checked = true; g.n++;
     const ok = !giveUp && C.isCorrect(state.input, it.answer);
-    if (ok) g.ok++;
+    if (!ok && !giveUp && !g.tried) {   // first miss: give a hint, keep the typing
+      g.tried = true; fb('Not quite. ' + hintFor(state.input, it.answer) + ' Try again.', 'bad'); drawInput('wrong'); return;
+    }
+    g.checked = true; g.n++;
+    gramRecord(it, ok ? (g.tried ? 2 : 3) : 1);
+    if (ok && !g.tried) g.ok++;
     { const lg = LOG(); lg.dN++; if (ok) lg.dOk++; } xp(ok ? 3 : 1);
-    fb(ok ? 'Correct.' : 'Answer: ' + stressAware([].concat(it.answer)[0]), ok ? 'good' : 'bad');
+    fb(ok ? (g.tried ? 'Correct on the second try.' : 'Correct.') : 'Answer: ' + stressAware([].concat(it.answer)[0]), ok ? 'good' : 'bad');
     drawInput(ok ? 'right' : (giveUp ? '' : 'wrong'));
     gramDraw();
     Voice.say(it.type === 'translate' ? [].concat(it.answer)[0] : it.ru.replace(/_{2,}/, [].concat(it.answer)[0]));
   }
-  function gramNext() { const g = state.gram; g.idx++; g.checked = false; g.chosen = null; setInput(''); fb(''); gramDraw(); }
+  function gramNext() { const g = state.gram; g.idx++; g.checked = false; g.chosen = null; g.tried = false; setInput(''); fb(''); gramDraw(); }
   function gramEnd() {
     const g = state.gram, u = DATA.units.units[g.unit];
+    if (g.mode === 'mixed') { save(); showKeyboard(false); $('stage').innerHTML = `<div id="msg">Mixed review done: ${g.ok} of ${g.n} right first time.</div>`; fb(''); actions([{ label: 'More', on: gramMixed }]); return; }
     const pct = g.n ? Math.round(100 * g.ok / g.n) : 0;
     const rec = P.units[u.id] || { best: 0, passed: false };
     if (pct >= 80 && !rec.passed) xp(100);
@@ -1337,18 +1601,129 @@
       .concat(nextU && pct >= 80 ? [{ label: 'Next unit', on: () => { g.unit++; g.part = 'notes'; saveUI(); renderGrammar(); } }] : []));
   }
 
+  /* ================= Mode: Ear training (high-variability perception) ================= */
+  function renderEar() {
+    const E = state.ear = state.ear || { set: 0 };
+    if (!DATA.ear) { ctx([]); return msg('The ear-training sets did not load.'); }
+    ctx([select('', DATA.ear.sets.map((x, i) => [i, x.title + (P.ear && P.ear[x.id] ? ` (${P.ear[x.id].ok}/${P.ear[x.id].n})` : '')]), E.set, v => { E.set = +v; renderEar(); })]);
+    tools([]); showKeyboard(false);
+    E.items = shuffle(DATA.ear.sets[E.set].items); E.idx = 0; E.ok = 0; E.chosen = null;
+    earDraw(); if (state.started) earPlay();
+  }
+  // A different voice each time (high-variability training)
+  function earPlay() { const E = state.ear, it = E.items[E.idx]; if (!it) return; const vs = Clips.extraVoices().filter(v => Clips.pick(it.ru, v) === v); Voice.lastKey = ''; Voice.say(it.ru, null, null, { voices: [vs.length ? vs[Math.floor(Math.random() * vs.length)] : null] }); }
+  function earDraw() {
+    const E = state.ear, set = DATA.ear.sets[E.set], it = E.items[E.idx], st = $('stage'); st.innerHTML = '';
+    counter(`Right: ${E.ok} / ${E.idx + (E.chosen ? 1 : 0)}`);
+    if (!it) { st.innerHTML = `<div id="msg">Set done: ${E.ok} of ${E.items.length}. Short, regular sessions work best (about 10 minutes).</div>`; actions([{ label: 'Again', on: renderEar }]); return; }
+    if (E.idx === 0 && set.explain) { const e = document.createElement('div'); e.className = 'notes'; e.innerHTML = '<ul>' + [].concat(set.explain).map(x => `<li>${esc(stressAware(x))}</li>`).join('') + '</ul>'; st.appendChild(e); }
+    const card = document.createElement('div'); card.className = 'card';
+    card.innerHTML = `<div class="sub" style="margin-top:0">Which word did you hear?</div>`;
+    const row = document.createElement('div'); row.className = 'row opts';
+    it.opts.forEach((o, i) => {
+      const b = document.createElement('button'); b.lang = 'ru'; b.style.fontSize = '24px'; b.innerHTML = `<small>${i + 1}</small>&nbsp;${esc(stressAware(o))}`;
+      if (E.chosen) b.className = C.norm(o) === C.norm(it.ru) ? 'ok' : (o === E.chosen ? 'bad' : '');
+      b.addEventListener('click', () => {
+        if (E.chosen) { Voice.lastKey = ''; Voice.say(o); return; }   // after answering, tap either to compare
+        E.chosen = o; const ok = C.norm(o) === C.norm(it.ru); if (ok) E.ok++;
+        P.ear = P.ear || {}; const r = P.ear[set.id] = P.ear[set.id] || { ok: 0, n: 0 }; r.n++; if (ok) r.ok++; save();
+        fb(ok ? 'Right.' : 'It was ' + stressAware(it.ru) + (it.en ? ' (' + it.en + ')' : '') + '. Tap each word to compare.', ok ? 'good' : 'bad');
+        earDraw();
+      });
+      row.appendChild(b);
+    });
+    card.appendChild(row); st.appendChild(card);
+    if (E.chosen && it.en) { const m = document.createElement('div'); m.className = 'meta'; m.style.textAlign = 'center'; m.textContent = it.en; st.appendChild(m); }
+    actions([{ html: ICON.spk + ' Replay', on: earPlay }].concat(E.chosen ? [{ label: 'Next (Enter)', on: () => { E.idx++; E.chosen = null; fb(''); earDraw(); earPlay(); } }] : []));
+  }
+
+  /* ================= Mode: Conversation (role-play with Claude) ================= */
+  let SAMPLE = null;
+  async function renderRoleplay() {
+    showKeyboard(false); tools([]); fb('');
+    const R = state.rp = state.rp || { i: 0, msgs: [], done: [] };
+    if (!DATA.roleplays) { ctx([]); return msg('The conversation scenarios did not load.'); }
+    ctx([select('', DATA.roleplays.items.map((x, i) => [i, `${x.level} · ${x.title}`]), R.i, v => { R.i = +v; R.msgs = []; R.done = []; renderRoleplay(); })]);
+    if (SAMPLE === null) { try { SAMPLE = (window.claude && claude.use) ? (await claude.use('sample')) || false : false; } catch (e) { SAMPLE = false; } }
+    const sc = DATA.roleplays.items[R.i], st = $('stage'); st.innerHTML = '';
+    const box = document.createElement('div'); box.className = 'notes';
+    box.innerHTML = `<h2>${esc(sc.title)}</h2><div class="meta">${esc(sc.level)} · You talk to ${esc(sc.role)}.</div><div class="wpNote"><b>Your task:</b> ${esc(sc.goal)}</div>` +
+      `<ul class="checks">${sc.success.map((x, i) => `<li class="${R.done.includes(i) ? 'got' : ''}">${R.done.includes(i) ? '☑' : '☐'} ${esc(x)}</li>`).join('')}</ul>`;
+    if (sc.targets && sc.targets.length) { const h = document.createElement('div'); h.className = 'wpLab'; h.textContent = 'Useful phrases (tap to hear)'; box.appendChild(h); const wl = document.createElement('div'); wl.className = 'wlist'; sc.targets.forEach(t => wl.appendChild(line(t.ru, t.en))); box.appendChild(wl); }
+    st.appendChild(box);
+    if (!SAMPLE) {
+      const n = document.createElement('div'); n.className = 'meta';
+      n.textContent = 'Live conversation needs Claude to play the other person, so it works only when this page is opened inside Claude (claude.ai). Here you can still practise the useful phrases above.';
+      st.appendChild(n); actions([]); counter(''); return;
+    }
+    const chat = document.createElement('div'); chat.className = 'chat';
+    if (!R.msgs.length) R.msgs.push({ who: 'bot', ru: sc.opening.ru, en: sc.opening.en });
+    R.msgs.forEach(m => { const d = line(m.ru, m.en); d.classList.add(m.who === 'bot' ? 'bot' : 'me'); chat.appendChild(d); if (m.fix) { const f = document.createElement('div'); f.className = 'fix'; f.textContent = m.fix; chat.appendChild(f); } });
+    st.appendChild(chat);
+    const form = document.createElement('form'); form.className = 'say';
+    form.innerHTML = '<input id="rpIn" lang="ru" autocomplete="off" placeholder="Type in Russian (or tap the mic)…"><button type="submit">Send</button>';
+    st.appendChild(form);
+    form.addEventListener('submit', e => { e.preventDefault(); const t = $('rpIn').value.trim(); if (t) rpSend(t); });
+    actions((Ear.available() ? [{ html: ICON.mic + ' Speak', cls: 'micb', on: () => Ear.start({ state: () => fb('Listening…'), partial: t => { $('rpIn').value = t; }, final: a => { $('rpIn').value = a[0]; }, end: err => { fb(''); if (!err && $('rpIn').value.trim()) rpSend($('rpIn').value.trim()); else if (err) fb(earMsg(err), 'bad'); } }) }] : [])
+      .concat([{ label: 'Start over', on: () => { R.msgs = []; R.done = []; renderRoleplay(); } }]));
+    counter(`${R.done.length} / ${sc.success.length} goals`);
+    chat.lastChild && chat.lastChild.scrollIntoView({ block: 'nearest' });
+    const last = R.msgs[R.msgs.length - 1]; if (last.who === 'bot' && !last.spoken) { last.spoken = 1; Voice.say(last.ru); }
+  }
+  async function rpSend(text) {
+    const R = state.rp, sc = DATA.roleplays.items[R.i];
+    R.msgs.push({ who: 'me', ru: text, en: '' }); renderRoleplay(); fb('…');
+    const hist = R.msgs.map(m => (m.who === 'bot' ? sc.role : 'Learner') + ': ' + m.ru).join('\n');
+    const prompt = `You are role-playing "${sc.role}" in a Russian conversation practice for an English-speaking learner at CEFR ${sc.level}.
+Scenario goal for the learner: ${sc.goal}
+Goals checklist (0-based): ${sc.success.map((x, i) => i + '. ' + x).join(' | ')}
+Rules: reply in natural, simple Russian suited to ${sc.level} (short sentences, common words only), stay in character, keep it to 1–2 sentences, put stress marks (U+0301) on every word of 2+ syllables. If the learner made a grammar or word mistake, give a short friendly correction in English (otherwise null). List which checklist goals the learner has achieved so far in the whole conversation.
+Conversation so far:
+${hist}
+Answer as JSON: {"ru": "your reply in Russian", "en": "English translation", "fix": "correction in English or null", "done": [goal indexes achieved]}`;
+    try {
+      const r = await SAMPLE.json(prompt);
+      R.msgs.push({ who: 'bot', ru: String(r.ru || ''), en: String(r.en || ''), fix: r.fix ? String(r.fix) : null });
+      if (Array.isArray(r.done)) R.done = [...new Set(r.done.filter(x => Number.isInteger(x) && x >= 0 && x < sc.success.length))];
+      fb(R.done.length === sc.success.length ? 'All goals done. Молоде́ц!' : '', 'good');
+    } catch (e) { fb(e && e.code === 'rate_limited' ? 'Claude is busy — wait a moment and try again.' : 'Could not reach Claude: ' + ((e && e.code) || 'error'), 'bad'); }
+    renderRoleplay();
+  }
+
   /* ================= Mode: Listening ================= */
+  // Share of a text's running words you already know (from your reviewed words), via the dictionary's form index
+  function knownLemmas() {
+    const s = new Set(); if (!DATA.vocab) return s;
+    DATA.vocab.words.forEach(w => { const c = P.cards[w.id]; if (c && (c.ivl >= 3 || c.reps >= 2)) s.add(Dict.key(w.ru)); });
+    return s;
+  }
+  const COMMON = new Set('и в не на я он с что а по это она как к но они мы у вы так же от за ты бы из о то для да нет ну вот'.split(' '));
+  function coverage(item) {
+    if (!Dict.lem) return null;
+    const K = coverage.k || (coverage.k = knownLemmas());
+    let n = 0, k = 0;
+    item.lines.forEach(l => (C.stripStress(l.ru).toLowerCase().match(/[а-яё]+/g) || []).forEach(w => { n++; const f = Dict.forms[w]; const lem = [].concat(f || w); if (COMMON.has(w) || lem.some(x => K.has(x))) k++; }));
+    return n ? Math.round(100 * k / n) : null;
+  }
+  function suggestText() {
+    const I = DATA.listening.items; let best = null;
+    I.forEach((x, i) => { if (P.listen[x.id]) return; const c = coverage(x); if (c == null) return; const d = Math.abs(c - 95); if (!best || d < best.d) best = { i, d, c }; });
+    return best;
+  }
   function lisOpts() {
     const I = DATA.listening ? DATA.listening.items : [];
     const levels = [...new Set(I.map(x => x.level))];
-    return levels.map(lv => ({ label: lv, group: I.map((x, i) => [i, x]).filter(([, x]) => x.level === lv).map(([i, x]) => [i, `${x.title}${P.listen[x.id] ? ' ✓' : ''}`]) }));
+    return levels.map(lv => ({ label: lv, group: I.map((x, i) => [i, x]).filter(([, x]) => x.level === lv).map(([i, x]) => { const c = coverage(x); return [i, `${x.title}${P.listen[x.id] ? ' ✓' : ''}${c != null ? ` · ${c}% known` : ''}`]; }) }));
   }
   function renderListening() {
     const L = state.lis;
+    if (!Dict.lem && SET.tapWords) Dict.load().then(() => { coverage.k = null; if (state.mode === 'listening' && L.how === 'read') renderListening(); });
+    coverage.k = null;
     if (!DATA.listening) { ctx([]); return msg('The listening texts did not load.'); }
     L.item = Math.min(L.item, DATA.listening.items.length - 1);
     ctx([
       select('', lisOpts(), L.item, v => { L.item = +v; L.idx = 0; saveUI(); renderListening(); }),
+      (() => { const sg = Dict.lem && suggestText(); return sg ? btn('Suggest a text', `Unread text where you know about ${sg.c}% of the words (aim: ~95%)`, () => { L.item = sg.i; L.idx = 0; saveUI(); renderListening(); }) : null; })(),
       select('', [['read', 'Read along'], ['dict', 'Dictation']], L.how, v => { L.how = v; L.idx = 0; saveUI(); renderListening(); }),
       select('Speed', [[0.7, '0.7×'], [0.85, '0.85×'], [1, '1×']], state.rate, v => { state.rate = +v; saveUI(); })
     ]);
@@ -1359,7 +1734,8 @@
     const L = state.lis, it = DATA.listening.items[L.item];
     showKeyboard(false); fb('');
     L.sel = 0;
-    tools([btn(ICON.play + ' Play all', 'Play every line', lisPlayAll, 'btnPlayAll'), btn(ICON.stop + ' Stop', 'Stop', () => { Voice.stop(); lisMark(-1); })]);
+    tools([btn(ICON.play + ' Play all', 'Play every line', lisPlayAll, 'btnPlayAll'), btn(ICON.stop + ' Stop', 'Stop', () => { Voice.stop(); lisMark(-1); })]
+      .concat(Ear.available() ? [btn(ICON.mic + ' Shadow', 'Hear the tapped line, then say it straight after; moves to the next line', () => lisShadow(it))] : []));
     sayAction(it.lines[0].ru, it.lines[0].en);
     const st = $('stage'); st.innerHTML = '';
     const box = document.createElement('div'); box.className = 'notes';
@@ -1375,10 +1751,18 @@
     counter(`${it.lines.length} lines`);
     actions([{ label: 'Mark as listened ✓', on: () => { if (!P.listen[it.id]) xp(10 + it.lines.length * 2); P.listen[it.id] = today(); save(); renderListening(); } }]);
   }
+  // Shadowing: hear the line, repeat it straight away, then move on
+  async function lisShadow(it) {
+    const L = state.lis, ln = it.lines[L.sel || 0]; if (!ln) return;
+    lisMark(L.sel || 0); SayBar.closed = false; SayBar.set(ln.ru, ln.en);
+    Voice.lastKey = ''; await Voice.say(ln.ru);
+    SayBar.listen();
+    L.sel = Math.min(it.lines.length - 1, (L.sel || 0) + 1);
+  }
   function lisMark(i) { document.querySelectorAll('#stage .line').forEach(el => el.classList.toggle('now', +el.dataset.i === i)); }
   function lisPlayAll() {
     const it = DATA.listening.items[state.lis.item];
-    Voice.say(it.lines.map(l => l.ru), i => { lisMark(i); SayBar.set(it.lines[i].ru, it.lines[i].en); const el = document.querySelector(`#stage .line[data-i="${i}"]`); el && el.scrollIntoView({ block: 'nearest' }); }).then(() => lisMark(-1));
+    Voice.say(it.lines.map(l => l.ru), i => { lisMark(i); SayBar.set(it.lines[i].ru, it.lines[i].en); const el = document.querySelector(`#stage .line[data-i="${i}"]`); el && el.scrollIntoView({ block: 'nearest' }); }, null, { voices: it.lines.map(l => (l.who === 'B' ? Clips.second : null)) }).then(() => lisMark(-1));
   }
   function lisDict() {
     const L = state.lis, it = DATA.listening.items[L.item], ln = it.lines[L.idx];
@@ -1542,7 +1926,8 @@
     switch (state.mode) {
       case 'alphabet': return { typed: alphaTyped, enter: () => state.alpha.choice && alphaNew(), expected: () => { const x = state.alpha.letters[state.alpha.idx]; return x && state.alpha.task === 'see' ? x.l : null; } };
       case 'words': return { enter: () => (state.words.revealed ? wordsRate(state.words.typedOk === false ? 1 : 3) : wordsReveal()), expected: () => state.words.cur && state.words.dir === 'en-ru' ? wordById(state.words.cur.id).ru : null };
-      case 'grammar': return { enter: () => (state.gram.part !== 'drill' ? null : state.gram.checked ? gramNext() : gramCheck()), expected: () => { const it = gramItem(); return it && state.gram.part === 'drill' ? [].concat(it.answer)[0] : null; } };
+      case 'grammar': return { enter: () => (state.gram.part === 'meaning' ? (state.gram.mi && state.gram.mi.chosen && (state.gram.mi.idx++, state.gram.mi.chosen = null, fb(''), meaningDraw())) : !['drill', 'mixed'].includes(state.gram.part) ? null : state.gram.checked ? gramNext() : gramCheck()), expected: () => { const it = gramItem(); return it && state.gram.part === 'drill' ? [].concat(it.answer)[0] : null; } };
+      case 'ear': return { enter: () => { const E = state.ear; if (E && E.chosen) { E.idx++; E.chosen = null; fb(''); earDraw(); earPlay(); } } };
       case 'listening': return { enter: () => { if (state.lis.how !== 'dict') return; const b = [...document.querySelectorAll('#actions button')][0]; b && b.click(); }, expected: () => null };
       default: return null;
     }
@@ -1555,7 +1940,7 @@
     $('modeName').textContent = MODES.find(m => m[0] === state.mode)[1];
     fb(''); setInput(''); state.inputLocked = false;
     if (state.mode !== 'listening') tools([]);
-    ({ today: renderToday, progress: renderProgressPage, alphabet: renderAlphabet, words: renderWords, grammar: renderGrammar, listening: renderListening, speaking: renderSpeaking })[state.mode]();
+    ({ today: renderToday, progress: renderProgressPage, ear: renderEar, roleplay: renderRoleplay, alphabet: renderAlphabet, words: renderWords, grammar: renderGrammar, listening: renderListening, speaking: renderSpeaking })[state.mode]();
     renderProgress();
     buildMenu();
   }
@@ -1587,6 +1972,7 @@
     if (e.ctrlKey || e.metaKey || e.altKey) return;
     if (e.target && /^(SELECT|INPUT|TEXTAREA)$/.test(e.target.tagName)) return;
     if (!state.started) { e.preventDefault(); start(); return; }
+    if (e.key === 'Escape' && !$('wordPop').classList.contains('hide')) { closeWord(); return; }
     if (e.key === 'Escape') { $('setMenu').classList.add('hide'); closeMenu(); return; }
     const h = handlers();
     if (e.key === 'Enter') { e.preventDefault(); h && h.enter && h.enter(); return; }
@@ -1604,6 +1990,7 @@
       const n = +e.key;
       if (state.mode === 'words' && state.words.revealed) { wordsRate(n); return; }
       if (state.mode === 'grammar' && state.gram.part === 'drill') { const it = gramItem(); if (it && it.type === 'choose' && it._opts && it._opts[n - 1]) gramChoose(it._opts[n - 1]); return; }
+      if (state.mode === 'ear' && state.ear && state.ear.items) { const it = state.ear.items[state.ear.idx]; const b = document.querySelectorAll('#stage .opts button')[n - 1]; if (it && b) b.click(); return; }
       if (state.mode === 'alphabet' && state.alpha.task === 'sound' && state.alpha.opts) { const y = state.alpha.opts.list[n - 1]; y && alphaChoose(y.l); return; }
     }
     if (e.code === 'Space') {
@@ -1615,9 +2002,11 @@
 
   /* ---------- Boot ---------- */
   async function boot() {
-    const [a, v, u, l] = await Promise.all(['data/alphabet.json', 'data/vocab.json', 'data/units.json', 'data/listening.json'].map(loadJSON));
-    Object.assign(DATA, { alphabet: a, vocab: v, units: u, listening: l });
+    const [a, v, u, l, ear, mean, pre, rp] = await Promise.all(['data/alphabet.json', 'data/vocab.json', 'data/units.json', 'data/listening.json', 'data/ear.json', 'data/meaning.json', 'data/pretest.json', 'data/roleplays.json'].map(loadJSON));
+    Object.assign(DATA, { alphabet: a, vocab: v, units: u, listening: l, ear, meaning: mean, pretest: pre, roleplays: rp });
     $('profTag').textContent = PROFILE;
+    $('wpClose').addEventListener('click', closeWord);
+    $('wordPop').addEventListener('click', e => { if (e.target.id === 'wordPop') closeWord(); });
     $('sbListen').innerHTML = ICON.spk; $('sbMic').innerHTML = ICON.mic + ' Say';
     SayBar.closed = !SET.sayBar;
     if (!MODES.some(m => m[0] === state.mode)) state.mode = 'today';

@@ -6729,6 +6729,8159 @@
      "ru": "В больши́х города́х."
     }
    ]
+  },
+  {
+   "id": "u25",
+   "title": "Aspect in depth: imperatives, negation, infinitives",
+   "level": "B1",
+   "basedOn": "Szczepanska ch.9, ch.10 (extended); Fourman lesson 28",
+   "explain": [
+    "Perfective imperative asks for one concrete result: Закро́йте дверь, пожа́луйста. Imperfective imperative invites or urges: Сади́тесь! Проходи́те!",
+    "Don't (a prohibition) is normally imperfective: Не открыва́й окно́! Не звони́ ему́.",
+    "Negative perfective imperative is a warning against an accident: Смотри́, не упади́! Не забу́дь ключи́!",
+    "After verbs of beginning, continuing and stopping use the imperfective infinitive: начина́ть, стать, продолжа́ть, переста́ть, конча́ть: Он на́чал чита́ть.",
+    "No need to: не на́до / не ну́жно / не сто́ит + imperfective: Не на́до звони́ть.",
+    "нельзя́ + imperfective = not allowed (Здесь нельзя́ кури́ть); нельзя́ + perfective = impossible (Дверь нельзя́ откры́ть — она́ сло́мана).",
+    "Negated past: imperfective says it never happened at all (Я не брал твою́ кни́гу); perfective says an expected result failed (Я не взял зонт и промо́к).",
+    "Past imperfective can mean an action that was undone: Кто́-то открыва́л окно́ (it's shut again). Perfective: Кто́-то откры́л окно́ (it's open now)."
+   ],
+   "tables": [
+    {
+     "caption": "Imperative and aspect",
+     "head": [
+      "Meaning",
+      "Aspect",
+      "Example"
+     ],
+     "rows": [
+      [
+       "request for one result",
+       "pf",
+       "Закро́й дверь."
+      ],
+      [
+       "invitation, go ahead",
+       "impf",
+       "Сади́тесь, пожа́луйста."
+      ],
+      [
+       "don't (prohibition)",
+       "не + impf",
+       "Не кури́те здесь."
+      ],
+      [
+       "mind you don't (warning)",
+       "не + pf",
+       "Не потеря́й биле́т!"
+      ]
+     ]
+    },
+    {
+     "caption": "Infinitive and aspect",
+     "head": [
+      "After",
+      "Aspect",
+      "Example"
+     ],
+     "rows": [
+      [
+       "начина́ть, стать, переста́ть, конча́ть",
+       "impf",
+       "Он стал рабо́тать."
+      ],
+      [
+       "не на́до, не ну́жно, не сто́ит",
+       "impf",
+       "Не на́до спеши́ть."
+      ],
+      [
+       "нельзя́ (not allowed)",
+       "impf",
+       "Здесь нельзя́ фотографи́ровать."
+      ],
+      [
+       "нельзя́ (impossible)",
+       "pf",
+       "Э́то нельзя́ поня́ть."
+      ],
+      [
+       "забы́ть, успе́ть, уда́ться",
+       "pf (one result)",
+       "Я забы́л купи́ть хлеб."
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "ru": "начина́ть",
+     "en": "to begin"
+    },
+    {
+     "ru": "переста́ть",
+     "en": "to stop (doing)"
+    },
+    {
+     "ru": "продолжа́ть",
+     "en": "to continue"
+    },
+    {
+     "ru": "стать",
+     "en": "to start (+ impf. infinitive)"
+    },
+    {
+     "ru": "успе́ть",
+     "en": "to manage in time"
+    },
+    {
+     "ru": "забы́ть",
+     "en": "to forget"
+    },
+    {
+     "ru": "уда́ться",
+     "en": "to succeed (impersonal)"
+    },
+    {
+     "ru": "нельзя́",
+     "en": "not allowed, impossible"
+    },
+    {
+     "ru": "не сто́ит",
+     "en": "it's not worth"
+    },
+    {
+     "ru": "опозда́ть",
+     "en": "to be late"
+    },
+    {
+     "ru": "потеря́ть",
+     "en": "to lose"
+    },
+    {
+     "ru": "упа́сть",
+     "en": "to fall"
+    },
+    {
+     "ru": "закры́ть",
+     "en": "to close"
+    },
+    {
+     "ru": "сло́манный",
+     "en": "broken"
+    }
+   ],
+   "drills": [
+    {
+     "type": "fill",
+     "ru": "Не ___ дверь! Здесь хо́лодно.",
+     "hint": "открыва́ть / откры́ть",
+     "answer": [
+      "открыва́й",
+      "открыва́йте"
+     ],
+     "en": "Don't open the door! It's cold in here."
+    },
+    {
+     "type": "fill",
+     "ru": "Смотри́, не ___ па́спорт!",
+     "hint": "теря́ть / потеря́ть",
+     "answer": [
+      "потеря́й"
+     ],
+     "en": "Mind you don't lose your passport!"
+    },
+    {
+     "type": "fill",
+     "ru": "Он переста́л ___ мне.",
+     "hint": "звони́ть / позвони́ть",
+     "answer": [
+      "звони́ть"
+     ],
+     "en": "He stopped phoning me."
+    },
+    {
+     "type": "fill",
+     "ru": "Я на́чал ___ кни́гу вчера́.",
+     "hint": "чита́ть / прочита́ть",
+     "answer": [
+      "чита́ть"
+     ],
+     "en": "I started reading the book yesterday."
+    },
+    {
+     "type": "fill",
+     "ru": "Не на́до ___ ему́. Я уже́ позвони́л.",
+     "hint": "звони́ть / позвони́ть",
+     "answer": [
+      "звони́ть"
+     ],
+     "en": "There's no need to call him. I've already called."
+    },
+    {
+     "type": "fill",
+     "ru": "Мы не успе́ли ___.",
+     "hint": "за́втракать / поза́втракать",
+     "answer": [
+      "поза́втракать"
+     ],
+     "en": "We didn't have time to have breakfast."
+    },
+    {
+     "type": "fill",
+     "ru": "Я забы́л ___ хлеб.",
+     "hint": "покупа́ть / купи́ть",
+     "answer": [
+      "купи́ть"
+     ],
+     "en": "I forgot to buy bread."
+    },
+    {
+     "type": "choose",
+     "ru": "Здесь нельзя́ ___: э́то музе́й.",
+     "options": [
+      "фотографи́ровать",
+      "сфотографи́ровать"
+     ],
+     "answer": "фотографи́ровать",
+     "en": "You're not allowed to take photos here: it's a museum."
+    },
+    {
+     "type": "choose",
+     "ru": "Окно́ нельзя́ ___: оно́ сло́мано.",
+     "options": [
+      "открыва́ть",
+      "откры́ть"
+     ],
+     "answer": "откры́ть",
+     "en": "The window can't be opened: it's broken."
+    },
+    {
+     "type": "choose",
+     "ru": "Кто ___ окно́? Сейча́с в ко́мнате хо́лодно.",
+     "options": [
+      "открыва́л",
+      "откры́л"
+     ],
+     "answer": "откры́л",
+     "en": "Who opened the window? It's cold in the room now."
+    },
+    {
+     "type": "choose",
+     "ru": "Она́ ста́ла ___ ру́сский язы́к.",
+     "options": [
+      "изуча́ть",
+      "изучи́ть"
+     ],
+     "answer": "изуча́ть",
+     "en": "She began studying Russian."
+    },
+    {
+     "type": "choose",
+     "ru": "Смотри́, не ___!",
+     "options": [
+      "па́дай",
+      "упади́"
+     ],
+     "answer": "упади́",
+     "en": "Mind you don't fall!"
+    },
+    {
+     "type": "choose",
+     "ru": "Пожа́луйста, не ___ так гро́мко.",
+     "options": [
+      "говори́те",
+      "скажи́те"
+     ],
+     "answer": "говори́те",
+     "en": "Please don't talk so loudly."
+    },
+    {
+     "type": "choose",
+     "ru": "Не сто́ит ___ э́тот фильм — он ску́чный.",
+     "options": [
+      "смотре́ть",
+      "посмотре́ть"
+     ],
+     "answer": "смотре́ть",
+     "en": "It's not worth watching that film — it's boring."
+    },
+    {
+     "type": "choose",
+     "ru": "Мне не удало́сь ___ биле́ты.",
+     "options": [
+      "покупа́ть",
+      "купи́ть"
+     ],
+     "answer": "купи́ть",
+     "en": "I didn't manage to buy tickets."
+    },
+    {
+     "type": "translate",
+     "en": "Don't call me after ten. (ты)",
+     "answer": [
+      "Не звони́ мне по́сле десяти́.",
+      "Не звони́ мне по́сле десяти́ часо́в."
+     ],
+     "ru": "Не звони́ мне по́сле десяти́."
+    },
+    {
+     "type": "translate",
+     "en": "Mind you don't forget the tickets! (ты)",
+     "answer": [
+      "Смотри́, не забу́дь биле́ты!",
+      "Не забу́дь биле́ты!"
+     ],
+     "ru": "Смотри́, не забу́дь биле́ты!"
+    },
+    {
+     "type": "translate",
+     "en": "He stopped smoking.",
+     "answer": [
+      "Он переста́л кури́ть.",
+      "Он бро́сил кури́ть."
+     ],
+     "ru": "Он переста́л кури́ть."
+    },
+    {
+     "type": "translate",
+     "en": "There's no need to wait.",
+     "answer": [
+      "Не на́до ждать.",
+      "Не ну́жно ждать."
+     ],
+     "ru": "Не на́до ждать."
+    }
+   ]
+  },
+  {
+   "id": "u26",
+   "title": "Verbs of motion: the full set",
+   "level": "B1",
+   "basedOn": "Szczepanska ch.15; Fourman lesson 33",
+   "explain": [
+    "Each verb of motion is a pair of imperfectives: one-way (unidirectional) and multidirectional.",
+    "One-way: a single trip in one direction, under way or planned: Я иду́ домо́й. За́втра я лечу́ в Ло́ндон.",
+    "Multidirectional: habits, round trips, moving about and ability: Он хо́дит в спортза́л. Ребёнок уже́ хо́дит. Мы ходи́ли в теа́тр (went and came back).",
+    "Carrying and leading: нести́/носи́ть (carry on foot), везти́/вози́ть (carry by transport), вести́/води́ть (lead, take on foot).",
+    "Others: бежа́ть/бе́гать (run), лете́ть/лета́ть (fly), плыть/пла́вать (swim, sail), е́хать/е́здить (go by transport).",
+    "Past of the -ти verbs: нёс, несла́; вёз, везла́; вёл, вела́; шёл, шла.",
+    "Special meanings: носи́ть = wear (носи́ть очки́), води́ть маши́ну = drive a car, пла́вать = swim (as a skill)."
+   ],
+   "tables": [
+    {
+     "caption": "Motion pairs",
+     "head": [
+      "Meaning",
+      "One-way",
+      "Multidirectional"
+     ],
+     "rows": [
+      [
+       "go on foot",
+       "идти́",
+       "ходи́ть"
+      ],
+      [
+       "go by transport",
+       "е́хать",
+       "е́здить"
+      ],
+      [
+       "run",
+       "бежа́ть",
+       "бе́гать"
+      ],
+      [
+       "fly",
+       "лете́ть",
+       "лета́ть"
+      ],
+      [
+       "swim, sail",
+       "плыть",
+       "пла́вать"
+      ],
+      [
+       "carry (on foot)",
+       "нести́",
+       "носи́ть"
+      ],
+      [
+       "carry (by transport)",
+       "везти́",
+       "вози́ть"
+      ],
+      [
+       "lead, take (on foot)",
+       "вести́",
+       "води́ть"
+      ]
+     ]
+    },
+    {
+     "caption": "One-way verbs: present and past",
+     "head": [
+      "Infinitive",
+      "я",
+      "ты",
+      "они́",
+      "Past (m / f)"
+     ],
+     "rows": [
+      [
+       "нести́",
+       "несу́",
+       "несёшь",
+       "несу́т",
+       "нёс / несла́"
+      ],
+      [
+       "вести́",
+       "веду́",
+       "ведёшь",
+       "веду́т",
+       "вёл / вела́"
+      ],
+      [
+       "везти́",
+       "везу́",
+       "везёшь",
+       "везу́т",
+       "вёз / везла́"
+      ],
+      [
+       "бежа́ть",
+       "бегу́",
+       "бежи́шь",
+       "бегу́т",
+       "бежа́л / бежа́ла"
+      ],
+      [
+       "лете́ть",
+       "лечу́",
+       "лети́шь",
+       "летя́т",
+       "лете́л / лете́ла"
+      ],
+      [
+       "плыть",
+       "плыву́",
+       "плывёшь",
+       "плыву́т",
+       "плыл / плыла́"
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "ru": "бежа́ть",
+     "en": "to run (one way)"
+    },
+    {
+     "ru": "бе́гать",
+     "en": "to run (about)"
+    },
+    {
+     "ru": "лете́ть",
+     "en": "to fly (one way)"
+    },
+    {
+     "ru": "лета́ть",
+     "en": "to fly (about)"
+    },
+    {
+     "ru": "плыть",
+     "en": "to swim, sail (one way)"
+    },
+    {
+     "ru": "пла́вать",
+     "en": "to swim"
+    },
+    {
+     "ru": "нести́",
+     "en": "to carry (one way)"
+    },
+    {
+     "ru": "носи́ть",
+     "en": "to carry, wear"
+    },
+    {
+     "ru": "вести́",
+     "en": "to lead (one way)"
+    },
+    {
+     "ru": "води́ть",
+     "en": "to lead, drive"
+    },
+    {
+     "ru": "везти́",
+     "en": "to transport (one way)"
+    },
+    {
+     "ru": "вози́ть",
+     "en": "to transport"
+    },
+    {
+     "ru": "самолёт",
+     "en": "plane"
+    },
+    {
+     "ru": "ло́дка",
+     "en": "boat"
+    },
+    {
+     "ru": "бе́рег",
+     "en": "shore"
+    },
+    {
+     "ru": "су́мка",
+     "en": "bag"
+    }
+   ],
+   "drills": [
+    {
+     "type": "fill",
+     "ru": "Смотри́, вон ___ на́ша соба́ка!",
+     "hint": "бежа́ть",
+     "answer": [
+      "бежи́т"
+     ],
+     "en": "Look, there's our dog running!"
+    },
+    {
+     "type": "fill",
+     "ru": "Ка́ждое ле́то мы ___ в Ита́лию.",
+     "hint": "лете́ть / лета́ть",
+     "answer": [
+      "лета́ем"
+     ],
+     "en": "Every summer we fly to Italy."
+    },
+    {
+     "type": "fill",
+     "ru": "Сейча́с мы ___ над мо́рем.",
+     "hint": "лете́ть / лета́ть",
+     "answer": [
+      "лети́м"
+     ],
+     "en": "We're flying over the sea now."
+    },
+    {
+     "type": "fill",
+     "ru": "Я ___ су́мку, она́ о́чень тяжёлая.",
+     "hint": "нести́ / носи́ть",
+     "answer": [
+      "несу́"
+     ],
+     "en": "I'm carrying the bag; it's very heavy."
+    },
+    {
+     "type": "fill",
+     "ru": "Она́ ___ очки́ с де́тства.",
+     "hint": "нести́ / носи́ть",
+     "answer": [
+      "но́сит"
+     ],
+     "en": "She has worn glasses since childhood."
+    },
+    {
+     "type": "fill",
+     "ru": "Ма́ма ___ сы́на в шко́лу ка́ждое у́тро.",
+     "hint": "вести́ / води́ть",
+     "answer": [
+      "во́дит"
+     ],
+     "en": "Mum takes her son to school every morning."
+    },
+    {
+     "type": "fill",
+     "ru": "Он ___ дочь к врачу́, когда́ я его́ встре́тил.",
+     "hint": "вести́ (past)",
+     "answer": [
+      "вёл"
+     ],
+     "en": "He was taking his daughter to the doctor when I met him."
+    },
+    {
+     "type": "fill",
+     "ru": "Вчера́ мы ___ в теа́тр.",
+     "hint": "идти́ / ходи́ть (past)",
+     "answer": [
+      "ходи́ли"
+     ],
+     "en": "Yesterday we went to the theatre."
+    },
+    {
+     "type": "choose",
+     "ru": "Ты уме́ешь ___?",
+     "options": [
+      "плыть",
+      "пла́вать"
+     ],
+     "answer": "пла́вать",
+     "en": "Can you swim?"
+    },
+    {
+     "type": "choose",
+     "ru": "Ло́дка ме́дленно ___ к бе́регу.",
+     "options": [
+      "плывёт",
+      "пла́вает"
+     ],
+     "answer": "плывёт",
+     "en": "The boat is slowly sailing towards the shore."
+    },
+    {
+     "type": "choose",
+     "ru": "Мой сосе́д ___ маши́ну о́чень бы́стро.",
+     "options": [
+      "ведёт",
+      "во́дит"
+     ],
+     "answer": "во́дит",
+     "en": "My neighbour drives very fast."
+    },
+    {
+     "type": "choose",
+     "ru": "Куда́ ты ___ все э́ти кни́ги?",
+     "options": [
+      "несёшь",
+      "но́сишь"
+     ],
+     "answer": "несёшь",
+     "en": "Where are you taking all these books?"
+    },
+    {
+     "type": "choose",
+     "ru": "По́езд ___ нас на юг.",
+     "options": [
+      "везёт",
+      "во́зит"
+     ],
+     "answer": "везёт",
+     "en": "The train is taking us south."
+    },
+    {
+     "type": "choose",
+     "ru": "Ле́том я ___ на да́чу, а тепе́рь я до́ма.",
+     "options": [
+      "е́хал",
+      "е́здил"
+     ],
+     "answer": "е́здил",
+     "en": "In summer I went to the dacha, and now I'm home."
+    },
+    {
+     "type": "choose",
+     "ru": "Де́ти ___ по па́рку.",
+     "options": [
+      "бегу́т",
+      "бе́гают"
+     ],
+     "answer": "бе́гают",
+     "en": "The children are running around the park."
+    },
+    {
+     "type": "translate",
+     "en": "Where are you going? (on foot, ты)",
+     "answer": [
+      "Куда́ ты идёшь?"
+     ],
+     "ru": "Куда́ ты идёшь?"
+    },
+    {
+     "type": "translate",
+     "en": "Tomorrow I fly to Moscow.",
+     "answer": [
+      "За́втра я лечу́ в Москву́.",
+      "За́втра я полечу́ в Москву́."
+     ],
+     "ru": "За́втра я лечу́ в Москву́."
+    },
+    {
+     "type": "translate",
+     "en": "He was carrying a heavy bag.",
+     "answer": [
+      "Он нёс тяжёлую су́мку."
+     ],
+     "ru": "Он нёс тяжёлую су́мку."
+    },
+    {
+     "type": "translate",
+     "en": "Do you drive? (вы)",
+     "answer": [
+      "Вы во́дите маши́ну?"
+     ],
+     "ru": "Вы во́дите маши́ну?"
+    }
+   ]
+  },
+  {
+   "id": "u27",
+   "title": "Short-form adjectives in full",
+   "level": "B1",
+   "basedOn": "Szczepanska ch.4; Fourman lesson 10",
+   "explain": [
+    "Short forms take the stem plus -, -а, -о, -ы: краси́в, краси́ва, краси́во, краси́вы.",
+    "They are used only as the predicate: Он го́лоден. Она́ была́ больна́. They never stand before a noun.",
+    "A vowel (о or е) appears between two final consonants in the masculine: больно́й → бо́лен, интере́сный → интере́сен, лёгкий → лёгок.",
+    "Stress often moves to the ending in the feminine: прав, права́, пра́во, пра́вы; за́нят, занята́.",
+    "Short forms often express a temporary or relative state: Он бо́лен (ill now). Ту́фли мне малы́ (too small for me).",
+    "Some are used almost only in the short form: рад, до́лжен, гото́в, согла́сен, похо́ж (на + acc.), уве́рен, дово́лен (+ instr.).",
+    "With вы, even to one person, the short form is plural: Вы пра́вы. Вы гото́вы?"
+   ],
+   "tables": [
+    {
+     "caption": "Short forms",
+     "head": [
+      "Long",
+      "m",
+      "f",
+      "n",
+      "pl"
+     ],
+     "rows": [
+      [
+       "краси́вый",
+       "краси́в",
+       "краси́ва",
+       "краси́во",
+       "краси́вы"
+      ],
+      [
+       "больно́й",
+       "бо́лен",
+       "больна́",
+       "больно́",
+       "больны́"
+      ],
+      [
+       "интере́сный",
+       "интере́сен",
+       "интере́сна",
+       "интере́сно",
+       "интере́сны"
+      ],
+      [
+       "свобо́дный",
+       "свобо́ден",
+       "свобо́дна",
+       "свобо́дно",
+       "свобо́дны"
+      ],
+      [
+       "ну́жный",
+       "ну́жен",
+       "нужна́",
+       "ну́жно",
+       "нужны́"
+      ],
+      [
+       "пра́вый",
+       "прав",
+       "права́",
+       "пра́во",
+       "пра́вы"
+      ],
+      [
+       "—",
+       "рад",
+       "ра́да",
+       "ра́до",
+       "ра́ды"
+      ]
+     ]
+    },
+    {
+     "caption": "Too big, too small",
+     "head": [
+      "Adjective",
+      "Short form = too ...",
+      "Example"
+     ],
+     "rows": [
+      [
+       "большо́й",
+       "вели́к, велика́, велико́, велики́",
+       "Пиджа́к мне вели́к."
+      ],
+      [
+       "ма́ленький",
+       "мал, мала́, мало́, малы́",
+       "Ту́фли мне малы́."
+      ],
+      [
+       "у́зкий",
+       "у́зок, узка́, у́зко, узки́",
+       "Брю́ки мне узки́."
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "ru": "го́лоден",
+     "en": "hungry"
+    },
+    {
+     "ru": "сыт",
+     "en": "full (after eating)"
+    },
+    {
+     "ru": "бо́лен",
+     "en": "ill"
+    },
+    {
+     "ru": "за́нят",
+     "en": "busy"
+    },
+    {
+     "ru": "свобо́ден",
+     "en": "free"
+    },
+    {
+     "ru": "гото́в",
+     "en": "ready"
+    },
+    {
+     "ru": "согла́сен",
+     "en": "agreed"
+    },
+    {
+     "ru": "прав",
+     "en": "right"
+    },
+    {
+     "ru": "рад",
+     "en": "glad"
+    },
+    {
+     "ru": "похо́ж",
+     "en": "similar, looks like"
+    },
+    {
+     "ru": "до́лжен",
+     "en": "must, owes"
+    },
+    {
+     "ru": "уве́рен",
+     "en": "sure"
+    },
+    {
+     "ru": "дово́лен",
+     "en": "pleased"
+    },
+    {
+     "ru": "вели́к",
+     "en": "too big"
+    },
+    {
+     "ru": "мал",
+     "en": "too small"
+    }
+   ],
+   "drills": [
+    {
+     "type": "fill",
+     "ru": "Ты ___? Ужи́н на столе́.",
+     "hint": "голо́дный",
+     "answer": [
+      "го́лоден",
+      "голодна́"
+     ],
+     "en": "Are you hungry? Dinner is on the table."
+    },
+    {
+     "type": "fill",
+     "ru": "Она́ сего́дня ___, позвони́ за́втра.",
+     "hint": "за́нятый",
+     "answer": [
+      "занята́"
+     ],
+     "en": "She's busy today; ring tomorrow."
+    },
+    {
+     "type": "fill",
+     "ru": "Мы бу́дем о́чень ___ вас ви́деть.",
+     "hint": "рад",
+     "answer": [
+      "ра́ды"
+     ],
+     "en": "We'll be very glad to see you."
+    },
+    {
+     "type": "fill",
+     "ru": "Вы ___, я оши́бся.",
+     "hint": "пра́вый",
+     "answer": [
+      "пра́вы"
+     ],
+     "en": "You're right, I was wrong."
+    },
+    {
+     "type": "fill",
+     "ru": "Ма́ша о́чень ___ на ма́му.",
+     "hint": "похо́жий",
+     "answer": [
+      "похо́жа"
+     ],
+     "en": "Masha looks very like her mum."
+    },
+    {
+     "type": "fill",
+     "ru": "Э́та кварти́ра нам о́чень ___.",
+     "hint": "ну́жный",
+     "answer": [
+      "нужна́"
+     ],
+     "en": "We really need this flat."
+    },
+    {
+     "type": "fill",
+     "ru": "Ты ___ со мной?",
+     "hint": "согла́сный",
+     "answer": [
+      "согла́сен",
+      "согла́сна"
+     ],
+     "en": "Do you agree with me?"
+    },
+    {
+     "type": "choose",
+     "ru": "Вчера́ сестра́ была́ ___.",
+     "options": [
+      "бо́лен",
+      "больна́",
+      "больны́"
+     ],
+     "answer": "больна́",
+     "en": "Yesterday my sister was ill."
+    },
+    {
+     "type": "choose",
+     "ru": "Э́ти ту́фли мне ___.",
+     "options": [
+      "мал",
+      "мала́",
+      "малы́"
+     ],
+     "answer": "малы́",
+     "en": "These shoes are too small for me."
+    },
+    {
+     "type": "choose",
+     "ru": "Пальто́ тебе́ ___.",
+     "options": [
+      "вели́к",
+      "велика́",
+      "велико́"
+     ],
+     "answer": "велико́",
+     "en": "The coat is too big for you."
+    },
+    {
+     "type": "choose",
+     "ru": "Вы ___? Мо́жно начина́ть?",
+     "options": [
+      "гото́в",
+      "гото́ва",
+      "гото́вы"
+     ],
+     "answer": "гото́вы",
+     "en": "Are you ready? Can we start?"
+    },
+    {
+     "type": "choose",
+     "ru": "Я ___, что он придёт.",
+     "options": [
+      "уве́рен",
+      "уве́ренный",
+      "уве́ренно"
+     ],
+     "answer": "уве́рен",
+     "en": "I'm sure he'll come."
+    },
+    {
+     "type": "choose",
+     "ru": "Они́ ___ результа́том.",
+     "options": [
+      "дово́лен",
+      "дово́льна",
+      "дово́льны"
+     ],
+     "answer": "дово́льны",
+     "en": "They are pleased with the result."
+    },
+    {
+     "type": "choose",
+     "ru": "Э́тот фильм ___.",
+     "options": [
+      "интере́сен",
+      "интере́сна",
+      "интере́сны"
+     ],
+     "answer": "интере́сен",
+     "en": "This film is interesting."
+    },
+    {
+     "type": "translate",
+     "en": "I'm busy today. (male)",
+     "answer": [
+      "Я сего́дня за́нят."
+     ],
+     "ru": "Я сего́дня за́нят."
+    },
+    {
+     "type": "translate",
+     "en": "She is right.",
+     "answer": [
+      "Она́ права́."
+     ],
+     "ru": "Она́ права́."
+    },
+    {
+     "type": "translate",
+     "en": "Are you free tomorrow? (вы)",
+     "answer": [
+      "Вы свобо́дны за́втра?"
+     ],
+     "ru": "Вы свобо́дны за́втра?"
+    },
+    {
+     "type": "translate",
+     "en": "Glad to see you! (male speaker)",
+     "answer": [
+      "Рад вас ви́деть!",
+      "Рад тебя́ ви́деть!",
+      "Я рад вас ви́деть!",
+      "Я рад тебя́ ви́деть!"
+     ],
+     "ru": "Рад вас ви́деть!"
+    }
+   ]
+  },
+  {
+   "id": "u28",
+   "title": "Comparatives and superlatives in full",
+   "level": "B1",
+   "basedOn": "Szczepanska ch.4; Fourman lessons 23, 26",
+   "explain": [
+    "Simple comparative: stem + -ее: быстре́е, интере́снее, тепле́е. One form for all genders; it stands after the noun or as the predicate.",
+    "Many stems change their last consonant and take -е: дорого́й → доро́же, просто́й → про́ще, гро́мкий → гро́мче, ти́хий → ти́ше.",
+    "Irregular: хоро́ший → лу́чше, плохо́й → ху́же, большо́й → бо́льше, ма́ленький → ме́ньше, высо́кий → вы́ше, далёкий → да́льше.",
+    "Than: чем + nominative (Он ста́рше, чем я) or the genitive without чем (Он ста́рше меня́).",
+    "Compound comparative: бо́лее / ме́нее + long adjective; needed before a noun and in all cases: бо́лее удо́бный стул, в бо́лее удо́бном ме́сте.",
+    "Superlative: са́мый + long adjective (са́мый интере́сный фильм), or comparative + всех / всего́ (Он бе́гает быстре́е всех).",
+    "Bookish superlative -ейший / -айший: важне́йший, интере́снейший, велича́йший; also наибо́лее + adjective.",
+    "Much: гора́здо, намно́го; a bit: чуть, немно́го, по- (побо́льше). As ... as possible: как мо́жно + comparative: как мо́жно скоре́е."
+   ],
+   "tables": [
+    {
+     "caption": "Comparatives",
+     "head": [
+      "Adjective",
+      "Comparative",
+      "Adjective",
+      "Comparative"
+     ],
+     "rows": [
+      [
+       "хоро́ший",
+       "лу́чше",
+       "плохо́й",
+       "ху́же"
+      ],
+      [
+       "большо́й",
+       "бо́льше",
+       "ма́ленький",
+       "ме́ньше"
+      ],
+      [
+       "дорого́й",
+       "доро́же",
+       "дешёвый",
+       "деше́вле"
+      ],
+      [
+       "просто́й",
+       "про́ще",
+       "лёгкий",
+       "ле́гче"
+      ],
+      [
+       "молодо́й",
+       "моло́же",
+       "ста́рый",
+       "ста́рше"
+      ],
+      [
+       "высо́кий",
+       "вы́ше",
+       "ни́зкий",
+       "ни́же"
+      ],
+      [
+       "бли́зкий",
+       "бли́же",
+       "далёкий",
+       "да́льше"
+      ],
+      [
+       "коро́ткий",
+       "коро́че",
+       "дли́нный",
+       "длинне́е"
+      ]
+     ]
+    },
+    {
+     "caption": "Superlative",
+     "head": [
+      "Type",
+      "Example",
+      "Note"
+     ],
+     "rows": [
+      [
+       "са́мый + adj.",
+       "са́мый высо́кий дом",
+       "neutral, all styles"
+      ],
+      [
+       "comparative + всех / всего́",
+       "Он рабо́тает бо́льше всех.",
+       "than everyone / everything"
+      ],
+      [
+       "-ейший / -айший",
+       "важне́йшая зада́ча",
+       "written, emphatic"
+      ],
+      [
+       "наибо́лее + adj.",
+       "наибо́лее ва́жный вопро́с",
+       "formal"
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "ru": "лу́чше",
+     "en": "better"
+    },
+    {
+     "ru": "ху́же",
+     "en": "worse"
+    },
+    {
+     "ru": "бо́льше",
+     "en": "bigger, more"
+    },
+    {
+     "ru": "ме́ньше",
+     "en": "smaller, less"
+    },
+    {
+     "ru": "ста́рше",
+     "en": "older"
+    },
+    {
+     "ru": "моло́же",
+     "en": "younger"
+    },
+    {
+     "ru": "доро́же",
+     "en": "more expensive"
+    },
+    {
+     "ru": "деше́вле",
+     "en": "cheaper"
+    },
+    {
+     "ru": "гора́здо",
+     "en": "much (+ comparative)"
+    },
+    {
+     "ru": "намно́го",
+     "en": "much (+ comparative)"
+    },
+    {
+     "ru": "чем",
+     "en": "than"
+    },
+    {
+     "ru": "са́мый",
+     "en": "the most"
+    },
+    {
+     "ru": "бо́лее",
+     "en": "more (formal)"
+    },
+    {
+     "ru": "ме́нее",
+     "en": "less"
+    },
+    {
+     "ru": "как мо́жно скоре́е",
+     "en": "as soon as possible"
+    }
+   ],
+   "drills": [
+    {
+     "type": "fill",
+     "ru": "Мой брат ___ меня́ на три го́да.",
+     "hint": "ста́рый",
+     "answer": [
+      "ста́рше"
+     ],
+     "en": "My brother is three years older than me."
+    },
+    {
+     "type": "fill",
+     "ru": "Сего́дня ___, чем вчера́.",
+     "hint": "тёплый",
+     "answer": [
+      "тепле́е"
+     ],
+     "en": "It's warmer today than yesterday."
+    },
+    {
+     "type": "fill",
+     "ru": "Э́тот телефо́н ___ того́.",
+     "hint": "дорого́й",
+     "answer": [
+      "доро́же"
+     ],
+     "en": "This phone is more expensive than that one."
+    },
+    {
+     "type": "fill",
+     "ru": "Говори́те, пожа́луйста, ___.",
+     "hint": "ти́хий",
+     "answer": [
+      "ти́ше"
+     ],
+     "en": "Please speak more quietly."
+    },
+    {
+     "type": "fill",
+     "ru": "Ле́том дни ___, чем зимо́й.",
+     "hint": "дли́нный",
+     "answer": [
+      "длинне́е"
+     ],
+     "en": "In summer the days are longer than in winter."
+    },
+    {
+     "type": "fill",
+     "ru": "Э́то ___ ва́жный вопро́с.",
+     "hint": "the most",
+     "answer": [
+      "са́мый"
+     ],
+     "en": "This is the most important question."
+    },
+    {
+     "type": "fill",
+     "ru": "Приходи́те как мо́жно ___.",
+     "hint": "ра́но",
+     "answer": [
+      "ра́ньше"
+     ],
+     "en": "Come as early as possible."
+    },
+    {
+     "type": "choose",
+     "ru": "Москва́ бо́льше ___.",
+     "options": [
+      "Петербу́рг",
+      "Петербу́рга",
+      "Петербу́ргом"
+     ],
+     "answer": "Петербу́рга",
+     "en": "Moscow is bigger than St Petersburg."
+    },
+    {
+     "type": "choose",
+     "ru": "Он поёт ___ всех.",
+     "options": [
+      "лу́чше",
+      "лу́чший",
+      "хоро́ший"
+     ],
+     "answer": "лу́чше",
+     "en": "He sings best of all."
+    },
+    {
+     "type": "choose",
+     "ru": "Э́та зада́ча ___ про́ще, чем ка́жется.",
+     "options": [
+      "гора́здо",
+      "о́чень",
+      "са́мый"
+     ],
+     "answer": "гора́здо",
+     "en": "This problem is much simpler than it looks."
+    },
+    {
+     "type": "choose",
+     "ru": "Нам нужна́ ___ дешёвая кварти́ра.",
+     "options": [
+      "бо́лее",
+      "деше́вле",
+      "бо́льше"
+     ],
+     "answer": "бо́лее",
+     "en": "We need a cheaper flat."
+    },
+    {
+     "type": "choose",
+     "ru": "Э́то ___ кни́га, кото́рую я чита́л.",
+     "options": [
+      "са́мая интере́сная",
+      "интере́снее",
+      "бо́лее интере́сно"
+     ],
+     "answer": "са́мая интере́сная",
+     "en": "This is the most interesting book I've read."
+    },
+    {
+     "type": "choose",
+     "ru": "Он ___ меня́.",
+     "options": [
+      "вы́ше",
+      "высо́кий",
+      "высоко́"
+     ],
+     "answer": "вы́ше",
+     "en": "He is taller than me."
+    },
+    {
+     "type": "choose",
+     "ru": "Пого́да ста́ла ___.",
+     "options": [
+      "ху́же",
+      "плохо́й",
+      "плоха́я"
+     ],
+     "answer": "ху́же",
+     "en": "The weather got worse."
+    },
+    {
+     "type": "translate",
+     "en": "She is younger than her sister.",
+     "answer": [
+      "Она́ моло́же сестры́.",
+      "Она́ моло́же, чем сестра́.",
+      "Она́ мла́дше сестры́.",
+      "Она́ мла́дше, чем сестра́.",
+      "Она́ моло́же свое́й сестры́.",
+      "Она́ мла́дше свое́й сестры́."
+     ],
+     "ru": "Она́ моло́же сестры́."
+    },
+    {
+     "type": "translate",
+     "en": "This is the best restaurant in the city.",
+     "answer": [
+      "Э́то лу́чший рестора́н в го́роде.",
+      "Э́то са́мый лу́чший рестора́н в го́роде.",
+      "Э́то са́мый хоро́ший рестора́н в го́роде."
+     ],
+     "ru": "Э́то лу́чший рестора́н в го́роде."
+    },
+    {
+     "type": "translate",
+     "en": "Much better!",
+     "answer": [
+      "Гора́здо лу́чше!",
+      "Намно́го лу́чше!"
+     ],
+     "ru": "Гора́здо лу́чше!"
+    }
+   ]
+  },
+  {
+   "id": "u29",
+   "title": "Time expressions",
+   "level": "B1",
+   "basedOn": "Szczepanska ch.12, ch.13; Potapova lessons 39, 46; Fourman lesson 36",
+   "explain": [
+    "Days: в + accusative: в сре́ду, в э́ту суббо́ту. Weeks: на + prepositional: на про́шлой неде́ле.",
+    "Months, years, centuries: в + prepositional: в ма́е, в 2025 году́, в девятна́дцатом ве́ке.",
+    "Dates: neuter ordinal + month in the genitive: Сего́дня пя́тое ма́я. On a date, both genitive: пя́того ма́я.",
+    "Parts of the day and seasons: instrumental, no preposition: у́тром, днём, ве́чером, но́чью; весно́й, ле́том, о́сенью, зимо́й.",
+    "Ago: accusative + наза́д (два го́да наза́д). In (from now): че́рез + acc. (че́рез неде́лю).",
+    "How long it lasted: accusative alone (Мы жда́ли час). Time taken to finish: за + acc. + perfective (Он сде́лал э́то за час). Planned stay: на + acc. (Она́ уе́хала на ме́сяц).",
+    "Regularly: по + dative plural: по понеде́льникам, по утра́м. Every: ка́ждый день, ка́ждую неде́лю.",
+    "From ... until: с + gen. до + gen. (с утра́ до ве́чера). By a deadline: к + dat. (к пя́тнице)."
+   ],
+   "tables": [
+    {
+     "caption": "When?",
+     "head": [
+      "Unit",
+      "Construction",
+      "Example"
+     ],
+     "rows": [
+      [
+       "day",
+       "в + acc.",
+       "в понеде́льник"
+      ],
+      [
+       "week",
+       "на + prep.",
+       "на сле́дующей неде́ле"
+      ],
+      [
+       "month",
+       "в + prep.",
+       "в январе́"
+      ],
+      [
+       "year",
+       "в + prep.",
+       "в про́шлом году́"
+      ],
+      [
+       "century",
+       "в + prep.",
+       "в девятна́дцатом ве́ке"
+      ],
+      [
+       "time of day, season",
+       "instrumental",
+       "ве́чером, зимо́й"
+      ],
+      [
+       "date",
+       "genitive",
+       "тре́тьего ию́ня"
+      ]
+     ]
+    },
+    {
+     "caption": "How long?",
+     "head": [
+      "Question",
+      "Construction",
+      "Example"
+     ],
+     "rows": [
+      [
+       "How long did it last?",
+       "acc., no preposition",
+       "Мы жда́ли час."
+      ],
+      [
+       "How long did it take?",
+       "за + acc.",
+       "Он сде́лал э́то за час."
+      ],
+      [
+       "For how long (planned)?",
+       "на + acc.",
+       "Она́ уе́хала на ме́сяц."
+      ],
+      [
+       "When (from now)?",
+       "че́рез + acc.",
+       "Я прие́ду че́рез час."
+      ],
+      [
+       "How long ago?",
+       "acc. + наза́д",
+       "год наза́д"
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "ru": "наза́д",
+     "en": "ago"
+    },
+    {
+     "ru": "че́рез",
+     "en": "in (time from now)"
+    },
+    {
+     "ru": "неде́ля",
+     "en": "week"
+    },
+    {
+     "ru": "ме́сяц",
+     "en": "month"
+    },
+    {
+     "ru": "век",
+     "en": "century"
+    },
+    {
+     "ru": "про́шлый",
+     "en": "last, past"
+    },
+    {
+     "ru": "сле́дующий",
+     "en": "next"
+    },
+    {
+     "ru": "ка́ждый",
+     "en": "every"
+    },
+    {
+     "ru": "по́лдень",
+     "en": "noon"
+    },
+    {
+     "ru": "по́лночь",
+     "en": "midnight"
+    },
+    {
+     "ru": "ве́чером",
+     "en": "in the evening"
+    },
+    {
+     "ru": "но́чью",
+     "en": "at night"
+    },
+    {
+     "ru": "зимо́й",
+     "en": "in winter"
+    },
+    {
+     "ru": "срок",
+     "en": "deadline, term"
+    }
+   ],
+   "drills": [
+    {
+     "type": "fill",
+     "ru": "Мы ви́делись в ___.",
+     "hint": "про́шлая суббо́та",
+     "answer": [
+      "про́шлую суббо́ту"
+     ],
+     "en": "We saw each other last Saturday."
+    },
+    {
+     "type": "fill",
+     "ru": "Я роди́лся в 1990 ___.",
+     "hint": "год",
+     "answer": [
+      "году́"
+     ],
+     "en": "I was born in 1990."
+    },
+    {
+     "type": "fill",
+     "ru": "Она́ прие́дет на ___ неде́ле.",
+     "hint": "сле́дующая",
+     "answer": [
+      "сле́дующей"
+     ],
+     "en": "She'll come next week."
+    },
+    {
+     "type": "fill",
+     "ru": "Магази́н рабо́тает с утра́ до ___.",
+     "hint": "ве́чер",
+     "answer": [
+      "ве́чера"
+     ],
+     "en": "The shop is open from morning till evening."
+    },
+    {
+     "type": "fill",
+     "ru": "Я прочита́л э́ту кни́гу ___ два дня.",
+     "hint": "in (time taken)",
+     "answer": [
+      "за"
+     ],
+     "en": "I read this book in two days."
+    },
+    {
+     "type": "fill",
+     "ru": "Он уе́хал в Берли́н ___ ме́сяц.",
+     "hint": "for (planned stay)",
+     "answer": [
+      "на"
+     ],
+     "en": "He has gone to Berlin for a month."
+    },
+    {
+     "type": "fill",
+     "ru": "Фильм начнётся ___ де́сять мину́т.",
+     "hint": "in (from now)",
+     "answer": [
+      "че́рез"
+     ],
+     "en": "The film starts in ten minutes."
+    },
+    {
+     "type": "fill",
+     "ru": "Сего́дня два́дцать ___ ма́я.",
+     "hint": "пя́тый",
+     "answer": [
+      "пя́тое"
+     ],
+     "en": "Today is the twenty-fifth of May."
+    },
+    {
+     "type": "fill",
+     "ru": "Я роди́лся тре́тьего ___.",
+     "hint": "ию́ль",
+     "answer": [
+      "ию́ля"
+     ],
+     "en": "I was born on the third of July."
+    },
+    {
+     "type": "choose",
+     "ru": "Мы занима́емся спо́ртом ___ сре́дам.",
+     "options": [
+      "по",
+      "в",
+      "на"
+     ],
+     "answer": "по",
+     "en": "We do sport on Wednesdays."
+    },
+    {
+     "type": "choose",
+     "ru": "Мы жда́ли тебя́ ___.",
+     "options": [
+      "весь ве́чер",
+      "всем ве́чером",
+      "на весь ве́чер"
+     ],
+     "answer": "весь ве́чер",
+     "en": "We waited for you all evening."
+    },
+    {
+     "type": "choose",
+     "ru": "Отчёт ну́жно сдать ___ пя́тнице.",
+     "options": [
+      "к",
+      "в",
+      "по"
+     ],
+     "answer": "к",
+     "en": "The report must be handed in by Friday."
+    },
+    {
+     "type": "choose",
+     "ru": "Э́то бы́ло три го́да ___.",
+     "options": [
+      "наза́д",
+      "че́рез",
+      "по́сле"
+     ],
+     "answer": "наза́д",
+     "en": "That was three years ago."
+    },
+    {
+     "type": "choose",
+     "ru": "___ здесь о́чень хо́лодно.",
+     "options": [
+      "Зимо́й",
+      "В зи́му",
+      "На зиме́"
+     ],
+     "answer": "Зимо́й",
+     "en": "It's very cold here in winter."
+    },
+    {
+     "type": "choose",
+     "ru": "Пу́шкин жил в девятна́дцатом ___.",
+     "options": [
+      "ве́ке",
+      "ве́ка",
+      "век"
+     ],
+     "answer": "ве́ке",
+     "en": "Pushkin lived in the nineteenth century."
+    },
+    {
+     "type": "translate",
+     "en": "A week ago.",
+     "answer": [
+      "Неде́лю наза́д."
+     ],
+     "ru": "Неде́лю наза́д."
+    },
+    {
+     "type": "translate",
+     "en": "I'll call you in an hour. (ты)",
+     "answer": [
+      "Я позвоню́ тебе́ че́рез час.",
+      "Позвоню́ тебе́ че́рез час."
+     ],
+     "ru": "Я позвоню́ тебе́ че́рез час."
+    },
+    {
+     "type": "translate",
+     "en": "On Mondays I work at home.",
+     "answer": [
+      "По понеде́льникам я рабо́таю до́ма."
+     ],
+     "ru": "По понеде́льникам я рабо́таю до́ма."
+    }
+   ]
+  },
+  {
+   "id": "u30",
+   "title": "Indefinite and negative pronouns",
+   "level": "B1",
+   "basedOn": "general B1–B2 syllabus; Fourman lesson 27 (pronouns)",
+   "explain": [
+    "-то = some, a particular one the speaker can't or won't name: Кто́-то звони́л. Он что́-то сказа́л.",
+    "-нибудь = any, no particular one; used in questions, requests, the future and repeated actions: Ты что́-нибудь ел? Купи́ что́-нибудь.",
+    "ко́е- = something specific the speaker knows but isn't naming yet: Мне на́до тебе́ ко́е-что сказа́ть. With a preposition it splits: ко́е с кем.",
+    "ни- + не = no one, nothing, never. Double negation is normal: Никто́ не звони́л. Я ничего́ не ви́жу. Он никогда́ не опа́здывает.",
+    "A preposition goes between ни and the pronoun: ни о чём, ни с кем, ни у кого́.",
+    "Stressed не́- + infinitive = there is no one / nothing to ...: Не́кому позвони́ть. Мне не́чего де́лать. Also не́когда (no time), не́где, не́куда.",
+    "With не́- the person is in the dative: Ему́ не́куда идти́. Past and future: Не́кого бы́ло спроси́ть. Не́чего бу́дет есть.",
+    "With a preposition, не- also splits and keeps the stress: не с кем поговори́ть, не о чем говори́ть."
+   ],
+   "tables": [
+    {
+     "caption": "Pronoun series",
+     "head": [
+      "",
+      "-то",
+      "-нибудь",
+      "ни- (+ не)",
+      "не́- + infinitive"
+     ],
+     "rows": [
+      [
+       "кто",
+       "кто́-то",
+       "кто́-нибудь",
+       "никто́",
+       "не́кого"
+      ],
+      [
+       "что",
+       "что́-то",
+       "что́-нибудь",
+       "ничто́ / ничего́",
+       "не́чего"
+      ],
+      [
+       "где",
+       "где́-то",
+       "где́-нибудь",
+       "нигде́",
+       "не́где"
+      ],
+      [
+       "куда́",
+       "куда́-то",
+       "куда́-нибудь",
+       "никуда́",
+       "не́куда"
+      ],
+      [
+       "когда́",
+       "когда́-то",
+       "когда́-нибудь",
+       "никогда́",
+       "не́когда"
+      ],
+      [
+       "како́й",
+       "како́й-то",
+       "како́й-нибудь",
+       "никако́й",
+       "—"
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "ru": "кто́-то",
+     "en": "someone"
+    },
+    {
+     "ru": "что́-то",
+     "en": "something"
+    },
+    {
+     "ru": "кто́-нибудь",
+     "en": "anyone"
+    },
+    {
+     "ru": "что́-нибудь",
+     "en": "anything"
+    },
+    {
+     "ru": "ко́е-что",
+     "en": "something (specific)"
+    },
+    {
+     "ru": "никто́",
+     "en": "nobody"
+    },
+    {
+     "ru": "ничего́",
+     "en": "nothing"
+    },
+    {
+     "ru": "никогда́",
+     "en": "never"
+    },
+    {
+     "ru": "нигде́",
+     "en": "nowhere"
+    },
+    {
+     "ru": "не́кого",
+     "en": "there's no one (to)"
+    },
+    {
+     "ru": "не́чего",
+     "en": "there's nothing (to)"
+    },
+    {
+     "ru": "не́когда",
+     "en": "there's no time (to)"
+    },
+    {
+     "ru": "когда́-нибудь",
+     "en": "ever, some day"
+    },
+    {
+     "ru": "где́-то",
+     "en": "somewhere"
+    }
+   ],
+   "drills": [
+    {
+     "type": "fill",
+     "ru": "Тебе́ ___ звони́л. Я не зна́ю кто.",
+     "hint": "someone",
+     "answer": [
+      "кто́-то"
+     ],
+     "en": "Someone phoned you. I don't know who."
+    },
+    {
+     "type": "fill",
+     "ru": "Ты ___ был в Пари́же?",
+     "hint": "ever",
+     "answer": [
+      "когда́-нибудь"
+     ],
+     "en": "Have you ever been to Paris?"
+    },
+    {
+     "type": "fill",
+     "ru": "Купи́ ___ на у́жин.",
+     "hint": "anything",
+     "answer": [
+      "что́-нибудь"
+     ],
+     "en": "Buy something for dinner."
+    },
+    {
+     "type": "fill",
+     "ru": "Я ___ не по́нял.",
+     "hint": "nothing",
+     "answer": [
+      "ничего́"
+     ],
+     "en": "I didn't understand anything."
+    },
+    {
+     "type": "fill",
+     "ru": "Он ___ не опа́здывает.",
+     "hint": "never",
+     "answer": [
+      "никогда́"
+     ],
+     "en": "He is never late."
+    },
+    {
+     "type": "fill",
+     "ru": "Мне ___ пойти́ в суббо́ту.",
+     "hint": "nowhere (to)",
+     "answer": [
+      "не́куда"
+     ],
+     "en": "I have nowhere to go on Saturday."
+    },
+    {
+     "type": "fill",
+     "ru": "Нам ___ бы́ло спроси́ть.",
+     "hint": "no one (to ask)",
+     "answer": [
+      "не́кого"
+     ],
+     "en": "There was no one for us to ask."
+    },
+    {
+     "type": "choose",
+     "ru": "Вчера́ ___ звони́л тебе́.",
+     "options": [
+      "кто́-то",
+      "кто́-нибудь",
+      "никто́"
+     ],
+     "answer": "кто́-то",
+     "en": "Someone phoned you yesterday."
+    },
+    {
+     "type": "choose",
+     "ru": "Вы ___ е́ли икру́?",
+     "options": [
+      "когда́-то",
+      "когда́-нибудь",
+      "никогда́"
+     ],
+     "answer": "когда́-нибудь",
+     "en": "Have you ever eaten caviar?"
+    },
+    {
+     "type": "choose",
+     "ru": "Я хочу́ тебе́ ___ показа́ть.",
+     "options": [
+      "ко́е-что",
+      "что́-нибудь",
+      "ничего́"
+     ],
+     "answer": "ко́е-что",
+     "en": "There's something I want to show you."
+    },
+    {
+     "type": "choose",
+     "ru": "Я ни ___ не говори́л об э́том.",
+     "options": [
+      "с кем",
+      "кем",
+      "с нике́м"
+     ],
+     "answer": "с кем",
+     "en": "I didn't talk to anyone about it."
+    },
+    {
+     "type": "choose",
+     "ru": "Мне ___ де́лать.",
+     "options": [
+      "не́чего",
+      "ничего́",
+      "что́-то"
+     ],
+     "answer": "не́чего",
+     "en": "I have nothing to do."
+    },
+    {
+     "type": "choose",
+     "ru": "Я ___ не ви́дел.",
+     "options": [
+      "никого́",
+      "не́кого",
+      "кого́-то"
+     ],
+     "answer": "никого́",
+     "en": "I didn't see anyone."
+    },
+    {
+     "type": "translate",
+     "en": "Someone is knocking.",
+     "answer": [
+      "Кто́-то стучи́т.",
+      "Кто́-то стучи́тся."
+     ],
+     "ru": "Кто́-то стучи́т."
+    },
+    {
+     "type": "translate",
+     "en": "Nobody knows.",
+     "answer": [
+      "Никто́ не зна́ет."
+     ],
+     "ru": "Никто́ не зна́ет."
+    },
+    {
+     "type": "translate",
+     "en": "I have nothing to say.",
+     "answer": [
+      "Мне не́чего сказа́ть.",
+      "Мне не́чего говори́ть."
+     ],
+     "ru": "Мне не́чего сказа́ть."
+    },
+    {
+     "type": "translate",
+     "en": "Let's go somewhere. (ты)",
+     "answer": [
+      "Пойдём куда́-нибудь.",
+      "Дава́й пойдём куда́-нибудь.",
+      "Пое́хали куда́-нибудь.",
+      "Дава́й пое́дем куда́-нибудь.",
+      "Пошли́ куда́-нибудь."
+     ],
+     "ru": "Пойдём куда́-нибудь."
+    }
+   ]
+  },
+  {
+   "id": "u31",
+   "title": "Relative clauses: кото́рый, чей, кто, что",
+   "level": "B1",
+   "basedOn": "Szczepanska ch.4 (кото'рый); Fourman lesson 27 (чей)",
+   "explain": [
+    "кото́рый (who, which, that) takes gender and number from the noun it refers to, but its case from its job in its own clause.",
+    "Дом, кото́рый я купи́л (acc.); де́вушка, кото́рую я ви́дел (acc.); друг, кото́рому я звони́л (dat.).",
+    "A preposition goes in front of it: го́род, в кото́ром я живу́; лю́ди, с кото́рыми я рабо́таю.",
+    "Whose in a relative clause: кото́рого / кото́рой / кото́рых after the owned noun: писа́тель, кни́гу кото́рого я чита́ю.",
+    "чей (whose?) agrees with the thing owned: Чей э́то телефо́н? Чья су́мка? Чьё пальто́? Чьи ключи́?",
+    "тот, кто (the one who) and то, что (what, the thing that): each word takes the case its own clause needs: Я ду́маю о том, что ты сказа́л.",
+    "кто takes a singular verb even after те or все: Все, кто пришёл, получи́ли пода́рки.",
+    "A relative clause is closed off by commas on both sides: Кни́га, кото́рую ты дал, о́чень интере́сная."
+   ],
+   "tables": [
+    {
+     "caption": "кото́рый",
+     "head": [
+      "Case",
+      "m / n",
+      "f",
+      "pl"
+     ],
+     "rows": [
+      [
+       "Nom.",
+       "кото́рый / кото́рое",
+       "кото́рая",
+       "кото́рые"
+      ],
+      [
+       "Acc.",
+       "= nom. or gen. (anim. m)",
+       "кото́рую",
+       "= nom. or gen. (anim.)"
+      ],
+      [
+       "Gen.",
+       "кото́рого",
+       "кото́рой",
+       "кото́рых"
+      ],
+      [
+       "Dat.",
+       "кото́рому",
+       "кото́рой",
+       "кото́рым"
+      ],
+      [
+       "Instr.",
+       "кото́рым",
+       "кото́рой",
+       "кото́рыми"
+      ],
+      [
+       "Prep.",
+       "кото́ром",
+       "кото́рой",
+       "кото́рых"
+      ]
+     ]
+    },
+    {
+     "caption": "чей",
+     "head": [
+      "m",
+      "f",
+      "n",
+      "pl"
+     ],
+     "rows": [
+      [
+       "чей",
+       "чья",
+       "чьё",
+       "чьи"
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "ru": "кото́рый",
+     "en": "who, which, that"
+    },
+    {
+     "ru": "чей",
+     "en": "whose"
+    },
+    {
+     "ru": "тот, кто",
+     "en": "the one who"
+    },
+    {
+     "ru": "то, что",
+     "en": "what, that which"
+    },
+    {
+     "ru": "все, кто",
+     "en": "everyone who"
+    },
+    {
+     "ru": "писа́тель",
+     "en": "writer"
+    },
+    {
+     "ru": "сосе́д",
+     "en": "neighbour"
+    },
+    {
+     "ru": "колле́га",
+     "en": "colleague"
+    },
+    {
+     "ru": "расска́зывать",
+     "en": "to tell"
+    },
+    {
+     "ru": "ве́рить",
+     "en": "to believe"
+    },
+    {
+     "ru": "подру́га",
+     "en": "friend (female)"
+    },
+    {
+     "ru": "дере́вня",
+     "en": "village"
+    }
+   ],
+   "drills": [
+    {
+     "type": "fill",
+     "ru": "Э́то друг, ___ я вчера́ звони́л.",
+     "hint": "кото́рый",
+     "answer": [
+      "кото́рому"
+     ],
+     "en": "This is the friend I phoned yesterday."
+    },
+    {
+     "type": "fill",
+     "ru": "Кни́га, ___ ты мне дал, о́чень интере́сная.",
+     "hint": "кото́рый",
+     "answer": [
+      "кото́рую"
+     ],
+     "en": "The book you gave me is very interesting."
+    },
+    {
+     "type": "fill",
+     "ru": "Дере́вня, в ___ я роди́лся, о́чень ма́ленькая.",
+     "hint": "кото́рый",
+     "answer": [
+      "кото́рой"
+     ],
+     "en": "The village where I was born is very small."
+    },
+    {
+     "type": "fill",
+     "ru": "Лю́ди, с ___ я рабо́таю, о́чень до́брые.",
+     "hint": "кото́рый",
+     "answer": [
+      "кото́рыми"
+     ],
+     "en": "The people I work with are very kind."
+    },
+    {
+     "type": "fill",
+     "ru": "Я зна́ю де́вушку, ___ живёт в э́том до́ме.",
+     "hint": "кото́рый",
+     "answer": [
+      "кото́рая"
+     ],
+     "en": "I know a girl who lives in this building."
+    },
+    {
+     "type": "fill",
+     "ru": "Э́то писа́тель, кни́ги ___ я люблю́.",
+     "hint": "кото́рый (whose)",
+     "answer": [
+      "кото́рого"
+     ],
+     "en": "This is the writer whose books I love."
+    },
+    {
+     "type": "fill",
+     "ru": "___ э́то су́мка?",
+     "hint": "чей",
+     "answer": [
+      "Чья"
+     ],
+     "en": "Whose bag is this?"
+    },
+    {
+     "type": "fill",
+     "ru": "___ э́то ключи́?",
+     "hint": "чей",
+     "answer": [
+      "Чьи"
+     ],
+     "en": "Whose keys are these?"
+    },
+    {
+     "type": "choose",
+     "ru": "Я ду́маю о ___, что ты сказа́л.",
+     "options": [
+      "то",
+      "том",
+      "тем"
+     ],
+     "answer": "том",
+     "en": "I'm thinking about what you said."
+    },
+    {
+     "type": "choose",
+     "ru": "Он гото́в к ___, что бу́дет тру́дно.",
+     "options": [
+      "тому́",
+      "то",
+      "том"
+     ],
+     "answer": "тому́",
+     "en": "He is ready for it to be difficult."
+    },
+    {
+     "type": "choose",
+     "ru": "___, кто опозда́л, пусть подожду́т.",
+     "options": [
+      "Те",
+      "Тот",
+      "Тем"
+     ],
+     "answer": "Те",
+     "en": "Those who are late should wait."
+    },
+    {
+     "type": "choose",
+     "ru": "Колле́га, ___ я тебе́ расска́зывал, прие́хал.",
+     "options": [
+      "о кото́ром",
+      "кото́рый",
+      "кото́рого"
+     ],
+     "answer": "о кото́ром",
+     "en": "The colleague I told you about has arrived."
+    },
+    {
+     "type": "choose",
+     "ru": "Я ве́рю ___, кто говори́т пра́вду.",
+     "options": [
+      "тем",
+      "тех",
+      "те"
+     ],
+     "answer": "тем",
+     "en": "I believe those who tell the truth."
+    },
+    {
+     "type": "translate",
+     "en": "The house where we live is old.",
+     "answer": [
+      "Дом, в кото́ром мы живём, ста́рый.",
+      "Дом, где мы живём, ста́рый."
+     ],
+     "ru": "Дом, в кото́ром мы живём, ста́рый."
+    },
+    {
+     "type": "translate",
+     "en": "Whose coat is this?",
+     "answer": [
+      "Чьё э́то пальто́?"
+     ],
+     "ru": "Чьё э́то пальто́?"
+    },
+    {
+     "type": "translate",
+     "en": "This is the woman whose son works with me.",
+     "answer": [
+      "Э́то же́нщина, сын кото́рой рабо́тает со мной.",
+      "Э́то та же́нщина, сын кото́рой рабо́тает со мной.",
+      "Э́то же́нщина, чей сын рабо́тает со мной."
+     ],
+     "ru": "Э́то же́нщина, сын кото́рой рабо́тает со мной."
+    },
+    {
+     "type": "translate",
+     "en": "I know what you want. (ты)",
+     "answer": [
+      "Я зна́ю, что ты хо́чешь.",
+      "Я зна́ю, чего́ ты хо́чешь."
+     ],
+     "ru": "Я зна́ю, что ты хо́чешь."
+    }
+   ]
+  },
+  {
+   "id": "u32",
+   "title": "что and что́бы: wishes and purpose",
+   "level": "B1",
+   "basedOn": "Szczepanska ch.10 (extended); general B1 syllabus",
+   "explain": [
+    "что (that) reports a fact: Он сказа́л, что прие́дет. Я зна́ю, что ты прав.",
+    "что́бы (so that, in order to) expresses a purpose or a wish.",
+    "Same subject: что́бы + infinitive: Я пришёл, что́бы помо́чь. After verbs of motion что́бы is often left out: Я пришёл помо́чь.",
+    "Different subject: что́бы + past tense, whatever the time: Я хочу́, что́бы ты пришёл. Ма́ма проси́ла, что́бы мы не опа́здывали.",
+    "Verbs and words of wanting, asking and needing take что́бы: хоте́ть, проси́ть, тре́бовать, сове́товать; ва́жно, ну́жно, на́до, что́бы ...",
+    "Compare: Он сказа́л, что я пришёл (a statement) — Он сказа́л, что́бы я пришёл (an instruction: he told me to come).",
+    "Purpose with a noun: для + genitive (для рабо́ты); with a verb: что́бы (что́бы рабо́тать).",
+    "Longer forms: для того́ что́бы (in order to, more formal); вме́сто того́ что́бы (instead of): Вме́сто того́ что́бы спать, он игра́л."
+   ],
+   "tables": [
+    {
+     "caption": "что or что́бы",
+     "head": [
+      "Meaning",
+      "Pattern",
+      "Example"
+     ],
+     "rows": [
+      [
+       "fact",
+       "что + any tense",
+       "Я зна́ю, что он до́ма."
+      ],
+      [
+       "purpose, same subject",
+       "что́бы + infinitive",
+       "Я учу́ язы́к, что́бы рабо́тать в Росси́и."
+      ],
+      [
+       "wish, different subject",
+       "что́бы + past",
+       "Я хочу́, что́бы ты оста́лся."
+      ],
+      [
+       "instruction",
+       "сказа́ть, что́бы + past",
+       "Он сказа́л, что́бы мы подожда́ли."
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "ru": "что́бы",
+     "en": "so that, in order to"
+    },
+    {
+     "ru": "для того́ что́бы",
+     "en": "in order to"
+    },
+    {
+     "ru": "вме́сто того́ что́бы",
+     "en": "instead of"
+    },
+    {
+     "ru": "проси́ть",
+     "en": "to ask (for)"
+    },
+    {
+     "ru": "попроси́ть",
+     "en": "to ask (pf.)"
+    },
+    {
+     "ru": "тре́бовать",
+     "en": "to demand"
+    },
+    {
+     "ru": "сове́товать",
+     "en": "to advise"
+    },
+    {
+     "ru": "ва́жно",
+     "en": "it's important"
+    },
+    {
+     "ru": "оста́ться",
+     "en": "to stay"
+    },
+    {
+     "ru": "помо́чь",
+     "en": "to help (pf.)"
+    },
+    {
+     "ru": "объясни́ть",
+     "en": "to explain"
+    },
+    {
+     "ru": "зараба́тывать",
+     "en": "to earn"
+    }
+   ],
+   "drills": [
+    {
+     "type": "fill",
+     "ru": "Я хочу́, что́бы ты ___ со мной.",
+     "hint": "пойти́",
+     "answer": [
+      "пошёл",
+      "пошла́"
+     ],
+     "en": "I want you to come with me."
+    },
+    {
+     "type": "fill",
+     "ru": "Он сказа́л, что ___ в семь.",
+     "hint": "прийти́ (future)",
+     "answer": [
+      "придёт"
+     ],
+     "en": "He said he would come at seven."
+    },
+    {
+     "type": "fill",
+     "ru": "Учи́тель попроси́л, что́бы мы ___ текст.",
+     "hint": "прочита́ть",
+     "answer": [
+      "прочита́ли"
+     ],
+     "en": "The teacher asked us to read the text."
+    },
+    {
+     "type": "fill",
+     "ru": "Ва́жно, что́бы все ___ пра́вила.",
+     "hint": "знать",
+     "answer": [
+      "зна́ли"
+     ],
+     "en": "It's important that everyone knows the rules."
+    },
+    {
+     "type": "fill",
+     "ru": "Врач посове́товал, что́бы он ___ бо́льше.",
+     "hint": "отдыха́ть",
+     "answer": [
+      "отдыха́л"
+     ],
+     "en": "The doctor advised him to rest more."
+    },
+    {
+     "type": "choose",
+     "ru": "Я зна́ю, ___ он прав.",
+     "options": [
+      "что",
+      "что́бы"
+     ],
+     "answer": "что",
+     "en": "I know that he is right."
+    },
+    {
+     "type": "choose",
+     "ru": "Она́ хо́чет, ___ мы прие́хали.",
+     "options": [
+      "что",
+      "что́бы"
+     ],
+     "answer": "что́бы",
+     "en": "She wants us to come."
+    },
+    {
+     "type": "choose",
+     "ru": "Скажи́ ему́, ___ он позвони́л мне.",
+     "options": [
+      "что",
+      "что́бы"
+     ],
+     "answer": "что́бы",
+     "en": "Tell him to ring me."
+    },
+    {
+     "type": "choose",
+     "ru": "Скажи́ ему́, ___ я позвоню́ ве́чером.",
+     "options": [
+      "что",
+      "что́бы"
+     ],
+     "answer": "что",
+     "en": "Tell him I'll ring in the evening."
+    },
+    {
+     "type": "choose",
+     "ru": "Я хочу́, что́бы ты ___.",
+     "options": [
+      "оста́лся",
+      "оста́нешься",
+      "оста́ться"
+     ],
+     "answer": "оста́лся",
+     "en": "I want you to stay."
+    },
+    {
+     "type": "choose",
+     "ru": "Мы рабо́таем, что́бы ___ де́ньги.",
+     "options": [
+      "зараба́тывать",
+      "зараба́тывали",
+      "зараба́тываем"
+     ],
+     "answer": "зараба́тывать",
+     "en": "We work in order to earn money."
+    },
+    {
+     "type": "choose",
+     "ru": "Он купи́л кни́гу ___ сы́на.",
+     "options": [
+      "для",
+      "что́бы",
+      "что"
+     ],
+     "answer": "для",
+     "en": "He bought the book for his son."
+    },
+    {
+     "type": "choose",
+     "ru": "Вме́сто того́ что́бы ___, он смотре́л телеви́зор.",
+     "options": [
+      "занима́ться",
+      "занима́лся",
+      "занима́ется"
+     ],
+     "answer": "занима́ться",
+     "en": "Instead of studying, he watched TV."
+    },
+    {
+     "type": "translate",
+     "en": "I want you to know the truth. (ты)",
+     "answer": [
+      "Я хочу́, что́бы ты знал пра́вду.",
+      "Я хочу́, что́бы ты зна́ла пра́вду."
+     ],
+     "ru": "Я хочу́, что́бы ты знал пра́вду."
+    },
+    {
+     "type": "translate",
+     "en": "She asked me to wait.",
+     "answer": [
+      "Она́ попроси́ла, что́бы я подожда́л.",
+      "Она́ попроси́ла, что́бы я подождала́.",
+      "Она́ попроси́ла меня́ подожда́ть.",
+      "Она́ проси́ла меня́ подожда́ть.",
+      "Она́ проси́ла, что́бы я подожда́л.",
+      "Она́ проси́ла, что́бы я подождала́."
+     ],
+     "ru": "Она́ попроси́ла, что́бы я подожда́л."
+    },
+    {
+     "type": "translate",
+     "en": "I'm learning Russian in order to read Tolstoy.",
+     "answer": [
+      "Я учу́ ру́сский, что́бы чита́ть Толсто́го.",
+      "Я учу́ ру́сский язы́к, что́бы чита́ть Толсто́го.",
+      "Я изуча́ю ру́сский, что́бы чита́ть Толсто́го.",
+      "Я изуча́ю ру́сский язы́к, что́бы чита́ть Толсто́го."
+     ],
+     "ru": "Я учу́ ру́сский, что́бы чита́ть Толсто́го."
+    }
+   ]
+  },
+  {
+   "id": "u33",
+   "title": "Prefixed verbs of motion: all prefixes",
+   "level": "B2",
+   "basedOn": "Szczepanska ch.15 (extended); Fourman lessons 32, 33",
+   "explain": [
+    "A prefix adds direction. On the one-way verb it makes a perfective (прийти́, прилете́ть); on the multidirectional verb, the matching imperfective (приходи́ть, прилета́ть).",
+    "Stem changes: идти́ → -йти (прийти́, войти́); е́здить → -езжа́ть (приезжа́ть); пла́вать → -плыва́ть (переплыва́ть); бе́гать → -бега́ть (убега́ть).",
+    "Before е and й the prefix takes ъ or о: въе́хать, объе́хать, подъе́хать, съе́здить; войти́, подойти́, обойти́, сойти́.",
+    "до- (as far as, до + gen.), за- (drop in, к + dat.), об(о)- (go round, + acc.), от(о)- (move away, от + gen.), про- (past, through: ми́мо + gen., че́рез + acc.), с(о)- (down, off: с + gen.).",
+    "раз(о)- ... -ся = disperse (разойти́сь); с(о)- ... -ся = gather (сойти́сь, съе́хаться).",
+    "с- + multidirectional verb = one round trip (perfective): Я съе́здил в Ки́ев (went and came back). Don't confuse with съезжа́ть (to move out, drive down).",
+    "по- + one-way verb = set off (perfective): пошёл, пое́хал, побежа́л. по- + multidirectional = for a while: походи́ть, побе́гать.",
+    "Prepositions mirror each other: в / на + acc. ↔ из / с + gen.; к + dat. ↔ от + gen."
+   ],
+   "tables": [
+    {
+     "caption": "Prefixes of motion",
+     "head": [
+      "Prefix",
+      "Meaning",
+      "Example",
+      "Preposition"
+     ],
+     "rows": [
+      [
+       "в(о)-",
+       "into",
+       "войти́ в дом",
+       "в / на + acc."
+      ],
+      [
+       "вы-",
+       "out of",
+       "вы́йти из до́ма",
+       "из / с + gen."
+      ],
+      [
+       "при-",
+       "arrive",
+       "прие́хать в Москву́",
+       "в / на + acc., к + dat."
+      ],
+      [
+       "у-",
+       "leave",
+       "уйти́ с рабо́ты",
+       "из / с / от + gen."
+      ],
+      [
+       "под(о)-",
+       "approach",
+       "подойти́ к окну́",
+       "к + dat."
+      ],
+      [
+       "от(о)-",
+       "move away",
+       "отойти́ от окна́",
+       "от + gen."
+      ],
+      [
+       "до-",
+       "reach",
+       "дойти́ до угла́",
+       "до + gen."
+      ],
+      [
+       "за-",
+       "drop in",
+       "зайти́ к дру́гу",
+       "к + dat., в / на + acc."
+      ],
+      [
+       "пере-",
+       "cross; move house",
+       "перейти́ у́лицу",
+       "че́рез + acc. or acc."
+      ],
+      [
+       "про-",
+       "past, through",
+       "пройти́ ми́мо шко́лы",
+       "ми́мо + gen., че́рез + acc."
+      ],
+      [
+       "об(о)-",
+       "go round",
+       "обойти́ лу́жу",
+       "acc., вокру́г + gen."
+      ],
+      [
+       "с(о)-",
+       "down, off",
+       "сойти́ с по́езда",
+       "с + gen."
+      ],
+      [
+       "вз(о)- / вс-",
+       "up",
+       "взлете́ть",
+       "—"
+      ],
+      [
+       "раз- ... -ся / с- ... -ся",
+       "disperse / gather",
+       "разойти́сь / сойти́сь",
+       "—"
+      ]
+     ]
+    },
+    {
+     "caption": "Aspect pairs",
+     "head": [
+      "Imperfective",
+      "Perfective",
+      "Imperfective",
+      "Perfective"
+     ],
+     "rows": [
+      [
+       "приходи́ть",
+       "прийти́",
+       "приезжа́ть",
+       "прие́хать"
+      ],
+      [
+       "выходи́ть",
+       "вы́йти",
+       "выезжа́ть",
+       "вы́ехать"
+      ],
+      [
+       "подходи́ть",
+       "подойти́",
+       "подъезжа́ть",
+       "подъе́хать"
+      ],
+      [
+       "переплыва́ть",
+       "переплы́ть",
+       "убега́ть",
+       "убежа́ть"
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "ru": "дойти́",
+     "en": "to reach (on foot)"
+    },
+    {
+     "ru": "зайти́",
+     "en": "to drop in"
+    },
+    {
+     "ru": "обойти́",
+     "en": "to go round"
+    },
+    {
+     "ru": "отойти́",
+     "en": "to step away"
+    },
+    {
+     "ru": "пройти́",
+     "en": "to pass, go through"
+    },
+    {
+     "ru": "сойти́",
+     "en": "to get off"
+    },
+    {
+     "ru": "съе́здить",
+     "en": "to make a trip (there and back)"
+    },
+    {
+     "ru": "разойти́сь",
+     "en": "to disperse"
+    },
+    {
+     "ru": "перее́хать",
+     "en": "to move (house)"
+    },
+    {
+     "ru": "взлете́ть",
+     "en": "to take off"
+    },
+    {
+     "ru": "ми́мо",
+     "en": "past"
+    },
+    {
+     "ru": "вокру́г",
+     "en": "around"
+    },
+    {
+     "ru": "у́гол",
+     "en": "corner"
+    },
+    {
+     "ru": "остано́вка",
+     "en": "stop (bus, tram)"
+    },
+    {
+     "ru": "я́ма",
+     "en": "pothole, pit"
+    }
+   ],
+   "drills": [
+    {
+     "type": "fill",
+     "ru": "Мы ___ до угла́ и поверну́ли напра́во.",
+     "hint": "дойти́ (past)",
+     "answer": [
+      "дошли́"
+     ],
+     "en": "We walked as far as the corner and turned right."
+    },
+    {
+     "type": "fill",
+     "ru": "По доро́ге домо́й я ___ в апте́ку.",
+     "hint": "зайти́ (past)",
+     "answer": [
+      "зашёл",
+      "зашла́"
+     ],
+     "en": "On the way home I dropped into the chemist's."
+    },
+    {
+     "type": "fill",
+     "ru": "Не ___ от меня́, пожа́луйста. (ты)",
+     "hint": "отходи́ть",
+     "answer": [
+      "отходи́"
+     ],
+     "en": "Please don't move away from me."
+    },
+    {
+     "type": "fill",
+     "ru": "Самолёт ___ в шесть утра́.",
+     "hint": "взлете́ть (past)",
+     "answer": [
+      "взлете́л"
+     ],
+     "en": "The plane took off at six in the morning."
+    },
+    {
+     "type": "fill",
+     "ru": "На сле́дующей остано́вке нам ну́жно ___.",
+     "hint": "вы́йти / сойти́",
+     "answer": [
+      "вы́йти",
+      "сойти́"
+     ],
+     "en": "We need to get off at the next stop."
+    },
+    {
+     "type": "fill",
+     "ru": "Мы ___ ми́мо музе́я.",
+     "hint": "пройти́ (past)",
+     "answer": [
+      "прошли́"
+     ],
+     "en": "We walked past the museum."
+    },
+    {
+     "type": "fill",
+     "ru": "В про́шлом году́ мы ___ в но́вую кварти́ру.",
+     "hint": "перее́хать (past)",
+     "answer": [
+      "перее́хали"
+     ],
+     "en": "Last year we moved into a new flat."
+    },
+    {
+     "type": "choose",
+     "ru": "Маши́на ___ я́му.",
+     "options": [
+      "объе́хала",
+      "въе́хала",
+      "уе́хала"
+     ],
+     "answer": "объе́хала",
+     "en": "The car drove round the pothole."
+    },
+    {
+     "type": "choose",
+     "ru": "Го́сти ___ по́здно ве́чером.",
+     "options": [
+      "разошли́сь",
+      "сошли́",
+      "обошли́"
+     ],
+     "answer": "разошли́сь",
+     "en": "The guests went home late in the evening."
+    },
+    {
+     "type": "choose",
+     "ru": "Я ___ в Петербу́рг на выходны́е. Тепе́рь я сно́ва до́ма.",
+     "options": [
+      "съе́здил",
+      "съезжа́л",
+      "уе́хал"
+     ],
+     "answer": "съе́здил",
+     "en": "I went to St Petersburg for the weekend. Now I'm home again."
+    },
+    {
+     "type": "choose",
+     "ru": "Ка́ждое у́тро он ___ из до́ма в во́семь.",
+     "options": [
+      "выхо́дит",
+      "вы́йдет",
+      "вы́шел"
+     ],
+     "answer": "выхо́дит",
+     "en": "Every morning he leaves the house at eight."
+    },
+    {
+     "type": "choose",
+     "ru": "По́езд ___ от платфо́рмы.",
+     "options": [
+      "отошёл",
+      "подошёл",
+      "дошёл"
+     ],
+     "answer": "отошёл",
+     "en": "The train pulled away from the platform."
+    },
+    {
+     "type": "choose",
+     "ru": "Он подошёл ___ окну́.",
+     "options": [
+      "к",
+      "до",
+      "от"
+     ],
+     "answer": "к",
+     "en": "He went up to the window."
+    },
+    {
+     "type": "choose",
+     "ru": "Мы дошли́ ___ ста́нции за пять мину́т.",
+     "options": [
+      "до",
+      "в",
+      "на"
+     ],
+     "answer": "до",
+     "en": "We got to the station in five minutes."
+    },
+    {
+     "type": "translate",
+     "en": "Drop in on us tomorrow. (ты)",
+     "answer": [
+      "Заходи́ к нам за́втра.",
+      "Зайди́ к нам за́втра."
+     ],
+     "ru": "Заходи́ к нам за́втра."
+    },
+    {
+     "type": "translate",
+     "en": "Let's cross the road. (ты)",
+     "answer": [
+      "Дава́й перейдём доро́гу.",
+      "Дава́й перейдём че́рез доро́гу.",
+      "Перейдём доро́гу.",
+      "Перейдём че́рез доро́гу."
+     ],
+     "ru": "Дава́й перейдём доро́гу."
+    },
+    {
+     "type": "translate",
+     "en": "The plane has taken off.",
+     "answer": [
+      "Самолёт взлете́л."
+     ],
+     "ru": "Самолёт взлете́л."
+    }
+   ]
+  },
+  {
+   "id": "u34",
+   "title": "Carrying, leading and figurative motion",
+   "level": "B2",
+   "basedOn": "Szczepanska ch.15; general B2 syllabus",
+   "explain": [
+    "нести́/носи́ть, вести́/води́ть and везти́/вози́ть take the same prefixes as идти́/ходи́ть: принести́ (bring), унести́ (take away), отнести́ (take somewhere).",
+    "Perfective = prefix + one-way verb (привезти́); imperfective = prefix + multidirectional (привози́ть).",
+    "Past of prefixed forms: принёс, принесла́; привёл, привела́; привёз, привезла́.",
+    "Many prefixed forms are figurative: перевести́ (translate; transfer money), провести́ вре́мя (spend time), привести́ к (lead to), произвести́ (produce), ввести́ (introduce).",
+    "идти́ itself has figurative uses: идёт дождь (it's raining), идёт фильм (a film is on), Вам идёт э́тот цвет (this colour suits you), Вре́мя идёт.",
+    "Prefixed идти́ in set phrases: произойти́ (happen), прийти́ в го́лову (occur to someone), вы́йти за́муж за + acc. (marry, of a woman), прийти́ в себя́ (come round).",
+    "Set phrases with other motion verbs: вести́ себя́ (behave), Мне везёт / повезло́ (I'm lucky / I was lucky), перенести́ встре́чу (postpone a meeting)."
+   ],
+   "tables": [
+    {
+     "caption": "Bring, take",
+     "head": [
+      "Meaning",
+      "Carrying on foot",
+      "By transport",
+      "Leading"
+     ],
+     "rows": [
+      [
+       "bring",
+       "приноси́ть / принести́",
+       "привози́ть / привезти́",
+       "приводи́ть / привести́"
+      ],
+      [
+       "take away",
+       "уноси́ть / унести́",
+       "увози́ть / увезти́",
+       "уводи́ть / увести́"
+      ],
+      [
+       "take (somewhere)",
+       "относи́ть / отнести́",
+       "отвози́ть / отвезти́",
+       "отводи́ть / отвести́"
+      ],
+      [
+       "move across",
+       "переноси́ть / перенести́",
+       "перевози́ть / перевезти́",
+       "переводи́ть / перевести́"
+      ]
+     ]
+    },
+    {
+     "caption": "Figurative meanings",
+     "head": [
+      "Verb",
+      "Literal",
+      "Figurative"
+     ],
+     "rows": [
+      [
+       "переводи́ть / перевести́",
+       "lead across",
+       "translate; transfer money"
+      ],
+      [
+       "проводи́ть / провести́",
+       "lead through",
+       "spend time; carry out"
+      ],
+      [
+       "приводи́ть / привести́",
+       "bring a person",
+       "lead to (a result)"
+      ],
+      [
+       "происходи́ть / произойти́",
+       "—",
+       "happen"
+      ],
+      [
+       "выходи́ть / вы́йти за́муж",
+       "go out",
+       "marry (of a woman)"
+      ],
+      [
+       "переноси́ть / перенести́",
+       "carry across",
+       "postpone; endure"
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "ru": "принести́",
+     "en": "to bring"
+    },
+    {
+     "ru": "привезти́",
+     "en": "to bring (by transport)"
+    },
+    {
+     "ru": "привести́",
+     "en": "to bring (a person)"
+    },
+    {
+     "ru": "отвести́",
+     "en": "to take (a person somewhere)"
+    },
+    {
+     "ru": "перевести́",
+     "en": "to translate"
+    },
+    {
+     "ru": "провести́",
+     "en": "to spend (time)"
+    },
+    {
+     "ru": "произойти́",
+     "en": "to happen"
+    },
+    {
+     "ru": "вы́йти за́муж",
+     "en": "to marry (of a woman)"
+    },
+    {
+     "ru": "вести́ себя́",
+     "en": "to behave"
+    },
+    {
+     "ru": "повезти́",
+     "en": "to be lucky (impersonal)"
+    },
+    {
+     "ru": "перенести́",
+     "en": "to postpone"
+    },
+    {
+     "ru": "после́дствие",
+     "en": "consequence"
+    }
+   ],
+   "drills": [
+    {
+     "type": "fill",
+     "ru": "Официа́нт ___ нам меню́.",
+     "hint": "принести́ (past)",
+     "answer": [
+      "принёс"
+     ],
+     "en": "The waiter brought us the menu."
+    },
+    {
+     "type": "fill",
+     "ru": "Она́ ___ нам пода́рки из Япо́нии.",
+     "hint": "привезти́ (past)",
+     "answer": [
+      "привезла́"
+     ],
+     "en": "She brought us presents from Japan."
+    },
+    {
+     "type": "fill",
+     "ru": "Я ___ дочь в шко́лу и пое́ду на рабо́ту.",
+     "hint": "отвести́ (future)",
+     "answer": [
+      "отведу́"
+     ],
+     "en": "I'll take my daughter to school and then go to work."
+    },
+    {
+     "type": "fill",
+     "ru": "Кто ___ э́тот рома́н на англи́йский?",
+     "hint": "перевести́ (past)",
+     "answer": [
+      "перевёл"
+     ],
+     "en": "Who translated this novel into English?"
+    },
+    {
+     "type": "fill",
+     "ru": "Что здесь ___?",
+     "hint": "произойти́ (past)",
+     "answer": [
+      "произошло́"
+     ],
+     "en": "What happened here?"
+    },
+    {
+     "type": "fill",
+     "ru": "Мы ___ о́тпуск на мо́ре.",
+     "hint": "провести́ (past)",
+     "answer": [
+      "провели́"
+     ],
+     "en": "We spent our holiday at the seaside."
+    },
+    {
+     "type": "fill",
+     "ru": "Тебе́ о́чень ___ э́то пла́тье.",
+     "hint": "идти́",
+     "answer": [
+      "идёт"
+     ],
+     "en": "That dress really suits you."
+    },
+    {
+     "type": "choose",
+     "ru": "Ему́ ___: он вы́играл биле́т на конце́рт.",
+     "options": [
+      "повезло́",
+      "привезли́",
+      "провёз"
+     ],
+     "answer": "повезло́",
+     "en": "He was lucky: he won a ticket to the concert."
+    },
+    {
+     "type": "choose",
+     "ru": "На у́лице ___ дождь.",
+     "options": [
+      "идёт",
+      "хо́дит",
+      "е́дет"
+     ],
+     "answer": "идёт",
+     "en": "It's raining outside."
+    },
+    {
+     "type": "choose",
+     "ru": "Де́ти пло́хо ___ себя́ на уро́ке.",
+     "options": [
+      "вели́",
+      "води́ли",
+      "везли́"
+     ],
+     "answer": "вели́",
+     "en": "The children behaved badly in class."
+    },
+    {
+     "type": "choose",
+     "ru": "Она́ вы́шла за́муж ___ врача́.",
+     "options": [
+      "за",
+      "с",
+      "на"
+     ],
+     "answer": "за",
+     "en": "She married a doctor."
+    },
+    {
+     "type": "choose",
+     "ru": "Встре́чу ___ на понеде́льник.",
+     "options": [
+      "перенесли́",
+      "перевели́",
+      "перевезли́"
+     ],
+     "answer": "перенесли́",
+     "en": "The meeting was moved to Monday."
+    },
+    {
+     "type": "choose",
+     "ru": "Мне ___ в го́лову хоро́шая иде́я.",
+     "options": [
+      "пришла́",
+      "вошла́",
+      "дошла́"
+     ],
+     "answer": "пришла́",
+     "en": "A good idea occurred to me."
+    },
+    {
+     "type": "choose",
+     "ru": "Оши́бка ___ к серьёзным после́дствиям.",
+     "options": [
+      "привела́",
+      "привезла́",
+      "принесла́"
+     ],
+     "answer": "привела́",
+     "en": "The mistake led to serious consequences."
+    },
+    {
+     "type": "translate",
+     "en": "Bring me the book, please. (ты)",
+     "answer": [
+      "Принеси́ мне кни́гу, пожа́луйста.",
+      "Принеси́, пожа́луйста, кни́гу."
+     ],
+     "ru": "Принеси́ мне кни́гу, пожа́луйста."
+    },
+    {
+     "type": "translate",
+     "en": "Who will translate this letter?",
+     "answer": [
+      "Кто переведёт э́то письмо́?"
+     ],
+     "ru": "Кто переведёт э́то письмо́?"
+    },
+    {
+     "type": "translate",
+     "en": "We were lucky.",
+     "answer": [
+      "Нам повезло́."
+     ],
+     "ru": "Нам повезло́."
+    }
+   ]
+  },
+  {
+   "id": "u35",
+   "title": "Numerals in all cases; collective numerals",
+   "level": "B2",
+   "basedOn": "Szczepanska ch.12, ch.13; Fourman lessons 17, 18",
+   "explain": [
+    "In the nominative and inanimate accusative, 2–4 take the genitive singular and 5+ the genitive plural: два до́ма, пять домо́в.",
+    "In every other case the noun is plural and simply agrees: о двух бра́тьях, с пятью́ друзья́ми, к трём часа́м.",
+    "два/две, три, четы́ре have their own endings: двух, двум, двумя́; трёх, трём, тремя́; четырёх, четырём, четырьмя́. The animate accusative is like the genitive: Я ви́жу двух сестёр.",
+    "5–20 and 30 decline like тетра́дь: пяти́, пятью́. со́рок, девяно́сто, сто have one oblique form: сорока́, девяноста́, ста.",
+    "In written Russian every part of a compound number declines: с двадцатью́ пятью́ рубля́ми. Speech often simplifies this.",
+    "Collective numerals дво́е, тро́е, че́тверо, пя́теро (+ gen. pl.) count people, young animals and plural-only nouns: дво́е дете́й, тро́е су́ток. Нас бы́ло че́тверо.",
+    "о́ба (m, n), о́бе (f) = both, + gen. sg.: о́ба бра́та, о́бе сестры́. полтора́ (m, n), полторы́ (f) = one and a half: полтора́ часа́, полторы́ неде́ли.",
+    "Put the noun before the number to mean about: часа́ два (about two hours), лет пять (about five years)."
+   ],
+   "tables": [
+    {
+     "caption": "2, 3, 4, 5 in all cases",
+     "head": [
+      "Case",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "rows": [
+      [
+       "Nom. / Acc. (inanim.)",
+       "два / две",
+       "три",
+       "четы́ре",
+       "пять"
+      ],
+      [
+       "Gen. (= anim. acc.)",
+       "двух",
+       "трёх",
+       "четырёх",
+       "пяти́"
+      ],
+      [
+       "Dat.",
+       "двум",
+       "трём",
+       "четырём",
+       "пяти́"
+      ],
+      [
+       "Instr.",
+       "двумя́",
+       "тремя́",
+       "четырьмя́",
+       "пятью́"
+      ],
+      [
+       "Prep.",
+       "двух",
+       "трёх",
+       "четырёх",
+       "пяти́"
+      ]
+     ]
+    },
+    {
+     "caption": "Collective numerals",
+     "head": [
+      "Number",
+      "Collective",
+      "Example"
+     ],
+     "rows": [
+      [
+       "2",
+       "дво́е",
+       "дво́е дете́й"
+      ],
+      [
+       "3",
+       "тро́е",
+       "тро́е су́ток"
+      ],
+      [
+       "4",
+       "че́тверо",
+       "че́тверо друзе́й"
+      ],
+      [
+       "5",
+       "пя́теро",
+       "пя́теро студе́нтов"
+      ],
+      [
+       "both",
+       "о́ба / о́бе",
+       "о́ба бра́та, о́бе сестры́"
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "ru": "дво́е",
+     "en": "two (collective)"
+    },
+    {
+     "ru": "тро́е",
+     "en": "three (collective)"
+    },
+    {
+     "ru": "о́ба",
+     "en": "both (m, n)"
+    },
+    {
+     "ru": "о́бе",
+     "en": "both (f)"
+    },
+    {
+     "ru": "полтора́",
+     "en": "one and a half"
+    },
+    {
+     "ru": "полови́на",
+     "en": "half"
+    },
+    {
+     "ru": "треть",
+     "en": "third"
+    },
+    {
+     "ru": "че́тверть",
+     "en": "quarter"
+    },
+    {
+     "ru": "су́тки",
+     "en": "day (24 hours)"
+    },
+    {
+     "ru": "проце́нт",
+     "en": "per cent"
+    },
+    {
+     "ru": "ты́сяча",
+     "en": "thousand"
+    },
+    {
+     "ru": "приме́рно",
+     "en": "approximately"
+    }
+   ],
+   "drills": [
+    {
+     "type": "fill",
+     "ru": "Я говорю́ на ___ языка́х.",
+     "hint": "три",
+     "answer": [
+      "трёх"
+     ],
+     "en": "I speak three languages."
+    },
+    {
+     "type": "fill",
+     "ru": "Мы встре́тились с ___ друзья́ми.",
+     "hint": "два",
+     "answer": [
+      "двумя́"
+     ],
+     "en": "We met up with two friends."
+    },
+    {
+     "type": "fill",
+     "ru": "Он помо́г ___ студе́нтам.",
+     "hint": "пять",
+     "answer": [
+      "пяти́"
+     ],
+     "en": "He helped five students."
+    },
+    {
+     "type": "fill",
+     "ru": "Я ви́дел ___ студе́нтов.",
+     "hint": "четы́ре",
+     "answer": [
+      "четырёх"
+     ],
+     "en": "I saw four students."
+    },
+    {
+     "type": "fill",
+     "ru": "У них ___ дете́й.",
+     "hint": "3 (collective)",
+     "answer": [
+      "тро́е"
+     ],
+     "en": "They have three children."
+    },
+    {
+     "type": "fill",
+     "ru": "Я ждал ___ часа́.",
+     "hint": "1½",
+     "answer": [
+      "полтора́"
+     ],
+     "en": "I waited an hour and a half."
+    },
+    {
+     "type": "fill",
+     "ru": "По́езд е́хал ___ су́ток.",
+     "hint": "2 (collective)",
+     "answer": [
+      "дво́е"
+     ],
+     "en": "The train travelled for two days."
+    },
+    {
+     "type": "fill",
+     "ru": "___ мои́ сестры́ живу́т в Ло́ндоне.",
+     "hint": "both",
+     "answer": [
+      "О́бе"
+     ],
+     "en": "Both my sisters live in London."
+    },
+    {
+     "type": "choose",
+     "ru": "Магази́н закры́т с двух до ___ часо́в.",
+     "options": [
+      "трёх",
+      "три",
+      "тремя́"
+     ],
+     "answer": "трёх",
+     "en": "The shop is closed from two to three."
+    },
+    {
+     "type": "choose",
+     "ru": "Цена́ вы́росла на ___ проце́нтов.",
+     "options": [
+      "пять",
+      "пяти́",
+      "пятью́"
+     ],
+     "answer": "пять",
+     "en": "The price went up by five per cent."
+    },
+    {
+     "type": "choose",
+     "ru": "Мы говори́ли о ___ города́х.",
+     "options": [
+      "двух",
+      "два",
+      "двум"
+     ],
+     "answer": "двух",
+     "en": "We talked about two cities."
+    },
+    {
+     "type": "choose",
+     "ru": "___ студе́нта сда́ли экза́мен.",
+     "options": [
+      "О́ба",
+      "О́бе",
+      "Дво́е"
+     ],
+     "answer": "О́ба",
+     "en": "Both students passed the exam."
+    },
+    {
+     "type": "choose",
+     "ru": "Нас бы́ло ___.",
+     "options": [
+      "че́тверо",
+      "четы́ре",
+      "четырёх"
+     ],
+     "answer": "че́тверо",
+     "en": "There were four of us."
+    },
+    {
+     "type": "choose",
+     "ru": "Э́то займёт ___ неде́ли.",
+     "options": [
+      "полторы́",
+      "полтора́",
+      "полови́на"
+     ],
+     "answer": "полторы́",
+     "en": "It will take a week and a half."
+    },
+    {
+     "type": "translate",
+     "en": "We waited about two hours.",
+     "answer": [
+      "Мы жда́ли часа́ два.",
+      "Мы жда́ли о́коло двух часо́в.",
+      "Мы жда́ли приме́рно два часа́."
+     ],
+     "ru": "Мы жда́ли часа́ два."
+    },
+    {
+     "type": "translate",
+     "en": "I have two children.",
+     "answer": [
+      "У меня́ дво́е дете́й.",
+      "У меня́ два ребёнка."
+     ],
+     "ru": "У меня́ дво́е дете́й."
+    },
+    {
+     "type": "translate",
+     "en": "Both brothers.",
+     "answer": [
+      "О́ба бра́та."
+     ],
+     "ru": "О́ба бра́та."
+    }
+   ]
+  },
+  {
+   "id": "u36",
+   "title": "Conditionals and the subjunctive",
+   "level": "B2",
+   "basedOn": "general B2 syllabus",
+   "explain": [
+    "Real condition: е́сли + future for the future: Е́сли бу́дет дождь, мы оста́немся до́ма. English uses the present here; Russian uses the future.",
+    "Unreal (imagined or contrary to fact): е́сли бы + past, and бы + past in the main clause: Е́сли бы у меня́ бы́ло вре́мя, я бы пришёл.",
+    "The past form covers present, past and future: context shows whether it means 'if I had' or 'if I had had'.",
+    "бы never starts a clause; it follows the first word or the verb: Я бы пое́хал. Пое́хал бы я ...",
+    "Polite wishes and advice: Я бы хоте́л ... (I'd like), Не могли́ бы вы ...? (Could you ...?), Ты бы отдохну́л (you ought to rest), Хорошо́ бы + infinitive.",
+    "Literary unreal condition: an imperative with a subject: Будь у меня́ де́ньги, я бы купи́л дом. Знай я э́то, я бы молча́л.",
+    "е́сли ... не = unless: Е́сли ты не придёшь, я оби́жусь. ина́че = otherwise.",
+    "Whatever, wherever: что бы ни, где бы ни, когда́ бы ни + past: Что бы ни случи́лось, звони́. Где бы он ни жил ..."
+   ],
+   "tables": [
+    {
+     "caption": "Real and unreal conditions",
+     "head": [
+      "Type",
+      "if-clause",
+      "main clause",
+      "Example"
+     ],
+     "rows": [
+      [
+       "real (future)",
+       "е́сли + future",
+       "future",
+       "Е́сли успе́ю, я позвоню́."
+      ],
+      [
+       "unreal",
+       "е́сли бы + past",
+       "бы + past",
+       "Е́сли бы я знал, я бы сказа́л."
+      ],
+      [
+       "literary unreal",
+       "imperative (будь, знай)",
+       "бы + past",
+       "Знай я э́то, я бы молча́л."
+      ],
+      [
+       "whatever, wherever",
+       "что / где бы ни + past",
+       "any",
+       "Где бы ты ни был, пиши́."
+      ]
+     ]
+    },
+    {
+     "caption": "Polite бы",
+     "head": [
+      "Phrase",
+      "Meaning"
+     ],
+     "rows": [
+      [
+       "Я бы хоте́л ...",
+       "I would like ..."
+      ],
+      [
+       "Не могли́ бы вы ...?",
+       "Could you ...?"
+      ],
+      [
+       "Ты бы отдохну́л.",
+       "You ought to rest."
+      ],
+      [
+       "Хорошо́ бы ...",
+       "It would be nice to ..."
+      ],
+      [
+       "Лу́чше бы ...",
+       "It would be better if ..."
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "ru": "е́сли",
+     "en": "if"
+    },
+    {
+     "ru": "е́сли бы",
+     "en": "if (unreal)"
+    },
+    {
+     "ru": "бы",
+     "en": "would (particle)"
+    },
+    {
+     "ru": "ина́че",
+     "en": "otherwise"
+    },
+    {
+     "ru": "успе́ть",
+     "en": "to have time to"
+    },
+    {
+     "ru": "случи́ться",
+     "en": "to happen"
+    },
+    {
+     "ru": "оби́деться",
+     "en": "to take offence"
+    },
+    {
+     "ru": "то́лько бы",
+     "en": "if only"
+    },
+    {
+     "ru": "бога́тый",
+     "en": "rich"
+    },
+    {
+     "ru": "путеше́ствовать",
+     "en": "to travel"
+    },
+    {
+     "ru": "заказа́ть",
+     "en": "to order, book"
+    },
+    {
+     "ru": "мечта́ть",
+     "en": "to dream"
+    }
+   ],
+   "drills": [
+    {
+     "type": "fill",
+     "ru": "Е́сли за́втра ___ хоро́шая пого́да, мы пое́дем на мо́ре.",
+     "hint": "быть",
+     "answer": [
+      "бу́дет"
+     ],
+     "en": "If the weather is good tomorrow, we'll go to the seaside."
+    },
+    {
+     "type": "fill",
+     "ru": "Е́сли бы я ___ его́ а́дрес, я бы написа́л ему́.",
+     "hint": "знать",
+     "answer": [
+      "знал"
+     ],
+     "en": "If I knew his address, I'd write to him."
+    },
+    {
+     "type": "fill",
+     "ru": "Я ___ хоте́л заказа́ть сто́лик.",
+     "hint": "particle",
+     "answer": [
+      "бы"
+     ],
+     "en": "I'd like to book a table."
+    },
+    {
+     "type": "fill",
+     "ru": "Е́сли бы ты ___ ра́ньше, ты бы успе́л на по́езд.",
+     "hint": "вы́йти",
+     "answer": [
+      "вы́шел"
+     ],
+     "en": "If you had left earlier, you'd have caught the train."
+    },
+    {
+     "type": "fill",
+     "ru": "Что бы ___ случи́лось, звони́ мне.",
+     "hint": "particle",
+     "answer": [
+      "ни"
+     ],
+     "en": "Whatever happens, ring me."
+    },
+    {
+     "type": "fill",
+     "ru": "Где бы он ___ жил, он везде́ нахо́дит друзе́й.",
+     "hint": "particle",
+     "answer": [
+      "ни"
+     ],
+     "en": "Wherever he lives, he makes friends."
+    },
+    {
+     "type": "fill",
+     "ru": "Е́сли ты не ___, я оби́жусь.",
+     "hint": "прийти́ (future)",
+     "answer": [
+      "придёшь"
+     ],
+     "en": "If you don't come, I'll be hurt."
+    },
+    {
+     "type": "choose",
+     "ru": "Е́сли он ___, мы начнём.",
+     "options": [
+      "придёт",
+      "пришёл бы",
+      "прихо́дит"
+     ],
+     "answer": "придёт",
+     "en": "If he comes, we'll start."
+    },
+    {
+     "type": "choose",
+     "ru": "Е́сли бы у меня́ ___ де́ньги, я бы купи́л маши́ну.",
+     "options": [
+      "бы́ли",
+      "бу́дут",
+      "есть"
+     ],
+     "answer": "бы́ли",
+     "en": "If I had money, I'd buy a car."
+    },
+    {
+     "type": "choose",
+     "ru": "Не ___ бы вы закры́ть окно́?",
+     "options": [
+      "могли́",
+      "мо́жете",
+      "смо́жете"
+     ],
+     "answer": "могли́",
+     "en": "Could you close the window?"
+    },
+    {
+     "type": "choose",
+     "ru": "Хорошо́ бы ___ в о́тпуск.",
+     "options": [
+      "пое́хать",
+      "пое́хал",
+      "пое́дем"
+     ],
+     "answer": "пое́хать",
+     "en": "It would be nice to go on holiday."
+    },
+    {
+     "type": "choose",
+     "ru": "___ я бога́т, я бы путеше́ствовал.",
+     "options": [
+      "Будь",
+      "Был",
+      "Бу́ду"
+     ],
+     "answer": "Будь",
+     "en": "Were I rich, I would travel."
+    },
+    {
+     "type": "choose",
+     "ru": "Е́сли бы я знал, я ___ тебе́ сказа́л.",
+     "options": [
+      "бы",
+      "ли",
+      "же"
+     ],
+     "answer": "бы",
+     "en": "If I had known, I would have told you."
+    },
+    {
+     "type": "translate",
+     "en": "If I had time, I would help you. (ты)",
+     "answer": [
+      "Е́сли бы у меня́ бы́ло вре́мя, я бы тебе́ помо́г.",
+      "Е́сли бы у меня́ бы́ло вре́мя, я бы тебе́ помогла́."
+     ],
+     "ru": "Е́сли бы у меня́ бы́ло вре́мя, я бы тебе́ помо́г."
+    },
+    {
+     "type": "translate",
+     "en": "I would like a coffee. (male)",
+     "answer": [
+      "Я бы хоте́л ко́фе.",
+      "Я хоте́л бы ко́фе."
+     ],
+     "ru": "Я бы хоте́л ко́фе."
+    },
+    {
+     "type": "translate",
+     "en": "If it rains, we'll stay at home.",
+     "answer": [
+      "Е́сли бу́дет дождь, мы оста́немся до́ма.",
+      "Е́сли пойдёт дождь, мы оста́немся до́ма.",
+      "Е́сли бу́дет дождь, мы бу́дем до́ма.",
+      "Е́сли пойдёт дождь, мы бу́дем до́ма."
+     ],
+     "ru": "Е́сли бу́дет дождь, мы оста́немся до́ма."
+    }
+   ]
+  },
+  {
+   "id": "u37",
+   "title": "Reported speech",
+   "level": "B2",
+   "basedOn": "general B2 syllabus",
+   "explain": [
+    "Russian keeps the tense of the original words: «Я уста́л». → Он сказа́л, что уста́л (he said he was tired).",
+    "So a future stays future: «Я приду́». → Она́ сказа́ла, что придёт (she said she would come).",
+    "Pronouns and verb endings shift to the new speaker: «Я тебя́ жду». → Он сказа́л, что ждёт меня́.",
+    "Yes/no questions: the key word + ли, never е́сли: «Ты придёшь?» → Он спроси́л, приду́ ли я.",
+    "Questions with a question word keep it: «Где ты живёшь?» → Она́ спроси́ла, где я живу́.",
+    "Commands and requests: что́бы + past (Он попроси́л, что́бы я позвони́л) or an infinitive after проси́ть, сове́товать, веле́ть (Он попроси́л меня́ позвони́ть).",
+    "Reporting verbs: сказа́ть, спроси́ть, отве́тить, объясни́ть, сообщи́ть, предупреди́ть, пообеща́ть (+ infinitive), доба́вить.",
+    "Direct speech punctuation: Он сказа́л: «Я гото́в». — «Я гото́в», — сказа́л он."
+   ],
+   "tables": [
+    {
+     "caption": "Direct → reported",
+     "head": [
+      "Direct speech",
+      "Reported speech",
+      "English"
+     ],
+     "rows": [
+      [
+       "«Я рабо́таю».",
+       "Он сказа́л, что рабо́тает.",
+       "He said he was working."
+      ],
+      [
+       "«Я позвоню́».",
+       "Она́ сказа́ла, что позвони́т.",
+       "She said she would call."
+      ],
+      [
+       "«Ты по́нял?»",
+       "Он спроси́л, по́нял ли я.",
+       "He asked whether I had understood."
+      ],
+      [
+       "«Ско́лько э́то сто́ит?»",
+       "Я спроси́л, ско́лько э́то сто́ит.",
+       "I asked how much it cost."
+      ],
+      [
+       "«Подожди́!»",
+       "Она́ попроси́ла, что́бы я подожда́л.",
+       "She asked me to wait."
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "ru": "спроси́ть",
+     "en": "to ask (a question)"
+    },
+    {
+     "ru": "отве́тить",
+     "en": "to answer"
+    },
+    {
+     "ru": "сообщи́ть",
+     "en": "to inform"
+    },
+    {
+     "ru": "предупреди́ть",
+     "en": "to warn"
+    },
+    {
+     "ru": "пообеща́ть",
+     "en": "to promise"
+    },
+    {
+     "ru": "объясни́ть",
+     "en": "to explain"
+    },
+    {
+     "ru": "ли",
+     "en": "whether"
+    },
+    {
+     "ru": "уточни́ть",
+     "en": "to check, clarify"
+    },
+    {
+     "ru": "узна́ть",
+     "en": "to find out"
+    },
+    {
+     "ru": "переда́ть",
+     "en": "to pass on (a message)"
+    },
+    {
+     "ru": "доба́вить",
+     "en": "to add"
+    },
+    {
+     "ru": "веле́ть",
+     "en": "to order, tell (to do)"
+    }
+   ],
+   "drills": [
+    {
+     "type": "fill",
+     "ru": "Он сказа́л: «Я бо́лен». → Он сказа́л, что ___ бо́лен.",
+     "hint": "he",
+     "answer": [
+      "он"
+     ],
+     "en": "He said he was ill."
+    },
+    {
+     "type": "fill",
+     "ru": "«Ты придёшь?» → Она́ спроси́ла, приду́ ___ я.",
+     "hint": "particle",
+     "answer": [
+      "ли"
+     ],
+     "en": "She asked whether I would come."
+    },
+    {
+     "type": "fill",
+     "ru": "«Где ты живёшь?» → Он спроси́л, где я ___.",
+     "hint": "жить",
+     "answer": [
+      "живу́"
+     ],
+     "en": "He asked where I lived."
+    },
+    {
+     "type": "fill",
+     "ru": "«Позвони́ мне!» → Она́ попроси́ла, что́бы я ___ ей.",
+     "hint": "позвони́ть",
+     "answer": [
+      "позвони́л",
+      "позвони́ла"
+     ],
+     "en": "She asked me to ring her."
+    },
+    {
+     "type": "fill",
+     "ru": "«Я тебе́ помогу́». → Он пообеща́л, что ___ мне.",
+     "hint": "помо́чь",
+     "answer": [
+      "помо́жет"
+     ],
+     "en": "He promised he would help me."
+    },
+    {
+     "type": "fill",
+     "ru": "«Не опа́здывай!» → Учи́тель сказа́л, что́бы я не ___.",
+     "hint": "опа́здывать",
+     "answer": [
+      "опа́здывал",
+      "опа́здывала"
+     ],
+     "en": "The teacher told me not to be late."
+    },
+    {
+     "type": "fill",
+     "ru": "Я спроси́л, ___ ли он э́тот фильм.",
+     "hint": "ви́деть (past)",
+     "answer": [
+      "ви́дел"
+     ],
+     "en": "I asked whether he had seen this film."
+    },
+    {
+     "type": "choose",
+     "ru": "Он сказа́л, что ___ в Москве́.",
+     "options": [
+      "живёт",
+      "жил",
+      "бу́дет жить"
+     ],
+     "answer": "живёт",
+     "en": "He said he lived in Moscow (and still does)."
+    },
+    {
+     "type": "choose",
+     "ru": "Она́ спроси́ла, ___ я по-ру́сски.",
+     "options": [
+      "говорю́ ли",
+      "е́сли говорю́",
+      "ли говорю́"
+     ],
+     "answer": "говорю́ ли",
+     "en": "She asked whether I spoke Russian."
+    },
+    {
+     "type": "choose",
+     "ru": "Мать сказа́ла, ___ де́ти шли спать.",
+     "options": [
+      "что́бы",
+      "что",
+      "ли"
+     ],
+     "answer": "что́бы",
+     "en": "Mother told the children to go to bed."
+    },
+    {
+     "type": "choose",
+     "ru": "Мать сказа́ла, ___ де́ти уже́ спят.",
+     "options": [
+      "что",
+      "что́бы",
+      "ли"
+     ],
+     "answer": "что",
+     "en": "Mother said the children were already asleep."
+    },
+    {
+     "type": "choose",
+     "ru": "Я не зна́ю, ___ он сего́дня.",
+     "options": [
+      "придёт ли",
+      "е́сли придёт",
+      "что придёт ли"
+     ],
+     "answer": "придёт ли",
+     "en": "I don't know whether he'll come today."
+    },
+    {
+     "type": "choose",
+     "ru": "Он пообеща́л ___ в во́семь.",
+     "options": [
+      "прийти́",
+      "пришёл",
+      "что́бы пришёл"
+     ],
+     "answer": "прийти́",
+     "en": "He promised to come at eight."
+    },
+    {
+     "type": "translate",
+     "en": "She said she was tired.",
+     "answer": [
+      "Она́ сказа́ла, что уста́ла.",
+      "Она́ сказа́ла, что она́ уста́ла."
+     ],
+     "ru": "Она́ сказа́ла, что уста́ла."
+    },
+    {
+     "type": "translate",
+     "en": "He asked if I was busy. (I = male)",
+     "answer": [
+      "Он спроси́л, за́нят ли я.",
+      "Он спроси́л меня́, за́нят ли я."
+     ],
+     "ru": "Он спроси́л, за́нят ли я."
+    },
+    {
+     "type": "translate",
+     "en": "I asked him where he worked. (I = male)",
+     "answer": [
+      "Я спроси́л его́, где он рабо́тает.",
+      "Я спроси́л, где он рабо́тает."
+     ],
+     "ru": "Я спроси́л его́, где он рабо́тает."
+    }
+   ]
+  },
+  {
+   "id": "u38",
+   "title": "Verbal government: verbs with cases and prepositions",
+   "level": "B2",
+   "basedOn": "Szczepanska ch.8, ch.11, ch.14 (verbs with cases); general B2 syllabus",
+   "explain": [
+    "Many verbs take a case or preposition that English does not predict. Learn each verb with its question: звони́ть кому́, боя́ться чего́, занима́ться чем.",
+    "Dative: помога́ть, звони́ть, сове́товать, меша́ть, ве́рить (a person), удивля́ться, ра́доваться, принадлежа́ть.",
+    "Genitive: боя́ться, избега́ть, жела́ть, достига́ть; ждать and иска́ть take the genitive with abstract or indefinite objects: ждать отве́та, иска́ть по́мощи.",
+    "Instrumental: занима́ться, интересова́ться, увлека́ться, по́льзоваться, руководи́ть, управля́ть, горди́ться, владе́ть, боле́ть (an illness).",
+    "в + acc.: ве́рить в, игра́ть в (a game), влюби́ться в. на + acc.: наде́яться, серди́ться, жа́ловаться, отвеча́ть на. на + prep.: жени́ться на, наста́ивать на.",
+    "Other prepositions: за + acc. (благодари́ть / плати́ть за), от + gen. (зави́сеть / отказа́ться от), к + dat. (гото́виться / привыка́ть к).",
+    "The case can change the meaning: игра́ть в те́ннис (a game) / игра́ть на гита́ре (an instrument); ве́рить ему́ (believe what he says) / ве́рить в него́ (believe in him)."
+   ],
+   "tables": [
+    {
+     "caption": "Verbs and cases",
+     "head": [
+      "Case",
+      "Verbs",
+      "Example"
+     ],
+     "rows": [
+      [
+       "Dative",
+       "помога́ть, звони́ть, меша́ть, ве́рить, сове́товать",
+       "Я помога́ю ма́ме."
+      ],
+      [
+       "Genitive",
+       "боя́ться, избега́ть, жела́ть, достига́ть",
+       "Он бои́тся соба́к."
+      ],
+      [
+       "Instrumental",
+       "занима́ться, интересова́ться, по́льзоваться, горди́ться",
+       "Она́ занима́ется те́ннисом."
+      ]
+     ]
+    },
+    {
+     "caption": "Verbs and prepositions",
+     "head": [
+      "Pattern",
+      "Verbs",
+      "Example"
+     ],
+     "rows": [
+      [
+       "в + acc.",
+       "ве́рить, игра́ть (a game), влюби́ться",
+       "Он влюби́лся в неё."
+      ],
+      [
+       "на + acc.",
+       "наде́яться, серди́ться, жа́ловаться, отвеча́ть",
+       "Не серди́сь на меня́."
+      ],
+      [
+       "на + prep.",
+       "жени́ться, наста́ивать",
+       "Он жени́лся на Ле́не."
+      ],
+      [
+       "от + gen.",
+       "зави́сеть, отказа́ться",
+       "Всё зави́сит от тебя́."
+      ],
+      [
+       "к + dat.",
+       "гото́виться, привыка́ть",
+       "Я привы́к к хо́лоду."
+      ],
+      [
+       "за + acc.",
+       "благодари́ть, плати́ть",
+       "Спаси́бо за по́мощь."
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "ru": "боя́ться",
+     "en": "to be afraid of (+ gen.)"
+    },
+    {
+     "ru": "по́льзоваться",
+     "en": "to use (+ instr.)"
+    },
+    {
+     "ru": "горди́ться",
+     "en": "to be proud of (+ instr.)"
+    },
+    {
+     "ru": "наде́яться",
+     "en": "to hope, count on (на + acc.)"
+    },
+    {
+     "ru": "серди́ться",
+     "en": "to be angry (на + acc.)"
+    },
+    {
+     "ru": "жени́ться",
+     "en": "to marry, of a man (на + prep.)"
+    },
+    {
+     "ru": "зави́сеть",
+     "en": "to depend (от + gen.)"
+    },
+    {
+     "ru": "привыка́ть",
+     "en": "to get used to (к + dat.)"
+    },
+    {
+     "ru": "меша́ть",
+     "en": "to disturb (+ dat.)"
+    },
+    {
+     "ru": "избега́ть",
+     "en": "to avoid (+ gen.)"
+    },
+    {
+     "ru": "благодари́ть",
+     "en": "to thank (за + acc.)"
+    },
+    {
+     "ru": "отказа́ться",
+     "en": "to refuse (от + gen.)"
+    },
+    {
+     "ru": "руководи́ть",
+     "en": "to manage (+ instr.)"
+    },
+    {
+     "ru": "жа́ловаться",
+     "en": "to complain (на + acc.)"
+    }
+   ],
+   "drills": [
+    {
+     "type": "fill",
+     "ru": "Ребёнок бои́тся ___.",
+     "hint": "темнота́",
+     "answer": [
+      "темноты́"
+     ],
+     "en": "The child is afraid of the dark."
+    },
+    {
+     "type": "fill",
+     "ru": "Я по́льзуюсь ___ ка́ждый день.",
+     "hint": "компью́тер",
+     "answer": [
+      "компью́тером"
+     ],
+     "en": "I use a computer every day."
+    },
+    {
+     "type": "fill",
+     "ru": "Роди́тели гордя́тся ___.",
+     "hint": "сын",
+     "answer": [
+      "сы́ном"
+     ],
+     "en": "The parents are proud of their son."
+    },
+    {
+     "type": "fill",
+     "ru": "Не меша́й ___ рабо́тать!",
+     "hint": "я",
+     "answer": [
+      "мне"
+     ],
+     "en": "Don't stop me working!"
+    },
+    {
+     "type": "fill",
+     "ru": "Он жени́лся на ___.",
+     "hint": "моя́ сестра́",
+     "answer": [
+      "мое́й сестре́"
+     ],
+     "en": "He married my sister."
+    },
+    {
+     "type": "fill",
+     "ru": "Я ника́к не могу́ привы́кнуть к ___.",
+     "hint": "кли́мат",
+     "answer": [
+      "кли́мату"
+     ],
+     "en": "I just can't get used to the climate."
+    },
+    {
+     "type": "fill",
+     "ru": "Мы наде́емся на ___.",
+     "hint": "ва́ша по́мощь",
+     "answer": [
+      "ва́шу по́мощь"
+     ],
+     "en": "We're counting on your help."
+    },
+    {
+     "type": "fill",
+     "ru": "Жела́ю вам ___!",
+     "hint": "сча́стье",
+     "answer": [
+      "сча́стья"
+     ],
+     "en": "I wish you happiness!"
+    },
+    {
+     "type": "choose",
+     "ru": "Он игра́ет ___ гита́ре.",
+     "options": [
+      "на",
+      "в",
+      "с"
+     ],
+     "answer": "на",
+     "en": "He plays the guitar."
+    },
+    {
+     "type": "choose",
+     "ru": "Де́ти игра́ют ___ футбо́л.",
+     "options": [
+      "в",
+      "на",
+      "с"
+     ],
+     "answer": "в",
+     "en": "The children are playing football."
+    },
+    {
+     "type": "choose",
+     "ru": "Всё зави́сит ___ пого́ды.",
+     "options": [
+      "от",
+      "из",
+      "с"
+     ],
+     "answer": "от",
+     "en": "Everything depends on the weather."
+    },
+    {
+     "type": "choose",
+     "ru": "Она́ занима́ется ___.",
+     "options": [
+      "му́зыкой",
+      "му́зыку",
+      "му́зыке"
+     ],
+     "answer": "му́зыкой",
+     "en": "She studies music."
+    },
+    {
+     "type": "choose",
+     "ru": "Не серди́сь ___ меня́!",
+     "options": [
+      "на",
+      "в",
+      "за"
+     ],
+     "answer": "на",
+     "en": "Don't be angry with me!"
+    },
+    {
+     "type": "choose",
+     "ru": "Спаси́бо ___ пода́рок!",
+     "options": [
+      "за",
+      "на",
+      "для"
+     ],
+     "answer": "за",
+     "en": "Thanks for the present!"
+    },
+    {
+     "type": "choose",
+     "ru": "Он отказа́лся ___ предложе́ния.",
+     "options": [
+      "от",
+      "из",
+      "на"
+     ],
+     "answer": "от",
+     "en": "He turned the offer down."
+    },
+    {
+     "type": "translate",
+     "en": "I believe you. (ты)",
+     "answer": [
+      "Я ве́рю тебе́."
+     ],
+     "ru": "Я ве́рю тебе́."
+    },
+    {
+     "type": "translate",
+     "en": "She is interested in history.",
+     "answer": [
+      "Она́ интересу́ется исто́рией."
+     ],
+     "ru": "Она́ интересу́ется исто́рией."
+    },
+    {
+     "type": "translate",
+     "en": "Answer the question. (вы)",
+     "answer": [
+      "Отве́тьте на вопро́с.",
+      "Отвеча́йте на вопро́с."
+     ],
+     "ru": "Отве́тьте на вопро́с."
+    }
+   ]
+  },
+  {
+   "id": "u39",
+   "title": "Reflexive and passive constructions",
+   "level": "B2",
+   "basedOn": "Szczepanska ch.17; Fourman lesson 29; general B2 syllabus",
+   "explain": [
+    "-ся has several jobs: reflexive (мы́ться, одева́ться), reciprocal (встреча́ться, целова́ться), a change of state (начина́ться, открыва́ться) and the passive.",
+    "Imperfective -ся passive, mostly written, for processes and habits: Мост стро́ится. Э́та кни́га легко́ чита́ется. The doer, if named, is instrumental: Зако́ны принима́ются парла́ментом.",
+    "Perfective passive uses the short past passive participle: Дом постро́ен. Письмо́ бы́ло напи́сано вчера́. Зада́ча бу́дет решена́.",
+    "Speech prefers an active 'they' sentence with no subject: Здесь стро́ят шко́лу. Мне сказа́ли, что ... (I was told that ...).",
+    "Some verbs exist only with -ся: боя́ться, смея́ться, наде́яться, улыба́ться, нра́виться.",
+    "-ся can mean a tendency: Стекло́ бьётся (glass breaks). Соба́ка куса́ется (the dog bites).",
+    "Each other: друг дру́га; the first word never changes and a preposition goes in the middle: друг о дру́ге, друг с дру́гом.",
+    "-ся after a consonant, -сь after a vowel: мо́юсь, мо́ешься, мы́лся, мы́лась."
+   ],
+   "tables": [
+    {
+     "caption": "Kinds of -ся",
+     "head": [
+      "Kind",
+      "Example",
+      "English"
+     ],
+     "rows": [
+      [
+       "reflexive",
+       "Он одева́ется.",
+       "He gets dressed."
+      ],
+      [
+       "reciprocal",
+       "Мы ча́сто ви́димся.",
+       "We often see each other."
+      ],
+      [
+       "change of state",
+       "Уро́к начина́ется.",
+       "The lesson begins."
+      ],
+      [
+       "passive (impf.)",
+       "Мост стро́ится.",
+       "The bridge is being built."
+      ],
+      [
+       "tendency",
+       "Э́та ткань мнётся.",
+       "This fabric creases."
+      ]
+     ]
+    },
+    {
+     "caption": "Ways to say 'is done'",
+     "head": [
+      "Style",
+      "Imperfective",
+      "Perfective"
+     ],
+     "rows": [
+      [
+       "written passive",
+       "Биле́ты продаю́тся в ка́ссе.",
+       "Биле́ты про́даны."
+      ],
+      [
+       "'they' sentence (speech)",
+       "Здесь продаю́т биле́ты.",
+       "Биле́ты уже́ про́дали."
+      ],
+      [
+       "with the doer",
+       "Прое́кт обсужда́ется дире́ктором.",
+       "Прое́кт обсуждён дире́ктором."
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "ru": "стро́иться",
+     "en": "to be built"
+    },
+    {
+     "ru": "принима́ть",
+     "en": "to adopt, accept"
+    },
+    {
+     "ru": "обсужда́ть",
+     "en": "to discuss"
+    },
+    {
+     "ru": "продава́ться",
+     "en": "to be sold"
+    },
+    {
+     "ru": "одева́ться",
+     "en": "to get dressed"
+    },
+    {
+     "ru": "встреча́ться",
+     "en": "to meet (each other)"
+    },
+    {
+     "ru": "улыба́ться",
+     "en": "to smile"
+    },
+    {
+     "ru": "смея́ться",
+     "en": "to laugh"
+    },
+    {
+     "ru": "друг дру́га",
+     "en": "each other"
+    },
+    {
+     "ru": "куса́ться",
+     "en": "to bite (as a habit)"
+    },
+    {
+     "ru": "закры́т",
+     "en": "closed"
+    },
+    {
+     "ru": "постро́ен",
+     "en": "built"
+    }
+   ],
+   "drills": [
+    {
+     "type": "fill",
+     "ru": "Э́тот дом ___ уже́ два го́да.",
+     "hint": "стро́ить",
+     "answer": [
+      "стро́ится"
+     ],
+     "en": "This house has been under construction for two years."
+    },
+    {
+     "type": "fill",
+     "ru": "Где ___ биле́ты?",
+     "hint": "продава́ть",
+     "answer": [
+      "продаю́тся"
+     ],
+     "en": "Where are tickets sold?"
+    },
+    {
+     "type": "fill",
+     "ru": "Мост был ___ в 1900 году́.",
+     "hint": "постро́енный",
+     "answer": [
+      "постро́ен"
+     ],
+     "en": "The bridge was built in 1900."
+    },
+    {
+     "type": "fill",
+     "ru": "Магази́н ___ до понеде́льника.",
+     "hint": "закры́тый",
+     "answer": [
+      "закры́т"
+     ],
+     "en": "The shop is closed until Monday."
+    },
+    {
+     "type": "fill",
+     "ru": "Они́ лю́бят друг ___.",
+     "hint": "друг",
+     "answer": [
+      "дру́га"
+     ],
+     "en": "They love each other."
+    },
+    {
+     "type": "fill",
+     "ru": "Мы ча́сто ду́маем друг о ___.",
+     "hint": "друг",
+     "answer": [
+      "дру́ге"
+     ],
+     "en": "We often think about each other."
+    },
+    {
+     "type": "fill",
+     "ru": "Письмо́ ___ вчера́.",
+     "hint": "написа́ть (passive, n.)",
+     "answer": [
+      "бы́ло напи́сано"
+     ],
+     "en": "The letter was written yesterday."
+    },
+    {
+     "type": "choose",
+     "ru": "Э́ту кни́гу ___ мно́гие студе́нты.",
+     "options": [
+      "чита́ют",
+      "чита́ется",
+      "чита́ются"
+     ],
+     "answer": "чита́ют",
+     "en": "Many students read this book."
+    },
+    {
+     "type": "choose",
+     "ru": "Э́та кни́га легко́ ___.",
+     "options": [
+      "чита́ется",
+      "чита́ет",
+      "чита́ют"
+     ],
+     "answer": "чита́ется",
+     "en": "This book is an easy read."
+    },
+    {
+     "type": "choose",
+     "ru": "Здесь ___ но́вую шко́лу.",
+     "options": [
+      "стро́ят",
+      "стро́ится",
+      "постро́ена"
+     ],
+     "answer": "стро́ят",
+     "en": "They're building a new school here."
+    },
+    {
+     "type": "choose",
+     "ru": "Осторо́жно, соба́ка ___!",
+     "options": [
+      "куса́ется",
+      "куса́ются",
+      "куса́ть"
+     ],
+     "answer": "куса́ется",
+     "en": "Careful, the dog bites!"
+    },
+    {
+     "type": "choose",
+     "ru": "Мы ___ в шесть у вхо́да.",
+     "options": [
+      "встре́тимся",
+      "встре́тим",
+      "встре́чу"
+     ],
+     "answer": "встре́тимся",
+     "en": "We'll meet at six at the entrance."
+    },
+    {
+     "type": "choose",
+     "ru": "Зада́ча ___ за́втра.",
+     "options": [
+      "бу́дет решена́",
+      "бу́дет реши́т",
+      "реши́тся бы"
+     ],
+     "answer": "бу́дет решена́",
+     "en": "The problem will be solved tomorrow."
+    },
+    {
+     "type": "choose",
+     "ru": "Мне ___, что ты прие́хал.",
+     "options": [
+      "сказа́ли",
+      "сказа́лись",
+      "ска́зана"
+     ],
+     "answer": "сказа́ли",
+     "en": "I was told you had arrived."
+    },
+    {
+     "type": "translate",
+     "en": "The shop is closed.",
+     "answer": [
+      "Магази́н закры́т."
+     ],
+     "ru": "Магази́н закры́т."
+    },
+    {
+     "type": "translate",
+     "en": "The house was built in 2010.",
+     "answer": [
+      "Дом был постро́ен в 2010 году́.",
+      "Дом постро́или в 2010 году́."
+     ],
+     "ru": "Дом был постро́ен в 2010 году́."
+    },
+    {
+     "type": "translate",
+     "en": "We see each other every day.",
+     "answer": [
+      "Мы ви́димся ка́ждый день.",
+      "Мы ви́дим друг дру́га ка́ждый день.",
+      "Мы встреча́емся ка́ждый день."
+     ],
+     "ru": "Мы ви́димся ка́ждый день."
+    }
+   ]
+  },
+  {
+   "id": "u40",
+   "title": "Impersonal sentences",
+   "level": "B2",
+   "basedOn": "Fourman lesson 37; Szczepanska ch.8 (dative)",
+   "explain": [
+    "Impersonal sentences have no grammatical subject; the verb is 3rd person singular or neuter past: Темне́ет. Бы́ло хо́лодно.",
+    "Feelings and physical states: dative + adverb in -о: Мне хо́лодно. Ему́ ску́чно. Нам бы́ло ве́село.",
+    "Need and permission: dative + на́до, ну́жно, мо́жно, нельзя́ + infinitive: Тебе́ на́до отдохну́ть.",
+    "Dative + infinitive alone asks or says what must or can't happen: Что мне де́лать? Тебе́ э́того не поня́ть.",
+    "-ся verbs with a dative: Мне не спи́тся (I can't sleep). Ему́ хо́чется пить. Как вам рабо́тается?",
+    "Natural forces act without a subject; what is affected goes in the accusative: Ло́дку унесло́ ве́тром. Доро́гу занесло́ сне́гом.",
+    "Absence: нет / не́ было / не бу́дет + genitive: Его́ не́ было до́ма. За́втра дождя́ не бу́дет.",
+    "State words: ви́дно, слы́шно, жаль, пора́: Отсю́да ви́дно мо́ре. Пора́ идти́."
+   ],
+   "tables": [
+    {
+     "caption": "Impersonal patterns",
+     "head": [
+      "Pattern",
+      "Example",
+      "English"
+     ],
+     "rows": [
+      [
+       "dative + adverb",
+       "Мне хо́лодно.",
+       "I'm cold."
+      ],
+      [
+       "dative + на́до / нельзя́ + inf.",
+       "Вам нельзя́ кури́ть.",
+       "You mustn't smoke."
+      ],
+      [
+       "dative + infinitive",
+       "Что мне де́лать?",
+       "What am I to do?"
+      ],
+      [
+       "dative + -ся verb",
+       "Мне не спи́тся.",
+       "I can't sleep."
+      ],
+      [
+       "accusative + neuter verb",
+       "Ло́дку унесло́.",
+       "The boat was carried off."
+      ],
+      [
+       "нет + genitive",
+       "Его́ нет до́ма.",
+       "He isn't at home."
+      ],
+      [
+       "state word",
+       "Отсю́да хорошо́ ви́дно.",
+       "You can see well from here."
+      ]
+     ]
+    },
+    {
+     "caption": "Past and future",
+     "head": [
+      "Present",
+      "Past",
+      "Future"
+     ],
+     "rows": [
+      [
+       "Мне хо́лодно.",
+       "Мне бы́ло хо́лодно.",
+       "Мне бу́дет хо́лодно."
+      ],
+      [
+       "На́до идти́.",
+       "На́до бы́ло идти́.",
+       "На́до бу́дет идти́."
+      ],
+      [
+       "Его́ нет.",
+       "Его́ не́ было.",
+       "Его́ не бу́дет."
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "ru": "хо́лодно",
+     "en": "it's cold"
+    },
+    {
+     "ru": "ску́чно",
+     "en": "it's boring"
+    },
+    {
+     "ru": "ве́село",
+     "en": "it's fun"
+    },
+    {
+     "ru": "жа́рко",
+     "en": "it's hot"
+    },
+    {
+     "ru": "ду́шно",
+     "en": "it's stuffy"
+    },
+    {
+     "ru": "темне́ть",
+     "en": "to get dark"
+    },
+    {
+     "ru": "хвата́ть",
+     "en": "to be enough"
+    },
+    {
+     "ru": "ви́дно",
+     "en": "one can see"
+    },
+    {
+     "ru": "слы́шно",
+     "en": "one can hear"
+    },
+    {
+     "ru": "пора́",
+     "en": "it's time"
+    },
+    {
+     "ru": "жаль",
+     "en": "it's a pity"
+    },
+    {
+     "ru": "хоте́ться",
+     "en": "to feel like"
+    }
+   ],
+   "drills": [
+    {
+     "type": "fill",
+     "ru": "___ хо́лодно, закро́й окно́.",
+     "hint": "я",
+     "answer": [
+      "Мне"
+     ],
+     "en": "I'm cold; close the window."
+    },
+    {
+     "type": "fill",
+     "ru": "Ему́ бы́ло ___ на ле́кции.",
+     "hint": "ску́чный",
+     "answer": [
+      "ску́чно"
+     ],
+     "en": "He was bored at the lecture."
+    },
+    {
+     "type": "fill",
+     "ru": "За́втра его́ не ___.",
+     "hint": "быть",
+     "answer": [
+      "бу́дет"
+     ],
+     "en": "He won't be here tomorrow."
+    },
+    {
+     "type": "fill",
+     "ru": "Нам не ___ вре́мени.",
+     "hint": "хвата́ть",
+     "answer": [
+      "хвата́ет"
+     ],
+     "en": "We don't have enough time."
+    },
+    {
+     "type": "fill",
+     "ru": "Мне сего́дня не ___.",
+     "hint": "спа́ться",
+     "answer": [
+      "спи́тся"
+     ],
+     "en": "I can't get to sleep tonight."
+    },
+    {
+     "type": "fill",
+     "ru": "___ идти́, уже́ по́здно.",
+     "hint": "it's time",
+     "answer": [
+      "Пора́"
+     ],
+     "en": "It's time to go; it's late already."
+    },
+    {
+     "type": "fill",
+     "ru": "Мне ___ пить.",
+     "hint": "хоте́ться",
+     "answer": [
+      "хо́чется"
+     ],
+     "en": "I'm thirsty (I feel like a drink)."
+    },
+    {
+     "type": "fill",
+     "ru": "Отсю́да ___ всё о́зеро.",
+     "hint": "ви́дный",
+     "answer": [
+      "ви́дно"
+     ],
+     "en": "You can see the whole lake from here."
+    },
+    {
+     "type": "choose",
+     "ru": "___ бы́ло ве́село на пра́зднике.",
+     "options": [
+      "Нам",
+      "Мы",
+      "Нас"
+     ],
+     "answer": "Нам",
+     "en": "We had fun at the party."
+    },
+    {
+     "type": "choose",
+     "ru": "Что ___ де́лать?",
+     "options": [
+      "мне",
+      "я",
+      "меня́"
+     ],
+     "answer": "мне",
+     "en": "What should I do?"
+    },
+    {
+     "type": "choose",
+     "ru": "Ло́дку ___ ве́тром.",
+     "options": [
+      "унесло́",
+      "унёс",
+      "унесла́"
+     ],
+     "answer": "унесло́",
+     "en": "The boat was carried away by the wind."
+    },
+    {
+     "type": "choose",
+     "ru": "На у́лице уже́ ___.",
+     "options": [
+      "темне́ет",
+      "темне́ю",
+      "темнота́"
+     ],
+     "answer": "темне́ет",
+     "en": "It's already getting dark outside."
+    },
+    {
+     "type": "choose",
+     "ru": "Мне ___, что ты не пришёл.",
+     "options": [
+      "жаль",
+      "жале́ю",
+      "жа́лость"
+     ],
+     "answer": "жаль",
+     "en": "I'm sorry you didn't come."
+    },
+    {
+     "type": "choose",
+     "ru": "Вчера́ его́ ___ до́ма.",
+     "options": [
+      "не́ было",
+      "не был",
+      "нет"
+     ],
+     "answer": "не́ было",
+     "en": "He wasn't at home yesterday."
+    },
+    {
+     "type": "translate",
+     "en": "I'm hot.",
+     "answer": [
+      "Мне жа́рко."
+     ],
+     "ru": "Мне жа́рко."
+    },
+    {
+     "type": "translate",
+     "en": "You can't park here.",
+     "answer": [
+      "Здесь нельзя́ паркова́ться.",
+      "Тут нельзя́ паркова́ться.",
+      "Здесь нельзя́ ста́вить маши́ну."
+     ],
+     "ru": "Здесь нельзя́ паркова́ться."
+    },
+    {
+     "type": "translate",
+     "en": "It's time to sleep.",
+     "answer": [
+      "Пора́ спать."
+     ],
+     "ru": "Пора́ спать."
+    }
+   ]
+  },
+  {
+   "id": "u41",
+   "title": "Active participles",
+   "level": "B2",
+   "basedOn": "Szczepanska ch.17; Fourman lesson 30",
+   "explain": [
+    "Active participles are verbal adjectives meaning 'who/which is doing' or 'who/which did'. They replace a кото́рый clause, mainly in writing.",
+    "Present active (imperfective only): 3rd person plural minus -т, plus -щий: чита́ют → чита́ющий, говоря́т → говоря́щий, иду́т → иду́щий.",
+    "Past active (both aspects): past stem + -вший after a vowel, -ший after a consonant: чита́л → чита́вший, прочита́л → прочита́вший, нёс → нёсший, шёл → ше́дший.",
+    "Reflexive participles always end in -ся, even after a vowel: улыба́ющийся, верну́вшаяся.",
+    "They decline like хоро́ший and agree with their noun: с челове́ком, говоря́щим по-ру́сски.",
+    "A participle phrase after its noun is set off by commas; before the noun it takes none: студе́нт, чита́ющий газе́ту = чита́ющий газе́ту студе́нт.",
+    "Time is relative to the main verb: the present participle means at the same time, the past participle means earlier (or at the same time in the past).",
+    "Some have become ordinary adjectives or nouns: бу́дущий (future), сле́дующий (next), блестя́щий (brilliant), заве́дующий (head of department), веду́щий (presenter)."
+   ],
+   "tables": [
+    {
+     "caption": "Forming active participles",
+     "head": [
+      "Verb",
+      "они́ / past",
+      "Present active",
+      "Past active"
+     ],
+     "rows": [
+      [
+       "чита́ть",
+       "чита́ют / чита́л",
+       "чита́ющий",
+       "чита́вший"
+      ],
+      [
+       "говори́ть",
+       "говоря́т / говори́л",
+       "говоря́щий",
+       "говори́вший"
+      ],
+      [
+       "писа́ть",
+       "пи́шут / писа́л",
+       "пи́шущий",
+       "писа́вший"
+      ],
+      [
+       "идти́",
+       "иду́т / шёл",
+       "иду́щий",
+       "ше́дший"
+      ],
+      [
+       "нести́",
+       "несу́т / нёс",
+       "несу́щий",
+       "нёсший"
+      ],
+      [
+       "написа́ть (pf)",
+       "— / написа́л",
+       "—",
+       "написа́вший"
+      ],
+      [
+       "занима́ться",
+       "занима́ются / занима́лся",
+       "занима́ющийся",
+       "занима́вшийся"
+      ]
+     ]
+    },
+    {
+     "caption": "Participle or кото́рый",
+     "head": [
+      "Participle phrase",
+      "кото́рый clause"
+     ],
+     "rows": [
+      [
+       "де́вушка, живу́щая ря́дом",
+       "де́вушка, кото́рая живёт ря́дом"
+      ],
+      [
+       "челове́к, позвони́вший вчера́",
+       "челове́к, кото́рый позвони́л вчера́"
+      ],
+      [
+       "о студе́нтах, изуча́ющих ру́сский",
+       "о студе́нтах, кото́рые изуча́ют ру́сский"
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "ru": "чита́ющий",
+     "en": "reading"
+    },
+    {
+     "ru": "живу́щий",
+     "en": "living"
+    },
+    {
+     "ru": "рабо́тающий",
+     "en": "working"
+    },
+    {
+     "ru": "сидя́щий",
+     "en": "sitting"
+    },
+    {
+     "ru": "позвони́вший",
+     "en": "who phoned"
+    },
+    {
+     "ru": "верну́вшийся",
+     "en": "who has returned"
+    },
+    {
+     "ru": "бу́дущий",
+     "en": "future"
+    },
+    {
+     "ru": "сле́дующий",
+     "en": "next, following"
+    },
+    {
+     "ru": "блестя́щий",
+     "en": "brilliant"
+    },
+    {
+     "ru": "заве́дующий",
+     "en": "head, manager"
+    },
+    {
+     "ru": "веду́щий",
+     "en": "presenter, leading"
+    },
+    {
+     "ru": "руководи́ть",
+     "en": "to be in charge of"
+    }
+   ],
+   "drills": [
+    {
+     "type": "fill",
+     "ru": "Студе́нт, ___ газе́ту, — мой друг.",
+     "hint": "чита́ть (present)",
+     "answer": [
+      "чита́ющий"
+     ],
+     "en": "The student reading the newspaper is my friend."
+    },
+    {
+     "type": "fill",
+     "ru": "Я зна́ю де́вушку, ___ в э́том до́ме.",
+     "hint": "жить (present)",
+     "answer": [
+      "живу́щую"
+     ],
+     "en": "I know a girl who lives in this building."
+    },
+    {
+     "type": "fill",
+     "ru": "Мы говори́ли с людьми́, ___ на фа́брике.",
+     "hint": "рабо́тать (present)",
+     "answer": [
+      "рабо́тающими"
+     ],
+     "en": "We talked to people working at the factory."
+    },
+    {
+     "type": "fill",
+     "ru": "Челове́к, ___ тебе́ вчера́, оста́вил но́мер.",
+     "hint": "позвони́ть (past)",
+     "answer": [
+      "позвони́вший"
+     ],
+     "en": "The man who rang you yesterday left his number."
+    },
+    {
+     "type": "fill",
+     "ru": "Же́нщина, ___ ря́дом со мной, улыба́лась.",
+     "hint": "сиде́ть (past)",
+     "answer": [
+      "сиде́вшая"
+     ],
+     "en": "The woman sitting next to me was smiling."
+    },
+    {
+     "type": "fill",
+     "ru": "Я встре́тил дру́га, ___ из Ло́ндона.",
+     "hint": "верну́ться (past)",
+     "answer": [
+      "верну́вшегося"
+     ],
+     "en": "I met a friend who had come back from London."
+    },
+    {
+     "type": "fill",
+     "ru": "В ___ году́ я зако́нчу университе́т.",
+     "hint": "сле́дующий",
+     "answer": [
+      "сле́дующем"
+     ],
+     "en": "Next year I'll finish university."
+    },
+    {
+     "type": "choose",
+     "ru": "Ма́льчик, ___ на скаме́йке, — мой брат.",
+     "options": [
+      "сидя́щий",
+      "сидя́щая",
+      "сидя́щего"
+     ],
+     "answer": "сидя́щий",
+     "en": "The boy sitting on the bench is my brother."
+    },
+    {
+     "type": "choose",
+     "ru": "Мы помогли́ лю́дям, ___ о по́мощи.",
+     "options": [
+      "проси́вшим",
+      "проси́вшие",
+      "проси́вших"
+     ],
+     "answer": "проси́вшим",
+     "en": "We helped the people who had asked for help."
+    },
+    {
+     "type": "choose",
+     "ru": "Я получи́л письмо́ от дру́га, ___ в Ри́ме.",
+     "options": [
+      "живу́щего",
+      "живу́щий",
+      "живу́щему"
+     ],
+     "answer": "живу́щего",
+     "en": "I got a letter from a friend who lives in Rome."
+    },
+    {
+     "type": "choose",
+     "ru": "Кто э́та же́нщина, ___ по телефо́ну?",
+     "options": [
+      "говоря́щая",
+      "говоря́щий",
+      "говоря́щую"
+     ],
+     "answer": "говоря́щая",
+     "en": "Who is that woman talking on the phone?"
+    },
+    {
+     "type": "choose",
+     "ru": "Он рассказа́л о студе́нтах, ___ экза́мен.",
+     "options": [
+      "сда́вших",
+      "сда́вшим",
+      "сда́вшие"
+     ],
+     "answer": "сда́вших",
+     "en": "He talked about the students who had passed the exam."
+    },
+    {
+     "type": "choose",
+     "ru": "Ме́неджер, ___ э́тим прое́ктом, сейча́с в о́тпуске.",
+     "options": [
+      "руководя́щий",
+      "руководи́ть",
+      "руководя́"
+     ],
+     "answer": "руководя́щий",
+     "en": "The manager in charge of this project is on leave now."
+    },
+    {
+     "type": "translate",
+     "en": "The girl who is singing is my sister.",
+     "answer": [
+      "Пою́щая де́вушка — моя́ сестра́.",
+      "Де́вушка, кото́рая поёт, — моя́ сестра́."
+     ],
+     "ru": "Пою́щая де́вушка — моя́ сестра́."
+    },
+    {
+     "type": "translate",
+     "en": "Do you know the man who wrote this book? (вы)",
+     "answer": [
+      "Вы зна́ете челове́ка, написа́вшего э́ту кни́гу?",
+      "Вы зна́ете челове́ка, кото́рый написа́л э́ту кни́гу?"
+     ],
+     "ru": "Вы зна́ете челове́ка, написа́вшего э́ту кни́гу?"
+    },
+    {
+     "type": "translate",
+     "en": "a working mother",
+     "answer": [
+      "рабо́тающая мать",
+      "рабо́тающая ма́ма"
+     ],
+     "ru": "рабо́тающая мать"
+    }
+   ]
+  },
+  {
+   "id": "u42",
+   "title": "Passive participles",
+   "level": "B2",
+   "basedOn": "Szczepanska ch.17; Fourman lesson 30",
+   "explain": [
+    "Passive participles mean 'being done' or 'done'. Only transitive verbs have them.",
+    "Present passive (imperfective, mainly bookish): мы-form + -ый: чита́ем → чита́емый, лю́бим → люби́мый, уважа́ем → уважа́емый.",
+    "Past passive (mostly perfective): -нный after а/я (прочи́танный, напи́санный); -енный / -ённый for -ить verbs and consonant stems (постро́енный, решённый, переведённый); -тый for some short stems (откры́тый, взя́тый, уби́тый).",
+    "-ить verbs show the same consonant change as in the я-form: купи́ть → ку́пленный, пригласи́ть → приглашённый, освободи́ть → освобождённый.",
+    "Long forms decline and stand before or after the noun: прочи́танная кни́га, кни́га, прочи́танная мной. The doer goes in the instrumental.",
+    "Short forms are the predicate of a passive sentence and have one н: Кни́га прочи́тана. Две́ри закры́ты. Рабо́та была́ зако́нчена.",
+    "Plain adjectives from unprefixed verbs have one н: варёный (boiled); the participle with a prefix or a doer has нн: сва́ренный ма́мой суп.",
+    "Set forms: уважа́емый (dear, in formal letters), люби́мый (favourite), так называ́емый (so-called), необходи́мый (necessary)."
+   ],
+   "tables": [
+    {
+     "caption": "Past passive participles",
+     "head": [
+      "Verb",
+      "Long form",
+      "Short forms (m / f / n / pl)"
+     ],
+     "rows": [
+      [
+       "прочита́ть",
+       "прочи́танный",
+       "прочи́тан / прочи́тана / прочи́тано / прочи́таны"
+      ],
+      [
+       "написа́ть",
+       "напи́санный",
+       "напи́сан / напи́сана / напи́сано / напи́саны"
+      ],
+      [
+       "постро́ить",
+       "постро́енный",
+       "постро́ен / постро́ена / постро́ено / постро́ены"
+      ],
+      [
+       "реши́ть",
+       "решённый",
+       "решён / решена́ / решено́ / решены́"
+      ],
+      [
+       "купи́ть",
+       "ку́пленный",
+       "ку́плен / ку́плена / ку́плено / ку́плены"
+      ],
+      [
+       "откры́ть",
+       "откры́тый",
+       "откры́т / откры́та / откры́то / откры́ты"
+      ]
+     ]
+    },
+    {
+     "caption": "Present passive",
+     "head": [
+      "Verb",
+      "мы-form",
+      "Participle"
+     ],
+     "rows": [
+      [
+       "чита́ть",
+       "чита́ем",
+       "чита́емый"
+      ],
+      [
+       "люби́ть",
+       "лю́бим",
+       "люби́мый"
+      ],
+      [
+       "уважа́ть",
+       "уважа́ем",
+       "уважа́емый"
+      ],
+      [
+       "обсужда́ть",
+       "обсужда́ем",
+       "обсужда́емый"
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "ru": "прочи́танный",
+     "en": "read (done)"
+    },
+    {
+     "ru": "напи́санный",
+     "en": "written"
+    },
+    {
+     "ru": "постро́енный",
+     "en": "built"
+    },
+    {
+     "ru": "решённый",
+     "en": "solved"
+    },
+    {
+     "ru": "откры́тый",
+     "en": "open(ed)"
+    },
+    {
+     "ru": "ку́пленный",
+     "en": "bought"
+    },
+    {
+     "ru": "приглашённый",
+     "en": "invited"
+    },
+    {
+     "ru": "переведённый",
+     "en": "translated"
+    },
+    {
+     "ru": "уважа́емый",
+     "en": "respected, dear (in letters)"
+    },
+    {
+     "ru": "люби́мый",
+     "en": "favourite, beloved"
+    },
+    {
+     "ru": "так называ́емый",
+     "en": "so-called"
+    },
+    {
+     "ru": "необходи́мый",
+     "en": "necessary"
+    }
+   ],
+   "drills": [
+    {
+     "type": "fill",
+     "ru": "Кни́га, ___ мной, лежи́т на столе́.",
+     "hint": "прочита́ть",
+     "answer": [
+      "прочи́танная"
+     ],
+     "en": "The book I've read is lying on the table."
+    },
+    {
+     "type": "fill",
+     "ru": "Э́тот дом был ___ в про́шлом ве́ке.",
+     "hint": "постро́ить",
+     "answer": [
+      "постро́ен"
+     ],
+     "en": "This house was built in the last century."
+    },
+    {
+     "type": "fill",
+     "ru": "Зада́ча ___.",
+     "hint": "реши́ть (short f.)",
+     "answer": [
+      "решена́"
+     ],
+     "en": "The problem is solved."
+    },
+    {
+     "type": "fill",
+     "ru": "Все биле́ты ___.",
+     "hint": "прода́ть (short pl.)",
+     "answer": [
+      "про́даны"
+     ],
+     "en": "All the tickets are sold."
+    },
+    {
+     "type": "fill",
+     "ru": "___ колле́ги!",
+     "hint": "уважа́ть (formal letter)",
+     "answer": [
+      "Уважа́емые"
+     ],
+     "en": "Dear colleagues!"
+    },
+    {
+     "type": "fill",
+     "ru": "Окно́ бы́ло ___.",
+     "hint": "откры́ть",
+     "answer": [
+      "откры́то"
+     ],
+     "en": "The window was open."
+    },
+    {
+     "type": "fill",
+     "ru": "Мы говори́ли о рома́не, ___ на англи́йский.",
+     "hint": "перевести́",
+     "answer": [
+      "переведённом"
+     ],
+     "en": "We talked about the novel translated into English."
+    },
+    {
+     "type": "fill",
+     "ru": "Все ___ го́сти пришли́.",
+     "hint": "пригласи́ть",
+     "answer": [
+      "приглашённые"
+     ],
+     "en": "All the invited guests came."
+    },
+    {
+     "type": "choose",
+     "ru": "Э́то мой ___ фильм.",
+     "options": [
+      "люби́мый",
+      "лю́бящий",
+      "люби́вший"
+     ],
+     "answer": "люби́мый",
+     "en": "This is my favourite film."
+    },
+    {
+     "type": "choose",
+     "ru": "Письмо́ ___ вчера́.",
+     "options": [
+      "бы́ло полу́чено",
+      "бы́ло полу́ченное",
+      "была́ полу́чена"
+     ],
+     "answer": "бы́ло полу́чено",
+     "en": "The letter was received yesterday."
+    },
+    {
+     "type": "choose",
+     "ru": "Рестора́н ___ до восьми́.",
+     "options": [
+      "откры́т",
+      "откры́та",
+      "откры́ты"
+     ],
+     "answer": "откры́т",
+     "en": "The restaurant is open until eight."
+    },
+    {
+     "type": "choose",
+     "ru": "Мне нра́вится карти́на, ___ худо́жником в 1890 году́.",
+     "options": [
+      "напи́санная",
+      "напи́сана",
+      "написа́вшая"
+     ],
+     "answer": "напи́санная",
+     "en": "I like the picture the artist painted in 1890."
+    },
+    {
+     "type": "choose",
+     "ru": "На столе́ стоя́л ___ ма́мой суп.",
+     "options": [
+      "сва́ренный",
+      "сва́рен",
+      "свари́вший"
+     ],
+     "answer": "сва́ренный",
+     "en": "On the table was soup Mum had made."
+    },
+    {
+     "type": "choose",
+     "ru": "Пробле́ма, ___ на собра́нии, о́чень ва́жная.",
+     "options": [
+      "обсужда́емая",
+      "обсужда́ющая",
+      "обсужда́вшая"
+     ],
+     "answer": "обсужда́емая",
+     "en": "The problem being discussed at the meeting is very important."
+    },
+    {
+     "type": "translate",
+     "en": "The letter has been written.",
+     "answer": [
+      "Письмо́ напи́сано."
+     ],
+     "ru": "Письмо́ напи́сано."
+    },
+    {
+     "type": "translate",
+     "en": "The work was finished on time.",
+     "answer": [
+      "Рабо́та была́ зако́нчена во́время.",
+      "Рабо́ту зако́нчили во́время.",
+      "Рабо́та была́ сде́лана во́время.",
+      "Рабо́ту сде́лали во́время."
+     ],
+     "ru": "Рабо́та была́ зако́нчена во́время."
+    },
+    {
+     "type": "translate",
+     "en": "All the books have been sold.",
+     "answer": [
+      "Все кни́ги про́даны.",
+      "Все кни́ги бы́ли про́даны."
+     ],
+     "ru": "Все кни́ги про́даны."
+    }
+   ]
+  },
+  {
+   "id": "u43",
+   "title": "Gerunds and gerund phrases",
+   "level": "B2",
+   "basedOn": "Szczepanska ch.17; Fourman lesson 31",
+   "explain": [
+    "A gerund (дееприча́стие) is an unchanging verb form meaning 'while doing' or 'having done'. Its subject must be the subject of the main verb.",
+    "Imperfective gerund = at the same time: они́-form stem + -я (-а after ж, ч, ш, щ): чита́ют → чита́я, говоря́т → говоря́, слы́шат → слы́ша, занима́ются → занима́ясь.",
+    "Perfective gerund = done first: past stem + -в (-вшись with -ся): прочита́л → прочита́в, верну́лся → верну́вшись. Some -ти verbs use -я: прийти́ → придя́, уйти́ → уйдя́.",
+    "Many verbs have no imperfective gerund (писа́ть, петь, ждать, мочь, хоте́ть, есть, бежа́ть): use a clause instead. Note быть → бу́дучи, дава́ть → дава́я.",
+    "A gerund phrase is always set off by commas, wherever it stands: Прочита́в письмо́, она́ улыбну́лась. Он шёл, напева́я.",
+    "Translate with when, while, after, because or by -ing: Ничего́ не зна́я, он согласи́лся (not knowing anything, he agreed).",
+    "A classic mistake: «Подъезжа́я к ста́нции, у меня́ слете́ла шля́па» — the hat wasn't approaching the station (Chekhov made fun of this).",
+    "Many have become adverbs or prepositions: мо́лча (silently), си́дя, сто́я, лёжа, не спеша́; су́дя по (judging by), несмотря́ на (despite), благодаря́ (thanks to)."
+   ],
+   "tables": [
+    {
+     "caption": "Forming gerunds",
+     "head": [
+      "Verb",
+      "Gerund",
+      "Aspect",
+      "Meaning"
+     ],
+     "rows": [
+      [
+       "чита́ть (чита́ют)",
+       "чита́я",
+       "impf",
+       "while reading"
+      ],
+      [
+       "говори́ть (говоря́т)",
+       "говоря́",
+       "impf",
+       "while speaking"
+      ],
+      [
+       "занима́ться (занима́ются)",
+       "занима́ясь",
+       "impf",
+       "while studying"
+      ],
+      [
+       "прочита́ть (прочита́л)",
+       "прочита́в",
+       "pf",
+       "having read"
+      ],
+      [
+       "верну́ться (верну́лся)",
+       "верну́вшись",
+       "pf",
+       "having returned"
+      ],
+      [
+       "прийти́ (придёт)",
+       "придя́",
+       "pf",
+       "having arrived"
+      ],
+      [
+       "быть",
+       "бу́дучи",
+       "impf",
+       "being"
+      ]
+     ]
+    },
+    {
+     "caption": "Gerund or clause",
+     "head": [
+      "Gerund phrase",
+      "Clause"
+     ],
+     "rows": [
+      [
+       "Прочита́в письмо́, он позвони́л.",
+       "Когда́ он прочита́л письмо́, он позвони́л."
+      ],
+      [
+       "Зна́я э́то, она́ молча́ла.",
+       "Так как она́ зна́ла э́то, она́ молча́ла."
+      ],
+      [
+       "Он сиде́л, гля́дя в окно́.",
+       "Он сиде́л и смотре́л в окно́."
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "ru": "чита́я",
+     "en": "(while) reading"
+    },
+    {
+     "ru": "прочита́в",
+     "en": "having read"
+    },
+    {
+     "ru": "верну́вшись",
+     "en": "having returned"
+    },
+    {
+     "ru": "придя́",
+     "en": "having arrived"
+    },
+    {
+     "ru": "зна́я",
+     "en": "knowing"
+    },
+    {
+     "ru": "бу́дучи",
+     "en": "being"
+    },
+    {
+     "ru": "не спеша́",
+     "en": "unhurriedly"
+    },
+    {
+     "ru": "мо́лча",
+     "en": "silently"
+    },
+    {
+     "ru": "си́дя",
+     "en": "sitting"
+    },
+    {
+     "ru": "сто́я",
+     "en": "standing"
+    },
+    {
+     "ru": "лёжа",
+     "en": "lying"
+    },
+    {
+     "ru": "су́дя по",
+     "en": "judging by"
+    },
+    {
+     "ru": "несмотря́ на",
+     "en": "despite"
+    },
+    {
+     "ru": "благодаря́",
+     "en": "thanks to"
+    }
+   ],
+   "drills": [
+    {
+     "type": "fill",
+     "ru": "___ домо́й, он сра́зу лёг спать.",
+     "hint": "верну́ться (pf. gerund)",
+     "answer": [
+      "Верну́вшись"
+     ],
+     "en": "Having got home, he went straight to bed."
+    },
+    {
+     "type": "fill",
+     "ru": "___ письмо́, она́ запла́кала.",
+     "hint": "прочита́ть (pf. gerund)",
+     "answer": [
+      "Прочита́в"
+     ],
+     "en": "Having read the letter, she burst into tears."
+    },
+    {
+     "type": "fill",
+     "ru": "Он шёл по у́лице, ___ пе́сню.",
+     "hint": "напева́ть (impf. gerund)",
+     "answer": [
+      "напева́я"
+     ],
+     "en": "He walked down the street humming a song."
+    },
+    {
+     "type": "fill",
+     "ru": "Не ___ отве́та, я реши́л позвони́ть ещё раз.",
+     "hint": "получи́ть (pf. gerund)",
+     "answer": [
+      "получи́в"
+     ],
+     "en": "Having had no answer, I decided to ring again."
+    },
+    {
+     "type": "fill",
+     "ru": "Она́ слу́шала, не ___ ни сло́ва.",
+     "hint": "говори́ть (impf. gerund)",
+     "answer": [
+      "говоря́"
+     ],
+     "en": "She listened without saying a word."
+    },
+    {
+     "type": "fill",
+     "ru": "___ в Москву́, мы пошли́ в Кремль.",
+     "hint": "прие́хать (pf. gerund)",
+     "answer": [
+      "Прие́хав"
+     ],
+     "en": "Having arrived in Moscow, we went to the Kremlin."
+    },
+    {
+     "type": "fill",
+     "ru": "___ студе́нтом, он жил в общежи́тии.",
+     "hint": "быть (gerund)",
+     "answer": [
+      "Бу́дучи"
+     ],
+     "en": "As a student, he lived in a hall of residence."
+    },
+    {
+     "type": "choose",
+     "ru": "___ по-ру́сски, он ча́сто ошиба́ется.",
+     "options": [
+      "Говоря́",
+      "Говоря́щий",
+      "Говори́л"
+     ],
+     "answer": "Говоря́",
+     "en": "When he speaks Russian he often makes mistakes."
+    },
+    {
+     "type": "choose",
+     "ru": "___ на пого́ду, мы пошли́ гуля́ть.",
+     "options": [
+      "Несмотря́",
+      "Благодаря́",
+      "Су́дя"
+     ],
+     "answer": "Несмотря́",
+     "en": "Despite the weather, we went for a walk."
+    },
+    {
+     "type": "choose",
+     "ru": "___ по всему́, он не придёт.",
+     "options": [
+      "Су́дя",
+      "Несмотря́",
+      "Благодаря́"
+     ],
+     "answer": "Су́дя",
+     "en": "By the look of things, he isn't coming."
+    },
+    {
+     "type": "choose",
+     "ru": "Он слу́шал ___.",
+     "options": [
+      "мо́лча",
+      "молча́ть",
+      "молчи́т"
+     ],
+     "answer": "мо́лча",
+     "en": "He listened in silence."
+    },
+    {
+     "type": "choose",
+     "ru": "Сдав экза́мен, ___.",
+     "options": [
+      "студе́нты пошли́ в кафе́",
+      "у студе́нтов был пра́здник",
+      "студе́нтам ста́ло легко́"
+     ],
+     "answer": "студе́нты пошли́ в кафе́",
+     "en": "Having passed the exam, the students went to a café."
+    },
+    {
+     "type": "choose",
+     "ru": "___ в окно́, я уви́дел снег.",
+     "options": [
+      "Посмотре́в",
+      "Посмотре́л",
+      "Посмотре́вший"
+     ],
+     "answer": "Посмотре́в",
+     "en": "Looking out of the window, I saw snow."
+    },
+    {
+     "type": "translate",
+     "en": "Having finished the work, he went home.",
+     "answer": [
+      "Зако́нчив рабо́ту, он пошёл домо́й.",
+      "Зако́нчив рабо́ту, он ушёл домо́й.",
+      "Зако́нчив рабо́ту, он пое́хал домо́й."
+     ],
+     "ru": "Зако́нчив рабо́ту, он пошёл домо́й."
+    },
+    {
+     "type": "translate",
+     "en": "Reading the book, I made notes. (I = male)",
+     "answer": [
+      "Чита́я кни́гу, я де́лал заме́тки.",
+      "Чита́я кни́гу, я де́лал за́писи."
+     ],
+     "ru": "Чита́я кни́гу, я де́лал заме́тки."
+    },
+    {
+     "type": "translate",
+     "en": "Thanks to you, everything worked out. (ты)",
+     "answer": [
+      "Благодаря́ тебе́ всё получи́лось."
+     ],
+     "ru": "Благодаря́ тебе́ всё получи́лось."
+    }
+   ]
+  },
+  {
+   "id": "u44",
+   "title": "Word formation: prefixes, suffixes, diminutives",
+   "level": "C1",
+   "basedOn": "Fourman lessons 32, 35; general C1 syllabus",
+   "explain": [
+    "Most words are a root plus prefixes and suffixes. Knowing a root (пис- write, вод- lead, говор- speak) opens a family: писа́ть, писа́тель, пи́сьменный, пе́репись.",
+    "Verb prefixes add shades of meaning and make the verb perfective: за- (start), по- (a little), на- (a lot, one's fill), пере- (redo, too much), до- (finish), недо- (not enough), раз- (apart, undo), от- (back, off).",
+    "People: -тель, -ник, -чик/-щик, -ец for men (писа́тель, рабо́тник, перево́дчик, продаве́ц); -ница, -ка, -чица for women (писа́тельница, студе́нтка, перево́дчица).",
+    "Abstract nouns: -ость (ра́дость), -ство (бога́тство), -ние / -тие (чте́ние, откры́тие), -ота (красота́).",
+    "Adjectives: -н- (зи́мний, лесно́й), -ск- (городско́й, ру́сский), -ов-/-ев- (берёзовый), -лив- (счастли́вый).",
+    "Diminutives: -ик, -чик (до́мик, стака́нчик), -ок / -ек (сыно́к, кусо́чек), -ка, -очка / -ечка (ру́чка, ма́мочка), -енька / -онька (до́ченька, берёзонька).",
+    "Diminutives show smallness, affection or politeness: Мину́точку! Хоти́те ча́йку? Augmentatives in -ище sound huge or rough: доми́ще, ручи́ща.",
+    "Some diminutives have become separate words: ру́чка (pen, handle), ка́рточка (card), но́жка (leg of a chair)."
+   ],
+   "tables": [
+    {
+     "caption": "Noun suffixes",
+     "head": [
+      "Suffix",
+      "Meaning",
+      "Examples"
+     ],
+     "rows": [
+      [
+       "-тель, -ник, -чик / -щик, -ец",
+       "person (m)",
+       "учи́тель, рабо́тник, перево́дчик, продаве́ц"
+      ],
+      [
+       "-ница, -ка, -чица / -щица",
+       "person (f)",
+       "учи́тельница, студе́нтка, перево́дчица"
+      ],
+      [
+       "-ость, -ство, -ота",
+       "quality, state",
+       "ра́дость, бога́тство, красота́"
+      ],
+      [
+       "-ние, -тие",
+       "action, result",
+       "чте́ние, реше́ние, откры́тие"
+      ],
+      [
+       "-ик, -чик, -ок, -ка, -очка, -енька",
+       "diminutive",
+       "до́мик, стака́нчик, сыно́к, ру́чка, ма́мочка, до́ченька"
+      ],
+      [
+       "-ище, -ища",
+       "augmentative",
+       "доми́ще, ручи́ща"
+      ]
+     ]
+    },
+    {
+     "caption": "Verb prefixes beyond motion",
+     "head": [
+      "Prefix",
+      "Meaning",
+      "Example"
+     ],
+     "rows": [
+      [
+       "за-",
+       "begin",
+       "заговори́ть, запла́кать"
+      ],
+      [
+       "по-",
+       "a little, for a while",
+       "почита́ть, погуля́ть"
+      ],
+      [
+       "на-",
+       "a lot, one's fill",
+       "нае́сться, накупи́ть"
+      ],
+      [
+       "пере-",
+       "redo; too much",
+       "переписа́ть, перее́сть"
+      ],
+      [
+       "до-",
+       "finish",
+       "дочита́ть, допи́ть"
+      ],
+      [
+       "недо-",
+       "not enough",
+       "недосоли́ть, недооцени́ть"
+      ],
+      [
+       "раз- / рас-",
+       "apart; undo",
+       "разда́ть, развяза́ть"
+      ],
+      [
+       "от-",
+       "back, off",
+       "отда́ть, отрабо́тать"
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "ru": "писа́тель",
+     "en": "writer"
+    },
+    {
+     "ru": "перево́дчик",
+     "en": "translator"
+    },
+    {
+     "ru": "продаве́ц",
+     "en": "shop assistant"
+    },
+    {
+     "ru": "ра́дость",
+     "en": "joy"
+    },
+    {
+     "ru": "бога́тство",
+     "en": "wealth"
+    },
+    {
+     "ru": "откры́тие",
+     "en": "discovery"
+    },
+    {
+     "ru": "до́мик",
+     "en": "little house"
+    },
+    {
+     "ru": "сыно́к",
+     "en": "sonny"
+    },
+    {
+     "ru": "ма́мочка",
+     "en": "mummy"
+    },
+    {
+     "ru": "мину́точка",
+     "en": "a moment"
+    },
+    {
+     "ru": "ча́шечка",
+     "en": "little cup"
+    },
+    {
+     "ru": "заговори́ть",
+     "en": "to start talking"
+    },
+    {
+     "ru": "дочита́ть",
+     "en": "to finish reading"
+    },
+    {
+     "ru": "переде́лать",
+     "en": "to redo"
+    },
+    {
+     "ru": "недооцени́ть",
+     "en": "to underestimate"
+    }
+   ],
+   "drills": [
+    {
+     "type": "fill",
+     "ru": "Он ___ кни́гу до конца́ и лёг спать.",
+     "hint": "до- + чита́ть (past)",
+     "answer": [
+      "дочита́л"
+     ],
+     "en": "He read the book to the end and went to bed."
+    },
+    {
+     "type": "fill",
+     "ru": "Мы ___ в па́рке полчаса́.",
+     "hint": "по- + гуля́ть (past)",
+     "answer": [
+      "погуля́ли"
+     ],
+     "en": "We had a walk in the park for half an hour."
+    },
+    {
+     "type": "fill",
+     "ru": "Ребёнок вдруг ___.",
+     "hint": "за- + пла́кать (past)",
+     "answer": [
+      "запла́кал"
+     ],
+     "en": "The child suddenly burst into tears."
+    },
+    {
+     "type": "fill",
+     "ru": "Э́та рабо́та сде́лана пло́хо, её на́до ___.",
+     "hint": "пере- + де́лать",
+     "answer": [
+      "переде́лать"
+     ],
+     "en": "This work is badly done; it needs redoing."
+    },
+    {
+     "type": "fill",
+     "ru": "Она́ рабо́тает ___ в изда́тельстве.",
+     "hint": "перево́дчик (f., instr.)",
+     "answer": [
+      "перево́дчицей"
+     ],
+     "en": "She works as a translator at a publishing house."
+    },
+    {
+     "type": "fill",
+     "ru": "Э́то бы́ло большо́е ___.",
+     "hint": "откры́ть (noun)",
+     "answer": [
+      "откры́тие"
+     ],
+     "en": "That was a great discovery."
+    },
+    {
+     "type": "fill",
+     "ru": "Ты чита́л э́того ___?",
+     "hint": "писа́ть (person, acc.)",
+     "answer": [
+      "писа́теля"
+     ],
+     "en": "Have you read this writer?"
+    },
+    {
+     "type": "choose",
+     "ru": "___! Я сейча́с приду́.",
+     "options": [
+      "Мину́точку",
+      "Мину́тный",
+      "Мину́та"
+     ],
+     "answer": "Мину́точку",
+     "en": "Just a moment! I'll be right there."
+    },
+    {
+     "type": "choose",
+     "ru": "Он съел сли́шком мно́го и ___.",
+     "options": [
+      "перее́л",
+      "дое́л",
+      "дочита́л"
+     ],
+     "answer": "перее́л",
+     "en": "He ate far too much."
+    },
+    {
+     "type": "choose",
+     "ru": "Не ___ его́ — он о́чень у́мный.",
+     "options": [
+      "недооце́нивай",
+      "переоце́нивай",
+      "дооце́нивай"
+     ],
+     "answer": "недооце́нивай",
+     "en": "Don't underestimate him — he's very clever."
+    },
+    {
+     "type": "choose",
+     "ru": "В лесу́ стоя́л ма́ленький ___.",
+     "options": [
+      "до́мик",
+      "доми́ще",
+      "дома́"
+     ],
+     "answer": "до́мик",
+     "en": "A little house stood in the forest."
+    },
+    {
+     "type": "choose",
+     "ru": "Он рабо́тает ___ в магази́не.",
+     "options": [
+      "продавцо́м",
+      "прода́жей",
+      "прода́вшим"
+     ],
+     "answer": "продавцо́м",
+     "en": "He works as a shop assistant."
+    },
+    {
+     "type": "choose",
+     "ru": "Его́ гла́вное ___ — семья́.",
+     "options": [
+      "бога́тство",
+      "бога́тый",
+      "богате́ть"
+     ],
+     "answer": "бога́тство",
+     "en": "His greatest wealth is his family."
+    },
+    {
+     "type": "choose",
+     "ru": "Дай мне, пожа́луйста, ___: я хочу́ записа́ть а́дрес.",
+     "options": [
+      "ру́чку",
+      "ру́ку",
+      "руко́й"
+     ],
+     "answer": "ру́чку",
+     "en": "Pass me a pen, please: I want to write down the address."
+    },
+    {
+     "type": "translate",
+     "en": "a little cup of tea",
+     "answer": [
+      "ча́шечка ча́я",
+      "ча́шечка ча́ю"
+     ],
+     "ru": "ча́шечка ча́я"
+    },
+    {
+     "type": "translate",
+     "en": "She started talking.",
+     "answer": [
+      "Она́ заговори́ла."
+     ],
+     "ru": "Она́ заговори́ла."
+    },
+    {
+     "type": "translate",
+     "en": "She is a teacher. (female noun)",
+     "answer": [
+      "Она́ учи́тельница.",
+      "Она́ преподава́тельница."
+     ],
+     "ru": "Она́ учи́тельница."
+    }
+   ]
+  },
+  {
+   "id": "u45",
+   "title": "Word order and emphasis",
+   "level": "C1",
+   "basedOn": "general C1 syllabus",
+   "explain": [
+    "Russian word order is free in grammar but not in meaning: what is already known (the theme) comes first, what is new (the rheme) comes last.",
+    "Compare: Ма́ша пришла́ (what did Masha do? — she came) and Пришла́ Ма́ша (who came? — Masha).",
+    "To bring in something new, put it at the end: В ко́мнату вошёл незнако́мый челове́к (a stranger came into the room).",
+    "Neutral order is subject – verb – object, with time and place first: Вчера́ в па́рке я встре́тил дру́га.",
+    "In speech, a strong stress with a falling tone can move the focus instead: Ива́н звони́л (Ivan, not Pyotr), with heavy stress on Ива́н.",
+    "Focus words: и́менно (precisely), как раз (just), да́же (even), то́лько (only), и (also, even): И́менно э́то я и хоте́л сказа́ть.",
+    "Where то́лько, да́же or ещё stands changes the meaning: То́лько я ви́дел его́ (no one else saw him) — Я ви́дел то́лько его́ (I saw no one else).",
+    "Inverted verb-first order gives narrative pace or a folk-tale tone: Пришёл он домо́й, сел и заду́мался."
+   ],
+   "tables": [
+    {
+     "caption": "Theme and rheme",
+     "head": [
+      "Question",
+      "Answer (new information last)"
+     ],
+     "rows": [
+      [
+       "Кто написа́л «Войну́ и мир»?",
+       "«Войну́ и мир» написа́л Толсто́й."
+      ],
+      [
+       "Что написа́л Толсто́й?",
+       "Толсто́й написа́л «Войну́ и мир»."
+      ],
+      [
+       "Когда́ прие́дет брат?",
+       "Брат прие́дет за́втра."
+      ],
+      [
+       "Кто прие́дет за́втра?",
+       "За́втра прие́дет брат."
+      ]
+     ]
+    },
+    {
+     "caption": "Placing то́лько",
+     "head": [
+      "Sentence",
+      "Meaning"
+     ],
+     "rows": [
+      [
+       "То́лько я зна́ю её а́дрес.",
+       "Only I know her address."
+      ],
+      [
+       "Я зна́ю то́лько её а́дрес.",
+       "Her address is all I know."
+      ],
+      [
+       "Я то́лько зна́ю её а́дрес, но никогда́ там не был.",
+       "I only know it; I've never been."
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "ru": "и́менно",
+     "en": "precisely, exactly"
+    },
+    {
+     "ru": "да́же",
+     "en": "even"
+    },
+    {
+     "ru": "то́лько",
+     "en": "only"
+    },
+    {
+     "ru": "как раз",
+     "en": "just, exactly"
+    },
+    {
+     "ru": "незнако́мый",
+     "en": "unfamiliar, stranger"
+    },
+    {
+     "ru": "появи́ться",
+     "en": "to appear"
+    },
+    {
+     "ru": "вдруг",
+     "en": "suddenly"
+    },
+    {
+     "ru": "наконе́ц",
+     "en": "finally"
+    },
+    {
+     "ru": "оказа́ться",
+     "en": "to turn out"
+    },
+    {
+     "ru": "заду́маться",
+     "en": "to become thoughtful"
+    },
+    {
+     "ru": "име́ть в виду́",
+     "en": "to mean"
+    }
+   ],
+   "drills": [
+    {
+     "type": "choose",
+     "ru": "— Кто пришёл? — ___",
+     "options": [
+      "Пришла́ Ма́ша.",
+      "Ма́ша пришла́."
+     ],
+     "answer": "Пришла́ Ма́ша.",
+     "en": "Who has come? — Masha (neutral written order)."
+    },
+    {
+     "type": "choose",
+     "ru": "— Что сде́лала Ма́ша? — ___",
+     "options": [
+      "Ма́ша ушла́.",
+      "Ушла́ Ма́ша."
+     ],
+     "answer": "Ма́ша ушла́.",
+     "en": "What did Masha do? — She left."
+    },
+    {
+     "type": "choose",
+     "ru": "Нача́ло расска́за: «___»",
+     "options": [
+      "В ко́мнату вошла́ же́нщина.",
+      "Же́нщина вошла́ в ко́мнату."
+     ],
+     "answer": "В ко́мнату вошла́ же́нщина.",
+     "en": "Opening of a story: 'A woman came into the room.'"
+    },
+    {
+     "type": "choose",
+     "ru": "— Когда́ уезжа́ет Ива́н? — ___",
+     "options": [
+      "Ива́н уезжа́ет за́втра.",
+      "За́втра уезжа́ет Ива́н."
+     ],
+     "answer": "Ива́н уезжа́ет за́втра.",
+     "en": "When is Ivan leaving? — Ivan is leaving tomorrow."
+    },
+    {
+     "type": "choose",
+     "ru": "— Кто уезжа́ет за́втра? — ___",
+     "options": [
+      "За́втра уезжа́ет Ива́н.",
+      "Ива́н уезжа́ет за́втра."
+     ],
+     "answer": "За́втра уезжа́ет Ива́н.",
+     "en": "Who is leaving tomorrow? — Ivan is."
+    },
+    {
+     "type": "choose",
+     "ru": "— Что случи́лось но́чью? — ___",
+     "options": [
+      "Но́чью пошёл снег.",
+      "Снег пошёл но́чью."
+     ],
+     "answer": "Но́чью пошёл снег.",
+     "en": "What happened in the night? — It snowed in the night."
+    },
+    {
+     "type": "choose",
+     "ru": "— Когда́ пошёл снег? — ___",
+     "options": [
+      "Снег пошёл но́чью.",
+      "Но́чью пошёл снег."
+     ],
+     "answer": "Снег пошёл но́чью.",
+     "en": "When did it start snowing? — In the night."
+    },
+    {
+     "type": "choose",
+     "ru": "___ я ви́дел его́ — бо́льше никто́.",
+     "options": [
+      "То́лько",
+      "Ещё",
+      "Уже́"
+     ],
+     "answer": "То́лько",
+     "en": "Only I saw him — nobody else did."
+    },
+    {
+     "type": "choose",
+     "ru": "Я ви́дел ___ его́ — бо́льше никого́.",
+     "options": [
+      "то́лько",
+      "да́же",
+      "уже́"
+     ],
+     "answer": "то́лько",
+     "en": "I saw only him — nobody else."
+    },
+    {
+     "type": "fill",
+     "ru": "___ э́то я и хоте́л сказа́ть.",
+     "hint": "precisely",
+     "answer": [
+      "И́менно"
+     ],
+     "en": "That's precisely what I wanted to say."
+    },
+    {
+     "type": "fill",
+     "ru": "Он ___ не позвони́л.",
+     "hint": "even",
+     "answer": [
+      "да́же"
+     ],
+     "en": "He didn't even ring."
+    },
+    {
+     "type": "fill",
+     "ru": "Ты пришёл ___ во́время: мы сади́мся обе́дать.",
+     "hint": "just, exactly",
+     "answer": [
+      "как раз"
+     ],
+     "en": "You've come just in time: we're sitting down to lunch."
+    },
+    {
+     "type": "fill",
+     "ru": "Я зна́ю ___ его́ и́мя — бо́льше ничего́.",
+     "hint": "only",
+     "answer": [
+      "то́лько"
+     ],
+     "en": "I only know his name — nothing else."
+    },
+    {
+     "type": "translate",
+     "en": "Who called? — Ivan called. (new information last)",
+     "answer": [
+      "Звони́л Ива́н.",
+      "Ива́н."
+     ],
+     "ru": "Звони́л Ива́н."
+    },
+    {
+     "type": "translate",
+     "en": "A man came up to me.",
+     "answer": [
+      "Ко мне подошёл мужчи́на.",
+      "Ко мне подошёл челове́к.",
+      "Ко мне подошёл како́й-то мужчи́на."
+     ],
+     "ru": "Ко мне подошёл мужчи́на."
+    },
+    {
+     "type": "translate",
+     "en": "Even he knows.",
+     "answer": [
+      "Да́же он зна́ет.",
+      "Да́же он э́то зна́ет."
+     ],
+     "ru": "Да́же он зна́ет."
+    },
+    {
+     "type": "translate",
+     "en": "That's exactly what I mean.",
+     "answer": [
+      "И́менно э́то я и име́ю в виду́.",
+      "Э́то и́менно то, что я име́ю в виду́.",
+      "Как раз э́то я и име́ю в виду́."
+     ],
+     "ru": "И́менно э́то я и име́ю в виду́."
+    }
+   ]
+  },
+  {
+   "id": "u46",
+   "title": "Discourse particles: же, ведь, -то, ну, вот",
+   "level": "C1",
+   "basedOn": "general C1 syllabus",
+   "explain": [
+    "же adds emphasis or impatience, or means 'the same': Я же говори́л! (I told you so!) Когда́ же он придёт? Тот же челове́к.",
+    "ведь appeals to something the listener knows — 'after all', 'you know': Ведь ты обеща́л! Не волну́йся, ведь всё хорошо́.",
+    "-то after a word (informal) picks it out as the topic, often in contrast: Я́-то зна́ю, а вот он нет. Рабо́ту-то ты сде́лал?",
+    "ну: hesitation, urging or 'well': Ну, не зна́ю. Ну иди́ же! Ну и что? (So what?)",
+    "вот: pointing, summing up, surprise: Вот ключи́. Вот и всё. Вот э́то да! (Wow!) Вот почему́ ... (That's why ...).",
+    "ли makes a yes/no question (Зна́ешь ли ты ...?); ра́зве expects 'no' or shows doubt (surely not?); неуже́ли shows surprise (really?).",
+    "-ка softens an imperative or suggestion: Да́й-ка посмотрю́. Скажи́-ка мне ...",
+    "Particles rarely translate word for word: English uses intonation, 'you know', 'surely', 'do' or a tag question instead."
+   ],
+   "tables": [
+    {
+     "caption": "Particles",
+     "head": [
+      "Particle",
+      "Function",
+      "Example"
+     ],
+     "rows": [
+      [
+       "же",
+       "emphasis, impatience, sameness",
+       "Иди́ же! Тот же дом."
+      ],
+      [
+       "ведь",
+       "you know, after all",
+       "Ведь я тебя́ предупрежда́л."
+      ],
+      [
+       "-то",
+       "contrast, topic",
+       "Я́-то гото́в, а ты?"
+      ],
+      [
+       "ну",
+       "well; come on",
+       "Ну, пойдём!"
+      ],
+      [
+       "вот",
+       "here is; that's",
+       "Вот и всё."
+      ],
+      [
+       "ра́зве",
+       "surely not?",
+       "Ра́зве ты не зна́ешь?"
+      ],
+      [
+       "неуже́ли",
+       "really? (surprise)",
+       "Неуже́ли он уе́хал?"
+      ],
+      [
+       "-ка",
+       "softens a request",
+       "Посмотри́-ка."
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "ru": "же",
+     "en": "emphasis, the same"
+    },
+    {
+     "ru": "ведь",
+     "en": "after all, you know"
+    },
+    {
+     "ru": "ну",
+     "en": "well, come on"
+    },
+    {
+     "ru": "вот",
+     "en": "here is, that's"
+    },
+    {
+     "ru": "ра́зве",
+     "en": "surely not?"
+    },
+    {
+     "ru": "неуже́ли",
+     "en": "really?"
+    },
+    {
+     "ru": "ли",
+     "en": "whether (question particle)"
+    },
+    {
+     "ru": "уж",
+     "en": "really, indeed"
+    },
+    {
+     "ru": "да́же",
+     "en": "even"
+    },
+    {
+     "ru": "вот и всё",
+     "en": "that's all"
+    },
+    {
+     "ru": "ну и что",
+     "en": "so what"
+    },
+    {
+     "ru": "вот э́то да",
+     "en": "wow"
+    }
+   ],
+   "drills": [
+    {
+     "type": "fill",
+     "ru": "Я ___ говори́л, что бу́дет дождь!",
+     "hint": "emphasis",
+     "answer": [
+      "же"
+     ],
+     "en": "I told you it would rain!"
+    },
+    {
+     "type": "fill",
+     "ru": "Не серди́сь, ___ я не хоте́л тебя́ оби́деть.",
+     "hint": "after all",
+     "answer": [
+      "ведь"
+     ],
+     "en": "Don't be angry — I didn't mean to hurt you, you know."
+    },
+    {
+     "type": "fill",
+     "ru": "___ он уже́ уе́хал? Не ве́рю!",
+     "hint": "really? (surprise)",
+     "answer": [
+      "Неуже́ли"
+     ],
+     "en": "Has he really left already? I can't believe it!"
+    },
+    {
+     "type": "fill",
+     "ru": "___ ты не зна́ешь? Об э́том все говоря́т.",
+     "hint": "surely not?",
+     "answer": [
+      "Ра́зве"
+     ],
+     "en": "Surely you know? Everyone's talking about it."
+    },
+    {
+     "type": "fill",
+     "ru": "___ и всё, мы зако́нчили.",
+     "hint": "that's",
+     "answer": [
+      "Вот"
+     ],
+     "en": "So that's that, we've finished."
+    },
+    {
+     "type": "fill",
+     "ru": "Покажи́-___, что у тебя́ там.",
+     "hint": "softening particle",
+     "answer": [
+      "ка"
+     ],
+     "en": "Go on, show me what you've got there."
+    },
+    {
+     "type": "fill",
+     "ru": "Мы живём в том ___ до́ме, что и ра́ньше.",
+     "hint": "the same",
+     "answer": [
+      "же"
+     ],
+     "en": "We live in the same house as before."
+    },
+    {
+     "type": "choose",
+     "ru": "Ты не по́нял? — ___ и что?",
+     "options": [
+      "Ну",
+      "Вот",
+      "Ведь"
+     ],
+     "answer": "Ну",
+     "en": "You didn't understand? — So what?"
+    },
+    {
+     "type": "choose",
+     "ru": "Э́то ___ он сказа́л, а не я!",
+     "options": [
+      "же",
+      "ли",
+      "ка"
+     ],
+     "answer": "же",
+     "en": "But it was him who said it, not me!"
+    },
+    {
+     "type": "choose",
+     "ru": "Не зна́ю, придёт ___ он.",
+     "options": [
+      "ли",
+      "же",
+      "ведь"
+     ],
+     "answer": "ли",
+     "en": "I don't know whether he'll come."
+    },
+    {
+     "type": "choose",
+     "ru": "___ э́то да! Како́й вид!",
+     "options": [
+      "Вот",
+      "Ведь",
+      "Ли"
+     ],
+     "answer": "Вот",
+     "en": "Wow! What a view!"
+    },
+    {
+     "type": "choose",
+     "ru": "Сади́сь, ___ в нога́х пра́вды нет.",
+     "options": [
+      "ведь",
+      "ли",
+      "ка"
+     ],
+     "answer": "ведь",
+     "en": "Sit down — no point standing, as they say."
+    },
+    {
+     "type": "choose",
+     "ru": "Когда́ ___ ты наконе́ц позвони́шь?",
+     "options": [
+      "же",
+      "ли",
+      "ну"
+     ],
+     "answer": "же",
+     "en": "When on earth are you finally going to ring?"
+    },
+    {
+     "type": "choose",
+     "ru": "— Рабо́ту-то ты сде́лал? — ___, сде́лал.",
+     "options": [
+      "Ну",
+      "Ли",
+      "Ра́зве"
+     ],
+     "answer": "Ну",
+     "en": "Did you at least do the work? — Well, yes, I did."
+    },
+    {
+     "type": "translate",
+     "en": "I told you so!",
+     "answer": [
+      "Я же говори́л!",
+      "Я же тебе́ говори́л!",
+      "Я же говори́ла!",
+      "Я же тебе́ говори́ла!",
+      "Я ведь говори́л!",
+      "Я ведь говори́ла!"
+     ],
+     "ru": "Я же говори́л!"
+    },
+    {
+     "type": "translate",
+     "en": "Really? (surprised)",
+     "answer": [
+      "Неуже́ли?",
+      "Пра́вда?"
+     ],
+     "ru": "Неуже́ли?"
+    },
+    {
+     "type": "translate",
+     "en": "Here are your keys.",
+     "answer": [
+      "Вот ва́ши ключи́.",
+      "Вот твои́ ключи́."
+     ],
+     "ru": "Вот ва́ши ключи́."
+    }
+   ]
+  },
+  {
+   "id": "u47",
+   "title": "Colloquial speech",
+   "level": "C1",
+   "basedOn": "Fourman lesson 38 (expressions); general C1 syllabus",
+   "explain": [
+    "Speech leaves out words that context supplies: Ты куда́? — В магази́н. Мне ко́фе (I'll have a coffee). Я домо́й (I'm off home).",
+    "Fast-speech forms: щас (сейча́с), чё (что), здра́сте (здра́вствуйте), ты́ща (ты́сяча), ваще́ (вообще́). Recognise them, but write the full forms.",
+    "Calling someone: short names drop the final vowel: Маш! Саш! Мам! Пап!",
+    "Fillers and hedges: ну, вот, ти́па (like), коро́че (in short), в о́бщем (anyway), как бы (sort of), э́то са́мое (er, um).",
+    "Agreeing and refusing: ла́дно, дава́й, договори́лись (deal), ещё чего́ (no way!), да ла́дно (come off it!), ну уж нет (no chance).",
+    "Short nouns from two-word names: электри́чка (электри́ческий по́езд), маршру́тка (маршру́тное такси́), зачётка, газиро́вка.",
+    "Ready-made exchanges: — Ну как? — Норма́льно. — А что? — Да так (no reason). — Да нет (well, no). — Ну да (well, yes).",
+    "Informal register means ты, diminutives, ellipsis and interjections: ой, ах, ого́ (wow), ага́ (uh-huh), угу́."
+   ],
+   "tables": [
+    {
+     "caption": "Speech forms",
+     "head": [
+      "Colloquial",
+      "Full",
+      "English"
+     ],
+     "rows": [
+      [
+       "щас",
+       "сейча́с",
+       "now, in a moment"
+      ],
+      [
+       "чё",
+       "что",
+       "what"
+      ],
+      [
+       "здра́сте",
+       "здра́вствуйте",
+       "hello"
+      ],
+      [
+       "ты́ща",
+       "ты́сяча",
+       "thousand"
+      ],
+      [
+       "ваще́",
+       "вообще́",
+       "at all, generally"
+      ],
+      [
+       "Маш!",
+       "Ма́ша!",
+       "Masha! (calling)"
+      ]
+     ]
+    },
+    {
+     "caption": "Short words from phrases",
+     "head": [
+      "Colloquial",
+      "Full phrase",
+      "English"
+     ],
+     "rows": [
+      [
+       "электри́чка",
+       "электри́ческий по́езд",
+       "suburban train"
+      ],
+      [
+       "маршру́тка",
+       "маршру́тное такси́",
+       "minibus"
+      ],
+      [
+       "зачётка",
+       "зачётная кни́жка",
+       "student record book"
+      ],
+      [
+       "газиро́вка",
+       "газиро́ванная вода́",
+       "fizzy drink"
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "ru": "ла́дно",
+     "en": "OK, fine"
+    },
+    {
+     "ru": "дава́й",
+     "en": "let's, come on"
+    },
+    {
+     "ru": "коро́че",
+     "en": "in short"
+    },
+    {
+     "ru": "в о́бщем",
+     "en": "anyway, all in all"
+    },
+    {
+     "ru": "ти́па",
+     "en": "like, sort of"
+    },
+    {
+     "ru": "ага́",
+     "en": "uh-huh"
+    },
+    {
+     "ru": "ого́",
+     "en": "wow"
+    },
+    {
+     "ru": "да ла́дно",
+     "en": "come off it!"
+    },
+    {
+     "ru": "ещё чего́",
+     "en": "no way!"
+    },
+    {
+     "ru": "договори́лись",
+     "en": "deal, agreed"
+    },
+    {
+     "ru": "норма́льно",
+     "en": "OK, fine"
+    },
+    {
+     "ru": "электри́чка",
+     "en": "suburban train"
+    },
+    {
+     "ru": "маршру́тка",
+     "en": "minibus"
+    }
+   ],
+   "drills": [
+    {
+     "type": "choose",
+     "ru": "— Ты куда́? — ___",
+     "options": [
+      "В магази́н.",
+      "В магази́не.",
+      "Магази́н."
+     ],
+     "answer": "В магази́н.",
+     "en": "Where are you off to? — The shop."
+    },
+    {
+     "type": "choose",
+     "ru": "— Пойдём в кино́? — ___",
+     "options": [
+      "Дава́й!",
+      "Дай!",
+      "Да́йте!"
+     ],
+     "answer": "Дава́й!",
+     "en": "Shall we go to the cinema? — Let's!"
+    },
+    {
+     "type": "choose",
+     "ru": "— Он вы́играл миллио́н. — Да ___!",
+     "options": [
+      "ла́дно",
+      "так",
+      "уж"
+     ],
+     "answer": "ла́дно",
+     "en": "He won a million. — Come off it!"
+    },
+    {
+     "type": "choose",
+     "ru": "— Как дела́? — ___",
+     "options": [
+      "Норма́льно.",
+      "Норма́льная.",
+      "Норма́льный."
+     ],
+     "answer": "Норма́льно.",
+     "en": "How are things? — Fine."
+    },
+    {
+     "type": "choose",
+     "ru": "— Что ты де́лаешь? — Да ___, ничего́.",
+     "options": [
+      "так",
+      "вот",
+      "же"
+     ],
+     "answer": "так",
+     "en": "What are you doing? — Oh, nothing much."
+    },
+    {
+     "type": "choose",
+     "ru": "«Щас приду́» = «___ приду́».",
+     "options": [
+      "Сейча́с",
+      "Сча́стье",
+      "Час"
+     ],
+     "answer": "Сейча́с",
+     "en": "I'll be there in a moment."
+    },
+    {
+     "type": "choose",
+     "ru": "«Чё ты сказа́л?» = «___ ты сказа́л?»",
+     "options": [
+      "Что",
+      "Чей",
+      "Чем"
+     ],
+     "answer": "Что",
+     "en": "What did you say?"
+    },
+    {
+     "type": "choose",
+     "ru": "— Ты придёшь? — ___",
+     "options": [
+      "Ага́.",
+      "Ого́.",
+      "Ой."
+     ],
+     "answer": "Ага́.",
+     "en": "Are you coming? — Uh-huh."
+    },
+    {
+     "type": "choose",
+     "ru": "— Дай мне твою́ маши́ну на ме́сяц. — Ещё ___!",
+     "options": [
+      "чего́",
+      "что",
+      "как"
+     ],
+     "answer": "чего́",
+     "en": "Lend me your car for a month. — No way!"
+    },
+    {
+     "type": "fill",
+     "ru": "— Встреча́емся в семь? — ___.",
+     "hint": "deal, agreed",
+     "answer": [
+      "Договори́лись",
+      "Ла́дно",
+      "Дава́й"
+     ],
+     "en": "Meet at seven? — Deal."
+    },
+    {
+     "type": "fill",
+     "ru": "___, я опозда́л, потому́ что проспа́л.",
+     "hint": "in short",
+     "answer": [
+      "Коро́че",
+      "В о́бщем"
+     ],
+     "en": "Long story short, I was late because I overslept."
+    },
+    {
+     "type": "fill",
+     "ru": "Мы е́дем на да́чу на ___.",
+     "hint": "электри́ческий по́езд (colloquial)",
+     "answer": [
+      "электри́чке"
+     ],
+     "en": "We're going to the dacha on the suburban train."
+    },
+    {
+     "type": "fill",
+     "ru": "Я е́зжу на рабо́ту на ___.",
+     "hint": "маршру́тное такси́ (colloquial)",
+     "answer": [
+      "маршру́тке"
+     ],
+     "en": "I go to work by minibus."
+    },
+    {
+     "type": "fill",
+     "ru": "Э́то сто́ит пять ___.",
+     "hint": "ты́ща (gen. pl.)",
+     "answer": [
+      "тыщ",
+      "ты́сяч"
+     ],
+     "en": "It costs five thousand."
+    },
+    {
+     "type": "translate",
+     "en": "OK, fine.",
+     "answer": [
+      "Ла́дно.",
+      "Хорошо́.",
+      "Ну ла́дно.",
+      "Ла́дно, хорошо́."
+     ],
+     "ru": "Ла́дно."
+    },
+    {
+     "type": "translate",
+     "en": "Where are you off to? (ты, casual)",
+     "answer": [
+      "Ты куда́?",
+      "Куда́ ты идёшь?",
+      "Ты куда́ идёшь?"
+     ],
+     "ru": "Ты куда́?"
+    },
+    {
+     "type": "translate",
+     "en": "Hi, Mum!",
+     "answer": [
+      "Мам, приве́т!",
+      "Приве́т, мам!",
+      "Приве́т, ма́ма!"
+     ],
+     "ru": "Мам, приве́т!"
+    }
+   ]
+  },
+  {
+   "id": "u48",
+   "title": "Formal and written style",
+   "level": "C1",
+   "basedOn": "general C1 syllabus (official and academic style)",
+   "explain": [
+    "Formal Russian prefers nouns to verbs: verbal nouns in -ние, -тие, -ка, -ация carry the action: реше́ние вопро́са, обсужде́ние прое́кта, подгото́вка докла́да.",
+    "Chains of genitives are typical: повыше́ние ка́чества обслу́живания клие́нтов (improving the quality of customer service).",
+    "A simple verb becomes a light verb + noun: реши́ть → приня́ть реше́ние; помо́чь → оказа́ть по́мощь; иссле́довать → провести́ иссле́дование.",
+    "Participle and gerund phrases replace clauses: Учи́тывая ска́занное, ... (taking the above into account); рабо́ты, вы́полненные в срок, ...",
+    "Passive and impersonal forms hide the doer: Бы́ло устано́влено, что ... Счита́ется, что ... Предлага́ется ...",
+    "Formal prepositions: в тече́ние (during), в связи́ с (in connection with), по причи́не (owing to), согла́сно (+ dat., according to), в це́лях (for the purpose of).",
+    "Linking words: одна́ко (however), сле́довательно (consequently), кро́ме того́ (moreover), таки́м о́бразом (thus), тем не ме́нее (nevertheless).",
+    "No particles, diminutives or slang; use вы and the full name and patronymic: Уважа́емый Ива́н Петро́вич!"
+   ],
+   "tables": [
+    {
+     "caption": "Verb → verbal noun",
+     "head": [
+      "Verb",
+      "Noun",
+      "Formal phrase"
+     ],
+     "rows": [
+      [
+       "реши́ть",
+       "реше́ние",
+       "реше́ние пробле́мы"
+      ],
+      [
+       "обсуди́ть",
+       "обсужде́ние",
+       "обсужде́ние вопро́са"
+      ],
+      [
+       "подгото́вить",
+       "подгото́вка",
+       "подгото́вка к экза́мену"
+      ],
+      [
+       "улу́чшить",
+       "улучше́ние",
+       "улучше́ние усло́вий"
+      ],
+      [
+       "вы́полнить",
+       "выполне́ние",
+       "выполне́ние пла́на"
+      ],
+      [
+       "организова́ть",
+       "организа́ция",
+       "организа́ция встре́чи"
+      ]
+     ]
+    },
+    {
+     "caption": "Spoken → written",
+     "head": [
+      "Spoken",
+      "Written"
+     ],
+     "rows": [
+      [
+       "Мы реши́ли ...",
+       "На́ми бы́ло при́нято реше́ние ..."
+      ],
+      [
+       "из-за́ дождя́",
+       "в связи́ с дождём / по причи́не дождя́"
+      ],
+      [
+       "пока́ шёл ремо́нт",
+       "в тече́ние ремо́нта"
+      ],
+      [
+       "Мы помогли́ им.",
+       "Им была́ ока́зана по́мощь."
+      ],
+      [
+       "Ду́мают, что ...",
+       "Счита́ется, что ..."
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "ru": "реше́ние",
+     "en": "decision, solution"
+    },
+    {
+     "ru": "обсужде́ние",
+     "en": "discussion"
+    },
+    {
+     "ru": "осуществля́ть",
+     "en": "to carry out"
+    },
+    {
+     "ru": "в тече́ние",
+     "en": "during"
+    },
+    {
+     "ru": "в связи́ с",
+     "en": "in connection with"
+    },
+    {
+     "ru": "согла́сно",
+     "en": "according to"
+    },
+    {
+     "ru": "одна́ко",
+     "en": "however"
+    },
+    {
+     "ru": "сле́довательно",
+     "en": "consequently"
+    },
+    {
+     "ru": "таки́м о́бразом",
+     "en": "thus"
+    },
+    {
+     "ru": "тем не ме́нее",
+     "en": "nevertheless"
+    },
+    {
+     "ru": "кро́ме того́",
+     "en": "moreover"
+    },
+    {
+     "ru": "счита́ться",
+     "en": "to be considered"
+    },
+    {
+     "ru": "проводи́ть",
+     "en": "to conduct"
+    },
+    {
+     "ru": "ока́зывать",
+     "en": "to render, provide"
+    }
+   ],
+   "drills": [
+    {
+     "type": "fill",
+     "ru": "Мы обсуди́ли прое́кт. → Бы́ло проведено́ ___ прое́кта.",
+     "hint": "обсуди́ть (noun)",
+     "answer": [
+      "обсужде́ние"
+     ],
+     "en": "We discussed the project. → A discussion of the project was held."
+    },
+    {
+     "type": "fill",
+     "ru": "Магази́н закры́т ___ с ремо́нтом.",
+     "hint": "in connection with",
+     "answer": [
+      "в связи́"
+     ],
+     "en": "The shop is closed for refurbishment."
+    },
+    {
+     "type": "fill",
+     "ru": "___ догово́ру опла́та произво́дится в тече́ние ме́сяца.",
+     "hint": "according to",
+     "answer": [
+      "Согла́сно"
+     ],
+     "en": "Under the contract, payment is made within a month."
+    },
+    {
+     "type": "fill",
+     "ru": "Це́ны вы́росли. ___, спрос упа́л.",
+     "hint": "consequently",
+     "answer": [
+      "Сле́довательно",
+      "Поэ́тому"
+     ],
+     "en": "Prices rose. Consequently, demand fell."
+    },
+    {
+     "type": "fill",
+     "ru": "Рабо́та была́ тру́дной. ___, мы её зако́нчили.",
+     "hint": "nevertheless",
+     "answer": [
+      "Тем не ме́нее",
+      "Одна́ко",
+      "Всё же"
+     ],
+     "en": "The work was hard. Nevertheless, we finished it."
+    },
+    {
+     "type": "fill",
+     "ru": "Пострада́вшим была́ ___ по́мощь.",
+     "hint": "оказа́ть (short passive, f.)",
+     "answer": [
+      "ока́зана"
+     ],
+     "en": "The victims were given assistance."
+    },
+    {
+     "type": "fill",
+     "ru": "___, что э́тот ме́тод са́мый эффекти́вный.",
+     "hint": "it is considered",
+     "answer": [
+      "Счита́ется"
+     ],
+     "en": "This method is considered the most effective."
+    },
+    {
+     "type": "choose",
+     "ru": "Компа́ния ___ иссле́дование ры́нка.",
+     "options": [
+      "провела́",
+      "прошла́",
+      "провезла́"
+     ],
+     "answer": "провела́",
+     "en": "The company carried out market research."
+    },
+    {
+     "type": "choose",
+     "ru": "Прави́тельство при́няло ___.",
+     "options": [
+      "реше́ние",
+      "реши́ть",
+      "решённый"
+     ],
+     "answer": "реше́ние",
+     "en": "The government made a decision."
+    },
+    {
+     "type": "choose",
+     "ru": "Заня́тия не прово́дятся ___ пра́здников.",
+     "options": [
+      "в тече́ние",
+      "в тече́нии",
+      "тече́нием"
+     ],
+     "answer": "в тече́ние",
+     "en": "Classes are not held during the holidays."
+    },
+    {
+     "type": "choose",
+     "ru": "Рейс отменён ___ плохо́й пого́ды.",
+     "options": [
+      "по причи́не",
+      "благодаря́",
+      "в це́лях"
+     ],
+     "answer": "по причи́не",
+     "en": "The flight is cancelled owing to bad weather."
+    },
+    {
+     "type": "choose",
+     "ru": "___ Ива́н Петро́вич!",
+     "options": [
+      "Уважа́емый",
+      "Дорого́й мой",
+      "Приве́т,"
+     ],
+     "answer": "Уважа́емый",
+     "en": "Dear Ivan Petrovich! (formal letter)"
+    },
+    {
+     "type": "choose",
+     "ru": "Мы рабо́таем над ___ ка́чества обслу́живания.",
+     "options": [
+      "повыше́нием",
+      "повыше́ние",
+      "повы́сить"
+     ],
+     "answer": "повыше́нием",
+     "en": "We are working on improving the quality of service."
+    },
+    {
+     "type": "translate",
+     "en": "However, the question was not solved.",
+     "answer": [
+      "Одна́ко вопро́с не был решён.",
+      "Одна́ко вопро́с так и не был решён.",
+      "Одна́ко вопро́с не реши́ли.",
+      "Одна́ко пробле́ма не была́ решена́."
+     ],
+     "ru": "Одна́ко вопро́с не был решён."
+    },
+    {
+     "type": "translate",
+     "en": "Thus, the plan has been fulfilled.",
+     "answer": [
+      "Таки́м о́бразом, план вы́полнен.",
+      "Таки́м о́бразом, план был вы́полнен."
+     ],
+     "ru": "Таки́м о́бразом, план вы́полнен."
+    },
+    {
+     "type": "translate",
+     "en": "during the year",
+     "answer": [
+      "в тече́ние го́да"
+     ],
+     "ru": "в тече́ние го́да"
+    }
+   ]
+  },
+  {
+   "id": "u49",
+   "title": "19th-century literary Russian",
+   "level": "C1",
+   "basedOn": "general C1 reading of 19th-century prose (Pushkin, Gogol, Tolstoy, Dostoevsky)",
+   "explain": [
+    "Before 1918 books used extra letters (ѣ, і, ѳ) and ъ after final consonants (домъ). Modern editions of Tolstoy and Dostoevsky use today's spelling, so what you meet is old vocabulary and syntax.",
+    "Obligation (долженствова́ние) in bookish form: надлежи́т + dative + infinitive (one is required to), до́лжно + infinitive (it is proper to), сле́дует (one ought to): Вам надлежи́т яви́ться к девяти́.",
+    "Don't confuse до́лжно (it is proper, one must) with the parenthetical должно́ быть (probably): Он, должно́ быть, уста́л.",
+    "Feminine instrumental in -ою / -ею, still used in poetry and high style: руко́ю, землёю, тобо́ю.",
+    "Inversion: adjective after the noun (ночь тёмная), verb before the subject (Пришёл он домо́й), and long periodic sentences built from participle and gerund phrases; read them clause by clause.",
+    "Old and bookish words: сей (this), и́бо (for, because), весьма́ (very), поку́да (while, until), ко́ли (if), ны́не (now), отны́не (henceforth); poetic о́чи (eyes), уста́ (lips), чело́ (brow).",
+    "Polite and class-marked address: су́дарь, суда́рыня (sir, madam), ба́тюшка (my dear sir), изво́льте (if you please), ва́ше благоро́дие (your honour).",
+    "The particle -с (from су́дарь) marks a servant's or clerk's deference: Слу́шаю-с. Да-с. Гото́во-с."
+   ],
+   "tables": [
+    {
+     "caption": "Old words",
+     "head": [
+      "Old / bookish",
+      "Modern",
+      "English"
+     ],
+     "rows": [
+      [
+       "о́чи",
+       "глаза́",
+       "eyes"
+      ],
+      [
+       "уста́",
+       "гу́бы, рот",
+       "lips, mouth"
+      ],
+      [
+       "чело́",
+       "лоб",
+       "brow"
+      ],
+      [
+       "сей, сия́, сие́",
+       "э́тот, э́та, э́то",
+       "this"
+      ],
+      [
+       "и́бо",
+       "потому́ что",
+       "for, because"
+      ],
+      [
+       "весьма́",
+       "о́чень",
+       "very"
+      ],
+      [
+       "поку́да",
+       "пока́",
+       "while, until"
+      ],
+      [
+       "ко́ли",
+       "е́сли",
+       "if"
+      ],
+      [
+       "ны́не",
+       "тепе́рь",
+       "now"
+      ],
+      [
+       "изво́льте",
+       "пожа́луйста",
+       "if you please"
+      ]
+     ]
+    },
+    {
+     "caption": "Grammar you'll meet",
+     "head": [
+      "Feature",
+      "Old style",
+      "Modern"
+     ],
+     "rows": [
+      [
+       "instrumental -ою / -ею",
+       "руко́ю, землёю",
+       "руко́й, землёй"
+      ],
+      [
+       "obligation",
+       "Вам надлежи́т яви́ться.",
+       "Вы должны́ прийти́."
+      ],
+      [
+       "до́лжно + infinitive",
+       "Так до́лжно поступи́ть.",
+       "Так ну́жно поступи́ть."
+      ],
+      [
+       "-с (deference)",
+       "Слу́шаю-с.",
+       "Слу́шаю."
+      ],
+      [
+       "adjective after noun",
+       "ночь тёмная",
+       "тёмная ночь"
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "ru": "о́чи",
+     "en": "eyes (poetic)"
+    },
+    {
+     "ru": "уста́",
+     "en": "lips (poetic)"
+    },
+    {
+     "ru": "сей",
+     "en": "this (archaic)"
+    },
+    {
+     "ru": "и́бо",
+     "en": "for, because"
+    },
+    {
+     "ru": "весьма́",
+     "en": "very, highly"
+    },
+    {
+     "ru": "ко́ли",
+     "en": "if (archaic)"
+    },
+    {
+     "ru": "су́дарь",
+     "en": "sir"
+    },
+    {
+     "ru": "изво́льте",
+     "en": "if you please"
+    },
+    {
+     "ru": "надлежи́т",
+     "en": "it is required"
+    },
+    {
+     "ru": "до́лжно",
+     "en": "it is proper, one must"
+    },
+    {
+     "ru": "поку́да",
+     "en": "while, until (archaic)"
+    },
+    {
+     "ru": "ба́тюшка",
+     "en": "father, my dear sir"
+    },
+    {
+     "ru": "ны́не",
+     "en": "now (archaic)"
+    },
+    {
+     "ru": "отны́не",
+     "en": "henceforth"
+    }
+   ],
+   "drills": [
+    {
+     "type": "choose",
+     "ru": "Сей дом = ___ дом",
+     "options": [
+      "э́тот",
+      "тот",
+      "чей"
+     ],
+     "answer": "э́тот",
+     "en": "this house"
+    },
+    {
+     "type": "choose",
+     "ru": "Он молча́л, ___ не знал, что сказа́ть.",
+     "options": [
+      "и́бо",
+      "ко́ли",
+      "сей"
+     ],
+     "answer": "и́бо",
+     "en": "He was silent, for he did not know what to say."
+    },
+    {
+     "type": "choose",
+     "ru": "___ так, приходи́те за́втра.",
+     "options": [
+      "Ко́ли",
+      "И́бо",
+      "Сей"
+     ],
+     "answer": "Ко́ли",
+     "en": "If that is so, come tomorrow."
+    },
+    {
+     "type": "choose",
+     "ru": "Вам ___ яви́ться к девяти́ часа́м.",
+     "options": [
+      "надлежи́т",
+      "надлежи́те",
+      "надлежа́ть"
+     ],
+     "answer": "надлежи́т",
+     "en": "You are required to appear by nine o'clock."
+    },
+    {
+     "type": "choose",
+     "ru": "Он, ___, уже́ спит.",
+     "options": [
+      "должно́ быть",
+      "до́лжен быть",
+      "должна́ быть"
+     ],
+     "answer": "должно́ быть",
+     "en": "He is probably asleep already."
+    },
+    {
+     "type": "choose",
+     "ru": "Так ___ поступа́ть че́стному челове́ку.",
+     "options": [
+      "до́лжно",
+      "до́лжен",
+      "должна́"
+     ],
+     "answer": "до́лжно",
+     "en": "That is how an honest man ought to act."
+    },
+    {
+     "type": "choose",
+     "ru": "Он смотре́л на неё, и ___ его́ сия́ли.",
+     "options": [
+      "о́чи",
+      "уста́",
+      "чело́"
+     ],
+     "answer": "о́чи",
+     "en": "He looked at her, and his eyes shone."
+    },
+    {
+     "type": "fill",
+     "ru": "Он махну́л ___.",
+     "hint": "рука́ (old instrumental)",
+     "answer": [
+      "руко́ю"
+     ],
+     "en": "He waved his hand."
+    },
+    {
+     "type": "fill",
+     "ru": "Я ___ рад вас ви́деть.",
+     "hint": "very (bookish)",
+     "answer": [
+      "весьма́"
+     ],
+     "en": "I am most glad to see you."
+    },
+    {
+     "type": "fill",
+     "ru": "Изво́льте, ___: ваш чай.",
+     "hint": "sir",
+     "answer": [
+      "су́дарь"
+     ],
+     "en": "Here you are, sir: your tea."
+    },
+    {
+     "type": "fill",
+     "ru": "Слу́шаю-___, ва́ше благоро́дие.",
+     "hint": "deferential particle",
+     "answer": [
+      "с"
+     ],
+     "en": "Yes sir, your honour."
+    },
+    {
+     "type": "fill",
+     "ru": "___ времена́ таковы́, что все спеша́т.",
+     "hint": "now (archaic)",
+     "answer": [
+      "Ны́не"
+     ],
+     "en": "Nowadays times are such that everyone is in a hurry."
+    },
+    {
+     "type": "fill",
+     "ru": "Говори́те, ___ Пётр Ива́нович, я слу́шаю.",
+     "hint": "my dear sir",
+     "answer": [
+      "ба́тюшка"
+     ],
+     "en": "Speak, my dear Pyotr Ivanovich, I'm listening."
+    },
+    {
+     "type": "translate",
+     "en": "for, because (bookish)",
+     "answer": [
+      "и́бо"
+     ],
+     "ru": "и́бо"
+    },
+    {
+     "type": "translate",
+     "en": "this house (archaic)",
+     "answer": [
+      "сей дом"
+     ],
+     "ru": "сей дом"
+    },
+    {
+     "type": "translate",
+     "en": "henceforth",
+     "answer": [
+      "отны́не"
+     ],
+     "ru": "отны́не"
+    },
+    {
+     "type": "translate",
+     "en": "He must be tired. (= probably)",
+     "answer": [
+      "Он, должно́ быть, уста́л.",
+      "Должно́ быть, он уста́л.",
+      "Он, наве́рное, уста́л.",
+      "Он, вероя́тно, уста́л."
+     ],
+     "ru": "Он, должно́ быть, уста́л."
+    }
+   ]
+  },
+  {
+   "id": "u50",
+   "title": "Punctuation",
+   "level": "C1",
+   "basedOn": "general C1 syllabus (Russian punctuation rules)",
+   "explain": [
+    "Every subordinate clause is marked off by commas: before что, что́бы, кото́рый, где, когда́, потому́ что, е́сли, хотя́, and after the clause if the sentence goes on.",
+    "Always a comma before а and но. Before и only when it joins two clauses, each with its own subject: Шёл дождь, и дул ве́тер. But: Он пришёл и сел.",
+    "A participle phrase after its noun is set off by commas (Кни́га, лежа́щая на столе́, моя́); before the noun it takes none (Лежа́щая на столе́ кни́га моя́).",
+    "A gerund phrase is always set off by commas: Вы́йдя на у́лицу, он останови́лся.",
+    "Parenthetical words take commas: коне́чно, наве́рное, к сожале́нию, по-мо́ему, во-пе́рвых, ка́жется, одна́ко (when it means 'however' mid-sentence).",
+    "A form of address is set off by commas: А́нна, ты гото́ва? Спаси́бо, ма́ма.",
+    "Dash between two nouns with no verb (Москва́ — столи́ца Росси́и) and in place of a missing verb (Мы — в парк, а они́ — домо́й).",
+    "Direct speech uses «ёлочки»: Он сказа́л: «Я приду́». — «Я приду́», — сказа́л он. In dialogue each line starts with a dash."
+   ],
+   "tables": [
+    {
+     "caption": "Commas",
+     "head": [
+      "Rule",
+      "Example"
+     ],
+     "rows": [
+      [
+       "subordinate clause",
+       "Я зна́ю, что он до́ма."
+      ],
+      [
+       "а, но",
+       "Он у́мный, но лени́вый."
+      ],
+      [
+       "и + two clauses",
+       "Наступи́ла ночь, и всё зати́хло."
+      ],
+      [
+       "participle phrase after its noun",
+       "Дом, постро́енный в 1900 году́, стои́т до сих пор."
+      ],
+      [
+       "gerund phrase",
+       "Прочита́в письмо́, она́ улыбну́лась."
+      ],
+      [
+       "parenthetical word",
+       "Он, наве́рное, забы́л."
+      ],
+      [
+       "address",
+       "А́нна, ты гото́ва?"
+      ]
+     ]
+    },
+    {
+     "caption": "Dash and quotation marks",
+     "head": [
+      "Use",
+      "Example"
+     ],
+     "rows": [
+      [
+       "noun — noun",
+       "Мой брат — врач."
+      ],
+      [
+       "missing verb",
+       "Мы — в парк, а они́ — домо́й."
+      ],
+      [
+       "after direct speech",
+       "«Я приду́», — сказа́л он."
+      ],
+      [
+       "before direct speech",
+       "Он сказа́л: «Я приду́»."
+      ],
+      [
+       "dialogue",
+       "— Ты где? — До́ма."
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "ru": "запята́я",
+     "en": "comma"
+    },
+    {
+     "ru": "то́чка",
+     "en": "full stop"
+    },
+    {
+     "ru": "тире́",
+     "en": "dash"
+    },
+    {
+     "ru": "двоето́чие",
+     "en": "colon"
+    },
+    {
+     "ru": "кавы́чки",
+     "en": "quotation marks"
+    },
+    {
+     "ru": "ско́бки",
+     "en": "brackets"
+    },
+    {
+     "ru": "то́чка с запято́й",
+     "en": "semicolon"
+    },
+    {
+     "ru": "многото́чие",
+     "en": "ellipsis"
+    },
+    {
+     "ru": "дефи́с",
+     "en": "hyphen"
+    },
+    {
+     "ru": "вопроси́тельный знак",
+     "en": "question mark"
+    },
+    {
+     "ru": "восклица́тельный знак",
+     "en": "exclamation mark"
+    },
+    {
+     "ru": "обраще́ние",
+     "en": "form of address"
+    }
+   ],
+   "drills": [
+    {
+     "type": "choose",
+     "ru": "Я ду́маю что он прав.",
+     "options": [
+      "что",
+      "он",
+      "прав"
+     ],
+     "answer": "что",
+     "en": "I think he's right. — The comma goes before which word?"
+    },
+    {
+     "type": "choose",
+     "ru": "Он пришёл и сел у окна́.",
+     "options": [
+      "нигде́",
+      "и",
+      "у"
+     ],
+     "answer": "нигде́",
+     "en": "He came in and sat by the window. — Comma before which word? (нигде' = none)"
+    },
+    {
+     "type": "choose",
+     "ru": "Шёл дождь и дул си́льный ве́тер.",
+     "options": [
+      "и",
+      "дул",
+      "нигде́"
+     ],
+     "answer": "и",
+     "en": "It was raining and a strong wind was blowing. — Comma before which word?"
+    },
+    {
+     "type": "choose",
+     "ru": "Он у́мный но лени́вый.",
+     "options": [
+      "но",
+      "лени́вый",
+      "нигде́"
+     ],
+     "answer": "но",
+     "en": "He's clever but lazy. — Comma before which word?"
+    },
+    {
+     "type": "choose",
+     "ru": "Дом постро́енный в 1900 году́ стои́т до сих пор.",
+     "options": [
+      "две",
+      "одна́",
+      "ни одно́й"
+     ],
+     "answer": "две",
+     "en": "The house built in 1900 is still standing. — How many commas?"
+    },
+    {
+     "type": "choose",
+     "ru": "Постро́енный в 1900 году́ дом стои́т до сих пор.",
+     "options": [
+      "ни одно́й",
+      "одна́",
+      "две"
+     ],
+     "answer": "ни одно́й",
+     "en": "The house built in 1900 is still standing. — How many commas?"
+    },
+    {
+     "type": "choose",
+     "ru": "Прочита́в письмо́ она́ улыбну́лась.",
+     "options": [
+      "одна́",
+      "две",
+      "ни одно́й"
+     ],
+     "answer": "одна́",
+     "en": "Having read the letter, she smiled. — How many commas?"
+    },
+    {
+     "type": "choose",
+     "ru": "Он наве́рное забы́л.",
+     "options": [
+      "две",
+      "одна́",
+      "ни одно́й"
+     ],
+     "answer": "две",
+     "en": "He has probably forgotten. — How many commas?"
+    },
+    {
+     "type": "choose",
+     "ru": "Ма́ма где мои́ ключи́?",
+     "options": [
+      "Ма́ма",
+      "где",
+      "мои́"
+     ],
+     "answer": "Ма́ма",
+     "en": "Mum, where are my keys? — The comma goes after which word?"
+    },
+    {
+     "type": "choose",
+     "ru": "Москва́ столи́ца Росси́и.",
+     "options": [
+      "тире́",
+      "запята́я",
+      "двоето́чие"
+     ],
+     "answer": "тире́",
+     "en": "Moscow is the capital of Russia. — Which mark goes between the two nouns?"
+    },
+    {
+     "type": "choose",
+     "ru": "Он сказа́л «Я приду́».",
+     "options": [
+      "двоето́чие",
+      "тире́",
+      "то́чка с запято́й"
+     ],
+     "answer": "двоето́чие",
+     "en": "He said, 'I'll come.' — Which mark goes before the quotation?"
+    },
+    {
+     "type": "choose",
+     "ru": "«Я приду́» сказа́л он.",
+     "options": [
+      "запята́я и тире́",
+      "то́лько тире́",
+      "двоето́чие"
+     ],
+     "answer": "запята́я и тире́",
+     "en": "'I'll come,' he said. — What goes after the closing quotation mark?"
+    },
+    {
+     "type": "fill",
+     "ru": "Знак «,» называ́ется ___.",
+     "hint": "comma",
+     "answer": [
+      "запята́я"
+     ],
+     "en": "The sign «,» is called a comma."
+    },
+    {
+     "type": "fill",
+     "ru": "Знак «—» называ́ется ___.",
+     "hint": "dash",
+     "answer": [
+      "тире́"
+     ],
+     "en": "The sign «—» is called a dash."
+    },
+    {
+     "type": "fill",
+     "ru": "Знак «:» называ́ется ___.",
+     "hint": "colon",
+     "answer": [
+      "двоето́чие"
+     ],
+     "en": "The sign «:» is called a colon."
+    },
+    {
+     "type": "fill",
+     "ru": "Зна́ки «» называ́ются ___.",
+     "hint": "quotation marks",
+     "answer": [
+      "кавы́чки"
+     ],
+     "en": "The signs «» are called quotation marks."
+    },
+    {
+     "type": "translate",
+     "en": "semicolon",
+     "answer": [
+      "то́чка с запято́й"
+     ],
+     "ru": "то́чка с запято́й"
+    },
+    {
+     "type": "translate",
+     "en": "question mark",
+     "answer": [
+      "вопроси́тельный знак"
+     ],
+     "ru": "вопроси́тельный знак"
+    }
+   ]
   }
  ]
 }

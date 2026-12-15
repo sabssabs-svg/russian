@@ -1,0 +1,17 @@
+{"sections":[
+ {"title":"Grammar course","items":[
+  {"text":"Topic order follows Szczepanska, Russian: A Self-Teaching Guide (Wiley); Potapova, Learning Russian (Progress); Fourman, Teach Yourself Russian. Explanations, examples and drills are original."}]},
+ {"title":"Audio","items":[
+  {"text":"Recorded clips made with Piper text-to-speech","url":"https://github.com/rhasspy/piper","license":"MIT"},
+  {"text":"Voice: “irina” (Russian), trained on RHVoice data","url":"https://github.com/RHVoice/RHVoice","license":"GPLv2"},
+  {"text":"Fallback: your device’s own voice, or the Claude voice inside Claude."}]},
+ {"title":"Speech recognition","items":[
+  {"text":"Chrome’s built-in recogniser (Google speech services) in the standalone app; Claude dictation inside Claude."}]},
+ {"title":"Phonetics","items":[
+  {"text":"Transliteration and English-style respelling written for this app (rule-based: vowel reduction, devoicing, assimilation). Approximate."}]},
+ {"title":"Research behind the study plan","items":[
+  {"text":"Nation, P. (2007). The four strands. Innovation in Language Learning and Teaching.","url":"https://doi.org/10.2167/illt039.0"},
+  {"text":"Norris, J. & Ortega, L. (2000). Effectiveness of L2 instruction: a research synthesis. Language Learning."},
+  {"text":"Kim, S. K. & Webb, S. (2022). The effects of spaced practice on second language learning: a meta-analysis. Language Learning."},
+  {"text":"Hu, M. & Nation, P. (2000); Laufer & Ravenhorst-Kalovski (2010): text coverage needed for comprehension."}]}
+]}
