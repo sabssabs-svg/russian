@@ -672,8 +672,9 @@
     load() {
       if (this.loading) return this.loading;
       this.loading = (async () => {
-        let d = await loadJSON('data/dict.json');
-        if (!d) { const [c, f] = await Promise.all([loadJSON('data/dict-core.json'), loadJSON('data/dict-forms.json')]); if (c) d = { lemmas: c.lemmas || c, forms: (f && (f.forms || f)) || {} }; }
+        let d = null;
+        const [c, f] = await Promise.all([loadJSON('data/dict-core.json'), loadJSON('data/dict-forms.json')]);
+        if (c) d = { lemmas: c.lemmas || c, forms: (f && (f.forms || f)) || {} };
         this.lem = (d && d.lemmas) || {}; this.forms = (d && d.forms) || {};
       })();
       return this.loading;
@@ -862,13 +863,13 @@
   const saved = store.get('ui', {});
   ['mode', 'rate'].forEach(k => { if (saved[k] != null) state[k] = saved[k]; });
   if (saved.alpha) Object.assign(state.alpha, saved.alpha, { letters: [], idx: 0, score: 0, missed: [] });
-  if (saved.words) Object.assign(state.words, { dir: saved.words.dir || 'ru-en', newPer: saved.words.newPer || 10 });
+  if (saved.words) Object.assign(state.words, { dir: saved.words.dir || 'ru-en', newPer: saved.words.newPer || 10, deck: saved.words.deck || 'main' });
   if (saved.gram) Object.assign(state.gram, { unit: saved.gram.unit || 0, part: saved.gram.part || 'notes' });
   if (saved.lis) Object.assign(state.lis, { item: saved.lis.item || 0, how: saved.lis.how || 'read' });
   if (saved.spk) state.spk.src = saved.spk.src || 'words';
   function saveUI() {
     store.set('ui', { mode: state.mode, rate: state.rate, alpha: { task: state.alpha.task, set: state.alpha.set, count: state.alpha.count },
-      words: { dir: state.words.dir, newPer: state.words.newPer }, gram: { unit: state.gram.unit, part: state.gram.part },
+      words: { dir: state.words.dir, newPer: state.words.newPer, deck: state.words.deck }, gram: { unit: state.gram.unit, part: state.gram.part },
       lis: { item: state.lis.item, how: state.lis.how }, spk: { src: state.spk.src } });
   }
 
@@ -1298,11 +1299,15 @@
   }
 
   /* ================= Mode: Words (spaced repetition) ================= */
-  const wordById = id => DATA.vocab.words.find(w => w.id === id);
+  let WMAP = null;
+  const wordById = id => { if (!WMAP) { WMAP = {}; (DATA.vocab ? DATA.vocab.words : []).forEach(w => WMAP[w.id] = w); slangWords().forEach(w => WMAP[w.id] = w); } return WMAP[id]; };
+  const slangWords = () => (DATA.slang ? DATA.slang.items.map((x, i) => Object.assign({ id: 's' + String(i + 1).padStart(3, '0'), pos: x.reg }, x)) : []);
+  const deckIds = () => (state.words.deck === 'slang' ? slangWords() : DATA.vocab.words).map(w => w.id);
   function renderWords() {
     const w = state.words;
     ctx([
       select('', [['ru-en', 'Russian → English'], ['en-ru', 'English → Russian (type)']], w.dir, v => { w.dir = v; saveUI(); w.cur = null; renderWords(); }),
+      DATA.slang ? select('', [['main', 'All words (10,000)'], ['slang', 'Slang & modern phrases']], w.deck || 'main', v => { w.deck = v; w.cur = null; saveUI(); renderWords(); }) : null,
       select('New/day', [[5, '5'], [10, '10'], [15, '15'], [20, '20'], [30, '30']], w.newPer, v => { w.newPer = +v; saveUI(); wordsQueue(); wordsNext(); })
     ]);
     tools([]);
@@ -1313,7 +1318,7 @@
   function wordsQueue() {
     const w = state.words, d = today();
     if (P.newDone.day !== d) P.newDone = { day: d, n: 0 };
-    const q = C.buildQueue(DATA.vocab.words.map(x => x.id), P.cards, d, w.newPer, P.newDone.n);
+    const q = C.buildQueue(deckIds(), P.cards, d, w.newPer, P.newDone.n);
     w.queue = [...q.due, ...q.fresh].filter(id => id !== (w.cur && w.cur.id));
     w.dueN = q.due.length; w.newN = q.fresh.length;
   }
@@ -1355,6 +1360,7 @@
       card.appendChild(line(x.ru, x.en, { big: true, hideRu: !w.revealed, force: true }));
       showKeyboard(!w.revealed);
     }
+    if (w.revealed && x.note) { const n = document.createElement('div'); n.className = 'wpNote'; n.textContent = (REG[x.reg] ? REG[x.reg] + ': ' : '') + x.note; card.appendChild(n); }
     if (w.revealed && x.ex) { const e = line(x.ex.ru, x.ex.en); e.style.marginTop = '10px'; card.appendChild(e); }
     st.appendChild(card);
     if (!w.revealed) {
@@ -2004,8 +2010,8 @@ Answer as JSON: {"ru": "your reply in Russian", "en": "English translation", "fi
 
   /* ---------- Boot ---------- */
   async function boot() {
-    const [a, v, u, l, ear, mean, pre, rp] = await Promise.all(['data/alphabet.json', 'data/vocab.json', 'data/units.json', 'data/listening.json', 'data/ear.json', 'data/meaning.json', 'data/pretest.json', 'data/roleplays.json'].map(loadJSON));
-    Object.assign(DATA, { alphabet: a, vocab: v, units: u, listening: l, ear, meaning: mean, pretest: pre, roleplays: rp });
+    const [a, v, u, l, ear, mean, pre, rp, sl] = await Promise.all(['data/alphabet.json', 'data/vocab.json', 'data/units.json', 'data/listening.json', 'data/ear.json', 'data/meaning.json', 'data/pretest.json', 'data/roleplays.json', 'data/slang.json'].map(loadJSON));
+    Object.assign(DATA, { alphabet: a, vocab: v, units: u, listening: l, ear, meaning: mean, pretest: pre, roleplays: rp, slang: sl });
     $('profTag').textContent = PROFILE;
     $('wpClose').addEventListener('click', closeWord);
     $('wordPop').addEventListener('click', e => { if (e.target.id === 'wordPop') closeWord(); });
