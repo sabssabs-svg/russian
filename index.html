@@ -245,6 +245,7 @@
   .xfer textarea { width: 100%; box-sizing: border-box; font: 12px/1.4 monospace; margin: 6px 0; border: 1px solid var(--g5); background: var(--bg); color: var(--ink); padding: 6px; }
   .backupNote { border: 1px solid var(--ink); padding: 8px 10px; margin: 8px auto 0; max-width: 720px; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; font-size: 14px; }
   .backupNote span { flex: 1 1 220px; }
+  .credits h3 { font-size: 15px; margin: 14px 0 4px; } .credits li { margin-bottom: 4px; } .credits ul.plain { font-size: 14px; }
   .xfer h3 { font-size: 15px; margin: 14px 0 4px; }
   .xfer .note { font-size: 14px; margin-top: 6px; } .xfer .note.good { color: var(--good); } .xfer .note.err { color: var(--bad); }
   .wpHead > button:not(.wpSpk) { font-size: 15px; padding: 6px 10px; }
@@ -428,7 +429,7 @@
       '<div class="note">Tap any line to show all three layers for it and hear it. Drag the dashed corner to resize the keys.</div>' +
       '<label id="chkLink" style="border-top:1px solid var(--g5);margin-top:4px">🔧 Sound & microphone check</label>' +
       '<label id="xferLink">⇄ Move progress to another device</label>' +
-      '<label id="credLink">📚 Credits & references</label>';
+      '<label id="credLink">📚 Credits</label>';
     $('credLink').addEventListener('click', () => { $('setMenu').classList.add('hide'); state.mode = 'credits'; render(); });
     $('xferLink').addEventListener('click', () => { $('setMenu').classList.add('hide'); state.mode = 'transfer'; render(); });
     $('setMenu').querySelectorAll('[data-prof]').forEach(b => b.addEventListener('click', () => { if (b.dataset.prof !== PROFILE) switchProfile(b.dataset.prof); }));
@@ -928,20 +929,19 @@
   }
   async function renderCredits() {
     showKeyboard(false); tools([]); ctx([]); counter(''); fb(''); SayBar.hide();
-    const st = $('stage'); st.innerHTML = '<div class="notes"><h2>Credits & references</h2><div class="meta">Loading…</div></div>';
+    const st = $('stage'); st.innerHTML = '<div class="notes"><h2>Credits</h2><div class="meta">Loading…</div></div>';
     const c = await loadJSON('data/credits.json');
-    const v = DATA.vocab, l = DATA.listening;
-    const rows = (c && c.sections) || [];
-    const auto = [];
-    if (v && v.source) auto.push({ title: 'Vocabulary', items: [v.source + (v.license ? ' Licence: ' + v.license : '')] });
-    const lsrc = l ? [...new Set(l.items.map(x => x.source + (x.license && x.license !== x.source ? ' — ' + x.license : '')))] : [];
-    if (lsrc.length) auto.push({ title: 'Listening texts (' + l.items.length + ')', items: lsrc });
+    const l = DATA.listening, r = DATA.reading;
+    const rows = ((c && c.sections) || []).slice();
+    // The literary texts in the app, one line each (public domain; the rest were written for the app)
+    const lit = [...new Set([].concat(l ? l.items : [], r ? r.items : []).map(x => x.source).filter(x => x && !/^Original/i.test(x)))].sort((a, b) => a.localeCompare(b, 'ru'));
+    if (lit.length) { const i = rows.findIndex(x => x.title === 'Texts'); rows.splice(i < 0 ? rows.length : i + 1, 0, { title: 'Literary texts used', items: lit, plain: true }); }
     st.innerHTML = '';
-    const box = document.createElement('div'); box.className = 'notes';
-    box.innerHTML = '<h2>Credits & references</h2>' + [...rows, ...auto].map(sec =>
-      `<h3 style="font-size:15px;margin:12px 0 4px">${esc(sec.title)}</h3><ul>` + sec.items.map(it => {
+    const box = document.createElement('div'); box.className = 'notes credits';
+    box.innerHTML = '<h2>Credits</h2>' + rows.map(sec =>
+      `<h3>${esc(sec.title)}</h3><ul${sec.plain ? ' class="plain" lang="ru"' : ''}>` + sec.items.map(it => {
         const t = typeof it === 'string' ? { text: it } : it;
-        return `<li>${esc(t.text)}${t.url && /^https:\/\//.test(t.url) ? ` <a href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.url.replace(/^https:\/\//, ''))}</a>` : ''}${t.license ? ` <span class="meta">(${esc(t.license)})</span>` : ''}</li>`;
+        return `<li>${esc(t.text)}${t.url && /^https:\/\//.test(t.url) ? ` <a href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.url.replace(/^https:\/\/(www\.)?/, ''))}</a>` : ''}${t.license ? ` <span class="meta">${esc(t.license)}</span>` : ''}${t.note ? `<div class="meta">${esc(t.note)}</div>` : ''}</li>`;
       }).join('') + '</ul>').join('');
     st.appendChild(box);
     actions([{ label: 'Back', on: () => setMode('today') }]);

@@ -1,61 +1,61 @@
 {
  "sections": [
   {
-   "title": "Grammar course",
+   "title": "Grammar",
    "items": [
     {
-     "text": "Topic order follows Szczepanska, Russian: A Self-Teaching Guide (Wiley); Potapova, Learning Russian (Progress); Fourman, Teach Yourself Russian. Explanations, examples and drills are original."
+     "text": "The order of topics follows three textbooks: Szczepanska, Russian: A Self-Teaching Guide (Wiley); Potapova, Learning Russian (Progress); and Fourman, Teach Yourself Russian. The notes, examples and drills are new."
     }
    ]
   },
   {
-   "title": "Dictionary and thesaurus",
+   "title": "Dictionary",
    "items": [
     {
-     "text": "OpenRussian dictionary data: headwords, stress, glosses, gender, aspect, inflection tables",
+     "text": "OpenRussian. Words, stress, meanings, gender, aspect and word forms.",
      "url": "https://github.com/Badestrand/russian-dictionary",
      "license": "CC BY-SA 4.0"
     },
     {
-     "text": "Synonyms and register labels from Russian Wiktionary via wiki-ru-wordnet",
+     "text": "Russian Wiktionary, through wiki-ru-wordnet. Synonyms and labels such as colloquial or slang.",
      "url": "https://pypi.org/project/wiki-ru-wordnet/",
-     "license": "CC BY-SA (content), MIT (code)"
+     "license": "CC BY-SA; code MIT"
     },
     {
-     "text": "Example sentences: SMARTool Russian–English data",
+     "text": "SMARTool Russian–English data. Example sentences.",
      "url": "https://github.com/smartool/data-rus-eng",
      "license": "CC BY 4.0"
     },
     {
-     "text": "Example sentences: Tatoeba contributors (via Helsinki-NLP OPUS-MT test sets)",
+     "text": "Tatoeba. Example sentences, by way of the Helsinki-NLP test sets.",
      "url": "https://tatoeba.org",
      "license": "CC BY 2.0 FR"
     },
     {
-     "text": "Word ranking: OpenSubtitles 2018 frequency lists (hermitdave/FrequencyWords); Russian National Corpus frequency list (Lyashevskaya & Sharoff, numbers only); counts from public-domain 19th-century prose",
+     "text": "Word frequency, used to order the vocabulary: OpenSubtitles 2018 lists (hermitdave/FrequencyWords), the Russian National Corpus list by Lyashevskaya and Sharoff, and word counts from 19th-century novels.",
      "url": "https://github.com/hermitdave/FrequencyWords",
      "license": "CC BY-SA 4.0"
     },
     {
-     "text": "Slang list, extra examples, antonyms and synonyms written for this app",
+     "text": "The slang list and some examples, synonyms and opposites were written for the app.",
      "license": "CC BY-SA 4.0"
     }
    ]
   },
   {
-   "title": "Listening texts — sources",
+   "title": "Texts",
    "items": [
     {
-     "text": "Public-domain Russian literature (Pushkin, Lermontov, Gogol, Turgenev, Tolstoy, Dostoevsky, Leskov, Chekhov, Kuprin, Bunin, Krylov, Afanasyev) from GitHub corpora: d0rj/RusLit, victorvwier/russian_literature, kaylinland/19thCenturyRussianLiterature, romashka5911anton-cmyk/russian-fairy-tales-public-domain",
-     "url": "https://github.com/d0rj/RusLit",
-     "license": "Public domain"
+     "text": "The literary texts are public domain. They came from collections on GitHub: d0rj/RusLit, victorvwier/russian_literature, kaylinland/19thCenturyRussianLiterature and romashka5911anton-cmyk/russian-fairy-tales-public-domain. The full list is below.",
+     "url": "https://github.com/d0rj/RusLit"
     },
     {
-     "text": "Graded dialogues, sentence sets and stories (A1–B1) and all English translations written for this app"
+     "text": "The beginner dialogues and stories, and all the English translations, were written for the app."
     },
     {
-     "text": "Stress marks: OpenRussian dictionary, silero-stress (MIT) and hand checking",
-     "url": "https://github.com/snakers4/silero-stress"
+     "text": "Stress marks come from OpenRussian and silero-stress, checked by hand.",
+     "url": "https://github.com/snakers4/silero-stress",
+     "license": "MIT"
     }
    ]
   },
@@ -63,17 +63,17 @@
    "title": "Audio",
    "items": [
     {
-     "text": "Main voices (male and female) and three extra ear-training voices: Supertonic text-to-speech",
+     "text": "Supertonic, a text-to-speech system. The main male and female voices, and three of the ear-training voices.",
      "url": "https://github.com/supertone-inc/supertonic",
      "license": "OpenRAIL-M"
     },
     {
-     "text": "Ear-training voices “elena” and “dasha”: RHVoice",
+     "text": "RHVoice. The ear-training voices Elena and Dasha.",
      "url": "https://github.com/RHVoice/RHVoice",
-     "license": "elena GPL-3, dasha CC BY-SA"
+     "license": "Elena GPL-3, Dasha CC BY-SA"
     },
     {
-     "text": "Fallback: your device’s own voice, or the Claude voice inside Claude."
+     "text": "If a recording is missing, the app uses your phone's own voice, or Claude's voice inside Claude."
     }
    ]
   },
@@ -81,15 +81,23 @@
    "title": "Speech recognition",
    "items": [
     {
-     "text": "Chrome’s built-in recogniser (Google speech services) in the standalone app; Claude dictation inside Claude."
+     "text": "On a phone or in a browser, Chrome's recogniser (Google). Inside Claude, Claude's dictation."
     }
    ]
   },
   {
-   "title": "Phonetics",
+   "title": "Pronunciation spelling",
    "items": [
     {
-     "text": "Transliteration and English-style respelling written for this app (rule-based: vowel reduction, devoicing, assimilation). Approximate."
+     "text": "The transliteration and the English-style spelling (zee-MAH) are worked out by simple rules for reduced vowels and softened or devoiced consonants. They are a guide, not exact."
+    }
+   ]
+  },
+  {
+   "title": "Made with",
+   "items": [
+    {
+     "text": "The app, the written material and the translations were made with Claude (Anthropic)."
     }
    ]
   },
@@ -97,256 +105,319 @@
    "title": "Research behind the study plan",
    "items": [
     {
-     "text": "Adesope, O. O., Trevisan, D. A., & Sundararajan, N. (2017). Rethinking the use of tests: A meta-analysis of practice testing. Review of Educational Research, 87(3), 659–701. — Practice testing beats restudy.",
-     "url": "https://doi.org/10.3102/0034654316689306"
+     "text": "Adesope, O. O., Trevisan, D. A., & Sundararajan, N. (2017). Rethinking the use of tests: A meta-analysis of practice testing. Review of Educational Research, 87(3), 659–701.",
+     "url": "https://doi.org/10.3102/0034654316689306",
+     "note": "Practice testing beats restudy."
     },
     {
-     "text": "Alamer, A., Robat, E. S., Shirvan, M. E., & Ryan, R. (2025). Self-determination theory and language learning: A multilevel meta-analysis. Educational Psychology Review, 37(2), Article 59. — Autonomous motivation predicts L2 achievement; controlled motivation does not.",
-     "url": "https://doi.org/10.1007/s10648-025-10038-y"
+     "text": "Alamer, A., Robat, E. S., Shirvan, M. E., & Ryan, R. (2025). Self-determination theory and language learning: A multilevel meta-analysis. Educational Psychology Review, 37(2), Article 59.",
+     "url": "https://doi.org/10.1007/s10648-025-10038-y",
+     "note": "Autonomous motivation predicts L2 achievement; controlled motivation does not."
     },
     {
-     "text": "Bibauw, S., Van den Noortgate, W., François, T., & Desmet, P. (2022). Dialogue systems for language learning: A meta-analysis. Language Learning & Technology, 26(1), 1–24. — Goal-oriented chatbot conversation with corrective feedback.",
-     "url": "https://hdl.handle.net/10125/73488"
+     "text": "Bibauw, S., Van den Noortgate, W., François, T., & Desmet, P. (2022). Dialogue systems for language learning: A meta-analysis. Language Learning & Technology, 26(1), 1–24.",
+     "url": "https://hdl.handle.net/10125/73488",
+     "note": "Goal-oriented chatbot conversation with corrective feedback."
     },
     {
-     "text": "Bjork, E. L., & Bjork, R. A. (2011). Making things hard on yourself, but in a good way: Creating desirable difficulties to enhance learning. In M. A. Gernsbacher, R. W. Pew, L. M. Hough, & J. R. Pomerantz (Eds.), Psychology and the real world (pp. 56–64). Worth. — Desirable difficulties (spacing, testing, interleaving).",
-     "url": "https://bjorklab.psych.ucla.edu/wp-content/uploads/sites/13/2016/04/EBjork_RBjork_2011.pdf"
+     "text": "Bjork, E. L., & Bjork, R. A. (2011). Making things hard on yourself, but in a good way: Creating desirable difficulties to enhance learning. In M. A. Gernsbacher, R. W. Pew, L. M. Hough, & J. R. Pomerantz (Eds.), Psychology and the real world (pp. 56–64). Worth.",
+     "url": "https://bjorklab.psych.ucla.edu/wp-content/uploads/sites/13/2016/04/EBjork_RBjork_2011.pdf",
+     "note": "Desirable difficulties (spacing, testing, interleaving)."
     },
     {
-     "text": "Brunmair, M., & Richter, T. (2019). Similarity matters: A meta-analysis of interleaved learning and its moderators. Psychological Bulletin, 145(11), 1029–1052. — Mixed (interleaved) grammar practice; keep word lists blocked.",
-     "url": "https://doi.org/10.1037/bul0000209"
+     "text": "Brunmair, M., & Richter, T. (2019). Similarity matters: A meta-analysis of interleaved learning and its moderators. Psychological Bulletin, 145(11), 1029–1052.",
+     "url": "https://doi.org/10.1037/bul0000209",
+     "note": "Mixed (interleaved) grammar practice; keep word lists blocked."
     },
     {
-     "text": "Bryfonski, L., & McKay, T. H. (2019). TBLT implementation and evaluation: A meta-analysis. Language Teaching Research, 23(5), 603–632. — Task-based speaking practice.",
-     "url": "https://doi.org/10.1177/1362168817744389"
+     "text": "Bryfonski, L., & McKay, T. H. (2019). TBLT implementation and evaluation: A meta-analysis. Language Teaching Research, 23(5), 603–632.",
+     "url": "https://doi.org/10.1177/1362168817744389",
+     "note": "Task-based speaking practice."
     },
     {
-     "text": "Burston, J., & Giannakou, K. (2022). MALL language learning outcomes: A comprehensive meta-analysis 1994–2019. ReCALL, 34(2), 147–168. — Mobile-assisted language learning works.",
-     "url": "https://doi.org/10.1017/S0958344021000240"
+     "text": "Burston, J., & Giannakou, K. (2022). MALL language learning outcomes: A comprehensive meta-analysis 1994–2019. ReCALL, 34(2), 147–168.",
+     "url": "https://doi.org/10.1017/S0958344021000240",
+     "note": "Mobile-assisted language learning works."
     },
     {
-     "text": "Chen, J. (2022). The effectiveness of self-regulated learning (SRL) interventions on L2 learning achievement, strategy employment and self-efficacy: A meta-analytic study. Frontiers in Psychology, 13, Article 1021101. — Weekly goal–plan–review panel.",
-     "url": "https://doi.org/10.3389/fpsyg.2022.1021101"
+     "text": "Chen, J. (2022). The effectiveness of self-regulated learning (SRL) interventions on L2 learning achievement, strategy employment and self-efficacy: A meta-analytic study. Frontiers in Psychology, 13, Article 1021101.",
+     "url": "https://doi.org/10.3389/fpsyg.2022.1021101",
+     "note": "Weekly goal–plan–review panel."
     },
     {
-     "text": "Chrabaszcz, A., Winn, M., Lin, C. Y., & Idsardi, W. J. (2014). Acoustic cues to perception of word stress by English, Mandarin, and Russian speakers. Journal of Speech, Language, and Hearing Research, 57(4), 1468–1479. — Train stress together with vowel reduction.",
-     "url": "https://doi.org/10.1044/2014_JSLHR-L-13-0279"
+     "text": "Chrabaszcz, A., Winn, M., Lin, C. Y., & Idsardi, W. J. (2014). Acoustic cues to perception of word stress by English, Mandarin, and Russian speakers. Journal of Speech, Language, and Hearing Research, 57(4), 1468–1479.",
+     "url": "https://doi.org/10.1044/2014_JSLHR-L-13-0279",
+     "note": "Train stress together with vowel reduction."
     },
     {
-     "text": "Clinton-Lisell, V. (2023). Does reading while listening to text improve comprehension compared to reading only? A systematic review and meta-analysis. Educational Research: Theory and Practice, 34(3), 133–155. — Read-along is harmless; benefits small.",
-     "url": "https://files.eric.ed.gov/fulltext/EJ1403866.pdf"
+     "text": "Clinton-Lisell, V. (2023). Does reading while listening to text improve comprehension compared to reading only? A systematic review and meta-analysis. Educational Research: Theory and Practice, 34(3), 133–155.",
+     "url": "https://files.eric.ed.gov/fulltext/EJ1403866.pdf",
+     "note": "Read-along is harmless; benefits small."
     },
     {
-     "text": "Cutler, A., & Shanley, J. (2010). Validation of a training method for L2 continuous-speech segmentation. In Proceedings of Interspeech 2010 (pp. 1844–1847). — Word-spotting drill for hearing word boundaries.",
-     "url": "https://pure.mpg.de/pubman/item/item_458194_7/component/file_529158/IS10Cutler_Shanley.pdf"
+     "text": "Cutler, A., & Shanley, J. (2010). Validation of a training method for L2 continuous-speech segmentation. In Proceedings of Interspeech 2010 (pp. 1844–1847).",
+     "url": "https://pure.mpg.de/pubman/item/item_458194_7/component/file_529158/IS10Cutler_Shanley.pdf",
+     "note": "Word-spotting drill for hearing word boundaries."
     },
     {
-     "text": "Dunlosky, J., Rawson, K. A., Marsh, E. J., Nathan, M. J., & Willingham, D. T. (2013). Improving students' learning with effective learning techniques. Psychological Science in the Public Interest, 14(1), 4–58. — Practice testing and spacing rated high utility; keyword mnemonic low.",
-     "url": "https://doi.org/10.1177/1529100612453266"
+     "text": "Dunlosky, J., Rawson, K. A., Marsh, E. J., Nathan, M. J., & Willingham, D. T. (2013). Improving students' learning with effective learning techniques. Psychological Science in the Public Interest, 14(1), 4–58.",
+     "url": "https://doi.org/10.1177/1529100612453266",
+     "note": "Practice testing and spacing rated high utility; keyword mnemonic low."
     },
     {
-     "text": "Expertium. (n.d.). Benchmark of spaced repetition algorithms. Retrieved December 16, 2026. — FSRS scheduler instead of SM-2.",
-     "url": "https://expertium.github.io/Benchmark.html"
+     "text": "Expertium. (n.d.). Benchmark of spaced repetition algorithms. Retrieved December 16, 2026.",
+     "url": "https://expertium.github.io/Benchmark.html",
+     "note": "FSRS scheduler instead of SM-2."
     },
     {
-     "text": "Goetze, J., & Driver, M. (2022). Is learning really just believing? A meta-analysis of self-efficacy and achievement in SLA. Studies in Second Language Learning and Teaching, 12(2), 233–259. — Showing visible competence gains.",
-     "url": "https://doi.org/10.14746/ssllt.2022.12.2.4"
+     "text": "Goetze, J., & Driver, M. (2022). Is learning really just believing? A meta-analysis of self-efficacy and achievement in SLA. Studies in Second Language Learning and Teaching, 12(2), 233–259.",
+     "url": "https://doi.org/10.14746/ssllt.2022.12.2.4",
+     "note": "Showing visible competence gains."
     },
     {
-     "text": "Gollwitzer, P. M., & Sheeran, P. (2006). Implementation intentions and goal achievement: A meta-analysis of effects and processes. Advances in Experimental Social Psychology, 38, 69–119. — If-then study plans.",
-     "url": "https://doi.org/10.1016/S0065-2601(06)38002-1"
+     "text": "Gollwitzer, P. M., & Sheeran, P. (2006). Implementation intentions and goal achievement: A meta-analysis of effects and processes. Advances in Experimental Social Psychology, 38, 69–119.",
+     "url": "https://doi.org/10.1016/S0065-2601(06)38002-1",
+     "note": "If-then study plans."
     },
     {
-     "text": "Hamada, Y. (2019). Shadowing: What is it? How to use it. Where will it go? RELC Journal, 50(3), 386–393. — Shadowing after content is understood.",
-     "url": "https://doi.org/10.1177/0033688218771380"
+     "text": "Hamada, Y. (2019). Shadowing: What is it? How to use it. Where will it go? RELC Journal, 50(3), 386–393.",
+     "url": "https://doi.org/10.1177/0033688218771380",
+     "note": "Shadowing after content is understood."
     },
     {
-     "text": "Hou, Z., & Min, S. (2026). Dialogue-based computer-assisted language learning systems for second language speaking development: A three-level meta-analysis. ReCALL, 38(1), 40–56. — Goal-based voice+text role-play.",
-     "url": "https://doi.org/10.1017/S0958344025100268"
+     "text": "Hou, Z., & Min, S. (2026). Dialogue-based computer-assisted language learning systems for second language speaking development: A three-level meta-analysis. ReCALL, 38(1), 40–56.",
+     "url": "https://doi.org/10.1017/S0958344025100268",
+     "note": "Goal-based voice+text role-play."
     },
     {
-     "text": "Hu, M. H.-C., & Nation, P. (2000). Unknown vocabulary density and reading comprehension. Reading in a Foreign Language, 13(1), 403–430. — ~98% known words for unassisted reading.",
-     "url": "https://hdl.handle.net/10125/66973"
+     "text": "Hu, M. H.-C., & Nation, P. (2000). Unknown vocabulary density and reading comprehension. Reading in a Foreign Language, 13(1), 403–430.",
+     "url": "https://hdl.handle.net/10125/66973",
+     "note": "~98% known words for unassisted reading."
     },
     {
-     "text": "Jeon, E.-Y., & Day, R. R. (2016). The effectiveness of ER on reading proficiency: A meta-analysis. Reading in a Foreign Language, 28(2), 246–265. — Extensive graded reading.",
-     "url": "https://hdl.handle.net/10125/66901"
+     "text": "Jeon, E.-Y., & Day, R. R. (2016). The effectiveness of ER on reading proficiency: A meta-analysis. Reading in a Foreign Language, 28(2), 246–265.",
+     "url": "https://hdl.handle.net/10125/66901",
+     "note": "Extensive graded reading."
     },
     {
-     "text": "Kim, S. K., & Webb, S. (2022). The effects of spaced practice on second language learning: A meta-analysis. Language Learning, 72(1), 269–319. — Spaced review of vocabulary and grammar.",
-     "url": "https://doi.org/10.1111/lang.12479"
+     "text": "Kim, S. K., & Webb, S. (2022). The effects of spaced practice on second language learning: A meta-analysis. Language Learning, 72(1), 269–319.",
+     "url": "https://doi.org/10.1111/lang.12479",
+     "note": "Spaced review of vocabulary and grammar."
     },
     {
-     "text": "Kisselev, O., Rubina, A., & McManus, K. (2026). Russian nominative-accusative case distinction: Usage-based classroom-based study of English-speaking learners of L2 Russian. Pedagogical Linguistics, 7(2), 245–278. — Case-ending drills; masc./neuter accusative and non-initial nouns are hardest.",
-     "url": "https://doi.org/10.1075/pl.24010.kis"
+     "text": "Kisselev, O., Rubina, A., & McManus, K. (2026). Russian nominative-accusative case distinction: Usage-based classroom-based study of English-speaking learners of L2 Russian. Pedagogical Linguistics, 7(2), 245–278.",
+     "url": "https://doi.org/10.1075/pl.24010.kis",
+     "note": "Case-ending drills; masc./neuter accusative and non-initial nouns are hardest."
     },
     {
-     "text": "Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W., & Wardle, J. (2010). How are habits formed: Modelling habit formation in the real world. European Journal of Social Psychology, 40(6), 998–1009. — Daily habit; missing one day is fine.",
-     "url": "https://doi.org/10.1002/ejsp.674"
+     "text": "Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W., & Wardle, J. (2010). How are habits formed: Modelling habit formation in the real world. European Journal of Social Psychology, 40(6), 998–1009.",
+     "url": "https://doi.org/10.1002/ejsp.674",
+     "note": "Daily habit; missing one day is fine."
     },
     {
-     "text": "Laufer, B., & Ravenhorst-Kalovski, G. C. (2010). Lexical threshold revisited: Lexical text coverage, learners' vocabulary size and reading comprehension. Reading in a Foreign Language, 22(1), 15–30. — 95% minimal / 98% optimal coverage targets.",
-     "url": "https://hdl.handle.net/10125/66648"
+     "text": "Laufer, B., & Ravenhorst-Kalovski, G. C. (2010). Lexical threshold revisited: Lexical text coverage, learners' vocabulary size and reading comprehension. Reading in a Foreign Language, 22(1), 15–30.",
+     "url": "https://hdl.handle.net/10125/66648",
+     "note": "95% minimal / 98% optimal coverage targets."
     },
     {
-     "text": "Lee, J., Jang, J., & Plonsky, L. (2015). The effectiveness of second language pronunciation instruction: A meta-analysis. Applied Linguistics, 36(3), 345–366. — Pronunciation training with feedback.",
-     "url": "https://doi.org/10.1093/applin/amu040"
+     "text": "Lee, J., Jang, J., & Plonsky, L. (2015). The effectiveness of second language pronunciation instruction: A meta-analysis. Applied Linguistics, 36(3), 345–366.",
+     "url": "https://doi.org/10.1093/applin/amu040",
+     "note": "Pronunciation training with feedback."
     },
     {
-     "text": "Lee, S.-K., & Huang, H.-T. (2008). Visual input enhancement and grammar learning: A meta-analytic review. Studies in Second Language Acquisition, 30(3), 307–331. — Keep ending-highlighting off by default.",
-     "url": "https://doi.org/10.1017/S0272263108080479"
+     "text": "Lee, S.-K., & Huang, H.-T. (2008). Visual input enhancement and grammar learning: A meta-analytic review. Studies in Second Language Acquisition, 30(3), 307–331.",
+     "url": "https://doi.org/10.1017/S0272263108080479",
+     "note": "Keep ending-highlighting off by default."
     },
     {
-     "text": "Lei, Y., & Reynolds, B. L. (2022). Learning English vocabulary from word cards: A research synthesis. Frontiers in Psychology, 13, Article 984211. — Word cards/flashcards work.",
-     "url": "https://doi.org/10.3389/fpsyg.2022.984211"
+     "text": "Lei, Y., & Reynolds, B. L. (2022). Learning English vocabulary from word cards: A research synthesis. Frontiers in Psychology, 13, Article 984211.",
+     "url": "https://doi.org/10.3389/fpsyg.2022.984211",
+     "note": "Word cards/flashcards work."
     },
     {
-     "text": "Li, M., Ma, S., & Shi, Y. (2023). Examining the effectiveness of gamification as a tool promoting teaching and learning in educational settings: A meta-analysis. Frontiers in Psychology, 14, Article 1253549. — Light gamification (XP, streak).",
-     "url": "https://doi.org/10.3389/fpsyg.2023.1253549"
+     "text": "Li, M., Ma, S., & Shi, Y. (2023). Examining the effectiveness of gamification as a tool promoting teaching and learning in educational settings: A meta-analysis. Frontiers in Psychology, 14, Article 1253549.",
+     "url": "https://doi.org/10.3389/fpsyg.2023.1253549",
+     "note": "Light gamification (XP, streak)."
     },
     {
-     "text": "Lyster, R., & Saito, K. (2010). Oral feedback in classroom SLA: A meta-analysis. Studies in Second Language Acquisition, 32(2), 265–302. — Prompt-and-retry feedback before showing the answer.",
-     "url": "https://doi.org/10.1017/S0272263109990520"
+     "text": "Lyster, R., & Saito, K. (2010). Oral feedback in classroom SLA: A meta-analysis. Studies in Second Language Acquisition, 32(2), 265–302.",
+     "url": "https://doi.org/10.1017/S0272263109990520",
+     "note": "Prompt-and-retry feedback before showing the answer."
     },
     {
-     "text": "Mansur, O. (2022, January 31). How Duolingo's streak builds habit [Blog post]. Duolingo Blog. — Streak freezes (company data, not peer-reviewed).",
-     "url": "https://blog.duolingo.com/how-duolingo-streak-builds-habit"
+     "text": "Mansur, O. (2022, January 31). How Duolingo's streak builds habit [Blog post]. Duolingo Blog.",
+     "url": "https://blog.duolingo.com/how-duolingo-streak-builds-habit",
+     "note": "Streak freezes (company data, not peer-reviewed)."
     },
     {
-     "text": "Mohsen, M. A. (2022). Computer-mediated corrective feedback to improve L2 writing skills: A meta-analysis. Journal of Educational Computing Research, 60(5), 1253–1276. — Computer feedback on written answers.",
-     "url": "https://doi.org/10.1177/07356331211064066"
+     "text": "Mohsen, M. A. (2022). Computer-mediated corrective feedback to improve L2 writing skills: A meta-analysis. Journal of Educational Computing Research, 60(5), 1253–1276.",
+     "url": "https://doi.org/10.1177/07356331211064066",
+     "note": "Computer feedback on written answers."
     },
     {
-     "text": "Montero Perez, M., Peters, E., Clarebout, G., & Desmet, P. (2014). Effects of captioning on video comprehension and incidental vocabulary learning. Language Learning & Technology, 18(1), 118–141. — Russian-captioned video.",
-     "url": "https://core.ac.uk/download/84321351.pdf"
+     "text": "Montero Perez, M., Peters, E., Clarebout, G., & Desmet, P. (2014). Effects of captioning on video comprehension and incidental vocabulary learning. Language Learning & Technology, 18(1), 118–141.",
+     "url": "https://core.ac.uk/download/84321351.pdf",
+     "note": "Russian-captioned video."
     },
     {
-     "text": "Nakata, T. (2017). Does repeated practice make perfect? The effects of within-session repeated retrieval on second language vocabulary learning. Studies in Second Language Acquisition, 39(4), 653–679. — Few same-session repeats; spread reviews over days.",
-     "url": "https://doi.org/10.1017/S0272263116000280"
+     "text": "Nakata, T. (2017). Does repeated practice make perfect? The effects of within-session repeated retrieval on second language vocabulary learning. Studies in Second Language Acquisition, 39(4), 653–679.",
+     "url": "https://doi.org/10.1017/S0272263116000280",
+     "note": "Few same-session repeats; spread reviews over days."
     },
     {
-     "text": "Nakata, T., & Suzuki, Y. (2019). Effects of massing and spacing on the learning of semantically related and unrelated words. Studies in Second Language Acquisition, 41(2), 287–311. — Avoid drilling near-synonyms together.",
-     "url": "https://doi.org/10.1017/S0272263118000219"
+     "text": "Nakata, T., & Suzuki, Y. (2019). Effects of massing and spacing on the learning of semantically related and unrelated words. Studies in Second Language Acquisition, 41(2), 287–311.",
+     "url": "https://doi.org/10.1017/S0272263118000219",
+     "note": "Avoid drilling near-synonyms together."
     },
     {
-     "text": "Nation, I. S. P. (2006). How large a vocabulary is needed for reading and listening? Canadian Modern Language Review, 63(1), 59–82. — ~10k-word target for novels.",
-     "url": "https://doi.org/10.3138/cmlr.63.1.59"
+     "text": "Nation, I. S. P. (2006). How large a vocabulary is needed for reading and listening? Canadian Modern Language Review, 63(1), 59–82.",
+     "url": "https://doi.org/10.3138/cmlr.63.1.59",
+     "note": "~10k-word target for novels."
     },
     {
-     "text": "Nation, P. (2007). The four strands. Innovation in Language Learning and Teaching, 1(1), 2–13. — Balanced daily plan (input, output, form focus, fluency).",
-     "url": "https://doi.org/10.2167/illt039.0"
+     "text": "Nation, P. (2007). The four strands. Innovation in Language Learning and Teaching, 1(1), 2–13.",
+     "url": "https://doi.org/10.2167/illt039.0",
+     "note": "Balanced daily plan (input, output, form focus, fluency)."
     },
     {
-     "text": "Newbury, C. R., Crowley, R., Rastle, K., & Tamminen, J. (2021). Sleep deprivation and memory: Meta-analytic reviews of studies on sleep deprivation before and after learning. Psychological Bulletin, 147(11), 1215–1240. — Evening review; don't cram after a short night.",
-     "url": "https://doi.org/10.1037/bul0000348"
+     "text": "Newbury, C. R., Crowley, R., Rastle, K., & Tamminen, J. (2021). Sleep deprivation and memory: Meta-analytic reviews of studies on sleep deprivation before and after learning. Psychological Bulletin, 147(11), 1215–1240.",
+     "url": "https://doi.org/10.1037/bul0000348",
+     "note": "Evening review; don't cram after a short night."
     },
     {
-     "text": "Ngo, T. T.-N., Chen, H. H.-J., & Lai, K. K.-W. (2024). The effectiveness of automatic speech recognition in ESL/EFL pronunciation: A meta-analysis. ReCALL, 36(1), 4–21. — Explicit word-level speech-recognition feedback over 5+ weeks.",
-     "url": "https://doi.org/10.1017/S0958344023000113"
+     "text": "Ngo, T. T.-N., Chen, H. H.-J., & Lai, K. K.-W. (2024). The effectiveness of automatic speech recognition in ESL/EFL pronunciation: A meta-analysis. ReCALL, 36(1), 4–21.",
+     "url": "https://doi.org/10.1017/S0958344023000113",
+     "note": "Explicit word-level speech-recognition feedback over 5+ weeks."
     },
     {
-     "text": "Norris, J. M., & Ortega, L. (2000). Effectiveness of L2 instruction: A research synthesis and quantitative meta-analysis. Language Learning, 50(3), 417–528. — Explicit grammar teaching.",
-     "url": "https://doi.org/10.1111/0023-8333.00136"
+     "text": "Norris, J. M., & Ortega, L. (2000). Effectiveness of L2 instruction: A research synthesis and quantitative meta-analysis. Language Learning, 50(3), 417–528.",
+     "url": "https://doi.org/10.1111/0023-8333.00136",
+     "note": "Explicit grammar teaching."
     },
     {
-     "text": "Pan, S. C., & Carpenter, S. K. (2023). Prequestioning and pretesting effects: A review of empirical research, theoretical perspectives, and implications for educational practice. Educational Psychology Review, 35(4), Article 97. — 'try first' pretests with immediate feedback.",
-     "url": "https://doi.org/10.1007/s10648-023-09814-5"
+     "text": "Pan, S. C., & Carpenter, S. K. (2023). Prequestioning and pretesting effects: A review of empirical research, theoretical perspectives, and implications for educational practice. Educational Psychology Review, 35(4), Article 97.",
+     "url": "https://doi.org/10.1007/s10648-023-09814-5",
+     "note": "'try first' pretests with immediate feedback."
     },
     {
-     "text": "Pan, S. C., Lovelett, J. T., Phun, V., & Rickard, T. C. (2019). The synergistic benefits of systematic and random interleaving for second language grammar learning. Journal of Applied Research in Memory and Cognition, 8(4), 450–462. — Study rules in alternation, then practise in random order.",
-     "url": "https://doi.org/10.1016/j.jarmac.2019.07.004"
+     "text": "Pan, S. C., Lovelett, J. T., Phun, V., & Rickard, T. C. (2019). The synergistic benefits of systematic and random interleaving for second language grammar learning. Journal of Applied Research in Memory and Cognition, 8(4), 450–462.",
+     "url": "https://doi.org/10.1016/j.jarmac.2019.07.004",
+     "note": "Study rules in alternation, then practise in random order."
     },
     {
-     "text": "Qu, K., Liu, T., Qiao, Y., & Wang, P. (2024). The facilitative effect of the keyword mnemonic on L2 vocabulary retrieval practice. Heliyon, 10(3), Article e25212. — Optional memory-trick field for leeches.",
-     "url": "https://doi.org/10.1016/j.heliyon.2024.e25212"
+     "text": "Qu, K., Liu, T., Qiao, Y., & Wang, P. (2024). The facilitative effect of the keyword mnemonic on L2 vocabulary retrieval practice. Heliyon, 10(3), Article e25212.",
+     "url": "https://doi.org/10.1016/j.heliyon.2024.e25212",
+     "note": "Optional memory-trick field for leeches."
     },
     {
-     "text": "Rawson, K. A., & Dunlosky, J. (2022). Successive relearning: An underexplored but potent technique for obtaining and maintaining knowledge. Current Directions in Psychological Science, 31(4), 362–368. — Relearn lapsed cards across sessions.",
-     "url": "https://doi.org/10.1177/09637214221100484"
+     "text": "Rawson, K. A., & Dunlosky, J. (2022). Successive relearning: An underexplored but potent technique for obtaining and maintaining knowledge. Current Directions in Psychological Science, 31(4), 362–368.",
+     "url": "https://doi.org/10.1177/09637214221100484",
+     "note": "Relearn lapsed cards across sessions."
     },
     {
-     "text": "Reynolds, B. L., Cui, Y., Kao, C.-W., & Thomas, N. (2022). Vocabulary acquisition through viewing captioned and subtitled video: A scoping review and meta-analysis. Systems, 10(5), Article 133. — Russian-captioned video.",
-     "url": "https://doi.org/10.3390/systems10050133"
+     "text": "Reynolds, B. L., Cui, Y., Kao, C.-W., & Thomas, N. (2022). Vocabulary acquisition through viewing captioned and subtitled video: A scoping review and meta-analysis. Systems, 10(5), Article 133.",
+     "url": "https://doi.org/10.3390/systems10050133",
+     "note": "Russian-captioned video."
     },
     {
-     "text": "Rowland, C. A. (2014). The effect of testing versus restudy on retention: A meta-analytic review of the testing effect. Psychological Bulletin, 140(6), 1432–1463. — Typed recall over recognition.",
-     "url": "https://doi.org/10.1037/a0037559"
+     "text": "Rowland, C. A. (2014). The effect of testing versus restudy on retention: A meta-analytic review of the testing effect. Psychological Bulletin, 140(6), 1432–1463.",
+     "url": "https://doi.org/10.1037/a0037559",
+     "note": "Typed recall over recognition."
     },
     {
-     "text": "Sakai, M., & Moorman, C. (2018). Can perception training improve the production of second language phonemes? A meta-analytic review of 25 years of perception training research. Applied Psycholinguistics, 39(1), 187–224. — Ear training also helps speaking.",
-     "url": "https://doi.org/10.1017/S0142716417000418"
+     "text": "Sakai, M., & Moorman, C. (2018). Can perception training improve the production of second language phonemes? A meta-analytic review of 25 years of perception training research. Applied Psycholinguistics, 39(1), 187–224.",
+     "url": "https://doi.org/10.1017/S0142716417000418",
+     "note": "Ear training also helps speaking."
     },
     {
-     "text": "Serrano, R. (2022). A state-of-the-art review of distribution-of-practice effects on L2 learning. Studies in Second Language Learning and Teaching, 12(3), 355–379. — Spaced and interleaved grammar review.",
-     "url": "https://doi.org/10.14746/ssllt.2022.12.3.2"
+     "text": "Serrano, R. (2022). A state-of-the-art review of distribution-of-practice effects on L2 learning. Studies in Second Language Learning and Teaching, 12(3), 355–379.",
+     "url": "https://doi.org/10.14746/ssllt.2022.12.3.2",
+     "note": "Spaced and interleaved grammar review."
     },
     {
-     "text": "Shintani, N., Li, S., & Ellis, R. (2013). Comprehension-based versus production-based grammar instruction: A meta-analysis of comparative studies. Language Learning, 63(2), 296–329. — Meaning-first drills, then production.",
-     "url": "https://doi.org/10.1111/lang.12001"
+     "text": "Shintani, N., Li, S., & Ellis, R. (2013). Comprehension-based versus production-based grammar instruction: A meta-analysis of comparative studies. Language Learning, 63(2), 296–329.",
+     "url": "https://doi.org/10.1111/lang.12001",
+     "note": "Meaning-first drills, then production."
     },
     {
-     "text": "Simonchyk, A., & Darcy, I. (2017). Lexical encoding and perception of palatalized consonants in L2 Russian. In M. O'Brien & J. Levis (Eds.), Proceedings of the 8th Pronunciation in Second Language Learning and Teaching Conference (pp. 121–132). Iowa State University. — Hard/soft consonant ear training.",
-     "url": "https://scholarworks.iu.edu/dspace/items/0468f26b-9034-4df0-be5d-19be91202ba2"
+     "text": "Simonchyk, A., & Darcy, I. (2017). Lexical encoding and perception of palatalized consonants in L2 Russian. In M. O'Brien & J. Levis (Eds.), Proceedings of the 8th Pronunciation in Second Language Learning and Teaching Conference (pp. 121–132). Iowa State University.",
+     "url": "https://scholarworks.iu.edu/dspace/items/0468f26b-9034-4df0-be5d-19be91202ba2",
+     "note": "Hard/soft consonant ear training."
     },
     {
-     "text": "Spada, N., & Tomita, Y. (2010). Interactions between type of instruction and type of language feature: A meta-analysis. Language Learning, 60(2), 263–308. — Explicit grammar notes for simple and complex features.",
-     "url": "https://doi.org/10.1111/j.1467-9922.2010.00562.x"
+     "text": "Spada, N., & Tomita, Y. (2010). Interactions between type of instruction and type of language feature: A meta-analysis. Language Learning, 60(2), 263–308.",
+     "url": "https://doi.org/10.1111/j.1467-9922.2010.00562.x",
+     "note": "Explicit grammar notes for simple and complex features."
     },
     {
-     "text": "Sutton, D., & Webb, S. (2026). The effects of audiovisual input on second language learning: A meta-analysis. Studies in Second Language Acquisition, 48(2), 571–595. — Video input.",
-     "url": "https://doi.org/10.1017/S0272263126101612"
+     "text": "Sutton, D., & Webb, S. (2026). The effects of audiovisual input on second language learning: A meta-analysis. Studies in Second Language Acquisition, 48(2), 571–595.",
+     "url": "https://doi.org/10.1017/S0272263126101612",
+     "note": "Video input."
     },
     {
-     "text": "Suzuki, Y., & Sunada, M. (2020). Dynamic interplay between practice type and practice schedule in a second language: The potential and limits of skill transfer and practice schedule. Studies in Second Language Acquisition, 42(1), 169–197. — Blocked-then-mixed grammar practice.",
-     "url": "https://doi.org/10.1017/S0272263119000470"
+     "text": "Suzuki, Y., & Sunada, M. (2020). Dynamic interplay between practice type and practice schedule in a second language: The potential and limits of skill transfer and practice schedule. Studies in Second Language Acquisition, 42(1), 169–197.",
+     "url": "https://doi.org/10.1017/S0272263119000470",
+     "note": "Blocked-then-mixed grammar practice."
     },
     {
-     "text": "Tekin, E., & Roediger, H. L., III. (2021). The effect of delayed judgments of learning on retention. Metacognition and Learning, 16(2), 407–429. — 'sure/unsure' confidence tap before reveal.",
-     "url": "https://doi.org/10.1007/s11409-021-09260-0"
+     "text": "Tekin, E., & Roediger, H. L., III. (2021). The effect of delayed judgments of learning on retention. Metacognition and Learning, 16(2), 407–429.",
+     "url": "https://doi.org/10.1007/s11409-021-09260-0",
+     "note": "'sure/unsure' confidence tap before reveal."
     },
     {
-     "text": "Tran, M. N., & Saito, K. (2024). Effects of the 4/3/2 activity revisited: Extending Boers (2014) and Thai & Boers (2016). Language Teaching Research, 28(2), 326–345. — 4/3/2 fluency retelling.",
-     "url": "https://doi.org/10.1177/1362168821994136"
+     "text": "Tran, M. N., & Saito, K. (2024). Effects of the 4/3/2 activity revisited: Extending Boers (2014) and Thai & Boers (2016). Language Teaching Research, 28(2), 326–345.",
+     "url": "https://doi.org/10.1177/1362168821994136",
+     "note": "4/3/2 fluency retelling."
     },
     {
-     "text": "U.S. Department of State. (n.d.). Foreign language training. Foreign Service Institute. — Time budget for reaching professional Russian.",
-     "url": "https://www.state.gov/foreign-language-training"
+     "text": "U.S. Department of State. (n.d.). Foreign language training. Foreign Service Institute.",
+     "url": "https://www.state.gov/foreign-language-training",
+     "note": "Time budget for reaching professional Russian."
     },
     {
-     "text": "Uchihara, T., Karas, M., & Thomson, R. I. (2024). Does perceptual high variability phonetic training improve L2 speech production? A meta-analysis of perception–production connection. Applied Psycholinguistics, 45(4), 591–623. — Ear training carries over to speaking.",
-     "url": "https://doi.org/10.1017/S0142716424000195"
+     "text": "Uchihara, T., Karas, M., & Thomson, R. I. (2024). Does perceptual high variability phonetic training improve L2 speech production? A meta-analysis of perception–production connection. Applied Psycholinguistics, 45(4), 591–623.",
+     "url": "https://doi.org/10.1017/S0142716424000195",
+     "note": "Ear training carries over to speaking."
     },
     {
-     "text": "Uchihara, T., Karas, M., & Thomson, R. I. (2025). High variability phonetic training (HVPT): A meta-analysis of L2 perceptual training studies. Studies in Second Language Acquisition, 47(3), 794–827. — Multi-voice identification ear trainer.",
-     "url": "https://doi.org/10.1017/S0272263125100879"
+     "text": "Uchihara, T., Karas, M., & Thomson, R. I. (2025). High variability phonetic training (HVPT): A meta-analysis of L2 perceptual training studies. Studies in Second Language Acquisition, 47(3), 794–827.",
+     "url": "https://doi.org/10.1017/S0272263125100879",
+     "note": "Multi-voice identification ear trainer."
     },
     {
-     "text": "Uchihara, T., Webb, S., & Yanagisawa, A. (2019). The effects of repetition on incidental vocabulary learning: A meta-analysis of correlational studies. Language Learning, 69(3), 559–599. — Count every exposure to a word.",
-     "url": "https://doi.org/10.1111/lang.12343"
+     "text": "Uchihara, T., Webb, S., & Yanagisawa, A. (2019). The effects of repetition on incidental vocabulary learning: A meta-analysis of correlational studies. Language Learning, 69(3), 559–599.",
+     "url": "https://doi.org/10.1111/lang.12343",
+     "note": "Count every exposure to a word."
     },
     {
-     "text": "Webb, S., Pellicer-Sánchez, A., & Wang, A. (2025). Lexical coverage and reading comprehension revisited. Reading in a Foreign Language, 37(1), 1–21. — Coverage targets are a guide, not a hard threshold.",
-     "url": "https://hdl.handle.net/10125/67517"
+     "text": "Webb, S., Pellicer-Sánchez, A., & Wang, A. (2025). Lexical coverage and reading comprehension revisited. Reading in a Foreign Language, 37(1), 1–21.",
+     "url": "https://hdl.handle.net/10125/67517",
+     "note": "Coverage targets are a guide, not a hard threshold."
     },
     {
-     "text": "Webb, S., Uchihara, T., & Yanagisawa, A. (2023). How effective is second language incidental vocabulary learning? A meta-analysis. Language Teaching, 56(2), 161–180. — Reading/listening input builds vocabulary.",
-     "url": "https://doi.org/10.1017/S0261444822000507"
+     "text": "Webb, S., Uchihara, T., & Yanagisawa, A. (2023). How effective is second language incidental vocabulary learning? A meta-analysis. Language Teaching, 56(2), 161–180.",
+     "url": "https://doi.org/10.1017/S0261444822000507",
+     "note": "Reading/listening input builds vocabulary."
     },
     {
-     "text": "Whitehead Martelle, W., & Shirai, Y. (2023). The Aspect Hypothesis and L2 Russian. Frontiers in Language Sciences, 2, Article 1119026. — Teach aspect pairs early.",
-     "url": "https://doi.org/10.3389/flang.2023.1119026"
+     "text": "Whitehead Martelle, W., & Shirai, Y. (2023). The Aspect Hypothesis and L2 Russian. Frontiers in Language Sciences, 2, Article 1119026.",
+     "url": "https://doi.org/10.3389/flang.2023.1119026",
+     "note": "Teach aspect pairs early."
     },
     {
-     "text": "Wieber, F., Thürmer, J. L., & Gollwitzer, P. M. (2015). Promoting the translation of intentions into action by implementation intentions: Behavioral effects and physiological correlates. Frontiers in Human Neuroscience, 9, Article 395. — Secondary source for Gollwitzer & Sheeran figures.",
-     "url": "https://doi.org/10.3389/fnhum.2015.00395"
+     "text": "Wieber, F., Thürmer, J. L., & Gollwitzer, P. M. (2015). Promoting the translation of intentions into action by implementation intentions: Behavioral effects and physiological correlates. Frontiers in Human Neuroscience, 9, Article 395.",
+     "url": "https://doi.org/10.3389/fnhum.2015.00395",
+     "note": "Secondary source for Gollwitzer & Sheeran figures."
     },
     {
-     "text": "Yanagisawa, A., Webb, S., & Uchihara, T. (2020). How do different forms of glossing contribute to L2 vocabulary learning from reading? A meta-regression analysis. Studies in Second Language Acquisition, 42(2), 411–438. — Tap-to-gloss reader with English, multiple-choice glosses.",
-     "url": "https://doi.org/10.1017/S0272263119000688"
+     "text": "Yanagisawa, A., Webb, S., & Uchihara, T. (2020). How do different forms of glossing contribute to L2 vocabulary learning from reading? A meta-regression analysis. Studies in Second Language Acquisition, 42(2), 411–438.",
+     "url": "https://doi.org/10.1017/S0272263119000688",
+     "note": "Tap-to-gloss reader with English, multiple-choice glosses."
     },
     {
-     "text": "Zhang, C., Sala, G., & Gobet, F. (2025). Effectiveness of L1 and pictures in multimedia conditions on learning second-language vocabulary: A meta-analysis. Educational Research Review, 47, Article 100681. — Pictures plus English for concrete nouns.",
-     "url": "https://doi.org/10.1016/j.edurev.2025.100681"
+     "text": "Zhang, C., Sala, G., & Gobet, F. (2025). Effectiveness of L1 and pictures in multimedia conditions on learning second-language vocabulary: A meta-analysis. Educational Research Review, 47, Article 100681.",
+     "url": "https://doi.org/10.1016/j.edurev.2025.100681",
+     "note": "Pictures plus English for concrete nouns."
     }
    ]
   }

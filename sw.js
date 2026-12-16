@@ -1,5 +1,5 @@
 // Offline support: try the network first (so updates arrive), fall back to the saved copy.
-const CACHE = 'ru-5ebe7afd4c';
+const CACHE = 'ru-3152e78d22';
 const FILES = ['./', 'index.html', 'core.js', 'phonetic.js', 'data/alphabet.json', 'data/vocab.json', 'data/units.json', 'data/listening.json', 'icon-192.png', 'manifest.webmanifest'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting())); });
 const AUDIO = 'ru-audio-1';   // recorded clips: kept across app updates
