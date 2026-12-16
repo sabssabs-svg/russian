@@ -247,7 +247,7 @@
   // getDay(): 0 Sun … 6 Sat
   // Daily plan (60 min). Slots: words, alphabet, grammar (incl. mixed review, meaning, writing), listening, reading, ear, speaking (incl. conversation)
   function planFor(weekday, alphabetDone) {
-    if (!alphabetDone) return { label: 'Weeks 1–2: alphabet and sounds', items: [['words', 10], ['alphabet', 15], ['ear', 10], ['listening', 15], ['speaking', 10]] };
+    if (!alphabetDone) return { label: 'Weeks 1–2: alphabet and sounds', items: [['alphabet', 20], ['ear', 10], ['listening', 15], ['speaking', 10], ['words', 5]] };   // letters first; a few words once they can be read
     const P = {
       weekday: { label: 'Weekday', items: [['words', 15], ['grammar', 15], ['reading', 10], ['listening', 5], ['ear', 5], ['speaking', 10]] },
       fri: { label: 'Friday: tutor day', items: [['words', 15], ['grammar', 10], ['speaking', 35]] },

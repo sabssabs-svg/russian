@@ -1207,6 +1207,13 @@
         btn('Later', 'Remind me next week', () => { P.backupAt = Date.now(); save(); n.remove(); }));
       st.appendChild(n);
     }
+    // First visit: a three-line guide, hidden once dismissed or once practice has started
+    if (!P.seenGuide && !(P.days || []).length && !Object.keys(P.cards).length) {
+      const g = document.createElement('div'); g.className = 'backupNote';
+      g.innerHTML = '<span><b>New here?</b> Each day, work down the list below; the timers fill as you practise. Start with <b>Alphabet</b>: words, reading and grammar make more sense once you can read the letters. Tap any Russian word to see its dictionary card, and use ⚙ to turn the Cyrillic, phonetic and English lines on or off.</span>';
+      g.append(btn('Start with the alphabet', 'Open Alphabet', () => { P.seenGuide = 1; save(); setMode('alphabet'); }), btn('Got it', 'Hide this', () => { P.seenGuide = 1; save(); g.remove(); }));
+      st.appendChild(g);
+    }
     const box = document.createElement('div'); box.className = 'notes';
     const total = plan.items.reduce((a, [, m]) => a + m, 0);
     const doneMin = plan.items.reduce((a, [m, t]) => a + Math.min(t, mins(d, m)), 0);
@@ -1525,7 +1532,7 @@
     ctx([
       select('', [['ru-en', 'Russian → English'], ['en-ru', 'English → Russian (type)']], w.dir, v => { w.dir = v; saveUI(); w.cur = null; renderWords(); }),
       DATA.slang ? select('', [['main', 'All words (10,000)'], ['slang', 'Slang & modern phrases']], w.deck || 'main', v => { w.deck = v; w.cur = null; saveUI(); renderWords(); }) : null,
-      select('New/day', [[5, '5'], [10, '10'], [15, '15'], [20, '20'], [30, '30']], w.newPer, v => { w.newPer = +v; saveUI(); wordsQueue(); wordsNext(); })
+      select('New/day', [5, 10, 15, 20, 30].concat([5, 10, 15, 20, 30].includes(w.newPer) ? [] : [w.newPer]).sort((a, b) => a - b).map(n => [n, String(n)]), w.newPer, v => { w.newPer = +v; saveUI(); wordsQueue(); wordsNext(); })
     ]);
     tools([]);
     if (!DATA.vocab) return msg('The word list did not load.');
