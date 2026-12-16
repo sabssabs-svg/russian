@@ -1,0 +1,802 @@
+{
+ "u01": [
+  {
+   "task": "Write five words you can already read in Cyrillic that look like English words (e.g. places or drinks), then use two of them in \"This is...\" sentences.",
+   "level": "A1",
+   "focus": "Reading and writing Cyrillic; simple words",
+   "model": "Такси́, кафе́, метро́, банк, парк. Э́то кафе́. Э́то метро́.",
+   "model_en": "Taxi, café, metro, bank, park. This is a café. This is the metro."
+  },
+  {
+   "task": "Write your name and the names of three friends or family members in Cyrillic, then say who each is.",
+   "level": "A1",
+   "focus": "Cyrillic handwriting; names",
+   "model": "Меня́ зову́т Том. Э́то А́нна, моя́ сестра́. Э́то Марк, мой брат. Э́то Ли́за, моя́ подру́га.",
+   "model_en": "My name is Tom. This is Anna, my sister. This is Mark, my brother. This is Liza, my friend."
+  }
+ ],
+ "u02": [
+  {
+   "task": "Look around your room. Write four sentences naming things in it with \"Это...\". Mix masculine, feminine and neuter nouns.",
+   "level": "A1",
+   "focus": "это + noun; noun gender",
+   "model": "Э́то стол. Э́то ла́мпа. Э́то окно́. Э́то моя́ крова́ть.",
+   "model_en": "This is a table. This is a lamp. This is a window. This is my bed."
+  },
+  {
+   "task": "Write three questions and answers asking where things are, replacing the noun with он, она or оно.",
+   "level": "A1",
+   "focus": "Gender: он / она / оно",
+   "model": "Где кни́га? Вот она́. Где телефо́н? Вот он. Где письмо́? Вот оно́.",
+   "model_en": "Where's the book? Here it is. Where's the phone? Here it is. Where's the letter? Here it is."
+  }
+ ],
+ "u03": [
+  {
+   "task": "Write a short description (3–4 sentences) of your family using мой/моя/моё and наш.",
+   "level": "A1",
+   "focus": "Possessive pronouns мой, твой, наш",
+   "model": "Э́то моя́ семья́. Мой па́па — врач, а моя́ ма́ма — учи́тельница. Наш дом небольшо́й, но ую́тный. Моё люби́мое ме́сто — ку́хня.",
+   "model_en": "This is my family. My dad is a doctor and my mum is a teacher. Our house is small but cosy. My favourite place is the kitchen."
+  },
+  {
+   "task": "Describe two people you know in 3–4 sentences, saying what their name, job and pet are with его/её.",
+   "level": "A1",
+   "focus": "Personal pronouns; его / её / их",
+   "model": "Э́то мой друг. Его́ зову́т Сэм. Его́ соба́ка больша́я. Э́то Мари́я. Её брат — студе́нт, а её ко́шка о́чень ста́рая.",
+   "model_en": "This is my friend. His name is Sam. His dog is big. This is Maria. Her brother is a student and her cat is very old."
+  }
+ ],
+ "u04": [
+  {
+   "task": "Write four sentences about things there are lots of in your city, using plurals.",
+   "level": "A1",
+   "focus": "Noun plurals",
+   "model": "В моём го́роде есть па́рки, музе́и и рестора́ны. Здесь мно́го магази́нов. На у́лицах больши́е дома́ и краси́вые дере́вья.",
+   "model_en": "In my city there are parks, museums and restaurants. There are lots of shops here. On the streets there are big buildings and beautiful trees."
+  },
+  {
+   "task": "Write a short shopping list of five items in the plural, then one sentence about what you need.",
+   "level": "A1",
+   "focus": "Plurals with spelling rule (и after г, к, х, ж, ш, ч, щ)",
+   "model": "Я́блоки, бана́ны, огурцы́, кни́ги, ру́чки. Мне нужны́ карандаши́ и тетра́ди.",
+   "model_en": "Apples, bananas, cucumbers, books, pens. I need pencils and exercise books."
+  }
+ ],
+ "u05": [
+  {
+   "task": "Write 4 sentences about what you and your friends do in the evening.",
+   "level": "A1",
+   "focus": "First-conjugation verbs: знать, делать, читать, работать",
+   "model": "Ве́чером я чита́ю кни́гу. Мой друг рабо́тает. Мы иногда́ гуля́ем в па́рке. Мои́ роди́тели смо́трят телеви́зор.",
+   "model_en": "In the evening I read a book. My friend works. We sometimes walk in the park. My parents watch television."
+  },
+  {
+   "task": "Write a short message (3–4 sentences) to a friend about what everyone in your house is doing right now.",
+   "level": "A1",
+   "focus": "Present tense, all persons",
+   "model": "Приве́т! Я сейча́с отдыха́ю. Ма́ма чита́ет, а па́па де́лает у́жин. Брат и сестра́ игра́ют. А что ты де́лаешь?",
+   "model_en": "Hi! I'm resting now. Mum is reading, and Dad is making dinner. My brother and sister are playing. And what are you doing?"
+  }
+ ],
+ "u06": [
+  {
+   "task": "Write 3–4 sentences about which languages you and others speak and what you like.",
+   "level": "A1",
+   "focus": "Second conjugation: говорить, любить, смотреть",
+   "model": "Я говорю́ по-англи́йски и немно́го по-ру́сски. Моя́ подру́га говори́т по-францу́зски. Я люблю́ му́зыку, а она́ лю́бит кино́.",
+   "model_en": "I speak English and a little Russian. My friend speaks French. I love music, and she loves films."
+  },
+  {
+   "task": "Introduce yourself in 4 sentences: where you live, what you want to do and what you can do.",
+   "level": "A1",
+   "focus": "Key irregular verbs: жить, хотеть, мочь",
+   "model": "Я живу́ в Ло́ндоне. Я хочу́ пое́хать в Росси́ю. Я могу́ немно́го чита́ть по-ру́сски. Мой брат живёт в Си́днее.",
+   "model_en": "I live in London. I want to go to Russia. I can read a little Russian. My brother lives in Sydney."
+  }
+ ],
+ "u07": [
+  {
+   "task": "Describe your house or flat in 3–4 sentences using at least five adjectives.",
+   "level": "A1",
+   "focus": "Adjective agreement",
+   "model": "У меня́ но́вая кварти́ра. Она́ све́тлая и ти́хая. Ку́хня ма́ленькая, но удо́бная. В ко́мнате большо́е окно́.",
+   "model_en": "I have a new flat. It's bright and quiet. The kitchen is small but convenient. There's a big window in the room."
+  },
+  {
+   "task": "Write a short dialogue (4 lines) asking about someone's new car, phone or bag.",
+   "level": "A1",
+   "focus": "Adjectives with какой?",
+   "model": "— У тебя́ но́вый телефо́н? — Да, но́вый. — Како́й он? — Чёрный, бы́стрый и о́чень дорого́й.",
+   "model_en": "\"Have you got a new phone?\" \"Yes, a new one.\" \"What's it like?\" \"Black, fast and very expensive.\""
+  }
+ ],
+ "u08": [
+  {
+   "task": "Write 4 sentences about what you see from your window or buy at the shop.",
+   "level": "A1",
+   "focus": "Accusative of inanimate nouns",
+   "model": "Из окна́ я ви́жу у́лицу, шко́лу и большо́е де́рево. В магази́не я покупа́ю хлеб, во́ду и ры́бу.",
+   "model_en": "From my window I see the street, a school and a big tree. At the shop I buy bread, water and fish."
+  },
+  {
+   "task": "Write 3 sentences about people you love or know well.",
+   "level": "A1",
+   "focus": "Accusative of people (animate nouns)",
+   "model": "Я о́чень люблю́ ма́му и па́пу. Я хорошо́ зна́ю на́шего сосе́да. Я ча́сто ви́жу сестру́ и бра́та.",
+   "model_en": "I love Mum and Dad very much. I know our neighbour well. I often see my sister and brother."
+  }
+ ],
+ "u09": [
+  {
+   "task": "Write 4 sentences saying where people in your family live, work or study.",
+   "level": "A1",
+   "focus": "Prepositional with в / на (location)",
+   "model": "Мой брат живёт в Москве́. Ма́ма рабо́тает в больни́це. Я учу́сь в университе́те. Па́па сейча́с на рабо́те.",
+   "model_en": "My brother lives in Moscow. Mum works in a hospital. I study at university. Dad is at work now."
+  },
+  {
+   "task": "Write 3 sentences about what you think, read or talk about.",
+   "level": "A1",
+   "focus": "Prepositional with о (about)",
+   "model": "Я ча́сто ду́маю о семье́. Сейча́с я чита́ю кни́гу о Росси́и. Мы с дру́гом говори́м о футбо́ле.",
+   "model_en": "I often think about my family. Right now I'm reading a book about Russia. My friend and I talk about football."
+  }
+ ],
+ "u10": [
+  {
+   "task": "Write 4 sentences about what you did yesterday.",
+   "level": "A1",
+   "focus": "Past tense with gender agreement",
+   "model": "Вчера́ я рабо́тал до шести́. Пото́м я гуля́л в па́рке. Ве́чером мы с жено́й смотре́ли фильм. Она́ пригото́вила у́жин.",
+   "model_en": "Yesterday I worked until six. Then I walked in the park. In the evening my wife and I watched a film. She cooked dinner."
+  },
+  {
+   "task": "Write 3 sentences about places you were last week or last year.",
+   "level": "A1",
+   "focus": "Past tense of быть",
+   "model": "В про́шлом году́ я был в Ита́лии. На про́шлой неде́ле мы бы́ли на конце́рте. Пого́да была́ хоро́шая.",
+   "model_en": "Last year I was in Italy. Last week we were at a concert. The weather was good."
+  }
+ ],
+ "u11": [
+  {
+   "task": "Write 4 sentences about what you have and don't have.",
+   "level": "A1",
+   "focus": "у меня есть / у меня нет + genitive",
+   "model": "У меня́ есть брат и сестра́. У меня́ есть соба́ка. У меня́ нет маши́ны. У меня́ нет вре́мени.",
+   "model_en": "I have a brother and a sister. I have a dog. I don't have a car. I don't have time."
+  },
+  {
+   "task": "Describe what a friend has and doesn't have (3 sentences).",
+   "level": "A1",
+   "focus": "у него / у неё есть",
+   "model": "У мое́й подру́ги есть больша́я кварти́ра. У неё есть ко́шка. Но у неё нет балко́на.",
+   "model_en": "My friend has a big flat. She has a cat. But she doesn't have a balcony."
+  }
+ ],
+ "u12": [
+  {
+   "task": "Write a short reply to a friend's invitation: say what you want to do and why you can't today.",
+   "level": "A1",
+   "focus": "хотеть, мочь + infinitive",
+   "model": "Спаси́бо! Я о́чень хочу́ пойти́ в кино́, но сего́дня не могу́. Я до́лжен рабо́тать. Мо́жет быть, за́втра?",
+   "model_en": "Thanks! I really want to go to the cinema, but I can't today. I have to work. Maybe tomorrow?"
+  },
+  {
+   "task": "Write 4 sentences about things you must do this week.",
+   "level": "A1",
+   "focus": "надо / нужно / должен",
+   "model": "На э́той неде́ле мне на́до мно́го рабо́тать. Я до́лжен позвони́ть ма́ме. Мне ну́жно купи́ть пода́рок. Ещё на́до убра́ть кварти́ру.",
+   "model_en": "This week I have to work a lot. I must ring Mum. I need to buy a present. I also need to tidy the flat."
+  }
+ ],
+ "u13": [
+  {
+   "task": "Write 3–4 sentences contrasting where you usually go and where you are going right now.",
+   "level": "A1",
+   "focus": "идти vs ходить",
+   "model": "Обы́чно я хожу́ на рабо́ту пешко́м. Ка́ждую суббо́ту я хожу́ в бассе́йн. А сейча́с я иду́ в магази́н.",
+   "model_en": "I usually walk to work. Every Saturday I go to the swimming pool. But right now I'm going to the shop."
+  },
+  {
+   "task": "Write 3–4 sentences about how you travel to different places.",
+   "level": "A1",
+   "focus": "ехать vs ездить; transport",
+   "model": "Я е́зжу на рабо́ту на авто́бусе. Ле́том мы е́здим на мо́ре на маши́не. Сего́дня я е́ду к дру́гу на метро́.",
+   "model_en": "I go to work by bus. In summer we go to the sea by car. Today I'm going to a friend's by metro."
+  }
+ ],
+ "u14": [
+  {
+   "task": "Write 4 sentences: what you were doing for a long time and what you finished.",
+   "level": "A2",
+   "focus": "Imperfective vs perfective in the past",
+   "model": "Вчера́ я весь ве́чер писа́л отчёт. Наконе́ц я написа́л его́ в оди́ннадцать. Пото́м я до́лго чита́л и прочита́л всю кни́гу.",
+   "model_en": "Yesterday I spent all evening writing a report. I finally finished it at eleven. Then I read for a long time and finished the whole book."
+  },
+  {
+   "task": "Write a short note to a flatmate saying what you have done and what you were doing all day.",
+   "level": "A2",
+   "focus": "Aspect: process vs single result",
+   "model": "Я купи́л хлеб и молоко́. Я помы́л посу́ду. Весь день я рабо́тал до́ма, поэ́тому ещё не убира́л кварти́ру.",
+   "model_en": "I've bought bread and milk. I've washed the dishes. I was working at home all day, so I haven't tidied the flat yet."
+  }
+ ],
+ "u15": [
+  {
+   "task": "Write 4 sentences about your plans for next weekend.",
+   "level": "A2",
+   "focus": "Future tense (буду + impf.; perfective)",
+   "model": "В суббо́ту я бу́ду отдыха́ть. У́тром я позвоню́ ба́бушке. Ве́чером мы бу́дем смотре́ть футбо́л. В воскресе́нье я пригото́влю обе́д для друзе́й.",
+   "model_en": "On Saturday I'll be relaxing. In the morning I'll ring my grandmother. In the evening we'll watch football. On Sunday I'll cook lunch for friends."
+  },
+  {
+   "task": "Write instructions (4 short sentences) for a friend who will look after your cat on Monday and Tuesday.",
+   "level": "A2",
+   "focus": "Imperative; days of the week",
+   "model": "В понеде́льник и во вто́рник, пожа́луйста, корми́ ко́шку у́тром и ве́чером. Дай ей во́ду. Не открыва́й окно́. Позвони́ мне, е́сли бу́дут пробле́мы.",
+   "model_en": "On Monday and Tuesday please feed the cat morning and evening. Give her water. Don't open the window. Ring me if there are any problems."
+  }
+ ],
+ "u16": [
+  {
+   "task": "Write 4 sentences about presents you are giving to family members.",
+   "level": "A2",
+   "focus": "Dative for giving and telling",
+   "model": "Ма́ме я подарю́ цветы́. Па́пе я куплю́ кни́гу. Бра́ту я дам биле́ты на футбо́л. А сестре́ я напишу́ письмо́.",
+   "model_en": "I'll give Mum flowers. I'll buy Dad a book. I'll give my brother football tickets. And I'll write my sister a letter."
+  },
+  {
+   "task": "Write 3–4 sentences about what people in your family like and how old they are.",
+   "level": "A2",
+   "focus": "Dative with нравится, нужно, сколько лет",
+   "model": "Моему́ бра́ту два́дцать лет. Ему́ нра́вится спорт. Мое́й сестре́ шестна́дцать, и ей нра́вятся фи́льмы. А мне нра́вится чита́ть.",
+   "model_en": "My brother is twenty. He likes sport. My sister is sixteen, and she likes films. And I like reading."
+  }
+ ],
+ "u17": [
+  {
+   "task": "Write 3–4 sentences describing a friend's flat: whose things are there and what is missing.",
+   "level": "A2",
+   "focus": "Genitive singular: possession and absence",
+   "model": "Э́то кварти́ра моего́ дру́га. О́коло окна́ сто́ит гита́ра его́ бра́та. В кварти́ре нет телеви́зора и нет стола́.",
+   "model_en": "This is my friend's flat. By the window there's his brother's guitar. There's no television in the flat and no table."
+  },
+  {
+   "task": "Write 4 sentences about your journey from home to work or university.",
+   "level": "A2",
+   "focus": "Genitive after prepositions (из, от, до, без, около)",
+   "model": "Я выхожу́ из до́ма в во́семь. До остано́вки пять мину́т. Я е́ду от до́ма до це́нтра без переса́дки. Мой о́фис о́коло па́рка.",
+   "model_en": "I leave home at eight. It's five minutes to the bus stop. I go from home to the centre without changing. My office is near the park."
+  }
+ ],
+ "u18": [
+  {
+   "task": "Write a short dialogue (4–5 lines) buying something at a market.",
+   "level": "A2",
+   "focus": "Numbers, prices, time",
+   "model": "— Ско́лько сто́ят я́блоки? — Сто два́дцать рубле́й за килогра́мм. — Да́йте, пожа́луйста, два килогра́мма. — Две́сти со́рок рубле́й. — Вот, пожа́луйста.",
+   "model_en": "\"How much are the apples?\" \"A hundred and twenty roubles a kilo.\" \"Two kilos, please.\" \"Two hundred and forty roubles.\" \"Here you are.\""
+  },
+  {
+   "task": "Describe your daily schedule with five times.",
+   "level": "A2",
+   "focus": "Telling the time",
+   "model": "Я встаю́ в семь часо́в. В во́семь я за́втракаю. Рабо́та начина́ется в де́вять. Обе́даю я в час. Домо́й я прихожу́ в шесть.",
+   "model_en": "I get up at seven. At eight I have breakfast. Work starts at nine. I have lunch at one. I get home at six."
+  }
+ ],
+ "u19": [
+  {
+   "task": "Write 4 sentences about your town using много/мало and numbers.",
+   "level": "A2",
+   "focus": "Genitive plural after много, мало, сколько, numbers",
+   "model": "В на́шем го́роде мно́го па́рков, но ма́ло кинотеа́тров. Здесь пять музе́ев и де́сять школ. Ле́том приезжа́ет мно́го тури́стов.",
+   "model_en": "Our town has lots of parks but few cinemas. There are five museums and ten schools. In summer lots of tourists come."
+  },
+  {
+   "task": "Write 3 sentences about a party: how many guests, friends and children came.",
+   "level": "A2",
+   "focus": "Genitive plural of people",
+   "model": "На пра́зднике бы́ло два́дцать госте́й. Пришло́ мно́го друзе́й и колле́г. Дете́й бы́ло семь.",
+   "model_en": "There were twenty guests at the party. Lots of friends and colleagues came. There were seven children."
+  }
+ ],
+ "u20": [
+  {
+   "task": "Write 4 sentences about what you eat and drink with what, and who you spend time with.",
+   "level": "A2",
+   "focus": "Instrumental with с (with)",
+   "model": "Я пью чай с лимо́ном и ко́фе с молоко́м. Я люблю́ блины́ со смета́ной. В выходны́е я гуля́ю с соба́кой и встреча́юсь с друзья́ми.",
+   "model_en": "I drink tea with lemon and coffee with milk. I like pancakes with sour cream. At weekends I walk the dog and meet friends."
+  },
+  {
+   "task": "Write 3 sentences about jobs: what people work as and what you wanted to be as a child.",
+   "level": "A2",
+   "focus": "Instrumental with быть, стать, работать",
+   "model": "Моя́ ма́ма рабо́тает врачо́м. Па́па был инжене́ром. В де́тстве я хоте́л стать космона́втом.",
+   "model_en": "My mum works as a doctor. Dad was an engineer. As a child I wanted to become a cosmonaut."
+  }
+ ],
+ "u21": [
+  {
+   "task": "Compare two cities you know in 4 sentences.",
+   "level": "A2",
+   "focus": "Comparatives with чем; этот / тот",
+   "model": "Москва́ бо́льше, чем Петербу́рг. Но Петербу́рг красиве́е. Э́тот го́род шумне́е, а тот ти́ше. Зимо́й в Москве́ холодне́е.",
+   "model_en": "Moscow is bigger than St Petersburg. But St Petersburg is more beautiful. This city is noisier, and that one is quieter. In winter it's colder in Moscow."
+  },
+  {
+   "task": "Write a short text message cancelling a meeting.",
+   "level": "A2",
+   "focus": "Short adjectives: рад, занят, болен, должен",
+   "model": "Извини́, я сего́дня за́нят. И ещё я немно́го бо́лен. Я бу́ду рад встре́титься в пя́тницу.",
+   "model_en": "Sorry, I'm busy today. And I'm a bit ill too. I'll be glad to meet on Friday."
+  }
+ ],
+ "u22": [
+  {
+   "task": "Describe your morning routine in 4–5 sentences.",
+   "level": "A2",
+   "focus": "Reflexive verbs in a daily routine",
+   "model": "Я просыпа́юсь в семь. Пото́м я умыва́юсь и одева́юсь. Я бы́стро за́втракаю и собира́юсь на рабо́ту. Рабо́та начина́ется в де́вять.",
+   "model_en": "I wake up at seven. Then I wash and get dressed. I have a quick breakfast and get ready for work. Work starts at nine."
+  },
+  {
+   "task": "Write 3 sentences about your hobbies and interests.",
+   "level": "A2",
+   "focus": "Reflexive verbs: заниматься, интересоваться, встречаться",
+   "model": "Я интересу́юсь исто́рией. По вечера́м я занима́юсь йо́гой. По суббо́там мы встреча́емся с друзья́ми в кафе́.",
+   "model_en": "I'm interested in history. In the evenings I do yoga. On Saturdays my friends and I meet at a café."
+  }
+ ],
+ "u23": [
+  {
+   "task": "Write a short note explaining the comings and goings in your office today.",
+   "level": "B1",
+   "focus": "Prefixed motion verbs (при-, у-, в-, вы-)",
+   "model": "У́тром нача́льник ушёл на встре́чу. В де́сять пришла́ но́вая сотру́дница. В обе́д все вы́шли в кафе́, а в два часа́ курье́р принёс докуме́нты.",
+   "model_en": "In the morning the boss left for a meeting. At ten a new colleague arrived. At lunchtime everyone went out to a café, and at two a courier brought documents."
+  },
+  {
+   "task": "Give directions from a metro station to your home in 4–5 sentences.",
+   "level": "B1",
+   "focus": "Motion verbs with directions (до, мимо, через, по)",
+   "model": "Вы́йдите из метро́ и перейди́те че́рез доро́гу. Иди́те пря́мо по у́лице до апте́ки. Пройди́те ми́мо шко́лы и поверни́те нале́во. Мой дом — второ́й спра́ва.",
+   "model_en": "Leave the metro and cross the road. Go straight along the street as far as the chemist's. Walk past the school and turn left. My building is the second on the right."
+  }
+ ],
+ "u24": [
+  {
+   "task": "Write 4 sentences about your neighbours using plurals in different cases.",
+   "level": "B1",
+   "focus": "Plural endings in all cases",
+   "model": "У на́ших сосе́дей тро́е дете́й. Я ча́сто разгова́риваю с сосе́дями. Мы да́рим пода́рки их де́тям. Я мно́го зна́ю о ста́рых дома́х на́шей у́лицы.",
+   "model_en": "Our neighbours have three children. I often chat with the neighbours. We give presents to their children. I know a lot about the old buildings in our street."
+  },
+  {
+   "task": "Describe a photo of a family celebration in 4 sentences.",
+   "level": "B1",
+   "focus": "Choosing the case after prepositions",
+   "model": "На фотогра́фии мои́ ро́дственники за больши́м столо́м. О́коло ба́бушки сидя́т вну́ки. На столе́ стоя́т торт и цветы́. Над столо́м вися́т шары́.",
+   "model_en": "In the photo my relatives are at a big table. The grandchildren are sitting near Grandma. There's a cake and flowers on the table. Balloons are hanging above the table."
+  }
+ ],
+ "u25": [
+  {
+   "task": "Write advice for a new student: what to do and what not to do (4–5 sentences).",
+   "level": "B1",
+   "focus": "Aspect in imperatives",
+   "model": "Приходи́ на заня́тия во́время. Обяза́тельно де́лай дома́шние зада́ния. Не пропуска́й ле́кции. Е́сли что-то непоня́тно, спроси́ преподава́теля. Не бо́йся ошиба́ться.",
+   "model_en": "Come to classes on time. Always do your homework. Don't skip lectures. If something's unclear, ask the teacher. Don't be afraid of making mistakes."
+  },
+  {
+   "task": "Write a short message explaining what you don't need to do and what you must not forget.",
+   "level": "B1",
+   "focus": "Aspect after negation and with infinitives",
+   "model": "Не на́до покупа́ть хлеб, я уже́ купи́ла. Не забу́дь закры́ть окно́. Мо́жешь не звони́ть, я сама́ позвоню́ ве́чером.",
+   "model_en": "No need to buy bread; I've already bought some. Don't forget to close the window. You don't have to ring; I'll ring this evening."
+  }
+ ],
+ "u26": [
+  {
+   "task": "Describe a busy travel day in 4 sentences using different motion verbs.",
+   "level": "B1",
+   "focus": "Full set of motion verbs: нести, везти, лететь, плыть, бежать",
+   "model": "У́тром я бежа́л на вокза́л и нёс тяжёлый чемода́н. Пото́м я лете́л в Каза́нь три часа́. Такси́ст вёз меня́ по про́бкам. Ве́чером мы плы́ли по Во́лге на теплохо́де.",
+   "model_en": "In the morning I was running to the station carrying a heavy suitcase. Then I flew to Kazan for three hours. The taxi driver drove me through traffic jams. In the evening we sailed on the Volga on a riverboat."
+  },
+  {
+   "task": "Write 3–4 sentences about a trip you took last year (round trip) and a moment on the way.",
+   "level": "B1",
+   "focus": "Unidirectional vs multidirectional in the past",
+   "model": "В про́шлом году́ я е́здил в Петербу́рг. Когда́ я е́хал туда́ на по́езде, я познако́мился с интере́сным челове́ком. Ле́том мы ходи́ли в го́ры.",
+   "model_en": "Last year I went to St Petersburg. On the train there I met an interesting person. In summer we went to the mountains."
+  }
+ ],
+ "u27": [
+  {
+   "task": "Write a short review of a hotel using short-form adjectives.",
+   "level": "B1",
+   "focus": "Short-form adjectives",
+   "model": "Но́мер был чист и удо́бен, но о́чень мал. Персона́л был ве́жлив. За́втрак был вку́сен. Я дово́лен пое́здкой.",
+   "model_en": "The room was clean and comfortable, but very small. The staff were polite. Breakfast was tasty. I'm pleased with the trip."
+  },
+  {
+   "task": "Write a short dialogue where two people disagree.",
+   "level": "B1",
+   "focus": "Short forms of opinion: прав, согласен, похож, готов",
+   "model": "— Ты прав, э́тот фильм интере́сный. — Нет, я не согла́сен. Он сли́шком дли́нный. — Ну, мо́жет быть. А ты гото́в посмотре́ть втору́ю часть? — Не гото́в!",
+   "model_en": "\"You're right, this film is interesting.\" \"No, I don't agree. It's too long.\" \"Well, maybe. And are you ready to watch part two?\" \"No, I'm not!\""
+  }
+ ],
+ "u28": [
+  {
+   "task": "Write 4 sentences about the best, worst and most interesting things in your country.",
+   "level": "B1",
+   "focus": "Superlatives (самый, -ейший)",
+   "model": "Са́мый большо́й го́род в мое́й стране́ — Си́дней. Са́мое краси́вое ме́сто, по-моему́, — го́ры. Са́мая интере́сная тради́ция — пра́здник зимо́й. Э́то интере́снейшая страна́.",
+   "model_en": "The biggest city in my country is Sydney. The most beautiful place, in my view, is the mountains. The most interesting tradition is a winter festival. It's a most interesting country."
+  },
+  {
+   "task": "Compare yourself now with five years ago in 4 sentences.",
+   "level": "B1",
+   "focus": "Comparatives without чем (genitive) and всё + comparative",
+   "model": "Сейча́с я ста́рше и споко́йнее. Я чита́ю бо́льше книг и ме́ньше сижу́ в телефо́не. Мой брат вы́ше меня́. Ру́сский язы́к мне нра́вится всё бо́льше.",
+   "model_en": "Now I'm older and calmer. I read more books and spend less time on my phone. My brother is taller than me. I like Russian more and more."
+  }
+ ],
+ "u29": [
+  {
+   "task": "Write 4 sentences about past events and future plans using time expressions.",
+   "level": "B1",
+   "focus": "Time expressions: через, назад, за, на",
+   "model": "Три го́да наза́д я перее́хал в э́тот го́род. За год я вы́учил мно́го слов. Че́рез ме́сяц я пое́ду в о́тпуск на две неде́ли.",
+   "model_en": "Three years ago I moved to this city. In a year I learned lots of words. In a month I'm going on holiday for two weeks."
+  },
+  {
+   "task": "Write about three important dates in your life.",
+   "level": "B1",
+   "focus": "Dates and months in the genitive",
+   "model": "Я роди́лся пя́того ма́рта. Пе́рвого сентября́ я пошёл в шко́лу. Двадца́того ию́ня у нас сва́дьба.",
+   "model_en": "I was born on the fifth of March. On the first of September I started school. On the twentieth of June we're having our wedding."
+  }
+ ],
+ "u30": [
+  {
+   "task": "Write a short complaint about a boring day.",
+   "level": "B1",
+   "focus": "Negative pronouns: никто, ничего, нигде, никогда",
+   "model": "Сего́дня ничего́ не произошло́. Мне никто́ не звони́л. Я никуда́ не ходи́л. Я никогда́ так не скуча́л!",
+   "model_en": "Nothing happened today. Nobody rang me. I didn't go anywhere. I've never been so bored!"
+  },
+  {
+   "task": "Write 4 sentences about a mysterious note and your plans to find out more.",
+   "level": "B1",
+   "focus": "Indefinite pronouns with -то and -нибудь",
+   "model": "Кто-то оста́вил запи́ску на моём столе́. Там что-то напи́сано по-ру́сски. Кто-нибу́дь зна́ет, что э́то зна́чит? Мо́жет быть, я спрошу́ кого́-нибу́дь на рабо́те.",
+   "model_en": "Someone left a note on my desk. Something is written on it in Russian. Does anyone know what it means? Maybe I'll ask someone at work."
+  }
+ ],
+ "u31": [
+  {
+   "task": "Describe three people in your life using который in different cases.",
+   "level": "B1",
+   "focus": "Relative clauses with который",
+   "model": "Э́то друг, с кото́рым я учи́лся в шко́ле. Э́то сосе́дка, кото́рой я помога́ю. Э́то го́род, в кото́ром живу́т мои́ роди́тели.",
+   "model_en": "This is the friend I went to school with. This is the neighbour I help. This is the town my parents live in."
+  },
+  {
+   "task": "Write 3 sentences of general wisdom using тот, кто / то, что / всё, что.",
+   "level": "B1",
+   "focus": "кто / что / чей as relatives",
+   "model": "Тот, кто мно́го чита́ет, мно́го зна́ет. Всё, что ты сказа́л, пра́вда. То, что случи́лось вчера́, — уже́ исто́рия.",
+   "model_en": "He who reads a lot knows a lot. Everything you said is true. What happened yesterday is already history."
+  }
+ ],
+ "u32": [
+  {
+   "task": "Write 4 sentences about why you are learning Russian.",
+   "level": "B1",
+   "focus": "чтобы for purpose",
+   "model": "Я учу́ ру́сский, что́бы чита́ть Достое́вского в оригина́ле. Я хожу́ на ку́рсы, что́бы говори́ть лу́чше. Я слу́шаю подка́сты, что́бы понима́ть на слух.",
+   "model_en": "I'm learning Russian so that I can read Dostoevsky in the original. I go to classes to speak better. I listen to podcasts to understand spoken Russian."
+  },
+  {
+   "task": "Write 3–4 sentences about what your parents or boss want from you.",
+   "level": "B1",
+   "focus": "хотеть, чтобы / просить, чтобы",
+   "model": "Ма́ма хо́чет, что́бы я ча́ще звони́л. Нача́льник про́сит, что́бы мы приходи́ли во́время. Я хочу́, что́бы все бы́ли сча́стливы.",
+   "model_en": "Mum wants me to ring more often. The boss asks us to arrive on time. I want everyone to be happy."
+  }
+ ],
+ "u33": [
+  {
+   "task": "Describe a short scene at a train station in 4–5 sentences with varied prefixed motion verbs.",
+   "level": "B2",
+   "focus": "All prefixes of motion: под-, от-, об-, за-, пере-, раз-, с-",
+   "model": "По́езд подошёл к платфо́рме. Пассажи́ры вы́шли, а носи́льщик отвёз чемода́ны. Оди́н челове́к обошёл кио́ск и зашёл в кафе́. Ско́ро по́езд отошёл, и лю́ди разошли́сь.",
+   "model_en": "The train pulled into the platform. Passengers got off, and a porter took the suitcases away. One man walked round the kiosk and dropped into the café. Soon the train left, and people went their separate ways."
+  },
+  {
+   "task": "Write a short message telling a friend about moving house.",
+   "level": "B2",
+   "focus": "Moving house: пере-, при-, у-, до-",
+   "model": "Мы наконе́ц перее́хали! Грузови́к прие́хал в во́семь, и к обе́ду всё перевезли́. До но́вой кварти́ры мы дое́хали за по́лчаса. Ста́рые сосе́ди уже́ уе́хали на да́чу.",
+   "model_en": "We've finally moved! The van came at eight, and by lunchtime everything had been moved. We got to the new flat in half an hour. The old neighbours have already gone off to their dacha."
+  }
+ ],
+ "u34": [
+  {
+   "task": "Write 4 sentences about taking children, shopping and a dog somewhere.",
+   "level": "B2",
+   "focus": "Carrying and leading: нести, вести, везти and prefixed forms",
+   "model": "У́тром я отвожу́ сы́на в шко́лу на маши́не. Дочь я отвожу́ в са́дик пешко́м. Ве́чером я веду́ соба́ку гуля́ть. Из магази́на я приношу́ проду́кты.",
+   "model_en": "In the morning I drive my son to school. I walk my daughter to nursery. In the evening I take the dog for a walk. I bring groceries back from the shop."
+  },
+  {
+   "task": "Write 3–4 sentences using motion verbs figuratively.",
+   "level": "B2",
+   "focus": "Figurative motion: время идёт, дождь идёт, разговор зашёл",
+   "model": "Вре́мя лети́т бы́стро. Вчера́ весь день шёл дождь. Разгово́р зашёл о поли́тике. Э́та ша́пка тебе́ о́чень идёт.",
+   "model_en": "Time flies. Yesterday it rained all day. The conversation turned to politics. That hat really suits you."
+  }
+ ],
+ "u35": [
+  {
+   "task": "Write 3–4 sentences with numbers in the genitive, dative or instrumental.",
+   "level": "B2",
+   "focus": "Numerals in oblique cases",
+   "model": "Я говори́л с тремя́ врача́ми. Мы помогли́ пятеры́м студе́нтам. Вы́ставка откры́та для дете́й ста́рше семи́ лет. Он живёт с двумя́ друзья́ми.",
+   "model_en": "I spoke to three doctors. We helped five students. The exhibition is open to children over seven. He lives with two friends."
+  },
+  {
+   "task": "Write 3 sentences about a family and a trip using двое/трое/оба/обе.",
+   "level": "B2",
+   "focus": "Collective numerals: двое, трое, оба",
+   "model": "У них дво́е дете́й. О́ба сы́на у́чатся в университе́те. Мы пое́хали втроём, и о́бе маши́ны бы́ли по́лные.",
+   "model_en": "They have two children. Both sons are at university. The three of us went together, and both cars were full."
+  }
+ ],
+ "u36": [
+  {
+   "task": "Write 4 sentences about what you would do if you had a free year.",
+   "level": "B2",
+   "focus": "Conditional and subjunctive: если бы",
+   "model": "Е́сли бы у меня́ был свобо́дный год, я бы пое́хал в Сиби́рь. Я бы прочита́л все рома́ны То́лстого. Я бы научи́лся игра́ть на пиани́но. Бы́ло бы здо́рово!",
+   "model_en": "If I had a free year, I'd go to Siberia. I'd read all of Tolstoy's novels. I'd learn to play the piano. It would be great!"
+  },
+  {
+   "task": "Write a polite request to a neighbour using хотелось бы / не могли бы вы.",
+   "level": "B2",
+   "focus": "Polite wishes with бы",
+   "model": "Не могли́ бы вы немно́го поти́ше слу́шать му́зыку ве́чером? Мне бы о́чень хоте́лось вы́спаться пе́ред рабо́той. Я был бы вам о́чень благода́рен.",
+   "model_en": "Could you possibly play your music a little more quietly in the evening? I'd really like to get some sleep before work. I'd be very grateful."
+  }
+ ],
+ "u37": [
+  {
+   "task": "Report a phone conversation you had in 4 sentences.",
+   "level": "B2",
+   "focus": "Reported statements and questions: что, ли",
+   "model": "Ма́ма сказа́ла, что прие́дет в суббо́ту. Она́ спроси́ла, ну́жно ли что-нибу́дь привезти́. Я отве́тил, что ничего́ не ну́жно. Она́ попроси́ла, что́бы я встре́тил её на вокза́ле.",
+   "model_en": "Mum said she would come on Saturday. She asked whether to bring anything. I answered that nothing was needed. She asked me to meet her at the station."
+  },
+  {
+   "task": "Report what a doctor told you in 3–4 sentences.",
+   "level": "B2",
+   "focus": "Reported commands with чтобы",
+   "model": "Врач сказа́л, что у меня́ просту́да. Он веле́л, что́бы я лежа́л до́ма три дня. Он посове́товал пить бо́льше воды́ и спроси́л, есть ли у меня́ температу́ра.",
+   "model_en": "The doctor said I had a cold. He told me to stay home for three days. He advised me to drink more water and asked whether I had a temperature."
+  }
+ ],
+ "u38": [
+  {
+   "task": "Write 4 sentences about a child's habits using these verbs.",
+   "level": "B2",
+   "focus": "Verbs governing cases: заниматься + instr., бояться + gen., помогать + dat.",
+   "model": "Мой племя́нник бои́тся темноты́. Он занима́ется пла́ванием. Он ча́сто помога́ет ба́бушке. Он о́чень горди́тся свои́м велосипе́дом.",
+   "model_en": "My nephew is afraid of the dark. He does swimming. He often helps his grandmother. He's very proud of his bike."
+  },
+  {
+   "task": "Write 3–4 sentences about an upcoming competition.",
+   "level": "B2",
+   "focus": "Verbs with prepositions: зависеть от, надеяться на, участвовать в",
+   "model": "Я бу́ду уча́ствовать в ко́нкурсе. Мно́гое зави́сит от подгото́вки. Я наде́юсь на уда́чу и на по́мощь тре́нера. Я уве́рен в свои́х си́лах.",
+   "model_en": "I'm going to take part in a competition. A lot depends on preparation. I'm counting on luck and my coach's help. I'm confident in my abilities."
+  }
+ ],
+ "u39": [
+  {
+   "task": "Write 4 sentences describing how something is made or done in your town.",
+   "level": "B2",
+   "focus": "Passive with -ся",
+   "model": "Хлеб здесь печётся ка́ждое у́тро. Газе́ты продаю́тся в кио́ске. Музе́й открыва́ется в де́сять. У́лицы убира́ются но́чью.",
+   "model_en": "Bread is baked here every morning. Newspapers are sold at the kiosk. The museum opens at ten. The streets are cleaned at night."
+  },
+  {
+   "task": "Write 3–4 sentences about two friends' relationship.",
+   "level": "B2",
+   "focus": "Reciprocal and reflexive meanings",
+   "model": "Они́ познако́мились в университе́те. Они́ ча́сто ви́дятся и перепи́сываются. Иногда́ они́ ссо́рятся, но бы́стро миря́тся.",
+   "model_en": "They met at university. They see each other often and write to each other. Sometimes they quarrel, but they make up quickly."
+  }
+ ],
+ "u40": [
+  {
+   "task": "Describe how you feel on a bad night in 4 sentences.",
+   "level": "B2",
+   "focus": "Impersonal sentences: мне холодно, хочется, не спится",
+   "model": "Мне не спи́тся. В ко́мнате ду́шно, и мне жа́рко. Почему́-то хо́чется есть. Мне гру́стно и немно́го одино́ко.",
+   "model_en": "I can't sleep. It's stuffy in the room, and I'm hot. For some reason I feel like eating. I feel sad and a bit lonely."
+  },
+  {
+   "task": "Write 4 sentences about an evening walk.",
+   "level": "B2",
+   "focus": "Impersonal constructions: нельзя, пора, стемнело, повезло",
+   "model": "Бы́стро стемне́ло. Бы́ло пора́ идти́ домо́й. Нам повезло́: дождь начался́, когда́ мы уже́ бы́ли дома́. Без зонта́ гуля́ть бы́ло нельзя́.",
+   "model_en": "It got dark quickly. It was time to go home. We were lucky: the rain started when we were already home. You couldn't walk without an umbrella."
+  }
+ ],
+ "u41": [
+  {
+   "task": "Describe four people at a party using active participles.",
+   "level": "B2",
+   "focus": "Active participles (-ущий, -вший)",
+   "model": "Де́вушка, танцу́ющая у окна́, — моя́ сестра́. Мужчи́на, игра́ющий на гита́ре, — её муж. Челове́к, прише́дший после́дним, — наш сосе́д. Де́ти, сиде́вшие за столо́м, уже́ спят.",
+   "model_en": "The girl dancing by the window is my sister. The man playing the guitar is her husband. The person who came last is our neighbour. The children who were sitting at the table are already asleep."
+  },
+  {
+   "task": "Write a short formal announcement (2–3 sentences) for a library using participles.",
+   "level": "B2",
+   "focus": "Participles in formal writing",
+   "model": "Чита́тели, жела́ющие получи́ть кни́ги на дом, должны́ предъяви́ть па́спорт. Студе́нты, сда́вшие кни́ги во́время, полу́чат ски́дку.",
+   "model_en": "Readers wishing to take books home must show their passport. Students who have returned their books on time will receive a discount."
+  }
+ ],
+ "u42": [
+  {
+   "task": "Describe a renovated house in 4 sentences.",
+   "level": "B2",
+   "focus": "Passive participles (long and short)",
+   "model": "Дом был постро́ен в девятна́дцатом ве́ке. Неда́вно он был отремонти́рован. О́кна, заменённые про́шлым ле́том, о́чень тёплые. Сад закры́т для посети́телей.",
+   "model_en": "The house was built in the nineteenth century. It was recently renovated. The windows, replaced last summer, are very warm. The garden is closed to visitors."
+  },
+  {
+   "task": "Write a 3-sentence news item about a found painting.",
+   "level": "B2",
+   "focus": "Short passive participles in news style",
+   "model": "В подва́ле музе́я на́йдена карти́на. Она́ была́ напи́сана в восемна́дцатом ве́ке. Карти́на бу́дет пока́зана на вы́ставке в ма́е.",
+   "model_en": "A painting has been found in the museum's basement. It was painted in the eighteenth century. The painting will be shown at an exhibition in May."
+  }
+ ],
+ "u43": [
+  {
+   "task": "Describe your morning commute in 3–4 sentences using gerunds.",
+   "level": "B2",
+   "focus": "Imperfective gerunds (-я)",
+   "model": "Я е́ду на рабо́ту, слу́шая подка́сты. Сто́я в про́бке, я учу́ но́вые слова́. Выходя́ из метро́, я покупа́ю ко́фе.",
+   "model_en": "I ride to work listening to podcasts. Standing in traffic, I learn new words. Coming out of the metro, I buy a coffee."
+  },
+  {
+   "task": "Tell a short sequence of actions after arriving home, using perfective gerunds.",
+   "level": "B2",
+   "focus": "Perfective gerunds (-в, -вшись)",
+   "model": "Придя́ домо́й, я снял ку́ртку. Поу́жинав, я позвони́л ма́ме. Посмотре́в но́вости, я лёг спать.",
+   "model_en": "Having come home, I took off my jacket. Having had dinner, I rang Mum. Having watched the news, I went to bed."
+  }
+ ],
+ "u44": [
+  {
+   "task": "Write a short, affectionate description of a grandmother's kitchen using diminutives.",
+   "level": "C1",
+   "focus": "Diminutive suffixes",
+   "model": "На сто́лике сто́ит ча́йничек. В ва́зочке — цвето́чки. Ба́бушка ре́жет хле́бушек и налива́ет молочко́ в ча́шечку.",
+   "model_en": "On the little table stands a little teapot. In the little vase there are flowers. Grandma slices some bread and pours milk into a little cup."
+  },
+  {
+   "task": "Write 4 sentences using words from the same root (e.g. писать: переписать, записать, подписать, описание).",
+   "level": "C1",
+   "focus": "Prefixes and word families",
+   "model": "Я записа́л телефо́н в блокно́т. Пото́м я переписа́л письмо́, потому́ что сде́лал оши́бки. Дире́ктор подписа́л догово́р. В описа́нии кварти́ры была́ оши́бка.",
+   "model_en": "I wrote the number down in my notebook. Then I rewrote the letter because I'd made mistakes. The director signed the contract. There was a mistake in the description of the flat."
+  }
+ ],
+ "u45": [
+  {
+   "task": "Write the same fact three times with different word order and say what each emphasises.",
+   "level": "C1",
+   "focus": "Word order and emphasis",
+   "model": "Кни́гу подари́ла мне сестра́ (не кто-то друго́й). Сестра́ подари́ла мне кни́гу (не цветы́). Мне сестра́ подари́ла кни́гу (а не тебе́).",
+   "model_en": "My sister gave me the book (not someone else). My sister gave me a book (not flowers). It was me my sister gave the book to (not you)."
+  },
+  {
+   "task": "Write a 4-sentence story opening where each sentence starts with what is already known.",
+   "level": "C1",
+   "focus": "Theme–rheme in narrative",
+   "model": "В ма́леньком го́роде жил ста́рый часовщи́к. Часовщика́ зна́ли все. Зна́ли его́ и за доброту́, и за стра́нности. Одна́ из стра́нностей была́ така́я: он никогда́ не заводи́л свои́х со́бственных часо́в.",
+   "model_en": "In a small town there lived an old watchmaker. Everyone knew the watchmaker. They knew him both for his kindness and for his oddities. One of his oddities was this: he never wound his own clocks."
+  }
+ ],
+ "u46": [
+  {
+   "task": "Write a short dialogue (4 lines) with a friend who forgot your birthday, using particles.",
+   "level": "C1",
+   "focus": "Particles же, ведь, -то",
+   "model": "— Ты же знал, что вчера́ был мой день рожде́ния! — Ведь я тебе́ звони́л... — Звони́ть-то звони́л, а поздра́вить забы́л! — Ну прости́ же меня́!",
+   "model_en": "\"But you knew yesterday was my birthday!\" \"But I rang you...\" \"Rang, yes, but forgot to wish me happy birthday!\" \"Oh, do forgive me!\""
+  },
+  {
+   "task": "Write 3–4 lines reacting to surprising news.",
+   "level": "C1",
+   "focus": "Particles ну, вот, разве, неужели",
+   "model": "Неуже́ли ты уезжа́ешь? Вот э́то но́вость! Ра́зве ты не хоте́л оста́ться? Ну что ж, уда́чи тебе́.",
+   "model_en": "Are you really leaving? Well, that's news! Didn't you want to stay? Well then, good luck."
+  }
+ ],
+ "u47": [
+  {
+   "task": "Write a casual text chat (4 lines) arranging to meet.",
+   "level": "C1",
+   "focus": "Colloquial speech: ellipsis, contractions, fillers",
+   "model": "— Ну чё, идём сего́дня? — Дава́й. Во ско́лько? — Да в семь, как обы́чно. — Ок, ща подойду́.",
+   "model_en": "\"So, are we going today?\" \"Sure. What time?\" \"Seven, like always.\" \"OK, be there in a sec.\""
+  },
+  {
+   "task": "Write a short informal story (3–4 sentences) about a stressful day using colloquial expressions.",
+   "level": "C1",
+   "focus": "Colloquial set phrases",
+   "model": "День был про́сто кошма́р. С утра́ всё пошло́ наперекося́к. Нача́льник наора́л, а я, как назло́, опозда́л. Коро́че, е́ле дожи́л до ве́чера.",
+   "model_en": "The day was a total nightmare. From the morning everything went wrong. The boss yelled, and as luck would have it, I was late. Anyway, I barely made it to the evening."
+  }
+ ],
+ "u48": [
+  {
+   "task": "Write a short formal notice (3 sentences) about closing a building for repairs.",
+   "level": "C1",
+   "focus": "Formal written style: nominalisation, в связи с, в целях",
+   "model": "В свя́зи с проведе́нием ремо́нтных рабо́т зда́ние бу́дет закры́то с пе́рвого по деся́тое ма́рта. Прино́сим извине́ния за доста́вленные неудо́бства. Спра́вки по телефо́ну.",
+   "model_en": "In connection with repair works the building will be closed from the first to the tenth of March. We apologise for any inconvenience caused. Enquiries by telephone."
+  },
+  {
+   "task": "Write the opening and closing of a formal letter of complaint to a company.",
+   "level": "C1",
+   "focus": "Formal letter conventions",
+   "model": "Уважа́емые господа́! Обраща́юсь к вам в свя́зи с заде́ржкой доста́вки моего́ зака́за. Прошу́ рассмотре́ть да́нный вопро́с в кратча́йшие сро́ки. С уваже́нием, А́нна Смирно́ва.",
+   "model_en": "Dear Sirs, I am writing to you regarding the delay in delivering my order. I ask that this matter be considered as soon as possible. Yours faithfully, Anna Smirnova."
+  }
+ ],
+ "u49": [
+  {
+   "task": "Rewrite a modern sentence about the weather in a 19th-century literary style (2–3 sentences).",
+   "level": "C1",
+   "focus": "19th-century literary style",
+   "model": "Был чу́дный ле́тний ве́чер. Со́лнце уже́ сади́лось, и не́бо над реко́ю покры́лось не́жным румя́нцем. Пока́мест в до́ме зажига́ли све́чи, мы сиде́ли на крыльце́.",
+   "model_en": "It was a wonderful summer evening. The sun was already setting, and the sky above the river had taken on a gentle blush. While the candles were being lit in the house, we sat on the porch."
+  },
+  {
+   "task": "Write a short letter in the style of a 19th-century character inviting a friend to visit.",
+   "level": "C1",
+   "focus": "Old forms: сей, оный, -ою, покамест, тотчас",
+   "model": "Любе́зный друг мой! Сим письмо́м спешу́ пригласи́ть вас к себе́ в дере́вню. Приезжа́йте то́тчас, как полу́чите сие́ письмо́. Остаю́сь пре́данный вам Н.",
+   "model_en": "My dear friend! With this letter I hasten to invite you to my estate. Come at once on receiving this letter. I remain your devoted N."
+  }
+ ],
+ "u50": [
+  {
+   "task": "Write 3 sentences with participial or gerund phrases, punctuated correctly.",
+   "level": "C1",
+   "focus": "Commas with participial and gerund phrases",
+   "model": "Верну́вшись домо́й, я сра́зу лёг спать. Письмо́, полу́ченное вчера́, лежа́ло на столе́. Студе́нты, сда́вшие экза́мен, вы́шли из аудито́рии.",
+   "model_en": "Having returned home, I went straight to bed. The letter, received yesterday, was lying on the table. The students who had passed the exam left the lecture hall."
+  },
+  {
+   "task": "Write 3 sentences: one with a dash between subject and predicate, one with a colon introducing a list, one with a comma before что.",
+   "level": "C1",
+   "focus": "Dashes, colons and commas in complex sentences",
+   "model": "Москва́ — столи́ца Росси́и. В су́мке бы́ло всё: кни́ги, ключи́, телефо́н. Я зна́ю, что ты прав.",
+   "model_en": "Moscow is the capital of Russia. Everything was in the bag: books, keys, phone. I know that you're right."
+  }
+ ]
+}

@@ -10,6 +10,11 @@
    "source": "Original (written for this app)",
    "license": "Original text and translation written for this app",
    "words": 330,
+   "coverage": {
+    "vocab_at_level": 90.6,
+    "with_everyday": 96.9,
+    "at_next_level": 99.1
+   },
    "lines": [
     {
      "ru": "Меня́ зову́т А́нна. Мне два́дцать пять лет, и я живу́ в Каза́ни.",
@@ -145,6 +150,11 @@
    "source": "Original (written for this app)",
    "license": "Original text and translation written for this app",
    "words": 318,
+   "coverage": {
+    "vocab_at_level": 89.4,
+    "with_everyday": 94.4,
+    "at_next_level": 98.0
+   },
    "lines": [
     {
      "ru": "Дорога́я Кейт!",
@@ -284,6 +294,11 @@
    "source": "Original (written for this app)",
    "license": "Original text and translation written for this app",
    "words": 308,
+   "coverage": {
+    "vocab_at_level": 88.9,
+    "with_everyday": 93.7,
+    "at_next_level": 96.9
+   },
    "lines": [
     {
      "ru": "Ка́ждую суббо́ту Никола́й Ива́нович хо́дит на ры́нок.",
@@ -427,6 +442,11 @@
    "source": "Original (written for this app)",
    "license": "Original text and translation written for this app",
    "words": 305,
+   "coverage": {
+    "vocab_at_level": 82.4,
+    "with_everyday": 87.9,
+    "at_next_level": 95.2
+   },
    "lines": [
     {
      "ru": "Москва́ — столи́ца Росси́и и са́мый большо́й го́род страны́.",
@@ -562,10 +582,15 @@
    "id": "r005",
    "title": "Дневник: первая неделя на новой работе",
    "level": "A2",
-   "kind": "diary",
+   "kind": "story",
    "source": "Original (written for this app)",
    "license": "Original text and translation written for this app",
    "words": 304,
+   "coverage": {
+    "vocab_at_level": 94.6,
+    "with_everyday": 98.3,
+    "at_next_level": 99.7
+   },
    "lines": [
     {
      "ru": "Понеде́льник. Сего́дня мой пе́рвый день на но́вой рабо́те.",
@@ -705,6 +730,11 @@
    "source": "Original (written for this app)",
    "license": "Original text and translation written for this app",
    "words": 305,
+   "coverage": {
+    "vocab_at_level": 85.3,
+    "with_everyday": 93.6,
+    "at_next_level": 95.3
+   },
    "lines": [
     {
      "ru": "— Здра́вствуйте! Вас дво́е?",
@@ -888,6 +918,11 @@
    "source": "Original (written for this app)",
    "license": "Original text and translation written for this app",
    "words": 310,
+   "coverage": {
+    "vocab_at_level": 86.1,
+    "with_everyday": 92.6,
+    "at_next_level": 94.8
+   },
    "lines": [
     {
      "ru": "Ка́ждое ле́то, когда́ я был ма́леньким, роди́тели отправля́ли меня́ к ба́бушке в дере́вню.",
@@ -1031,6 +1066,11 @@
    "source": "Original (written for this app)",
    "license": "Original text and translation written for this app",
    "words": 334,
+   "coverage": {
+    "vocab_at_level": 79.1,
+    "with_everyday": 79.4,
+    "at_next_level": 90.7
+   },
    "lines": [
     {
      "ru": "Байка́л — э́то о́зеро в Сиби́ри, недалеко́ от грани́цы с Монго́лией.",
@@ -1162,6 +1202,11 @@
    "source": "Original (written for this app)",
    "license": "Original text and translation written for this app",
    "words": 299,
+   "coverage": {
+    "vocab_at_level": 90.6,
+    "with_everyday": 93.3,
+    "at_next_level": 95.7
+   },
    "lines": [
     {
      "ru": "Меня́ зову́т Джеймс. Я из Шотла́ндии, и я учу́ ру́сский язы́к уже́ полтора́ го́да.",
@@ -1301,6 +1346,11 @@
    "source": "Original (written for this app)",
    "license": "Original text and translation written for this app",
    "words": 323,
+   "coverage": {
+    "vocab_at_level": 81.2,
+    "with_everyday": 84.7,
+    "at_next_level": 94.8
+   },
    "lines": [
     {
      "ru": "Алекса́ндр Серге́евич Пу́шкин — са́мый изве́стный ру́сский поэ́т.",
@@ -1432,6 +1482,11 @@
    "source": "Original (written for this app)",
    "license": "Original text and translation written for this app",
    "words": 315,
+   "coverage": {
+    "vocab_at_level": 80.6,
+    "with_everyday": 84.2,
+    "at_next_level": 90.6
+   },
    "lines": [
     {
      "ru": "Са́мый гла́вный пра́здник в Росси́и — не Рождество́, а Но́вый год.",
@@ -1563,6 +1618,11 @@
    "source": "Original (written for this app)",
    "license": "Original text and translation written for this app",
    "words": 314,
+   "coverage": {
+    "vocab_at_level": 88.8,
+    "with_everyday": 92.1,
+    "at_next_level": 94.7
+   },
    "lines": [
     {
      "ru": "В пя́тницу ве́чером И́ра верну́лась домо́й и поняла́, что у неё нет телефо́на.",
@@ -1702,6 +1762,11 @@
    "source": "Original (written for this app)",
    "license": "Original text and translation written for this app",
    "words": 311,
+   "coverage": {
+    "vocab_at_level": 88.3,
+    "with_everyday": 90.7,
+    "at_next_level": 95.3
+   },
    "lines": [
     {
      "ru": "— Алло́, Ма́ша? Приве́т, э́то Ко́стя.",
@@ -1865,6 +1930,11 @@
    "source": "Original (written for this app)",
    "license": "Original text and translation written for this app",
    "words": 321,
+   "coverage": {
+    "vocab_at_level": 82.7,
+    "with_everyday": 86.1,
+    "at_next_level": 92.0
+   },
    "lines": [
     {
      "ru": "Моско́вское метро́ откры́ли в ты́сяча девятьсо́т три́дцать пя́том году́.",
@@ -2008,6 +2078,11 @@
    "source": "Original (written for this app)",
    "license": "Original text and translation written for this app",
    "words": 305,
+   "coverage": {
+    "vocab_at_level": 88.2,
+    "with_everyday": 90.9,
+    "at_next_level": 95.6
+   },
    "lines": [
     {
      "ru": "Дорого́й мой внук Лёша!",
@@ -2143,6 +2218,11 @@
    "source": "Original (written for this app)",
    "license": "Original text and translation written for this app",
    "words": 369,
+   "coverage": {
+    "vocab_at_level": 83.5,
+    "with_everyday": 84.9,
+    "at_next_level": 94.7
+   },
    "lines": [
     {
      "ru": "Ксе́ния жила́ в Петербу́рге и рабо́тала в небольшо́м изда́тельстве.",
@@ -2306,6 +2386,11 @@
    "source": "Original (written for this app)",
    "license": "Original text and translation written for this app",
    "words": 326,
+   "coverage": {
+    "vocab_at_level": 81.0,
+    "with_everyday": 83.2,
+    "at_next_level": 92.4
+   },
    "lines": [
     {
      "ru": "Транссиби́рская магистра́ль — са́мая дли́нная желе́зная доро́га в ми́ре.",
@@ -2441,6 +2526,11 @@
    "source": "Original (written for this app)",
    "license": "Original text and translation written for this app",
    "words": 376,
+   "coverage": {
+    "vocab_at_level": 82.3,
+    "with_everyday": 84.5,
+    "at_next_level": 92.8
+   },
    "lines": [
     {
      "ru": "Лев Никола́евич Толсто́й — оди́н из са́мых вели́ких писа́телей в ми́ре.",
@@ -2580,6 +2670,11 @@
    "source": "Original (written for this app)",
    "license": "Original text and translation written for this app",
    "words": 335,
+   "coverage": {
+    "vocab_at_level": 84.0,
+    "with_everyday": 87.5,
+    "at_next_level": 94.6
+   },
    "lines": [
     {
      "ru": "Всю ночь Ксе́ния пло́хо спала́. Она́ ду́мала о де́вушке с фотогра́фии.",
@@ -2739,6 +2834,11 @@
    "source": "Original (written for this app)",
    "license": "Original text and translation written for this app",
    "words": 332,
+   "coverage": {
+    "vocab_at_level": 75.4,
+    "with_everyday": 79.9,
+    "at_next_level": 92.1
+   },
    "lines": [
     {
      "ru": "Е́сли вы спро́сите ру́сского челове́ка, что он де́лает ле́том по выходны́м, он ча́сто отве́тит: «Е́ду на да́чу».",
@@ -2870,6 +2970,11 @@
    "source": "Original (written for this app)",
    "license": "Original text and translation written for this app",
    "words": 348,
+   "coverage": {
+    "vocab_at_level": 88.5,
+    "with_everyday": 89.9,
+    "at_next_level": 94.0
+   },
    "lines": [
     {
      "ru": "Когда́ я перее́хал в но́вую кварти́ру, я был о́чень дово́лен.",
@@ -3021,6 +3126,11 @@
    "source": "Original (written for this app)",
    "license": "Original text and translation written for this app",
    "words": 362,
+   "coverage": {
+    "vocab_at_level": 90.5,
+    "with_everyday": 92.3,
+    "at_next_level": 97.3
+   },
    "lines": [
     {
      "ru": "Ксе́ния подняла́сь на тре́тий эта́ж. Дверь пя́той кварти́ры была́ откры́та.",
@@ -3176,6 +3286,11 @@
    "source": "Original (written for this app)",
    "license": "Original text and translation written for this app",
    "words": 312,
+   "coverage": {
+    "vocab_at_level": 81.2,
+    "with_everyday": 82.8,
+    "at_next_level": 88.6
+   },
    "lines": [
     {
      "ru": "Мно́гие ду́мают, что гла́вный ру́сский напи́ток — во́дка. Но э́то не так.",
@@ -3303,6 +3418,11 @@
    "source": "Original (written for this app)",
    "license": "Original text and translation written for this app",
    "words": 323,
+   "coverage": {
+    "vocab_at_level": 90.4,
+    "with_everyday": 92.0,
+    "at_next_level": 96.0
+   },
    "lines": [
     {
      "ru": "Приве́т, Ди́ма!",
@@ -3446,6 +3566,11 @@
    "source": "Original (written for this app)",
    "license": "Original text and translation written for this app",
    "words": 350,
+   "coverage": {
+    "vocab_at_level": 80.9,
+    "with_everyday": 82.4,
+    "at_next_level": 92.6
+   },
    "lines": [
     {
      "ru": "Анто́н Па́влович Че́хов — знамени́тый ру́сский писа́тель и драмату́рг.",
@@ -3581,6 +3706,11 @@
    "source": "Original (written for this app)",
    "license": "Original text and translation written for this app",
    "words": 347,
+   "coverage": {
+    "vocab_at_level": 75.0,
+    "with_everyday": 78.2,
+    "at_next_level": 88.2
+   },
    "lines": [
     {
      "ru": "Яку́тск — са́мый холо́дный большо́й го́род на Земле́.",
@@ -3716,6 +3846,11 @@
    "source": "Original (written for this app)",
    "license": "Original text and translation written for this app",
    "words": 360,
+   "coverage": {
+    "vocab_at_level": 81.6,
+    "with_everyday": 89.5,
+    "at_next_level": 94.4
+   },
    "lines": [
     {
      "ru": "В воскресе́нье у ба́бушки Тама́ры был день рожде́ния. Ей испо́лнилось во́семьдесят лет.",
@@ -3871,10 +4006,15 @@
    "id": "r028",
    "title": "Дневник путешественника: три дня в Петербурге",
    "level": "A2+",
-   "kind": "diary",
+   "kind": "story",
    "source": "Original (written for this app)",
    "license": "Original text and translation written for this app",
    "words": 373,
+   "coverage": {
+    "vocab_at_level": 83.1,
+    "with_everyday": 87.0,
+    "at_next_level": 92.1
+   },
    "lines": [
     {
      "ru": "Четве́рг, ве́чер. Я наконе́ц в Петербу́рге!",
@@ -4006,6 +4146,11 @@
    "source": "Original (written for this app)",
    "license": "Original text and translation written for this app",
    "words": 308,
+   "coverage": {
+    "vocab_at_level": 87.0,
+    "with_everyday": 90.2,
+    "at_next_level": 93.8
+   },
    "lines": [
     {
      "ru": "В после́дние го́ды во мно́гих стра́нах спо́рят: мо́жно ли де́тям приноси́ть телефо́ны в шко́лу?",
@@ -4125,6 +4270,11 @@
    "source": "Original (written for this app)",
    "license": "Original text and translation written for this app",
    "words": 307,
+   "coverage": {
+    "vocab_at_level": 84.3,
+    "with_everyday": 89.8,
+    "at_next_level": 93.8
+   },
    "lines": [
     {
      "ru": "— Здра́вствуйте, до́ктор. Мо́жно?",
@@ -4284,6 +4434,11 @@
    "source": "Original (written for this app)",
    "license": "Original text and translation written for this app",
    "words": 429,
+   "coverage": {
+    "vocab_at_level": 95.8,
+    "with_everyday": 96.0,
+    "at_next_level": 97.8
+   },
    "lines": [
     {
      "ru": "Прошло́ три дня. Ксе́ния не могла́ ду́мать ни о чём, кро́ме э́той исто́рии.",
@@ -4443,6 +4598,11 @@
    "source": "Original (written for this app)",
    "license": "Original text and translation written for this app",
    "words": 415,
+   "coverage": {
+    "vocab_at_level": 91.3,
+    "with_everyday": 91.8,
+    "at_next_level": 94.1
+   },
    "lines": [
     {
      "ru": "Фёдор Миха́йлович Достое́вский — писа́тель, кото́рого мно́гие счита́ют са́мым глубо́ким психо́логом в мирово́й литерату́ре.",
@@ -4602,6 +4762,11 @@
    "source": "Adapted from Dostoevsky, «Мальчик у Христа на ёлке» (1876)",
    "license": "Retelling in the app's own words of a public-domain work (author died 1881); short quoted phrases are from the public-domain original; translation written for this app",
    "words": 585,
+   "coverage": {
+    "vocab_at_level": 94.2,
+    "with_everyday": 94.4,
+    "at_next_level": 97.8
+   },
    "lines": [
     {
      "ru": "Э́ту коро́ткую исто́рию Достое́вский написа́л в ты́сяча восемьсо́т се́мьдесят шесто́м году́ для своего́ журна́ла «Дневни́к писа́теля».",
@@ -4809,6 +4974,11 @@
    "source": "Original (written for this app)",
    "license": "Original text and translation written for this app",
    "words": 410,
+   "coverage": {
+    "vocab_at_level": 89.3,
+    "with_everyday": 91.3,
+    "at_next_level": 92.4
+   },
    "lines": [
     {
      "ru": "Двена́дцатого апре́ля ты́сяча девятьсо́т шестьдеся́т пе́рвого го́да челове́к впервы́е полете́л в ко́смос.",
@@ -4952,6 +5122,11 @@
    "source": "Original (written for this app)",
    "license": "Original text and translation written for this app",
    "words": 411,
+   "coverage": {
+    "vocab_at_level": 94.9,
+    "with_everyday": 95.2,
+    "at_next_level": 96.7
+   },
    "lines": [
     {
      "ru": "Ксе́ния до́лго смотре́ла на визи́тку. Пото́м набрала́ но́мер.",
@@ -5103,6 +5278,11 @@
    "source": "Adapted from Dostoevsky, «Белые ночи» (1848)",
    "license": "Retelling in the app's own words of a public-domain work (author died 1881); short quoted phrases are from the public-domain original; translation written for this app",
    "words": 476,
+   "coverage": {
+    "vocab_at_level": 92.4,
+    "with_everyday": 92.4,
+    "at_next_level": 95.1
+   },
    "lines": [
     {
      "ru": "«Бе́лые но́чи» — ра́нняя по́весть Достое́вского. Она́ расска́зывает о четырёх ноча́х и одно́м у́тре в ле́тнем Петербу́рге.",
@@ -5266,6 +5446,11 @@
    "source": "Original (written for this app)",
    "license": "Original text and translation written for this app",
    "words": 397,
+   "coverage": {
+    "vocab_at_level": 87.2,
+    "with_everyday": 88.0,
+    "at_next_level": 93.7
+   },
    "lines": [
     {
      "ru": "Е́сли вы когда́-нибу́дь бы́ли на уро́ке хи́мии, вы ви́дели периоди́ческую табли́цу элеме́нтов.",
@@ -5413,6 +5598,11 @@
    "source": "Adapted from Dostoevsky, «Белые ночи» (1848)",
    "license": "Retelling in the app's own words of a public-domain work (author died 1881); short quoted phrases are from the public-domain original; translation written for this app",
    "words": 428,
+   "coverage": {
+    "vocab_at_level": 95.1,
+    "with_everyday": 95.1,
+    "at_next_level": 96.8
+   },
    "lines": [
     {
      "ru": "На сле́дующий ве́чер мечта́тель пришёл на на́бережную ещё до десяти́. Он ждал весь день.",
@@ -5560,6 +5750,11 @@
    "source": "Original (written for this app)",
    "license": "Original text and translation written for this app",
    "words": 455,
+   "coverage": {
+    "vocab_at_level": 92.4,
+    "with_everyday": 93.1,
+    "at_next_level": 96.2
+   },
    "lines": [
     {
      "ru": "В суббо́ту Ксе́ния и Артём пое́хали на Васи́льевский о́стров вме́сте.",
@@ -5711,6 +5906,11 @@
    "source": "Original (written for this app)",
    "license": "Original text and translation written for this app",
    "words": 327,
+   "coverage": {
+    "vocab_at_level": 95.2,
+    "with_everyday": 95.5,
+    "at_next_level": 98.2
+   },
    "lines": [
     {
      "ru": "Иностра́нцы, кото́рые приезжа́ют в Росси́ю, ча́сто замеча́ют одну́ вещь: на у́лицах лю́ди ре́дко улыба́ются.",
@@ -5834,6 +6034,11 @@
    "source": "Original (written for this app)",
    "license": "Original text and translation written for this app",
    "words": 394,
+   "coverage": {
+    "vocab_at_level": 94.9,
+    "with_everyday": 95.7,
+    "at_next_level": 97.2
+   },
    "lines": [
     {
      "ru": "Уважа́емая реда́кция!",
@@ -5973,6 +6178,11 @@
    "source": "Original (written for this app)",
    "license": "Original text and translation written for this app",
    "words": 359,
+   "coverage": {
+    "vocab_at_level": 88.8,
+    "with_everyday": 89.4,
+    "at_next_level": 94.4
+   },
    "lines": [
     {
      "ru": "Госуда́рственный Эрмита́ж в Петербу́рге — оди́н из са́мых больши́х и ста́рых музе́ев ми́ра.",
@@ -6100,6 +6310,11 @@
    "source": "Original (written for this app)",
    "license": "Original text and translation written for this app",
    "words": 411,
+   "coverage": {
+    "vocab_at_level": 78.2,
+    "with_everyday": 79.0,
+    "at_next_level": 87.2
+   },
    "lines": [
     {
      "ru": "Почти́ две тре́ти террито́рии Росси́и нахо́дятся в зо́не ве́чной мерзлоты́.",
@@ -6251,6 +6466,11 @@
    "source": "Original (written for this app)",
    "license": "Original text and translation written for this app",
    "words": 453,
+   "coverage": {
+    "vocab_at_level": 94.1,
+    "with_everyday": 94.1,
+    "at_next_level": 97.2
+   },
    "lines": [
     {
      "ru": "В ма́ленькой гости́нице на берегу́ Ла́дожского о́зера бы́ло всего́ шесть номеро́в.",
@@ -6406,6 +6626,11 @@
    "source": "Adapted from Dostoevsky, «Белые ночи» (1848)",
    "license": "Retelling in the app's own words of a public-domain work (author died 1881); short quoted phrases are from the public-domain original; translation written for this app",
    "words": 430,
+   "coverage": {
+    "vocab_at_level": 94.5,
+    "with_everyday": 94.7,
+    "at_next_level": 96.2
+   },
    "lines": [
     {
      "ru": "Мечта́тель отнёс письмо́ знако́мым жильца́, как проси́ла На́стенька.",
@@ -6549,10 +6774,15 @@
    "id": "r046",
    "title": "Дневник волонтёра: Камчатка",
    "level": "B1",
-   "kind": "diary",
+   "kind": "story",
    "source": "Original (written for this app)",
    "license": "Original text and translation written for this app",
    "words": 410,
+   "coverage": {
+    "vocab_at_level": 91.0,
+    "with_everyday": 91.8,
+    "at_next_level": 95.5
+   },
    "lines": [
     {
      "ru": "Тре́тье ию́ля. Наконе́ц-то я на Камча́тке!",
@@ -6672,6 +6902,11 @@
    "source": "Original (written for this app)",
    "license": "Original text and translation written for this app",
    "words": 388,
+   "coverage": {
+    "vocab_at_level": 92.6,
+    "with_everyday": 93.4,
+    "at_next_level": 94.6
+   },
    "lines": [
     {
      "ru": "Ещё не́сколько лет наза́д рабо́та из до́ма каза́лась чем-то необы́чным. Её могли́ позво́лить себе́ то́лько фрила́нсеры и немно́гие счастли́вчики.",
@@ -6823,6 +7058,11 @@
    "source": "Adapted from Dostoevsky, «Бедные люди» (1846)",
    "license": "Retelling in the app's own words of a public-domain work (author died 1881); short quoted phrases are from the public-domain original; translation written for this app",
    "words": 371,
+   "coverage": {
+    "vocab_at_level": 93.1,
+    "with_everyday": 93.4,
+    "at_next_level": 97.1
+   },
    "lines": [
     {
      "ru": "«Бе́дные лю́ди» — пе́рвый рома́н Достое́вского. Он напи́сан в фо́рме пи́сем.",
@@ -6938,6 +7178,11 @@
    "source": "Original (written for this app)",
    "license": "Original text and translation written for this app",
    "words": 372,
+   "coverage": {
+    "vocab_at_level": 89.4,
+    "with_everyday": 89.9,
+    "at_next_level": 93.9
+   },
    "lines": [
     {
      "ru": "Михаи́л Васи́льевич Ломоно́сов — пе́рвый вели́кий ру́сский учёный. Пу́шкин называ́л его́ «пе́рвым ру́сским университе́том».",
@@ -7061,6 +7306,11 @@
    "source": "Original (written for this app)",
    "license": "Original text and translation written for this app",
    "words": 390,
+   "coverage": {
+    "vocab_at_level": 94.3,
+    "with_everyday": 95.3,
+    "at_next_level": 96.4
+   },
    "lines": [
     {
      "ru": "Для шко́льного прое́кта «Исто́рия мое́й семьи́» Поли́на взяла́ интервью́ у свое́й ба́бушки, Людми́лы Никола́евны.",
@@ -7188,6 +7438,11 @@
    "source": "Adapted from Dostoevsky, «Бедные люди» (1846)",
    "license": "Retelling in the app's own words of a public-domain work (author died 1881); short quoted phrases are from the public-domain original; translation written for this app",
    "words": 406,
+   "coverage": {
+    "vocab_at_level": 91.8,
+    "with_everyday": 91.8,
+    "at_next_level": 96.7
+   },
    "lines": [
     {
      "ru": "Перепи́ска Мака́ра Де́вушкина и Ва́реньки продолжа́ется не́сколько ме́сяцев. За э́то вре́мя их положе́ние стано́вится всё ху́же.",
@@ -7307,6 +7562,11 @@
    "source": "Adapted from Dostoevsky, «Преступление и наказание» (1866)",
    "license": "Retelling in the app's own words of a public-domain work (author died 1881); short quoted phrases are from the public-domain original; translation written for this app",
    "words": 384,
+   "coverage": {
+    "vocab_at_level": 93.4,
+    "with_everyday": 93.7,
+    "at_next_level": 96.7
+   },
    "lines": [
     {
      "ru": "Рома́н начина́ется так: «В нача́ле ию́ля, в чрезвыча́йно жа́ркое вре́мя, под ве́чер, оди́н молодо́й челове́к вы́шел из свое́й камо́рки».",
@@ -7430,6 +7690,11 @@
    "source": "Original (written for this app)",
    "license": "Original text and translation written for this app",
    "words": 398,
+   "coverage": {
+    "vocab_at_level": 88.0,
+    "with_everyday": 89.1,
+    "at_next_level": 93.2
+   },
    "lines": [
     {
      "ru": "В ма́е ты́сяча семьсо́т тре́тьего го́да на ма́леньком о́строве в у́стье Невы́ царь Пётр Пе́рвый заложи́л кре́пость.",
@@ -7557,6 +7822,11 @@
    "source": "Adapted from Dostoevsky, «Преступление и наказание» (1866)",
    "license": "Retelling in the app's own words of a public-domain work (author died 1881); short quoted phrases are from the public-domain original; translation written for this app",
    "words": 432,
+   "coverage": {
+    "vocab_at_level": 92.4,
+    "with_everyday": 92.4,
+    "at_next_level": 95.2
+   },
    "lines": [
     {
      "ru": "Письмо́ от ма́тери потрясло́ Раско́льникова.",
@@ -7688,6 +7958,11 @@
    "source": "Original (written for this app)",
    "license": "Original text and translation written for this app",
    "words": 425,
+   "coverage": {
+    "vocab_at_level": 84.9,
+    "with_everyday": 84.9,
+    "at_next_level": 89.6
+   },
    "lines": [
     {
      "ru": "Для мно́гих иностра́нцев ру́сская ба́ня — зага́дка. Заче́м доброво́льно сиде́ть в жа́ркой ко́мнате, а пото́м бить себя́ ве́ником и пры́гать в снег?",
@@ -7807,6 +8082,11 @@
    "source": "Adapted from Dostoevsky, «Преступление и наказание» (1866)",
    "license": "Retelling in the app's own words of a public-domain work (author died 1881); short quoted phrases are from the public-domain original; translation written for this app",
    "words": 447,
+   "coverage": {
+    "vocab_at_level": 92.4,
+    "with_everyday": 92.6,
+    "at_next_level": 95.0
+   },
    "lines": [
     {
      "ru": "По́сле уби́йства Раско́льников заболева́ет. Не́сколько дней он лежи́т в бреду́.",
@@ -7930,6 +8210,11 @@
    "source": "Original (written for this app)",
    "license": "Original text and translation written for this app",
    "words": 428,
+   "coverage": {
+    "vocab_at_level": 94.5,
+    "with_everyday": 94.9,
+    "at_next_level": 96.9
+   },
    "lines": [
     {
      "ru": "Уважа́емая Еле́на Ви́кторовна!",
@@ -8049,6 +8334,11 @@
    "source": "Original (written for this app)",
    "license": "Original text and translation written for this app",
    "words": 383,
+   "coverage": {
+    "vocab_at_level": 87.1,
+    "with_everyday": 87.7,
+    "at_next_level": 92.1
+   },
    "lines": [
     {
      "ru": "Выраже́ние «соба́ка Па́влова» зна́ют да́же те, кто никогда́ не изуча́л психоло́гию.",
@@ -8164,6 +8454,11 @@
    "source": "Adapted from Dostoevsky, «Сон смешного человека» (1877)",
    "license": "Retelling in the app's own words of a public-domain work (author died 1881); short quoted phrases are from the public-domain original; translation written for this app",
    "words": 430,
+   "coverage": {
+    "vocab_at_level": 94.2,
+    "with_everyday": 94.2,
+    "at_next_level": 97.0
+   },
    "lines": [
     {
      "ru": "«Я смешно́й челове́к. Они́ меня́ называ́ют тепе́рь сумасше́дшим». Так начина́ется э́тот коро́ткий фантасти́ческий расска́з Достое́вского.",
@@ -8291,6 +8586,11 @@
    "source": "Original (written for this app)",
    "license": "Original text and translation written for this app",
    "words": 374,
+   "coverage": {
+    "vocab_at_level": 92.6,
+    "with_everyday": 93.1,
+    "at_next_level": 95.9
+   },
    "lines": [
     {
      "ru": "«Заче́м мне чита́ть «Войну́ и мир»? Я лу́чше посмотрю́ сериа́л. Там то же са́мое, то́лько быстре́е».",
@@ -8406,6 +8706,11 @@
    "source": "Original (written for this app)",
    "license": "Original text and translation written for this app",
    "words": 425,
+   "coverage": {
+    "vocab_at_level": 83.5,
+    "with_everyday": 84.5,
+    "at_next_level": 88.9
+   },
    "lines": [
     {
      "ru": "Во́лга — са́мая дли́нная река́ в Евро́пе. Её длина́ — три ты́сячи пятьсо́т три́дцать киломе́тров.",
@@ -8529,6 +8834,11 @@
    "source": "Original (written for this app)",
    "license": "Original text and translation written for this app",
    "words": 496,
+   "coverage": {
+    "vocab_at_level": 92.3,
+    "with_everyday": 92.3,
+    "at_next_level": 95.9
+   },
    "lines": [
     {
      "ru": "В понеде́льник у́тром дире́ктор небольшо́го городско́го музе́я, О́льга Серге́евна Бело́ва, вошла́ в зал ру́сской жи́вописи и засты́ла на поро́ге.",
@@ -8680,6 +8990,11 @@
    "source": "Adapted from Dostoevsky, «Сон смешного человека» (1877)",
    "license": "Retelling in the app's own words of a public-domain work (author died 1881); short quoted phrases are from the public-domain original; translation written for this app",
    "words": 398,
+   "coverage": {
+    "vocab_at_level": 94.5,
+    "with_everyday": 94.5,
+    "at_next_level": 96.5
+   },
    "lines": [
     {
      "ru": "Смешно́й челове́к жил среди́ счастли́вых люде́й и не мог на них нагляде́ться.",
@@ -8795,6 +9110,11 @@
    "source": "Original (written for this app)",
    "license": "Original text and translation written for this app",
    "words": 461,
+   "coverage": {
+    "vocab_at_level": 84.1,
+    "with_everyday": 84.5,
+    "at_next_level": 90.5
+   },
    "lines": [
     {
      "ru": "За год до полёта Гага́рина, в а́вгусте ты́сяча девятьсо́т шестидеся́того го́да, в ко́смос полете́ли две соба́ки — Бе́лка и Стре́лка.",
@@ -8918,10 +9238,15 @@
    "id": "r065",
    "title": "Дневник: первый месяц в Новосибирске",
    "level": "B1+",
-   "kind": "diary",
+   "kind": "story",
    "source": "Original (written for this app)",
    "license": "Original text and translation written for this app",
    "words": 381,
+   "coverage": {
+    "vocab_at_level": 92.0,
+    "with_everyday": 93.0,
+    "at_next_level": 95.7
+   },
    "lines": [
     {
      "ru": "Пе́рвое сентября́. Ну вот, я и в Новосиби́рске. Четы́ре часа́ на самолёте из Москвы́, и я в друго́м ми́ре.",
@@ -9021,6 +9346,11 @@
    "source": "Adapted from Dostoevsky, «Братья Карамазовы» (1880)",
    "license": "Retelling in the app's own words of a public-domain work (author died 1881); short quoted phrases are from the public-domain original; translation written for this app",
    "words": 421,
+   "coverage": {
+    "vocab_at_level": 93.2,
+    "with_everyday": 93.2,
+    "at_next_level": 94.0
+   },
    "lines": [
     {
      "ru": "«Бра́тья Карама́зовы» — после́дний и, по мне́нию мно́гих, велича́йший рома́н Достое́вского. Он зако́нчил его́ за не́сколько ме́сяцев до сме́рти.",
@@ -9132,6 +9462,11 @@
    "source": "Adapted from Dostoevsky, «Братья Карамазовы» (1880)",
    "license": "Retelling in the app's own words of a public-domain work (author died 1881); short quoted phrases are from the public-domain original; translation written for this app",
    "words": 518,
+   "coverage": {
+    "vocab_at_level": 93.6,
+    "with_everyday": 93.6,
+    "at_next_level": 94.6
+   },
    "lines": [
     {
      "ru": "Ива́н расска́зывает Алёше сюже́т свое́й поэ́мы. Де́йствие происхо́дит в Испа́нии, в Севи́лье, в шестна́дцатом ве́ке, в са́мое стра́шное вре́мя инквизи́ции.",
@@ -9263,6 +9598,11 @@
    "source": "Original (written for this app)",
    "license": "Original text and translation written for this app",
    "words": 537,
+   "coverage": {
+    "vocab_at_level": 94.2,
+    "with_everyday": 94.2,
+    "at_next_level": 97.3
+   },
    "lines": [
     {
      "ru": "У́тром два́дцать седьмо́го января́ ты́сяча восемьсо́т три́дцать седьмо́го го́да Алекса́ндр Пу́шкин, как обы́чно, рабо́тал за пи́сьменным столо́м.",
@@ -9406,6 +9746,11 @@
    "source": "Original (written for this app)",
    "license": "Original text and translation written for this app",
    "words": 450,
+   "coverage": {
+    "vocab_at_level": 94.7,
+    "with_everyday": 94.7,
+    "at_next_level": 96.2
+   },
    "lines": [
     {
      "ru": "Спроси́те англича́нина, како́го цве́та не́бо и како́го цве́та джи́нсы, и он отве́тит одни́м сло́вом: blue.",
@@ -9525,6 +9870,11 @@
    "source": "Original (written for this app)",
    "license": "Original text and translation written for this app",
    "words": 496,
+   "coverage": {
+    "vocab_at_level": 93.2,
+    "with_everyday": 93.5,
+    "at_next_level": 96.4
+   },
    "lines": [
     {
      "ru": "В ты́сяча восемьсо́т девяно́сто второ́м году́ Анто́н Че́хов, уже́ изве́стный писа́тель, купи́л небольшо́е име́ние Ме́лихово в шести́десяти киломе́трах к ю́гу от Москвы́.",
@@ -9640,6 +9990,11 @@
    "source": "Original (written for this app)",
    "license": "Original text and translation written for this app",
    "words": 527,
+   "coverage": {
+    "vocab_at_level": 87.5,
+    "with_everyday": 87.6,
+    "at_next_level": 90.2
+   },
    "lines": [
     {
      "ru": "Восьмо́го сентября́ ты́сяча девятьсо́т со́рок пе́рвого го́да неме́цкие войска́ замкну́ли кольцо́ вокру́г Ленингра́да.",
@@ -9752,6 +10107,1018 @@
     {
      "ru": "Сего́дня на Пискарёвском кла́дбище, где похоро́нены со́тни ты́сяч блока́дников, гори́т ве́чный ого́нь. На грани́тной стене́ вы́сечены слова́ поэте́ссы О́льги Бергго́льц: «Никто́ не забы́т, и ничто́ не забы́то».",
      "en": "Today at the Piskaryovskoye Cemetery, where hundreds of thousands of siege victims are buried, an eternal flame burns. Carved on a granite wall are the words of the poet Olga Berggolts: \"No one is forgotten, and nothing is forgotten.\""
+    }
+   ]
+  },
+  {
+   "id": "r072",
+   "title": "Уход Толстого",
+   "level": "B2",
+   "kind": "article",
+   "source": "Original (written for this app)",
+   "license": "Original text and translation written for this app",
+   "words": 553,
+   "coverage": {
+    "vocab_at_level": 92.6,
+    "with_everyday": 92.6,
+    "at_next_level": 95.1
+   },
+   "lines": [
+    {
+     "ru": "В ночь на два́дцать восьмо́е октября́ ты́сяча девятьсо́т деся́того го́да восьмидесятидвухле́тний Лев Толсто́й та́йно ушёл из Я́сной Поля́ны.",
+     "en": "On the night of the twenty-seventh to the twenty-eighth of October 1910 the eighty-two-year-old Lev Tolstoy secretly left Yasnaya Polyana."
+    },
+    {
+     "ru": "Он разбуди́л своего́ врача́ Ду́шана Макови́цкого, веле́л запряга́ть лошаде́й и, стара́ясь не шуме́ть, собра́л са́мые необходи́мые ве́щи.",
+     "en": "He woke his doctor, Dušan Makovický, told him to harness the horses and, trying not to make a noise, packed the bare essentials."
+    },
+    {
+     "ru": "Жене́, Со́фье Андре́евне, он оста́вил письмо́: «Я де́лаю то, что обыкнове́нно де́лают старики́ моего́ во́зраста: ухо́дят из мирско́й жи́зни, что́бы жить в уедине́нии и ти́ши после́дние дни свое́й жи́зни».",
+     "en": "To his wife, Sofia Andreyevna, he left a letter: \"I am doing what old men of my age usually do: leaving worldly life in order to live out the last days of my life in solitude and quiet.\""
+    },
+    {
+     "ru": "Э́тот ухо́д стал одни́м из са́мых обсужда́емых собы́тий своего́ вре́мени. Почему́ вели́кий писа́тель, всеми́рно изве́стный и уважа́емый, бежа́л из со́бственного до́ма, как престу́пник?",
+     "en": "This departure became one of the most discussed events of its time. Why did a great writer, famous and respected the world over, flee his own home like a criminal?"
+    },
+    {
+     "ru": "Причи́ны копи́лись десятиле́тиями.",
+     "en": "The reasons had been building up for decades."
+    },
+    {
+     "ru": "По́сле духо́вного кри́зиса, кото́рый Толсто́й пережи́л в конце́ семидеся́тых годо́в, его́ взгля́ды радика́льно измени́лись.",
+     "en": "After the spiritual crisis Tolstoy went through at the end of the 1870s, his views changed radically."
+    },
+    {
+     "ru": "Он счита́л, что жить в ро́скоши, когда́ вокру́г ни́щие крестья́не, — безнра́вственно. Он хоте́л отказа́ться от со́бственности, от де́нег за свои́ кни́ги, от привиле́гий своего́ сосло́вия.",
+     "en": "He believed that living in luxury while the peasants around you were destitute was immoral. He wanted to give up property, the income from his books, the privileges of his class."
+    },
+    {
+     "ru": "Но у него́ была́ больша́я семья́, и Со́фья Андре́евна, кото́рая родила́ ему́ трина́дцать дете́й, ви́дела в э́тих иде́ях угро́зу их бу́дущему.",
+     "en": "But he had a large family, and Sofia Andreyevna, who had borne him thirteen children, saw these ideas as a threat to their future."
+    },
+    {
+     "ru": "Осо́бенно о́стрым стал конфли́кт из-за а́вторских прав. Толсто́й хоте́л отказа́ться от прав на свои́ произведе́ния, напи́санные по́сле ты́сяча восемьсо́т во́семьдесят пе́рвого го́да, и сде́лать их о́бщим достоя́нием.",
+     "en": "The conflict over copyright became especially bitter. Tolstoy wanted to renounce the rights to his works written after 1881 and make them public property."
+    },
+    {
+     "ru": "Жена́ была́ категори́чески про́тив. Она́ года́ми вела́ все изда́тельские дела́ му́жа и счита́ла э́ти дохо́ды сре́дствами к существова́нию семьи́.",
+     "en": "His wife was categorically opposed. For years she had managed all her husband's publishing affairs and regarded the income as the family's livelihood."
+    },
+    {
+     "ru": "Ситуа́цию осложня́л Влади́мир Чертко́в — ближа́йший друг и после́дователь То́лстого. Со́фья Андре́евна его́ ненави́дела и ревнова́ла к нему́ му́жа.",
+     "en": "The situation was complicated by Vladimir Chertkov, Tolstoy's closest friend and follower. Sofia Andreyevna hated him and was jealous of his hold on her husband."
+    },
+    {
+     "ru": "Ле́том ты́сяча девятьсо́т деся́того го́да Толсто́й та́йно подписа́л завеща́ние, по кото́рому все его́ произведе́ния по́сле сме́рти станови́лись обще́ственным достоя́нием.",
+     "en": "In the summer of 1910 Tolstoy secretly signed a will under which all his works would become public property after his death."
+    },
+    {
+     "ru": "Со́фья Андре́евна дога́дывалась об э́том. Она́ иска́ла завеща́ние, чита́ла дневники́ му́жа, следи́ла за ним по ноча́м.",
+     "en": "Sofia Andreyevna suspected this. She searched for the will, read her husband's diaries, watched him at night."
+    },
+    {
+     "ru": "Её состоя́ние бы́ло тяжёлым: она́ устра́ивала исте́рики, угрожа́ла поко́нчить с собо́й. Атмосфе́ра в до́ме ста́ла невыноси́мой.",
+     "en": "Her state was grave: she had fits of hysteria and threatened to kill herself. The atmosphere in the house became unbearable."
+    },
+    {
+     "ru": "После́дней ка́плей ста́ла ночь, когда́ Толсто́й услы́шал, как жена́ ти́хо ро́ется в бума́гах в его́ кабине́те.",
+     "en": "The last straw came one night when Tolstoy heard his wife quietly rummaging through the papers in his study."
+    },
+    {
+     "ru": "Он записа́л в дневнике́, что почу́вствовал «неудержи́мое отвраще́ние и возмуще́ние», и по́нял, что бо́льше не мо́жет остава́ться.",
+     "en": "He wrote in his diary that he felt \"irrepressible disgust and indignation\", and he realised he could stay no longer."
+    },
+    {
+     "ru": "Снача́ла Толсто́й пое́хал в Опти́ну пу́стынь — знамени́тый монасты́рь, хотя́ был отлучён от це́ркви. Возмо́жно, он иска́л примире́ния с ве́рой, но так и не реши́лся поговори́ть со ста́рцами.",
+     "en": "Tolstoy went first to Optina Pustyn, a famous monastery, even though he had been excommunicated. Perhaps he was seeking reconciliation with the faith, but he never brought himself to speak to the elders."
+    },
+    {
+     "ru": "Пото́м он навести́л свою́ сестру́ Мари́ю, мона́хиню Шаморди́нского монастыря́. Он да́же ду́мал посели́ться ря́дом с ней.",
+     "en": "Then he visited his sister Maria, a nun at the Shamordino convent. He even thought of settling near her."
+    },
+    {
+     "ru": "Но узна́в, что жена́ догада́лась, где он, Толсто́й реши́л е́хать да́льше — мо́жет быть, на Кавка́з и́ли да́же за грани́цу.",
+     "en": "But on learning that his wife had guessed where he was, Tolstoy decided to travel on — perhaps to the Caucasus, or even abroad."
+    },
+    {
+     "ru": "Он е́хал в ваго́не тре́тьего кла́сса, в хо́лоде и духоте́. В доро́ге он простуди́лся, и у него́ начало́сь воспале́ние лёгких.",
+     "en": "He travelled in a third-class carriage, in cold and stuffy air. On the way he caught a chill, and pneumonia set in."
+    },
+    {
+     "ru": "Его́ пришло́сь снять с по́езда на ма́ленькой ста́нции Аста́пово. Нача́льник ста́нции, Ива́н Озоли́н, о́тдал больно́му писа́телю свою́ кварти́ру.",
+     "en": "He had to be taken off the train at the small station of Astapovo. The stationmaster, Ivan Ozolin, gave the sick writer his own flat."
+    },
+    {
+     "ru": "Че́рез не́сколько дней о местонахожде́нии То́лстого узна́ла вся Росси́я. На ста́нцию съе́хались журнали́сты, фото́графы, киноопера́торы, поли́ция. Э́то бы́ло одно́ из пе́рвых в исто́рии «меди́йных» собы́тий.",
+     "en": "Within a few days the whole of Russia knew where Tolstoy was. Journalists, photographers, cameramen and police converged on the station. It was one of the first \"media events\" in history."
+    },
+    {
+     "ru": "Прие́хала и Со́фья Андре́евна. Но её не пусти́ли к му́жу: родны́е и врачи́ боя́лись, что волне́ние убьёт его́. Она́ ходи́ла вокру́г до́ма и загля́дывала в окно́.",
+     "en": "Sofia Andreyevna came too. But she wasn't allowed in to see her husband: his family and doctors feared the agitation would kill him. She walked around the house and peered in through the window."
+    },
+    {
+     "ru": "Её впусти́ли то́лько тогда́, когда́ он уже́ был без созна́ния.",
+     "en": "She was let in only when he was already unconscious."
+    },
+    {
+     "ru": "Седьмо́го ноября́ Лев Толсто́й у́мер. Среди́ после́дних его́ слов бы́ли: «И́стина... Я люблю́ мно́го... как они́...»",
+     "en": "On the seventh of November Lev Tolstoy died. Among his last words were: \"Truth... I love much... how they...\""
+    },
+    {
+     "ru": "Его́ похорони́ли в Я́сной Поля́не, без церко́вного обря́да, на краю́ овра́га, где когда́-то, по семе́йной леге́нде, его́ ста́рший брат Никола́й закопа́л «зелёную па́лочку» — секре́т, кото́рый сде́лает всех люде́й счастли́выми.",
+     "en": "He was buried at Yasnaya Polyana without a church service, on the edge of a ravine where, according to family legend, his elder brother Nikolai had once buried the \"green stick\", a secret that would make all people happy."
+    },
+    {
+     "ru": "Спо́ры о том, кто был прав в э́той семе́йной дра́ме, продолжа́ются до сих пор. Одни́ ви́дят в Со́фье Андре́евне мучи́тельницу ге́ния, други́е — пре́данную жену́, кото́рая со́рок во́семь лет же́ртвовала собо́й ра́ди му́жа и дете́й.",
+     "en": "Arguments about who was right in this family drama continue to this day. Some see Sofia Andreyevna as the tormentor of a genius, others as a devoted wife who sacrificed herself for her husband and children for forty-eight years."
+    },
+    {
+     "ru": "Наве́рное, пра́вда, как э́то ча́сто быва́ет у самого́ То́лстого, сложне́е любо́й из э́тих ве́рсий.",
+     "en": "The truth, as is often the case in Tolstoy's own books, is probably more complicated than either version."
+    }
+   ]
+  },
+  {
+   "id": "r073",
+   "title": "Голос в метро",
+   "level": "B2",
+   "kind": "story",
+   "source": "Original (written for this app)",
+   "license": "Original text and translation written for this app",
+   "words": 504,
+   "coverage": {
+    "vocab_at_level": 95.1,
+    "with_everyday": 95.1,
+    "at_next_level": 96.5
+   },
+   "lines": [
+    {
+     "ru": "Ка́ждое у́тро Марк е́хал на рабо́ту по одно́й и той же ве́тке и слы́шал оди́н и тот же го́лос: «Осторо́жно, две́ри закрыва́ются. Сле́дующая ста́нция — „Пу́шкинская“».",
+     "en": "Every morning Mark rode to work on the same line and heard the same voice: \"Mind the doors, the doors are closing. The next station is Pushkinskaya.\""
+    },
+    {
+     "ru": "Го́лос был же́нский, споко́йный, чуть хриплова́тый. Марк слы́шал его́ ты́сячи раз и давно́ переста́л замеча́ть, как не замеча́ют ти́канья часо́в.",
+     "en": "The voice was a woman's, calm, slightly husky. Mark had heard it thousands of times and had long since stopped noticing it, the way one stops noticing a clock ticking."
+    },
+    {
+     "ru": "Но одна́жды, во вто́рник, го́лос сказа́л не то.",
+     "en": "But one day, on a Tuesday, the voice said something different."
+    },
+    {
+     "ru": "«Осторо́жно, две́ри закрыва́ются. Сле́дующая ста́нция — „Пу́шкинская“. Марк, не выходи́ на ней».",
+     "en": "\"Mind the doors, the doors are closing. The next station is Pushkinskaya. Mark, don't get off there.\""
+    },
+    {
+     "ru": "Марк вздро́гнул и огляде́лся. Пассажи́ры дрема́ли, чита́ли, смотре́ли в телефо́ны. Никто́ не подня́л головы́.",
+     "en": "Mark started and looked around. The passengers were dozing, reading, looking at their phones. Nobody looked up."
+    },
+    {
+     "ru": "«Показа́лось, — поду́мал он. — Недосы́п». Но на «Пу́шкинской» он почему́-то не вы́шел, а прое́хал до сле́дующей ста́нции и пошёл до о́фиса пешко́м.",
+     "en": "\"I imagined it,\" he thought. \"Lack of sleep.\" But at Pushkinskaya, for some reason, he didn't get off; he rode on to the next station and walked to the office."
+    },
+    {
+     "ru": "Ве́чером в новостя́х он уви́дел сюже́т: у́тром на «Пу́шкинской» на эскала́торе произошла́ ава́рия, не́сколько челове́к получи́ли тра́вмы. Вре́мя — во́семь со́рок две. Ро́вно тогда́ он обы́чно поднима́лся по э́тому эскала́тору.",
+     "en": "In the evening he saw a news report: that morning there had been an accident on the escalator at Pushkinskaya, and several people were injured. The time: 8:42. Exactly when he usually went up that escalator."
+    },
+    {
+     "ru": "Марк не спал всю ночь. Он не ве́рил в ми́стику. Он был инжене́ром-программи́стом и ве́рил в ло́ги, да́нные и воспроизводи́мость.",
+     "en": "Mark didn't sleep all night. He didn't believe in the supernatural. He was a software engineer and believed in logs, data and reproducibility."
+    },
+    {
+     "ru": "У́тром он записа́л объявле́ния на диктофо́н. Го́лос говори́л обы́чные слова́. Никако́го «Ма́рка».",
+     "en": "In the morning he recorded the announcements on his phone. The voice said the usual words. No \"Mark\"."
+    },
+    {
+     "ru": "Че́рез неде́лю, когда́ он уже́ почти́ успоко́ился, го́лос сно́ва заговори́л с ним. «Марк, позвони́ ма́ме».",
+     "en": "A week later, when he had almost calmed down, the voice spoke to him again. \"Mark, ring your mother.\""
+    },
+    {
+     "ru": "На э́тот раз он успе́л нажа́ть за́пись. До́ма он прослу́шал файл де́сять раз. Там была́ то́лько станда́ртная фра́за.",
+     "en": "This time he managed to press record. At home he listened to the file ten times. There was only the standard phrase."
+    },
+    {
+     "ru": "Ма́ме он всё-таки́ позвони́л. Она́ удиви́лась — он звони́л ре́дко — и ме́жду де́лом сказа́ла, что у неё тре́тий день боли́т в груди́, но к врачу́ она́ не пойдёт, «само́ пройдёт».",
+     "en": "He rang his mother anyway. She was surprised — he rarely called — and mentioned in passing that she'd had a pain in her chest for three days but wasn't going to the doctor: \"it'll pass on its own.\""
+    },
+    {
+     "ru": "Марк прие́хал че́рез час и почти́ си́лой отвёз её в больни́цу. Врач сказа́л, что они́ успе́ли во́время: ещё день-два, и был бы инфа́ркт.",
+     "en": "Mark arrived an hour later and practically forced her to go to the hospital. The doctor said they'd made it just in time: another day or two and it would have been a heart attack."
+    },
+    {
+     "ru": "Тепе́рь Марк до́лжен был узна́ть, кому́ принадлежи́т го́лос.",
+     "en": "Now Mark had to find out whose voice it was."
+    },
+    {
+     "ru": "Э́то оказа́лось несло́жно. В интерне́те нашла́сь статья́: объявле́ния в метро́ записа́ла мно́го лет наза́д актри́са ра́дио Ве́ра Ники́тина.",
+     "en": "That turned out to be easy. He found an article online: the metro announcements had been recorded many years ago by a radio actress, Vera Nikitina."
+    },
+    {
+     "ru": "Ей бы́ло уже́ за во́семьдесят. Марк нашёл её а́дрес че́рез знако́мого журнали́ста и, чу́вствуя себя́ по́лным идио́том, пое́хал к ней с коро́бкой конфе́т.",
+     "en": "She was now over eighty. Mark found her address through a journalist he knew and, feeling a complete idiot, went to see her with a box of chocolates."
+    },
+    {
+     "ru": "Дверь откры́ла ма́ленькая седа́я же́нщина. Как то́лько она́ сказа́ла «Здра́вствуйте», у Ма́рка по спине́ пробежа́ли мура́шки: э́то был тот са́мый го́лос, то́лько ста́рше.",
+     "en": "The door was opened by a small grey-haired woman. As soon as she said \"Hello\", shivers ran down Mark's spine: it was that very voice, only older."
+    },
+    {
+     "ru": "Он рассказа́л ей всё. Он ждал, что она́ посмеётся и́ли вы́зовет поли́цию. Но она́ слу́шала о́чень внима́тельно, а пото́м спроси́ла: «Как, вы сказа́ли, ва́ша фами́лия?»",
+     "en": "He told her everything. He expected her to laugh or call the police. But she listened very carefully and then asked, \"What did you say your surname was?\""
+    },
+    {
+     "ru": "— Ле́бедев. Марк Андре́евич Ле́бедев.",
+     "en": "\"Lebedev. Mark Andreyevich Lebedev.\""
+    },
+    {
+     "ru": "Она́ до́лго молча́ла. Пото́м вста́ла, доста́ла из шка́фа ста́рый альбо́м и откры́ла его́ на одно́й страни́це.",
+     "en": "She was silent for a long time. Then she stood up, took an old album out of a cupboard and opened it at one page."
+    },
+    {
+     "ru": "На фотогра́фии молода́я Ве́ра стоя́ла ря́дом с мужчи́ной в сту́дии звукоза́писи. Мужчи́на был о́чень похо́ж на Ма́рка.",
+     "en": "In the photo young Vera stood beside a man in a recording studio. The man looked very like Mark."
+    },
+    {
+     "ru": "— Э́то Андре́й Ле́бедев, звукорежиссёр. Мы вме́сте запи́сывали э́ти объявле́ния. Мы... бы́ли о́чень бли́зки. Пото́м он жени́лся на друго́й, и у него́ роди́лся сын. Марк.",
+     "en": "\"This is Andrei Lebedev, the sound engineer. We recorded those announcements together. We... were very close. Then he married someone else, and he had a son. Mark.\""
+    },
+    {
+     "ru": "Марк знал, что оте́ц рабо́тал на ра́дио. Оте́ц у́мер, когда́ Ма́рку бы́ло пять лет.",
+     "en": "Mark knew his father had worked in radio. His father had died when Mark was five."
+    },
+    {
+     "ru": "— Он всегда́ шути́л, — сказа́ла Ве́ра ти́хо, — что спря́чет в э́тих за́писях что-нибу́дь для сы́на. Что́бы мой го́лос присма́тривал за ним, когда́ его́ самого́ не бу́дет ря́дом. Я ду́мала, э́то шу́тка.",
+     "en": "\"He always joked,\" Vera said quietly, \"that he'd hide something in those recordings for his son. So that my voice would look after him when he himself wasn't there. I thought it was a joke.\""
+    },
+    {
+     "ru": "— Но в за́писях ничего́ нет, — сказа́л Марк. — Я проверя́л.",
+     "en": "\"But there's nothing in the recordings,\" said Mark. \"I checked.\""
+    },
+    {
+     "ru": "Ве́ра улыбну́лась. — Андре́й был о́чень хоро́шим звукорежиссёром. Мо́жет быть, лу́чшим.",
+     "en": "Vera smiled. \"Andrei was a very good sound engineer. Perhaps the best.\""
+    },
+    {
+     "ru": "Марк так и не нашёл никако́го техни́ческого объясне́ния. Го́лос бо́льше никогда́ не обраща́лся к нему́ по и́мени.",
+     "en": "Mark never found any technical explanation. The voice never addressed him by name again."
+    },
+    {
+     "ru": "Но ка́ждое воскресе́нье он тепе́рь е́здил к Ве́ре пить чай, и она́ расска́зывала ему́ об отце́, кото́рого он почти́ не по́мнил.",
+     "en": "But every Sunday he now went to see Vera for tea, and she told him about the father he barely remembered."
+    }
+   ]
+  },
+  {
+   "id": "r074",
+   "title": "В защиту тишины",
+   "level": "B2",
+   "kind": "article",
+   "source": "Original (written for this app)",
+   "license": "Original text and translation written for this app",
+   "words": 455,
+   "coverage": {
+    "vocab_at_level": 94.9,
+    "with_everyday": 95.1,
+    "at_next_level": 96.2
+   },
+   "lines": [
+    {
+     "ru": "Когда́ вы в после́дний раз слы́шали настоя́щую тишину́? Не приглушённый шум за двойны́ми стёклами, а тишину́, в кото́рой слы́шно со́бственное дыха́ние?",
+     "en": "When did you last hear real silence? Not muffled noise behind double glazing, but silence in which you can hear your own breathing?"
+    },
+    {
+     "ru": "Мно́гие жи́тели больши́х городо́в не смо́гут отве́тить на э́тот вопро́с. Шум стал фо́ном на́шей жи́зни, насто́лько привы́чным, что мы его́ почти́ не замеча́ем.",
+     "en": "Many city dwellers won't be able to answer that question. Noise has become the background of our lives, so familiar that we barely notice it."
+    },
+    {
+     "ru": "Но то, что мы переста́ли его́ замеча́ть, не зна́чит, что он переста́л на нас де́йствовать.",
+     "en": "But the fact that we've stopped noticing it doesn't mean it has stopped affecting us."
+    },
+    {
+     "ru": "Всеми́рная организа́ция здравоохране́ния называ́ет шум вторы́м по зна́чимости экологи́ческим фа́ктором, вредя́щим здоро́вью, по́сле загрязне́ния во́здуха.",
+     "en": "The World Health Organization names noise as the second most significant environmental factor harming health, after air pollution."
+    },
+    {
+     "ru": "Постоя́нный шум тра́нспорта повыша́ет давле́ние, увели́чивает риск серде́чных заболева́ний, наруша́ет сон. У дете́й, кото́рые у́чатся в шко́лах ря́дом с аэропо́ртами, ху́же па́мять и внима́ние.",
+     "en": "Constant traffic noise raises blood pressure, increases the risk of heart disease and disturbs sleep. Children at schools near airports have poorer memory and attention."
+    },
+    {
+     "ru": "Органи́зм реаги́рует на гро́мкий звук как на опа́сность, да́же когда́ мы спим и ничего́ не осознаём.",
+     "en": "The body reacts to loud sound as to danger, even when we're asleep and aware of nothing."
+    },
+    {
+     "ru": "Одна́ко де́ло не то́лько в здоро́вье. Мне ка́жется, мы теря́ем не́что бо́льшее — спосо́бность быть наедине́ со свои́ми мы́слями.",
+     "en": "But it isn't only about health. It seems to me we're losing something bigger: the ability to be alone with our thoughts."
+    },
+    {
+     "ru": "Обрати́те внима́ние: да́же там, где вне́шнего шу́ма нет, мы создаём его́ са́ми. Нау́шники в метро́, телеви́зор «для фо́на», подка́ст во вре́мя прогу́лки, ви́део пе́ред сном.",
+     "en": "Notice that even where there's no outside noise, we create it ourselves. Earphones on the metro, the television on \"for background\", a podcast on a walk, a video before bed."
+    },
+    {
+     "ru": "Мы бу́дто бои́мся оста́ться в тишине́. В одно́м изве́стном экспериме́нте америка́нских психо́логов уча́стникам предлага́ли провести́ пятна́дцать мину́т в пусто́й ко́мнате без телефо́на, наедине́ с собо́й.",
+     "en": "It's as if we're afraid to be left in silence. In one well-known experiment by American psychologists, participants were asked to spend fifteen minutes in an empty room without a phone, alone with themselves."
+    },
+    {
+     "ru": "В ко́мнате была́ кно́пка, нажа́в на кото́рую, мо́жно бы́ло получи́ть сла́бый, но неприя́тный уда́р то́ком. Значи́тельная часть уча́стников предпочла́ уда́рить себя́ то́ком, лишь бы не сиде́ть без де́ла.",
+     "en": "There was a button in the room which, if pressed, gave a weak but unpleasant electric shock. A considerable proportion of the participants chose to shock themselves rather than sit doing nothing."
+    },
+    {
+     "ru": "Э́то смешно́ и гру́стно одновреме́нно.",
+     "en": "It's funny and sad at the same time."
+    },
+    {
+     "ru": "Ме́жду тем и́менно в тишине́ происхо́дит то, что нельзя́ замени́ть никако́й информа́цией. Мозг обраба́тывает пережи́тое, рожда́ются неожи́данные иде́и, мы слы́шим со́бственные сомне́ния и жела́ния.",
+     "en": "Yet it is precisely in silence that something happens which no amount of information can replace. The brain processes what we've experienced, unexpected ideas are born, we hear our own doubts and desires."
+    },
+    {
+     "ru": "Неслуча́йно почти́ во всех религио́зных тради́циях тишина́ и молча́ние счита́ются усло́вием духо́вной жи́зни. Ру́сские мона́хи-исиха́сты называ́ли э́то «у́мным де́ланием».",
+     "en": "It's no accident that in almost every religious tradition silence is considered a condition of spiritual life. Russian hesychast monks called it \"the work of the mind\"."
+    },
+    {
+     "ru": "Писа́тели и учёные, от Че́хова до Эйнште́йна, цени́ли до́лгие одино́кие прогу́лки. Мно́гие откры́тия бы́ли сде́ланы не за пи́сьменным столо́м, а по доро́ге домо́й.",
+     "en": "Writers and scientists, from Chekhov to Einstein, valued long solitary walks. Many discoveries were made not at a desk but on the way home."
+    },
+    {
+     "ru": "Коне́чно, я не призыва́ю всех уе́хать в дере́вню и́ли в монасты́рь. Го́род — э́то эне́ргия, обще́ние, возмо́жности, и шум — его́ неизбе́жная цена́.",
+     "en": "Of course, I'm not calling on everyone to leave for the countryside or a monastery. The city means energy, company, opportunity, and noise is its inevitable price."
+    },
+    {
+     "ru": "Но э́ту це́ну мо́жно уме́ньшить, и здесь мно́гое зави́сит не то́лько от нас сами́х, но и от о́бщества.",
+     "en": "But that price can be reduced, and here a lot depends not only on ourselves but also on society."
+    },
+    {
+     "ru": "В не́которых европе́йских города́х уже́ появи́лись «зо́ны тишины́» в па́рках и библиоте́ках, а в Финля́ндии тишину́ да́же продаю́т тури́стам как национа́льное бога́тство.",
+     "en": "Some European cities already have \"quiet zones\" in parks and libraries, and in Finland silence is even sold to tourists as a national treasure."
+    },
+    {
+     "ru": "Архите́кторы проекти́руют дома́ так, что́бы спа́льни выходи́ли во двор. Города́ выса́живают дере́вья вдоль магистра́лей и перево́дят тра́нспорт на электри́чество.",
+     "en": "Architects design buildings so that bedrooms face the courtyard. Cities plant trees along main roads and switch transport to electricity."
+    },
+    {
+     "ru": "А что мо́жет сде́лать ка́ждый из нас?",
+     "en": "And what can each of us do?"
+    },
+    {
+     "ru": "Нача́ть мо́жно с ма́лого. Оди́н раз в день вы́ключить всё — му́зыку, уведомле́ния, телеви́зор — хотя́ бы на де́сять мину́т.",
+     "en": "You can start small. Once a day, switch everything off — music, notifications, television — even if only for ten minutes."
+    },
+    {
+     "ru": "Пройти́ часть пути́ до рабо́ты пешко́м без нау́шников. Поу́жинать без экра́на.",
+     "en": "Walk part of the way to work without earphones. Have dinner without a screen."
+    },
+    {
+     "ru": "Снача́ла э́то бу́дет непривы́чно и да́же трево́жно. Тишина́ понача́лу ка́жется пусто́й.",
+     "en": "At first it will feel unfamiliar and even unsettling. Silence seems empty at first."
+    },
+    {
+     "ru": "Но че́рез како́е-то вре́мя вы заме́тите, что она́ не пуста́я. В ней звуча́т пти́цы, ве́тер, шаги́ — и ва́ши со́бственные мы́сли, до кото́рых ра́ньше не доходи́ли ру́ки.",
+     "en": "But after a while you'll notice that it isn't empty. In it you hear birds, wind, footsteps — and your own thoughts, the ones you never got round to before."
+    },
+    {
+     "ru": "Тишина́ — э́то не отсу́тствие чего́-то. Э́то простра́нство, в кото́ром мо́жет появи́ться что-то но́вое. И, по-моему́, э́то простра́нство сто́ит защища́ть.",
+     "en": "Silence isn't the absence of something. It's a space in which something new can appear. And in my view that space is worth defending."
+    }
+   ]
+  },
+  {
+   "id": "r075",
+   "title": "Тунгусская загадка",
+   "level": "B2",
+   "kind": "article",
+   "source": "Original (written for this app)",
+   "license": "Original text and translation written for this app",
+   "words": 498,
+   "coverage": {
+    "vocab_at_level": 89.0,
+    "with_everyday": 89.5,
+    "at_next_level": 92.1
+   },
+   "lines": [
+    {
+     "ru": "У́тром тридца́того ию́ня ты́сяча девятьсо́т восьмо́го го́да над Центра́льной Сиби́рью произошло́ собы́тие, кото́рое учёные не мо́гут до конца́ объясни́ть уже́ бо́льше ста лет.",
+     "en": "On the morning of the thirtieth of June 1908 an event took place over Central Siberia that scientists have been unable to explain fully for more than a hundred years."
+    },
+    {
+     "ru": "О́коло семи́ часо́в утра́ жи́тели ре́дких дереве́нь в бассе́йне реки́ Подка́менная Тунгу́ска уви́дели в не́бе огро́мный о́гненный шар, я́рче со́лнца.",
+     "en": "At about seven in the morning residents of scattered villages in the basin of the Podkamennaya Tunguska River saw a huge fireball in the sky, brighter than the sun."
+    },
+    {
+     "ru": "Он пролете́л с ю́го-восто́ка на се́веро-за́пад, и вско́ре разда́лся взрыв чудо́вищной си́лы.",
+     "en": "It flew from south-east to north-west, and soon an explosion of monstrous force rang out."
+    },
+    {
+     "ru": "Оди́н свиде́тель, находи́вшийся в шести́десяти пяти́ киломе́трах от ме́ста взры́ва, расска́зывал, что его́ сбро́сило с крыльца́, а руба́шка на нём бу́дто загоре́лась от жа́ра.",
+     "en": "One witness, sixty-five kilometres from the site of the blast, said he was thrown off his porch and his shirt felt as if it had caught fire from the heat."
+    },
+    {
+     "ru": "В дома́х на со́тни киломе́тров вокру́г вы́летели стёкла. Сейсми́ческие ста́нции зарегистри́ровали толчки́ да́же в Евро́пе.",
+     "en": "Windows were blown out of houses for hundreds of kilometres around. Seismic stations registered tremors even in Europe."
+    },
+    {
+     "ru": "Не́сколько ноче́й по́сле э́того не́бо над Евро́пой и А́зией свети́лось так я́рко, что в Ло́ндоне мо́жно бы́ло чита́ть газе́ту в по́лночь без ла́мпы.",
+     "en": "For several nights afterwards the sky over Europe and Asia glowed so brightly that in London you could read a newspaper at midnight without a lamp."
+    },
+    {
+     "ru": "Удиви́тельно, но в то вре́мя на э́то собы́тие почти́ не обрати́ли внима́ния. Ме́сто бы́ло сли́шком далёким и почти́ безлю́дным, а Росси́я пережива́ла бу́рные времена́.",
+     "en": "Surprisingly, at the time the event attracted hardly any attention. The site was too remote and almost uninhabited, and Russia was going through turbulent times."
+    },
+    {
+     "ru": "Пе́рвая нау́чная экспеди́ция отпра́вилась туда́ то́лько че́рез девятна́дцать лет, в ты́сяча девятьсо́т два́дцать седьмо́м году́. Её возгла́вил минерало́г Леони́д Кули́к.",
+     "en": "The first scientific expedition went there only nineteen years later, in 1927. It was led by the mineralogist Leonid Kulik."
+    },
+    {
+     "ru": "Кули́к был уве́рен, что и́щет огро́мный желе́зный метеори́т, кото́рый мо́жно бу́дет найти́ и изучи́ть.",
+     "en": "Kulik was certain he was looking for a huge iron meteorite that could be found and studied."
+    },
+    {
+     "ru": "То, что он уви́дел, порази́ло его́. На пло́щади бо́льше двух ты́сяч квадра́тных киломе́тров лес был пова́лен.",
+     "en": "What he saw amazed him. Over an area of more than two thousand square kilometres the forest had been flattened."
+    },
+    {
+     "ru": "О́коло восьми́десяти миллио́нов дере́вьев лежа́ли на земле́, сло́вно спи́чки, — и все верху́шками от це́нтра, как бу́дто их уложи́ли по лине́йке.",
+     "en": "Some eighty million trees lay on the ground like matches — all with their tops pointing away from the centre, as if laid out with a ruler."
+    },
+    {
+     "ru": "Но са́мое стра́нное жда́ло его́ в це́нтре. Там дере́вья стоя́ли. Без ве́ток, без коры́, обгоре́вшие, похо́жие на телегра́фные столбы́, — но стоя́ли.",
+     "en": "But the strangest thing awaited him at the centre. There the trees were standing. Without branches, without bark, scorched, like telegraph poles — but standing."
+    },
+    {
+     "ru": "И гла́вное — кра́тера не бы́ло. Не бы́ло и метеори́та. Кули́к провёл в тайге́ не́сколько экспеди́ций, копа́л боло́та, бури́л сква́жины, но не нашёл ни одного́ кру́пного оско́лка.",
+     "en": "And most importantly, there was no crater. Nor was there a meteorite. Kulik led several expeditions into the taiga, dug in the marshes, drilled boreholes, but found not a single large fragment."
+    },
+    {
+     "ru": "Отсу́тствие кра́тера ста́ло ключо́м к разга́дке. Стоя́щие дере́вья в це́нтре означа́ли, что взрыв произошёл не на земле́, а в во́здухе, на высоте́ не́скольких киломе́тров. Уда́рная волна́ шла све́рху вниз, и дере́вья пря́мо под взры́вом про́сто потеря́ли ве́тки.",
+     "en": "The absence of a crater became the key to the mystery. Standing trees at the centre meant the explosion had happened not on the ground but in the air, several kilometres up. The shock wave came straight down, and the trees directly beneath simply lost their branches."
+    },
+    {
+     "ru": "Большинство́ совреме́нных учёных счита́ют, что в атмосфе́ру Земли́ вошло́ небольшо́е небе́сное те́ло — ка́менный астеро́ид и́ли ядро́ коме́ты — диа́метром в не́сколько деся́тков ме́тров.",
+     "en": "Most scientists today believe that a small celestial body — a stony asteroid or a comet nucleus — a few tens of metres across entered the Earth's atmosphere."
+    },
+    {
+     "ru": "Под де́йствием огро́много давле́ния и температу́ры оно́ разру́шилось и взорва́лось, не долете́в до пове́рхности. Мо́щность взры́ва оце́нивают в де́сять-пятна́дцать мегато́нн — в со́тни раз бо́льше бо́мбы, сбро́шенной на Хироси́му.",
+     "en": "Under enormous pressure and temperature it broke up and exploded before reaching the surface. The yield of the explosion is estimated at ten to fifteen megatonnes — hundreds of times greater than the bomb dropped on Hiroshima."
+    },
+    {
+     "ru": "Е́сли э́то был ледяно́й объе́кт, наприме́р коме́та, то поня́тно, почему́ не оста́лось обло́мков: лёд про́сто испари́лся.",
+     "en": "If it was an icy object, such as a comet, it's clear why no debris remained: the ice simply vaporised."
+    },
+    {
+     "ru": "Одна́ко у э́той ве́рсии есть кри́тики, а отсу́тствие я́сных доказа́тельств породи́ло деся́тки други́х гипо́тез — от нау́чных до соверше́нно фантасти́ческих.",
+     "en": "However, this explanation has its critics, and the lack of clear evidence has given rise to dozens of other hypotheses, from the scientific to the utterly fantastic."
+    },
+    {
+     "ru": "Говори́ли о взры́ве приро́дного га́за из-под земли́, о чёрной дыре́, об антивеществе́. Писа́тель-фанта́ст Алекса́ндр Каза́нцев приду́мал ве́рсию о катастро́фе иноплане́тного корабля́, и мно́гие пове́рили в неё всерьёз.",
+     "en": "People spoke of an explosion of natural gas from underground, of a black hole, of antimatter. The science-fiction writer Alexander Kazantsev came up with the idea of an alien spaceship crashing, and many people took it seriously."
+    },
+    {
+     "ru": "Ещё оди́н вопро́с заставля́ет заду́маться. Е́сли бы те́ло вошло́ в атмосфе́ру всего́ на не́сколько часо́в по́зже, из-за враще́ния Земли́ взрыв мог бы произойти́ над Петербу́ргом.",
+     "en": "One more question gives pause for thought. If the body had entered the atmosphere just a few hours later, because of the Earth's rotation the explosion could have happened over St Petersburg."
+    },
+    {
+     "ru": "В две ты́сячи трина́дцатом году́ над Челя́бинском взорва́лся метеоро́ид разме́ром о́коло двадцати́ ме́тров. Взрывна́я волна́ вы́била о́кна в ты́сячах зда́ний, пострада́ли бо́льше полу́тора ты́сяч челове́к.",
+     "en": "In 2013 a meteoroid about twenty metres across exploded over Chelyabinsk. The blast wave shattered windows in thousands of buildings, and more than one and a half thousand people were injured."
+    },
+    {
+     "ru": "Э́то напо́мнило ми́ру, что Тунгу́сское собы́тие — не про́сто экзоти́ческая зага́дка про́шлого, а вполне́ реа́льный сцена́рий.",
+     "en": "It reminded the world that the Tunguska event is not just an exotic puzzle from the past but an entirely real scenario."
+    },
+    {
+     "ru": "Сего́дня тридца́тое ию́ня отмеча́ют как Междунаро́дный день астеро́идов, а на ме́сте взры́ва со́здан запове́дник. Дере́вья, пова́ленные бо́льше ве́ка наза́д, до сих пор лежа́т в тайге́.",
+     "en": "Today the thirtieth of June is marked as International Asteroid Day, and a nature reserve has been created at the site of the explosion. Trees flattened more than a century ago still lie in the taiga."
+    }
+   ]
+  },
+  {
+   "id": "r076",
+   "title": "Письмо себе через десять лет",
+   "level": "B2",
+   "kind": "letter",
+   "source": "Original (written for this app)",
+   "license": "Original text and translation written for this app",
+   "words": 474,
+   "coverage": {
+    "vocab_at_level": 94.7,
+    "with_everyday": 95.0,
+    "at_next_level": 96.2
+   },
+   "lines": [
+    {
+     "ru": "Приве́т, я. Верне́е, приве́т, ты — тридцатипятиле́тний.",
+     "en": "Hello, me. Or rather, hello, you — the thirty-five-year-old."
+    },
+    {
+     "ru": "Пишу́ тебе́ в ночь накану́не своего́ двадцатипятиле́тия. Наш шко́льный учи́тель литерату́ры когда́-то посове́товал де́лать э́то раз в де́сять лет, и я наконе́ц реши́лся.",
+     "en": "I'm writing to you on the night before my twenty-fifth birthday. Our school literature teacher once advised doing this every ten years, and I've finally made up my mind to."
+    },
+    {
+     "ru": "Я положу́ э́то письмо́ в конве́рт, закле́ю его́ и спря́чу в коро́бку с отцо́вскими часа́ми. Наде́юсь, ты не потеря́л коро́бку. И наде́юсь, ты не откры́л конве́рт ра́ньше вре́мени — я тебя́ зна́ю.",
+     "en": "I'll put this letter in an envelope, seal it and hide it in the box with Dad's watch. I hope you haven't lost the box. And I hope you didn't open the envelope early — I know you."
+    },
+    {
+     "ru": "Снача́ла — отчёт о том, где мы сейча́с.",
+     "en": "First, a report on where we are now."
+    },
+    {
+     "ru": "Я живу́ в съёмной одноко́мнатной кварти́ре на окра́ине, где из окна́ ви́дно то́лько сосе́дний дом и кусо́чек не́ба. По утра́м за стено́й све́рлят сосе́ди. Ви́димо, они́ све́рлят уже́ лет пять.",
+     "en": "I live in a rented one-room flat on the outskirts, where all you can see from the window is the building next door and a scrap of sky. In the mornings the neighbours drill through the wall. Apparently they've been drilling for about five years."
+    },
+    {
+     "ru": "Рабо́таю в логисти́ческой компа́нии. Рабо́та стаби́льная, пла́тят прили́чно, но, е́сли че́стно, я не чу́вствую, что она́ хоть кому́-то по-настоя́щему нужна́, кро́ме акционе́ров.",
+     "en": "I work for a logistics company. The job's stable, the pay's decent, but honestly, I don't feel that anyone really needs it, apart from the shareholders."
+    },
+    {
+     "ru": "По вечера́м я по-пре́жнему рису́ю. Не так мно́го, как хоте́лось бы, — уста́лость, лень, сериа́лы. Но альбо́м с городски́ми набро́сками почти́ зако́нчен.",
+     "en": "In the evenings I still draw. Not as much as I'd like — tiredness, laziness, TV series. But the sketchbook of city drawings is nearly finished."
+    },
+    {
+     "ru": "С О́лей мы расста́лись полго́да наза́д. Сейча́с я понима́ю, что винова́ты бы́ли о́ба, но тогда́ каза́лось, что весь мир ру́хнул. Е́сли вы сно́ва встре́тились — переда́й приве́т. Е́сли нет — то́же ничего́.",
+     "en": "Olya and I split up six months ago. Now I understand that we were both to blame, but at the time it felt as if the whole world had collapsed. If you've met again, say hello. If not, that's fine too."
+    },
+    {
+     "ru": "Ма́ма здоро́ва, хотя́ жа́луется на давле́ние. Позвони́ ей, пожа́луйста, пря́мо сейча́с, е́сли ещё есть кому́ звони́ть. Я наде́юсь, что есть.",
+     "en": "Mum is well, though she complains about her blood pressure. Please ring her right now, if there's still someone to ring. I hope there is."
+    },
+    {
+     "ru": "Тепе́рь о том, чего́ я бою́сь.",
+     "en": "Now, about what I'm afraid of."
+    },
+    {
+     "ru": "Бо́льше всего́ я бою́сь, что ты бу́дешь чита́ть э́то письмо́ в тако́й же съёмной кварти́ре, на тако́й же рабо́те, и ска́жешь себе́: «Ну ничего́, ещё де́сять лет — и вот тогда́...»",
+     "en": "What I fear most is that you'll be reading this letter in the same sort of rented flat, in the same sort of job, and you'll say to yourself, \"Never mind, another ten years and then...\""
+    },
+    {
+     "ru": "Я бою́сь, что мы так и не реши́мся попро́бовать стать иллюстра́тором — потому́ что э́то ненадёжно, потому́ что по́здно, потому́ что на́до плати́ть за кварти́ру.",
+     "en": "I'm afraid we'll never dare to try to become an illustrator — because it's unreliable, because it's too late, because the rent has to be paid."
+    },
+    {
+     "ru": "Я бою́сь, что ты ста́нешь цини́чным. Что бу́дешь смея́ться над тем, что для меня́ сейча́с ва́жно, и называ́ть э́то «ю́ношеским максимали́змом».",
+     "en": "I'm afraid you'll become cynical. That you'll laugh at what matters to me now and call it \"youthful idealism\"."
+    },
+    {
+     "ru": "Но я хочу́ быть справедли́вым. Мо́жет быть, ты прочита́ешь э́то и улыбнёшься: у тебя́ всё сложи́лось ина́че — и лу́чше, чем я могу́ предста́вить.",
+     "en": "But I want to be fair. Perhaps you'll read this and smile: things have worked out differently for you — and better than I can imagine."
+    },
+    {
+     "ru": "Мо́жет быть, ты по́нял то, чего́ не понима́ю я. Наприме́р, что стаби́льность — э́то не ску́чно, а це́нно. И́ли что рису́нок не обяза́тельно до́лжен быть профе́ссией, что́бы име́ть смысл.",
+     "en": "Perhaps you've understood what I don't. For example, that stability isn't boring but valuable. Or that drawing doesn't have to be a profession to be meaningful."
+    },
+    {
+     "ru": "Е́сли так — я рад и прошу́ проще́ния за свои́ стра́хи.",
+     "en": "If so, I'm glad, and I apologise for my fears."
+    },
+    {
+     "ru": "Поэ́тому вме́сто тре́бований — не́сколько вопро́сов. Отве́ть на них че́стно, хотя́ бы самому́ себе́.",
+     "en": "So instead of demands, a few questions. Answer them honestly, if only to yourself."
+    },
+    {
+     "ru": "Ты рису́ешь? Не для рабо́ты — для себя́?",
+     "en": "Do you draw? Not for work — for yourself?"
+    },
+    {
+     "ru": "Ты по́мнишь, как ра́доваться мелоча́м: пе́рвому сне́гу, хоро́шей кни́ге, у́треннему ко́фе на балко́не?",
+     "en": "Do you remember how to enjoy little things: the first snow, a good book, morning coffee on the balcony?"
+    },
+    {
+     "ru": "Есть ли ря́дом лю́ди, кото́рым ты мо́жешь позвони́ть в три часа́ но́чи?",
+     "en": "Are there people near you whom you can ring at three in the morning?"
+    },
+    {
+     "ru": "Ты был в Япо́нии? Мы мечта́ем об э́том с пятна́дцати лет. Е́сли не был, купи́ биле́т на э́той неде́ле. Не че́рез де́сять лет. На э́той.",
+     "en": "Have you been to Japan? We've dreamed of it since we were fifteen. If you haven't, buy a ticket this week. Not in ten years. This week."
+    },
+    {
+     "ru": "И после́днее. Не будь сли́шком строг к себе́. Я зна́ю, что мы о́ба скло́нны руга́ть себя́ за всё на све́те.",
+     "en": "And one last thing. Don't be too hard on yourself. I know we both tend to blame ourselves for everything under the sun."
+    },
+    {
+     "ru": "Что бы ни случи́лось за э́ти де́сять лет, ты прожи́л их как мог. Э́того доста́точно.",
+     "en": "Whatever has happened in these ten years, you've lived them as best you could. That's enough."
+    },
+    {
+     "ru": "А тепе́рь напиши́ письмо́ сорокапятиле́тнему. Пусть тради́ция продолжа́ется.",
+     "en": "And now write a letter to the forty-five-year-old. Let the tradition continue."
+    },
+    {
+     "ru": "Обнима́ю тебя́ че́рез вре́мя,",
+     "en": "Hugging you across time,"
+    },
+    {
+     "ru": "твой двадцатипятиле́тний ты",
+     "en": "your twenty-five-year-old self"
+    },
+    {
+     "ru": "P.S. Е́сли сосе́ди до сих пор све́рлят — э́то уже́ не ремо́нт, э́то о́браз жи́зни. Переда́й им от меня́, что я восхища́юсь их упо́рством.",
+     "en": "P.S. If the neighbours are still drilling, that's no longer a renovation; it's a way of life. Tell them from me that I admire their persistence."
+    }
+   ]
+  },
+  {
+   "id": "r077",
+   "title": "Русский авангард: чёрный квадрат и новый мир",
+   "level": "B2",
+   "kind": "article",
+   "source": "Original (written for this app)",
+   "license": "Original text and translation written for this app",
+   "words": 487,
+   "coverage": {
+    "vocab_at_level": 88.1,
+    "with_everyday": 88.1,
+    "at_next_level": 90.9
+   },
+   "lines": [
+    {
+     "ru": "В декабре́ ты́сяча девятьсо́т пятна́дцатого го́да в Петрогра́де откры́лась вы́ставка с зага́дочным назва́нием «После́дняя футуристи́ческая вы́ставка карти́н 0,10».",
+     "en": "In December 1915 an exhibition with the mysterious title \"The Last Futurist Exhibition of Paintings 0.10\" opened in Petrograd."
+    },
+    {
+     "ru": "Посети́тели, прише́дшие на неё, уви́дели то, чего́ ещё никто́ никогда́ не ви́дел.",
+     "en": "The visitors who came to it saw something nobody had ever seen before."
+    },
+    {
+     "ru": "В углу́ за́ла, под са́мым потолко́м, — там, где в ру́сских дома́х традицио́нно вися́т ико́ны, — худо́жник Казими́р Мале́вич пове́сил карти́ну: чёрный квадра́т на бе́лом фо́не.",
+     "en": "In the corner of the room, right under the ceiling — where icons traditionally hang in Russian homes — the artist Kazimir Malevich hung a painting: a black square on a white background."
+    },
+    {
+     "ru": "Бо́льше ничего́. Ни сюже́та, ни предме́тов, ни люде́й.",
+     "en": "Nothing more. No subject, no objects, no people."
+    },
+    {
+     "ru": "Пу́блика была́ возмущена́. Кри́тики писа́ли, что э́то коне́ц иску́сства, издева́тельство над зри́телем, «смерть жи́вописи». Оди́н из них назва́л квадра́т «мёртвым пусты́м ме́стом».",
+     "en": "The public was outraged. Critics wrote that it was the end of art, a mockery of the viewer, \"the death of painting\". One of them called the square \"a dead empty space\"."
+    },
+    {
+     "ru": "Мале́вич же счита́л, что и́менно с э́той карти́ны начина́ется но́вое иску́сство, кото́рое он назва́л супремати́змом — от лати́нского сло́ва, означа́ющего «вы́сший».",
+     "en": "Malevich, on the other hand, believed that a new art began with this very painting, which he called Suprematism, from a Latin word meaning \"supreme\"."
+    },
+    {
+     "ru": "По его́ мы́сли, иску́сство должно́ освободи́ться от необходи́мости изобража́ть реа́льный мир. Цвет и фо́рма име́ют це́нность са́ми по себе́. Чёрный квадра́т — э́то «нулева́я то́чка», с кото́рой мо́жно нача́ть всё за́ново.",
+     "en": "In his view, art had to free itself from the need to depict the real world. Colour and form have value in themselves. The black square was \"point zero\", from which everything could begin anew."
+    },
+    {
+     "ru": "«Чёрный квадра́т» стал си́мволом це́лого движе́ния, кото́рое сего́дня называ́ют ру́сским аванга́рдом.",
+     "en": "\"Black Square\" became the symbol of a whole movement known today as the Russian avant-garde."
+    },
+    {
+     "ru": "Э́то бы́ло удиви́тельное вре́мя. В нача́ле двадца́того ве́ка Росси́я, ещё неда́вно счита́вшаяся культу́рной прови́нцией Евро́пы, неожи́данно оказа́лась впереди́ всего́ ми́ра.",
+     "en": "It was an extraordinary time. At the start of the twentieth century Russia, until recently regarded as a cultural backwater of Europe, unexpectedly found itself ahead of the whole world."
+    },
+    {
+     "ru": "Васи́лий Канди́нский одни́м из пе́рвых в исто́рии создава́л абстра́ктные карти́ны, в кото́рых цвета́ звуча́т как му́зыка. Он и сам сра́внивал жи́вопись с симфо́нией.",
+     "en": "Wassily Kandinsky was one of the first in history to create abstract paintings in which colours sound like music. He himself compared painting to a symphony."
+    },
+    {
+     "ru": "Влади́мир Татли́н спроекти́ровал ба́шню-па́мятник Тре́тьему Интернациона́лу высото́й в четы́реста ме́тров — вы́ше Э́йфелевой ба́шни. Внутри́ должны́ бы́ли враща́ться стекля́нные за́лы. Ба́шню так и не постро́или, но её моде́ль ста́ла ико́ной архитекту́ры.",
+     "en": "Vladimir Tatlin designed a tower-monument to the Third International four hundred metres high — taller than the Eiffel Tower. Glass halls were to rotate inside it. The tower was never built, but its model became an icon of architecture."
+    },
+    {
+     "ru": "Ната́лья Гончаро́ва и Михаи́л Ларио́нов соединя́ли нове́йшие приёмы с наро́дным лубко́м и и́конописью. Любо́вь Попо́ва и Варва́ра Степа́нова создава́ли тка́ни и оде́жду для но́вой жи́зни.",
+     "en": "Natalia Goncharova and Mikhail Larionov combined the latest techniques with folk prints and icon painting. Lyubov Popova and Varvara Stepanova designed fabrics and clothing for a new way of life."
+    },
+    {
+     "ru": "Револю́ция ты́сяча девятьсо́т семна́дцатого го́да снача́ла дала́ аванга́рду огро́мные возмо́жности.",
+     "en": "The revolution of 1917 at first gave the avant-garde enormous opportunities."
+    },
+    {
+     "ru": "Мно́гие худо́жники и́скренне пове́рили, что вме́сте с полити́ческим стро́ем изме́нится и сам челове́к, и что их иску́сство помо́жет постро́ить но́вый мир.",
+     "en": "Many artists sincerely believed that along with the political order, humanity itself would change, and that their art would help build a new world."
+    },
+    {
+     "ru": "Они́ распи́сывали агитацио́нные поезда́ и корабли́, оформля́ли пло́щади к пра́здникам, де́лали плака́ты. Знамени́тый ло́зунг Маяко́вского — «У́лицы — на́ши ки́сти, пло́щади — на́ши пали́тры».",
+     "en": "They painted propaganda trains and ships, decorated squares for festivals and made posters. Mayakovsky's famous slogan was \"The streets are our brushes, the squares our palettes.\""
+    },
+    {
+     "ru": "Алекса́ндр Ро́дченко и Эль Лиси́цкий изобрели́ но́вый язы́к графи́ческого диза́йна, фотогра́фии и рекла́мы, кото́рым диза́йнеры по́льзуются до сих пор.",
+     "en": "Alexander Rodchenko and El Lissitzky invented a new language of graphic design, photography and advertising that designers still use today."
+    },
+    {
+     "ru": "Но э́тот сою́з иску́сства и вла́сти оказа́лся недо́лгим.",
+     "en": "But this alliance of art and power proved short-lived."
+    },
+    {
+     "ru": "К нача́лу тридца́тых годо́в сове́тское госуда́рство потре́бовало от худо́жников поня́тного, реалисти́ческого иску́сства, прославля́ющего успе́хи социали́зма. Еди́нственным официа́льным сти́лем был объя́влен социалисти́ческий реали́зм.",
+     "en": "By the early 1930s the Soviet state was demanding from artists an intelligible, realistic art glorifying the successes of socialism. Socialist realism was declared the only official style."
+    },
+    {
+     "ru": "Аванга́рд стал «формали́змом» — почти́ руга́тельством. Мно́гие худо́жники уе́хали за грани́цу, други́е замолча́ли и́ли бы́ли вы́нуждены писа́ть в официа́льном сти́ле. Не́которые поги́бли в лагеря́х.",
+     "en": "The avant-garde became \"formalism\", almost a term of abuse. Many artists went abroad; others fell silent or were forced to paint in the official style. Some died in the camps."
+    },
+    {
+     "ru": "Сам Мале́вич в после́дние го́ды верну́лся к фигурати́вной жи́вописи, но подпи́сывал свои́ карти́ны ма́леньким чёрным квадра́том.",
+     "en": "Malevich himself returned to figurative painting in his last years, but he signed his pictures with a small black square."
+    },
+    {
+     "ru": "Когда́ он у́мер в ты́сяча девятьсо́т три́дцать пя́том году́, его́ похорони́ли в гробу́, распи́санном супремати́ческими фо́рмами, а на моги́ле установи́ли бе́лый куб с чёрным квадра́том.",
+     "en": "When he died in 1935, he was buried in a coffin painted with Suprematist forms, and a white cube with a black square was placed on his grave."
+    },
+    {
+     "ru": "Десятиле́тиями рабо́ты авангарди́стов пыли́лись в запа́сниках сове́тских музе́ев. То́лько в конце́ двадца́того ве́ка их сно́ва на́чали широко́ пока́зывать.",
+     "en": "For decades the avant-garde artists' works gathered dust in Soviet museum storerooms. Only at the end of the twentieth century did they start being widely shown again."
+    },
+    {
+     "ru": "Сего́дня карти́ны ру́сского аванга́рда сто́ят миллио́ны до́лларов, а «Чёрный квадра́т» виси́т в Третьяко́вской галере́е. Кста́ти, Мале́вич написа́л как ми́нимум четы́ре его́ ве́рсии.",
+     "en": "Today paintings of the Russian avant-garde are worth millions of dollars, and \"Black Square\" hangs in the Tretyakov Gallery. Incidentally, Malevich painted at least four versions of it."
+    },
+    {
+     "ru": "Спо́ры не утиха́ют и сего́дня. Гениа́льное прозре́ние и́ли ло́вкий трюк? Посети́тели Третьяко́вки до сих пор подо́лгу стоя́т пе́ред квадра́том, и почти́ всегда́ кто-нибу́дь говори́т: «Я бы то́же так смог». На что экскурсово́ды обы́чно отвеча́ют: «Но пе́рвым э́то сде́лал он».",
+     "en": "The debate hasn't died down even now. A stroke of genius or a clever trick? Visitors to the Tretyakov still stand in front of the square for a long time, and almost always someone says, \"I could have done that too.\" To which the guides usually reply, \"But he did it first.\""
+    }
+   ]
+  },
+  {
+   "id": "r078",
+   "title": "Нужны ли переводчики в эпоху нейросетей?",
+   "level": "B2",
+   "kind": "article",
+   "source": "Original (written for this app)",
+   "license": "Original text and translation written for this app",
+   "words": 446,
+   "coverage": {
+    "vocab_at_level": 93.3,
+    "with_everyday": 93.6,
+    "at_next_level": 95.3
+   },
+   "lines": [
+    {
+     "ru": "Ещё де́сять лет наза́д маши́нный перево́д был по́водом для шу́ток. Фра́зы, пропу́щенные че́рез онла́йн-перево́дчик, превраща́лись в бессмы́слицу, и в интерне́те собира́ли колле́кции са́мых неле́пых оши́бок.",
+     "en": "Just ten years ago machine translation was a laughing stock. Sentences run through an online translator turned into nonsense, and people collected the most absurd mistakes online."
+    },
+    {
+     "ru": "Сего́дня ситуа́ция измени́лась кардина́льно. Нейросе́ти перево́дят бы́стро, гла́дко и ча́сто так хорошо́, что неспециали́ст не отличи́т маши́нный текст от челове́ческого.",
+     "en": "Today the situation has changed radically. Neural networks translate quickly, smoothly and often so well that a non-specialist can't tell machine text from human."
+    },
+    {
+     "ru": "Неудиви́тельно, что мно́гие задаю́тся вопро́сом: не исче́знет ли профе́ссия перево́дчика? И сто́ит ли вообще́ учи́ть иностра́нные языки́, е́сли телефо́н переведёт всё за секу́нду?",
+     "en": "No wonder many people are asking themselves: will the translator's profession disappear? And is it even worth learning foreign languages if a phone can translate anything in a second?"
+    },
+    {
+     "ru": "Попро́буем рассмотре́ть аргуме́нты обе́их сторо́н.",
+     "en": "Let's try to examine the arguments on both sides."
+    },
+    {
+     "ru": "Сторо́нники маши́нного перево́да ука́зывают на очеви́дные преиму́щества.",
+     "en": "Supporters of machine translation point to the obvious advantages."
+    },
+    {
+     "ru": "Во-пе́рвых, ско́рость и цена́. То, на что у перево́дчика ушла́ бы неде́ля, маши́на де́лает за мину́ту и практи́чески беспла́тно. Для инстру́кций, делово́й перепи́ски, техни́ческой документа́ции э́то огро́мная эконо́мия.",
+     "en": "Firstly, speed and cost. What would take a translator a week a machine does in a minute and practically for free. For instructions, business correspondence and technical documentation that's a huge saving."
+    },
+    {
+     "ru": "Во-вторы́х, досту́пность. Тури́ст мо́жет прочита́ть меню́ в любо́й стране́, врач — объясни́ться с пацие́нтом-иностра́нцем, а бе́женец — запо́лнить докуме́нты на незнако́мом языке́. Ещё неда́вно э́то бы́ло невозмо́жно без посре́дника.",
+     "en": "Secondly, accessibility. A tourist can read a menu in any country, a doctor can communicate with a foreign patient, and a refugee can fill in documents in an unfamiliar language. Until recently that was impossible without an intermediary."
+    },
+    {
+     "ru": "В-тре́тьих, ка́чество бы́стро растёт. То, что маши́на не уме́ет сего́дня, возмо́жно, она́ нау́чится де́лать за́втра. Ске́птики уже́ не раз ошиба́лись.",
+     "en": "Thirdly, quality is improving fast. What a machine can't do today it may learn to do tomorrow. The sceptics have been wrong more than once."
+    },
+    {
+     "ru": "Одна́ко у проти́вников э́той то́чки зре́ния то́же есть серьёзные до́воды.",
+     "en": "However, opponents of this view also have serious arguments."
+    },
+    {
+     "ru": "Гла́вный из них — перево́д э́то не заме́на слов, а переда́ча смы́сла, а смысл зави́сит от конте́кста, культу́ры, интона́ции.",
+     "en": "The main one is that translation isn't the substitution of words but the transfer of meaning, and meaning depends on context, culture and tone."
+    },
+    {
+     "ru": "Возьмём просту́ю ру́сскую фра́зу: «Ну ты даёшь!» В зави́симости от ситуа́ции э́то мо́жет быть восхище́ние, удивле́ние, упрёк и́ли иро́ния. Хоро́ший перево́дчик вы́берет ну́жный вариа́нт, а маши́на мо́жет легко́ ошиби́ться.",
+     "en": "Take a simple Russian phrase: \"Nu ty dayosh!\" Depending on the situation it may express admiration, surprise, reproach or irony. A good translator will choose the right option, but a machine can easily get it wrong."
+    },
+    {
+     "ru": "Ещё сложне́е с худо́жественной литерату́рой. Как перевести́ игру́ слов, ритм, ри́фму, стари́нную ле́ксику?",
+     "en": "It's even harder with literature. How do you translate wordplay, rhythm, rhyme, archaic vocabulary?"
+    },
+    {
+     "ru": "Доста́точно сравни́ть не́сколько челове́ческих перево́дов Достое́вского на англи́йский язы́к, что́бы уви́деть, наско́лько по-ра́зному мо́жно прочита́ть оди́н и тот же текст. Ка́ждый перево́д — э́то интерпрета́ция.",
+     "en": "It's enough to compare several human translations of Dostoevsky into English to see how differently the same text can be read. Every translation is an interpretation."
+    },
+    {
+     "ru": "Кро́ме того́, есть вопро́с отве́тственности. Е́сли маши́на непра́вильно переведёт догово́р, инстру́кцию к лека́рству и́ли показа́ния свиде́теля в суде́, кто бу́дет отвеча́ть за после́дствия?",
+     "en": "Besides, there's the question of responsibility. If a machine mistranslates a contract, the instructions for a medicine or a witness's testimony in court, who will be answerable for the consequences?"
+    },
+    {
+     "ru": "Наконе́ц, мно́гие экспе́рты отмеча́ют, что нейросе́ти иногда́ «галлюцини́руют»: уве́ренно добавля́ют в текст то, чего́ в оригина́ле не бы́ло. Заме́тить э́то мо́жет то́лько челове́к, хорошо́ зна́ющий о́ба языка́.",
+     "en": "Finally, many experts note that neural networks sometimes \"hallucinate\": they confidently add things to the text that weren't in the original. Only someone who knows both languages well can spot this."
+    },
+    {
+     "ru": "Как же на пра́ктике меня́ется профе́ссия?",
+     "en": "So how is the profession changing in practice?"
+    },
+    {
+     "ru": "Похо́же, перево́дчик не исчеза́ет, а превраща́ется в реда́ктора. Всё ча́ще его́ рабо́та состои́т в том, что́бы прове́рить и испра́вить маши́нный перево́д, а не создава́ть текст с нуля́.",
+     "en": "It seems the translator isn't disappearing but turning into an editor. More and more, the job consists of checking and correcting machine translation rather than creating text from scratch."
+    },
+    {
+     "ru": "Для одни́х э́то удо́бный инструме́нт, для други́х — исто́чник разочарова́ния: пла́тят за таку́ю рабо́ту ме́ньше, а тво́рческого удово́льствия от неё почти́ нет.",
+     "en": "For some it's a handy tool, for others a source of frustration: such work is paid less, and there's almost no creative satisfaction in it."
+    },
+    {
+     "ru": "При э́том спрос на высококла́ссных специали́стов — литерату́рных, юриди́ческих, медици́нских перево́дчиков и у́стных перево́дчиков на перегово́рах — по-пре́жнему высо́к.",
+     "en": "At the same time demand for top-class specialists — literary, legal and medical translators, and interpreters at negotiations — remains high."
+    },
+    {
+     "ru": "А что каса́ется изуче́ния языко́в, тут, мне ка́жется, отве́т ещё про́ще.",
+     "en": "As for learning languages, here, I think, the answer is even simpler."
+    },
+    {
+     "ru": "Язы́к — э́то не то́лько спо́соб переда́ть информа́цию. Э́то спо́соб поня́ть друго́го челове́ка изнутри́, уви́деть мир его́ глаза́ми, пошути́ть с ним, подружи́ться, влюби́ться.",
+     "en": "A language isn't just a way of passing on information. It's a way of understanding another person from the inside, seeing the world through their eyes, joking with them, making friends, falling in love."
+    },
+    {
+     "ru": "Никако́й перево́дчик в телефо́не не даст вам того́ чу́вства, когда́ вы впервы́е смеётесь над шу́ткой на иностра́нном языке́ — потому́ что по́няли её са́ми.",
+     "en": "No translator on a phone will give you the feeling of laughing for the first time at a joke in a foreign language — because you understood it yourself."
+    },
+    {
+     "ru": "Маши́на мо́жет перевести́ «Бе́лые но́чи». Но прочита́ть их по-ру́сски и почу́вствовать то, что чу́вствовал мечта́тель на на́бережной, мо́жете то́лько вы.",
+     "en": "A machine can translate \"White Nights\". But only you can read it in Russian and feel what the dreamer felt on the embankment."
+    }
+   ]
+  },
+  {
+   "id": "r079",
+   "title": "Языки, которые уходят",
+   "level": "B2",
+   "kind": "article",
+   "source": "Original (written for this app)",
+   "license": "Original text and translation written for this app",
+   "words": 480,
+   "coverage": {
+    "vocab_at_level": 92.8,
+    "with_everyday": 93.0,
+    "at_next_level": 93.6
+   },
+   "lines": [
+    {
+     "ru": "В Росси́и говоря́т бо́льше чем на ста пяти́десяти языка́х. Среди́ них — языки́, на кото́рых говоря́т миллио́ны, как тата́рский и́ли чече́нский, и языки́, у кото́рых оста́лось не́сколько деся́тков носи́телей.",
+     "en": "More than a hundred and fifty languages are spoken in Russia. Among them are languages spoken by millions, such as Tatar or Chechen, and languages with just a few dozen speakers left."
+    },
+    {
+     "ru": "По оце́нкам ЮНЕ́СКО, большинство́ языко́в коренны́х наро́дов Росси́и нахо́дятся под угро́зой исчезнове́ния. Не́которые из них мо́гут исче́знуть уже́ при жи́зни ны́нешнего поколе́ния.",
+     "en": "According to UNESCO estimates, most of the languages of Russia's indigenous peoples are endangered. Some of them may disappear within the lifetime of the present generation."
+    },
+    {
+     "ru": "Возьмём, наприме́р, ке́тский язы́к, на кото́ром говоря́т в не́скольких деревня́х на Енисе́е. Э́то после́дний живо́й язы́к це́лой языково́й семьи́.",
+     "en": "Take, for example, the Ket language, spoken in a few villages on the Yenisei. It is the last living language of an entire language family."
+    },
+    {
+     "ru": "Учёные предполага́ют, что он мо́жет быть да́льним ро́дственником языко́в коренны́х наро́дов Се́верной Аме́рики — а зна́чит, храни́т следы́ дре́внего переселе́ния люде́й из А́зии в Аме́рику.",
+     "en": "Scientists suggest it may be a distant relative of the languages of North America's indigenous peoples — which would mean it preserves traces of the ancient migration of people from Asia to America."
+    },
+    {
+     "ru": "Сего́дня свобо́дно говоря́т на ке́тском, по ра́зным да́нным, не бо́льше не́скольких деся́тков челове́к, и почти́ все они́ пожилы́е.",
+     "en": "Today, by various accounts, no more than a few dozen people speak Ket fluently, and almost all of them are elderly."
+    },
+    {
+     "ru": "Почему́ языки́ умира́ют? Обы́чно не потому́, что их запреща́ют, а потому́, что роди́тели перестаю́т передава́ть их де́тям.",
+     "en": "Why do languages die? Usually not because they are banned but because parents stop passing them on to their children."
+    },
+    {
+     "ru": "Э́то происхо́дит постепе́нно. Снача́ла язы́к ухо́дит из шко́лы, из учрежде́ний, из СМИ. Пото́м — с у́лицы. Наконе́ц, он остаётся то́лько дома́, на ку́хне, в разгово́рах ба́бушек.",
+     "en": "It happens gradually. First the language leaves the school, the offices, the media. Then the street. Finally it remains only at home, in the kitchen, in grandmothers' conversations."
+    },
+    {
+     "ru": "Роди́тели рассужда́ют практи́чно: что́бы ребёнок поступи́л в университе́т и нашёл хоро́шую рабо́ту, ему́ ну́жен ру́сский, а мо́жет быть, англи́йский. Заче́м тра́тить си́лы на язы́к, кото́рый «нигде́ не пригоди́тся»?",
+     "en": "Parents reason practically: for their child to get into university and find a good job, they need Russian and perhaps English. Why waste effort on a language that \"won't be any use anywhere\"?"
+    },
+    {
+     "ru": "В сове́тское вре́мя э́та ло́гика уси́ливалась поли́тикой: мно́гих дете́й коренны́х наро́дов Се́вера отправля́ли в интерна́ты, где говори́ть на родно́м языке́ бы́ло не при́нято, а иногда́ и нака́зывали за э́то.",
+     "en": "In Soviet times this logic was reinforced by policy: many children of the indigenous peoples of the North were sent to boarding schools where speaking one's native language was frowned upon and sometimes punished."
+    },
+    {
+     "ru": "Верну́вшись домо́й, мно́гие из них уже́ не могли́ свобо́дно говори́ть с со́бственными ба́бушками и де́душками.",
+     "en": "When they returned home, many of them could no longer talk freely with their own grandparents."
+    },
+    {
+     "ru": "Почему́ э́то ва́жно? Ра́зве мир не ста́нет про́ще, е́сли все бу́дут говори́ть на не́скольких больши́х языка́х?",
+     "en": "Why does this matter? Wouldn't the world be simpler if everyone spoke a few big languages?"
+    },
+    {
+     "ru": "Лингви́сты отвеча́ют, что с ка́ждым языко́м исчеза́ет уника́льный спо́соб ви́деть мир.",
+     "en": "Linguists answer that with every language a unique way of seeing the world disappears."
+    },
+    {
+     "ru": "Языки́ се́верных наро́дов соде́ржат огро́мные зна́ния о приро́де: деся́тки слов для ра́зных ви́дов сне́га и льда, назва́ния расте́ний и их лече́бных свойств, све́дения о пова́дках живо́тных.",
+     "en": "The languages of northern peoples contain enormous knowledge about nature: dozens of words for different kinds of snow and ice, names of plants and their medicinal properties, information about animals' habits."
+    },
+    {
+     "ru": "Вме́сте с языко́м ухо́дят пе́сни, ска́зки, э́пос, кото́рые никогда́ не бы́ли запи́саны. Учёные сра́внивают смерть языка́ с пожа́ром в библиоте́ке, кни́ги кото́рой существова́ли в еди́нственном экземпля́ре.",
+     "en": "Along with the language go songs, tales and epics that were never written down. Scholars compare the death of a language to a fire in a library whose books existed in single copies."
+    },
+    {
+     "ru": "И, коне́чно, язы́к — э́то часть иденти́чности. Мно́гие лю́ди, потеря́вшие язы́к пре́дков, говоря́т о чу́встве утра́ты, кото́рое тру́дно объясни́ть слова́ми.",
+     "en": "And of course a language is part of identity. Many people who have lost their ancestors' language speak of a sense of loss that's hard to put into words."
+    },
+    {
+     "ru": "Мо́жно ли что-то измени́ть? О́пыт други́х стран пока́зывает, что мо́жно, хотя́ э́то о́чень тру́дно.",
+     "en": "Can anything be done? The experience of other countries shows that it can, though it's very hard."
+    },
+    {
+     "ru": "Са́мый изве́стный приме́р — иври́т, кото́рый почти́ две ты́сячи лет был языко́м моли́тв и книг, а в двадца́том ве́ке сно́ва стал разгово́рным языко́м миллио́нов люде́й.",
+     "en": "The best-known example is Hebrew, which for almost two thousand years was a language of prayer and books and in the twentieth century became the everyday language of millions again."
+    },
+    {
+     "ru": "В Но́вой Зела́ндии со́здали «языковы́е гнёзда» — де́тские сады́, где с детьми́ говоря́т то́лько на языке́ ма́ори. В Уэ́льсе валли́йский язы́к обяза́телен в шко́лах, и число́ говоря́щих на нём переста́ло па́дать.",
+     "en": "In New Zealand \"language nests\" were created — kindergartens where children are spoken to only in Maori. In Wales Welsh is compulsory in schools, and the number of speakers has stopped falling."
+    },
+    {
+     "ru": "В Росси́и то́же есть энтузиа́сты. Лингви́сты е́здят в экспеди́ции и запи́сывают после́дних носи́телей. Учителя́ создаю́т уче́бники и приложе́ния. Молоды́е музыка́нты пою́т рэп на буря́тском, яку́тском, удму́ртском.",
+     "en": "There are enthusiasts in Russia too. Linguists go on expeditions and record the last speakers. Teachers create textbooks and apps. Young musicians rap in Buryat, Yakut and Udmurt."
+    },
+    {
+     "ru": "В Яку́тии, наприме́р, снима́ют со́бственное кино́ на яку́тском языке́, и оно́ успе́шно конкури́рует с голливу́дскими фи́льмами в ме́стных кинотеа́трах.",
+     "en": "In Yakutia, for example, they make their own films in the Yakut language, and these compete successfully with Hollywood films in local cinemas."
+    },
+    {
+     "ru": "Гла́вное усло́вие выжива́ния языка́, по мне́нию специали́стов, просто́е: язы́к до́лжен быть ну́жен молоды́м. Не то́лько как па́мять о про́шлом, но и как сре́дство обще́ния, тво́рчества и да́же мо́ды.",
+     "en": "The main condition for a language's survival, in specialists' view, is simple: young people must need it. Not only as a memory of the past but as a means of communication, creativity and even fashion."
+    },
+    {
+     "ru": "Ины́ми слова́ми, язы́к живёт, пока́ на нём шу́тят, ссо́рятся, признаю́тся в любви́ и пи́шут сообще́ния друзья́м.",
+     "en": "In other words, a language lives as long as people joke, quarrel, declare their love and text their friends in it."
+    }
+   ]
+  },
+  {
+   "id": "r080",
+   "title": "От пересказа к оригиналу: как читать Достоевского",
+   "level": "B2",
+   "kind": "article",
+   "source": "Original (written for this app); quotes from Dostoevsky, «Белые ночи» (1848), public domain",
+   "license": "Original text and translation written for this app; quoted lines are from the public-domain original",
+   "words": 436,
+   "coverage": {
+    "vocab_at_level": 93.5,
+    "with_everyday": 93.7,
+    "at_next_level": 95.6
+   },
+   "lines": [
+    {
+     "ru": "Е́сли вы прочита́ли переска́зы в э́том разде́ле, вы уже́ зна́ете сюже́ты не́скольких произведе́ний Достое́вского. Тепе́рь пора́ сде́лать сле́дующий шаг — откры́ть оригина́л.",
+     "en": "If you've read the retellings in this section, you already know the plots of several of Dostoevsky's works. Now it's time to take the next step: open the original."
+    },
+    {
+     "ru": "Э́то мо́жет показа́ться стра́шным. Но лу́чше подгото́виться, чем бро́сить кни́гу на второ́й страни́це. Вот не́сколько сове́тов.",
+     "en": "That may seem daunting. But it's better to prepare than to give up on the book on page two. Here are some tips."
+    },
+    {
+     "ru": "Сове́т пе́рвый: начни́те с коро́ткого. «Бе́лые но́чи» — о́коло шести́десяти страни́ц, и вы уже́ зна́ете исто́рию. Э́то огро́мное преиму́щество: вам не ну́жно уга́дывать, что происхо́дит, и мо́жно сосредото́читься на языке́.",
+     "en": "Tip one: start with something short. \"White Nights\" is about sixty pages, and you already know the story. That's a huge advantage: you don't need to guess what's happening and can concentrate on the language."
+    },
+    {
+     "ru": "Сове́т второ́й: бу́дьте гото́вы к дли́нным предложе́ниям. Достое́вский писа́л бы́стро, ча́сто под давле́нием изда́телей, и его́ фра́зы быва́ют дли́нными, с повто́рами и отступле́ниями.",
+     "en": "Tip two: be ready for long sentences. Dostoevsky wrote quickly, often under pressure from publishers, and his sentences can be long, with repetitions and digressions."
+    },
+    {
+     "ru": "Посмотри́те на нача́ло «Бе́лых ноче́й»: «Была́ чу́дная ночь, така́я ночь, кото́рая ра́зве то́лько и мо́жет быть тогда́, когда́ мы мо́лоды, любе́зный чита́тель. Не́бо бы́ло тако́е звёздное, тако́е све́тлое не́бо, что, взгляну́в на него́, нево́льно ну́жно бы́ло спроси́ть себя́: неуже́ли же мо́гут жить под таки́м не́бом ра́зные серди́тые и капри́зные лю́ди?»",
+     "en": "Look at the opening of \"White Nights\": \"It was a wonderful night, the kind of night that can only happen when we are young, dear reader. The sky was so starry, such a bright sky, that looking at it one couldn't help asking oneself: can all sorts of cross and capricious people really live under such a sky?\""
+    },
+    {
+     "ru": "Обрати́те внима́ние на повто́ры: «така́я ночь», «тако́е звёздное, тако́е све́тлое не́бо». Э́то не небре́жность, а интона́ция живо́й ре́чи. Расска́зчик как бу́дто говори́т с ва́ми вслух, волну́ется, и́щет слова́.",
+     "en": "Notice the repetitions: \"such a night\", \"so starry, such a bright sky\". This isn't carelessness but the intonation of living speech. The narrator seems to be talking to you aloud, getting excited, searching for words."
+    },
+    {
+     "ru": "Сове́т тре́тий: не ищи́те в словаре́ ка́ждое сло́во. Е́сли вы понима́ете о́бщий смысл абза́ца, чита́йте да́льше. Отмеча́йте то́лько те слова́, кото́рые повторя́ются и́ли меша́ют поня́ть сюже́т.",
+     "en": "Tip three: don't look up every word. If you understand the general sense of a paragraph, read on. Note down only words that keep recurring or that stop you following the plot."
+    },
+    {
+     "ru": "Сове́т четвёртый: привы́кните к ста́рой ле́ксике. В те́кстах девятна́дцатого ве́ка встреча́ются слова́, кото́рые сего́дня звуча́т устаре́вше и́ли име́ют друго́е значе́ние.",
+     "en": "Tip four: get used to old vocabulary. In nineteenth-century texts you meet words that sound dated today or have a different meaning."
+    },
+    {
+     "ru": "Наприме́р, «любе́зный чита́тель» зна́чит про́сто «дорого́й чита́тель». «Нанима́ть кварти́ру» зна́чит «снима́ть». «То́тчас» — э́то «сра́зу», а «пока́мест» — «пока́». Сло́во «ма́точка» в «Бе́дных лю́дях» — ла́сковое обраще́ние, приме́рно «ми́лая моя́».",
+     "en": "For example, \"lyubezny chitatel\" simply means \"dear reader\". \"Nanimat kvartiru\" means \"to rent a flat\". \"Totchas\" means \"at once\", and \"pokamest\" means \"for now\". The word \"matochka\" in \"Poor Folk\" is an affectionate form of address, roughly \"my dear\"."
+    },
+    {
+     "ru": "Сове́т пя́тый: чита́йте вслух. Достое́вский о́чень «звуча́щий» писа́тель. Его́ диало́ги постро́ены как сце́ны в теа́тре, и мно́гие места́ ле́гче поня́ть на слух, чем глаза́ми.",
+     "en": "Tip five: read aloud. Dostoevsky is a very \"audible\" writer. His dialogues are constructed like scenes in a theatre, and many passages are easier to grasp by ear than by eye."
+    },
+    {
+     "ru": "Хорошо́ та́кже слу́шать аудиокни́ги, следя́ за те́кстом. Мно́гие произведе́ния Достое́вского запи́саны профессиона́льными актёрами.",
+     "en": "It's also good to listen to audiobooks while following the text. Many of Dostoevsky's works have been recorded by professional actors."
+    },
+    {
+     "ru": "Сове́т шесто́й: испо́льзуйте паралле́льный текст, но с умо́м. Снача́ла прочита́йте страни́цу по-ру́сски, а пото́м прове́рьте себя́ по перево́ду — не наоборо́т.",
+     "en": "Tip six: use a parallel text, but wisely. First read a page in Russian, then check yourself against the translation — not the other way round."
+    },
+    {
+     "ru": "Сове́т седьмо́й: не бо́йтесь перечи́тывать. Втора́я встре́ча с те́кстом всегда́ бога́че пе́рвой. Вы заме́тите дета́ли, кото́рые пропусти́ли, и почу́вствуете ритм, кото́рого ра́ньше не слы́шали.",
+     "en": "Tip seven: don't be afraid to reread. The second encounter with a text is always richer than the first. You'll notice details you missed and feel a rhythm you didn't hear before."
+    },
+    {
+     "ru": "Вот приме́рный маршру́т чте́ния по́сле э́того разде́ла: «Бе́лые но́чи», зате́м «Ма́льчик у Христа́ на ёлке» и «Сон смешно́го челове́ка» — они́ коро́ткие. Пото́м «Бе́дные лю́ди». И то́лько зате́м — «Преступле́ние и наказа́ние».",
+     "en": "Here's a suggested reading route after this section: \"White Nights\", then \"The Boy at Christ's Christmas Party\" and \"The Dream of a Ridiculous Man\" — they're short. Then \"Poor Folk\". And only after that, \"Crime and Punishment\"."
+    },
+    {
+     "ru": "«Бра́тья Карама́зовы» лу́чше оста́вить напосле́док. Э́то верши́на, на кото́рую сто́ит поднима́ться постепе́нно.",
+     "en": "\"The Brothers Karamazov\" is best left till last. It's a summit worth climbing gradually."
+    },
+    {
+     "ru": "Наконе́ц, сове́т са́мый гла́вный: чита́йте ме́дленно и получа́йте удово́льствие. Вам не ну́жно сдава́ть экза́мен. Вы чита́ете кни́гу, кото́рую до вас прочита́ли миллио́ны люде́й на со́тне языко́в, — и тепе́рь чита́ете её на том языке́, на кото́ром она́ была́ напи́сана.",
+     "en": "Finally, the most important tip: read slowly and enjoy it. You don't have to pass an exam. You're reading a book that millions of people have read before you in a hundred languages — and now you're reading it in the language it was written in."
+    },
+    {
+     "ru": "По́мните после́дние стро́ки «Бе́лых ноче́й»? «Бо́же мой! Це́лая мину́та блаже́нства! Да ра́зве э́того ма́ло хоть бы и на всю жизнь челове́ческую?..»",
+     "en": "Remember the last lines of \"White Nights\"? \"My God! A whole moment of bliss! Is that really so little, even for a whole human life?..\""
+    },
+    {
+     "ru": "Пе́рвая страни́ца, прочи́танная в оригина́ле, — э́то то́же мину́та блаже́нства. Жела́ем вам мно́го таки́х мину́т.",
+     "en": "The first page read in the original is a moment of bliss too. We wish you many such moments."
     }
    ]
   }
