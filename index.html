@@ -241,7 +241,11 @@
   @media (min-width: 700px) { #wordPop { align-items: center; } .wpCard { border-bottom: 2px solid var(--ink); } }
   #wpClose { position: absolute; top: 8px; right: 8px; min-width: 36px; }
   .wpEntry + .wpEntry { border-top: 1px solid var(--g4); margin-top: 12px; padding-top: 10px; }
-  .wpHead { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; padding-right: 40px; }
+  .wpHead { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; padding-right: 48px; }
+  .xfer textarea { width: 100%; box-sizing: border-box; font: 12px/1.4 monospace; margin: 6px 0; border: 1px solid var(--g5); background: var(--bg); color: var(--ink); padding: 6px; }
+  .xfer h3 { font-size: 15px; margin: 14px 0 4px; }
+  .xfer .note { font-size: 14px; margin-top: 6px; } .xfer .note.good { color: var(--good); } .xfer .note.err { color: var(--bad); }
+  .wpHead > button:not(.wpSpk) { font-size: 15px; padding: 6px 10px; }
   .wpWord { font-size: 34px; }
   .wpEn { font-size: 18px; margin: 6px 0; }
   .wpNote { font-size: 14px; background: var(--g2); border-left: 3px solid var(--g7); padding: 4px 8px; margin: 6px 0; }
@@ -415,8 +419,10 @@
       `<label><input type="checkbox" data-k="${k}"${SET[k] ? ' checked' : ''}>${label}</label>`).join('') +
       '<div class="note">Tap any line to show all three layers for it and hear it. Drag the dashed corner to resize the keys.</div>' +
       '<label id="chkLink" style="border-top:1px solid var(--g5);margin-top:4px">🔧 Sound & microphone check</label>' +
+      '<label id="xferLink">⇄ Move progress to another device</label>' +
       '<label id="credLink">📚 Credits & references</label>';
     $('credLink').addEventListener('click', () => { $('setMenu').classList.add('hide'); state.mode = 'credits'; render(); });
+    $('xferLink').addEventListener('click', () => { $('setMenu').classList.add('hide'); state.mode = 'transfer'; render(); });
     $('setMenu').querySelectorAll('[data-prof]').forEach(b => b.addEventListener('click', () => { if (b.dataset.prof !== PROFILE) switchProfile(b.dataset.prof); }));
     let nameMode = 'new';
     const openName = (mode, value) => {
@@ -804,7 +810,8 @@
         const c = P.cards[v.id];
         const row = document.createElement('div'); row.className = 'row'; row.style.justifyContent = 'flex-start';
         row.innerHTML = `<span class="meta">${esc(v.level)} word · ${c ? (c.ivl >= 21 ? 'known' : 'learning, next review ' + (c.due <= today() ? 'today' : 'in ' + (c.due - today()) + ' d')) : 'not in your reviews yet'}</span>`;
-        if (!c) row.appendChild(btn('+ Add to my words', 'Start reviewing this word', () => { P.cards[v.id] = Object.assign(C.newCard(), { due: today() }); save(); fb('Added to your words: ' + C.stripStress(v.ru), 'good'); openWord(word, history); }));
+        // the action sits in the header line beside the speaker; the status stays at the foot
+        if (!c) sec.querySelector('.wpHead').appendChild(btn('+ Add to my words', 'Start reviewing this word', () => { P.cards[v.id] = Object.assign(C.newCard(), { due: today() }); save(); fb('Added to your words: ' + C.stripStress(v.ru), 'good'); openWord(word, history); }));
         sec.appendChild(row);
       }
       body.appendChild(sec);
@@ -825,6 +832,87 @@
   }, true);
 
   /* ---------- Credits & references ---------- */
+  /* ---------- Move progress between devices: a transfer code, or a readable text file holding it ---------- */
+  const XF = {
+    b64(u8) { let s = ''; for (let i = 0; i < u8.length; i += 0x8000) s += String.fromCharCode.apply(null, u8.subarray(i, i + 0x8000)); return btoa(s); },
+    unb64(t) { const s = atob(t); const u = new Uint8Array(s.length); for (let i = 0; i < s.length; i++) u[i] = s.charCodeAt(i); return u; },
+    async pipe(u8, T) { return new Uint8Array(await new Response(new Blob([u8]).stream().pipeThrough(new T('gzip'))).arrayBuffer()); },
+    async encode() {
+      const raw = new TextEncoder().encode(JSON.stringify({ app: 'ru', v: 1, profile: PROFILE, at: Date.now(), progress: P, settings: SET }));
+      if (window.CompressionStream) { try { return 'RU1:' + this.b64(await this.pipe(raw, CompressionStream)); } catch (e) {} }
+      return 'RU0:' + this.b64(raw);
+    },
+    async decode(text) {
+      text = String(text || '');
+      const m = text.match(/BEGIN PROGRESS CODE-+\s*([\s\S]*?)\s*-+END PROGRESS CODE/); if (m) text = m[1];
+      text = text.replace(/\s+/g, '');
+      const h = text.slice(0, 4), body = text.slice(4);
+      if (h !== 'RU1:' && h !== 'RU0:') throw new Error('That doesn’t look like a Russian Practice progress code.');
+      let u8 = this.unb64(body);
+      if (h === 'RU1:') { if (!window.DecompressionStream) throw new Error('This browser can’t open compressed codes. Try Chrome.'); u8 = await this.pipe(u8, DecompressionStream); }
+      const j = JSON.parse(new TextDecoder().decode(u8));
+      if (!j || j.app !== 'ru' || !j.progress) throw new Error('That code is for a different app.');
+      return j;
+    },
+    summary(p) {
+      const cards = Object.values(p.cards || {}), known = cards.filter(c => c.ivl >= 21).length;
+      const secs = Object.values(p.time || {}).reduce((a, d) => a + Object.values(d).reduce((x, y) => x + y, 0), 0);
+      const total = DATA.vocab ? DATA.vocab.words.length : 0, units = DATA.units ? DATA.units.units.length : 0;
+      return [
+        `Words: ${cards.length - known} learning, ${known} known${total ? ' (of ' + total.toLocaleString() + ')' : ''}`,
+        `Grammar units passed: ${Object.values(p.units || {}).filter(u => u.passed).length}${units ? ' of ' + units : ''}`,
+        `Alphabet letters practised: ${Object.keys(p.alpha || {}).length}`,
+        `Days practised: ${(p.days || []).length}`,
+        `Time practised: ${Math.floor(secs / 3600)} h ${Math.floor(secs % 3600 / 60)} min`
+      ];
+    }
+  };
+  async function renderTransfer() {
+    showKeyboard(false); tools([]); ctx([]); counter(''); fb(''); SayBar.hide();
+    const st = $('stage'); st.innerHTML = '';
+    const box = document.createElement('div'); box.className = 'notes xfer'; st.appendChild(box);
+    const code = await XF.encode();
+    const when = new Date(), stamp = when.toISOString().slice(0, 10);
+    box.innerHTML = `<h2>Move ${esc(PROFILE)}’s progress</h2>
+      <p class="meta">Progress is saved on each device separately. To carry it over, copy the code (or save it as a file) here, then paste or open it on the other device. Loading adds to what is already there; nothing is lost.</p>
+      <h3>This device</h3><ul>${XF.summary(P).map(l => `<li>${esc(l)}</li>`).join('')}</ul>
+      <div class="row" id="xfOut" style="justify-content:flex-start"></div>
+      <textarea id="xfCode" readonly rows="3" spellcheck="false" aria-label="Your progress code"></textarea>
+      <h3>Load progress from another device</h3>
+      <textarea id="xfIn" rows="3" spellcheck="false" placeholder="Paste a progress code here"></textarea>
+      <div class="row" id="xfInRow" style="justify-content:flex-start"></div>
+      <input type="file" id="xfFile" accept=".txt,text/plain" class="hide">
+      <div class="note" id="xfMsg"></div>`;
+    $('xfCode').value = code;
+    const msg = (t, ok) => { const m = $('xfMsg'); m.textContent = t; m.className = 'note ' + (ok ? 'good' : 'err'); };
+    $('xfOut').append(
+      btn('Copy code', 'Copy the code to paste on another device', async () => {
+        try { await navigator.clipboard.writeText(code); msg('Copied. Paste it on the other device: ⚙ → Move progress.', true); }
+        catch (e) { const t = $('xfCode'); t.focus(); t.select(); try { document.execCommand('copy'); msg('Copied.', true); } catch (x) { msg('Select the code in the box and copy it by hand.'); } }
+      }),
+      btn('Save as text file', 'Download a readable file holding the code', () => {
+        const txt = [`Russian Practice — progress for ${PROFILE}`, `Saved ${when.toLocaleString()}`, '', ...XF.summary(P), '',
+          'To load it: open the app on the other device, choose this profile, then ⚙ → Move progress to another device → Open a saved file (or paste the code below).', '',
+          '-----BEGIN PROGRESS CODE-----', ...(code.match(/.{1,76}/g) || []), '-----END PROGRESS CODE-----', ''].join('\n');
+        const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], { type: 'text/plain' }));
+        a.download = `Russian progress ${PROFILE} ${stamp}.txt`; document.body.appendChild(a); a.click(); a.remove();
+        setTimeout(() => URL.revokeObjectURL(a.href), 5000); msg('Saved to your downloads.', true);
+      }));
+    const load = async text => {
+      try {
+        const j = await XF.decode(text), before = Object.keys(P.cards).length;
+        mergeProgress(j.progress);
+        for (const k in j.progress) if (!(k in P)) P[k] = j.progress[k];       // anything the merge doesn't cover (plans, notes…)
+        save(); try { cloudSave(); } catch (e) {}
+        msg(`Loaded ${j.profile}’s progress from ${new Date(j.at).toLocaleDateString()}: ${Object.keys(P.cards).length - before} new words added, the rest combined.`, true);
+        setTimeout(() => { state.mode = 'today'; render(); }, 2500);
+      } catch (e) { msg(e && e.message && !/JSON|atob|decod/i.test(e.message) ? e.message : 'That code is incomplete or damaged. Copy it again.'); }
+    };
+    $('xfInRow').append(btn('Load code', 'Add the pasted progress to this profile', () => load($('xfIn').value)),
+      btn('Open a saved file', 'Load a progress .txt file', () => $('xfFile').click()));
+    $('xfFile').addEventListener('change', async ev => { const f = ev.target.files[0]; if (f) load(await f.text()); ev.target.value = ''; });
+    box.querySelectorAll('textarea').forEach(t => t.addEventListener('keydown', e => e.stopPropagation()));
+  }
   async function renderCredits() {
     showKeyboard(false); tools([]); ctx([]); counter(''); fb(''); SayBar.hide();
     const st = $('stage'); st.innerHTML = '<div class="notes"><h2>Credits & references</h2><div class="meta">Loading…</div></div>';
@@ -2142,6 +2230,7 @@ Answer as JSON: {"ru": "your reply in Russian", "en": "English translation", "fi
     if (state.mode === 'check') { $('modeName').textContent = 'Check'; return renderCheck(); }
     if (state.mode === 'tutor') return renderTutor();
     if (state.mode === 'credits') { $('modeName').textContent = 'Credits'; return renderCredits(); }
+    if (state.mode === 'transfer') { $('modeName').textContent = 'Move progress'; return renderTransfer(); }
     $('modeName').textContent = MODES.find(m => m[0] === state.mode)[1];
     fb(''); setInput(''); state.inputLocked = false;
     if (state.mode !== 'listening') tools([]);
