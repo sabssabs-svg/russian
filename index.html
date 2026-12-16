@@ -254,7 +254,14 @@
   .chip { border: 1px solid var(--g6); padding: 2px 8px; border-radius: 12px; color: var(--ink); text-decoration: none; }
   .wlink { color: var(--ink); }
   #start { position: fixed; inset: 0; background: var(--veil); display: flex; align-items: center; justify-content: center; font-size: 18px; cursor: pointer; z-index: 30; }
-  #start span { border: 1px solid var(--ink); background: var(--bg); padding: 14px 20px; }
+  #pick { border: 2px solid var(--ink); background: var(--bg); padding: 18px 20px; max-width: 420px; width: calc(100% - 32px); display: flex; flex-direction: column; gap: 12px; cursor: default; }
+  .pkTitle { font-size: 22px; }
+  .pkList { display: flex; flex-wrap: wrap; gap: 8px; }
+  .pkList button { min-width: 110px; min-height: 48px; font-size: 18px; }
+  .pkList button.cur { border-width: 2px; background: var(--g2); }
+  #pkNew { display: flex; gap: 6px; }
+  #pkNew button { white-space: nowrap; }
+  #pkNew input { flex: 1; font: inherit; font-size: 16px; padding: 6px 8px; border: 1px solid var(--ink); background: var(--bg); color: var(--ink); }
 
   @media (pointer: coarse) {
     body { padding: 6px; }
@@ -316,7 +323,7 @@
     <div class="sbBtns"><button id="sbListen" title="Hear it"></button><button id="sbMic" class="micb" title="Say it and check"></button><button id="sbClose" title="Hide">✕</button></div>
   </div>
 </div>
-<div id="start"><span>Tap, click or press any key to start</span></div>
+<div id="start"><div id="pick"></div></div>
 
 <script src="core.js"></script>
 <script src="phonetic.js"></script>
@@ -2164,7 +2171,29 @@ Answer as JSON: {"ru": "your reply in Russian", "en": "English translation", "fi
     if (state.mode === 'alphabet' && state.alpha.task === 'hear') alphaSpeak();
     if (state.mode === 'words' && state.words.cur && SET.auto && state.words.dir === 'ru-en') Voice.say(wordById(state.words.cur.id).ru);
   }
-  $('start').addEventListener('pointerdown', e => { e.preventDefault(); start(); });
+  // Start screen: choose who is practising (each profile keeps its own progress), then start
+  function buildPicker() {
+    const pk = $('pick'); let justPicked = false;
+    try { justPicked = sessionStorage.getItem('ru.picked') === '1'; sessionStorage.removeItem('ru.picked'); } catch (e) {}
+    if (justPicked) { pk.innerHTML = `<div class="pkTitle">Tap anywhere to start as <b>${esc(PROFILE)}</b></div>`; $('start').addEventListener('pointerdown', e => { e.preventDefault(); start(); }); return; }
+    pk.innerHTML = `<div class="pkTitle">Who’s practising?</div><div class="pkList">${PROFILES.map(p => `<button data-p="${esc(p)}" class="${p === PROFILE ? 'cur' : ''}">${esc(p)}</button>`).join('')}</div>
+      <form id="pkNew"><input id="pkName" maxlength="20" placeholder="New profile name" autocomplete="off"><button type="submit">+ Create</button></form><div id="pkMsg" class="meta"></div>
+      <div class="meta">Each profile keeps its own progress and settings. Manage profiles later in ⚙.</div>`;
+    pk.querySelectorAll('[data-p]').forEach(b => b.addEventListener('click', e => {
+      e.stopPropagation();
+      if (b.dataset.p === PROFILE) return start();
+      try { sessionStorage.setItem('ru.picked', '1'); } catch (x) {}
+      switchProfile(b.dataset.p);
+    }));
+    $('pkNew').addEventListener('submit', e => {
+      e.preventDefault();
+      const [n, err] = checkProfileName($('pkName').value);
+      if (!n) { $('pkMsg').textContent = err; return; }
+      try { localStorage.setItem('ru.profiles', JSON.stringify(customProfiles.concat([n]))); sessionStorage.setItem('ru.picked', '1'); } catch (x) {}
+      switchProfile(n);
+    });
+  }
+  buildPicker();
 
   document.addEventListener('keydown', e => {
     if (e.ctrlKey || e.metaKey || e.altKey) return;
