@@ -68,6 +68,8 @@
   #setMenu .profnew input { font: inherit; padding: 2px 6px; border: 1px solid var(--ink); border-radius: 0; min-width: 0; flex: 1; background: var(--bg); color: var(--ink); }
   #setMenu .err { color: var(--bad, #c00); padding-top: 0; }
   #setMenu .err:empty { display: none; }
+  #setMenu .profacts { display: flex; flex-wrap: wrap; gap: 6px; padding: 2px 12px 4px; }
+  #setMenu .profacts button { font-size: 13px; }
   #profTag { font-size: 13px; color: var(--g8); }
 
   #main { padding: 16px 10px 10px; display: flex; flex-direction: column; align-items: center; min-height: 340px; }
@@ -263,6 +265,8 @@
   }
   @media (max-width: 600px) {
     #setMenu { position: fixed; left: 8px; right: 8px; top: 56px; min-width: 0; max-height: calc(100vh - 70px); overflow-y: auto; }
+    #setMenu label { white-space: normal; }
+    #setMenu input[type=checkbox] { flex: none; }
     select { max-width: 46vw; }
     .letter .glyph { font-size: 56px; }
     .letter { min-width: 80px; }
@@ -323,12 +327,12 @@
   const PROFILES = BASE_PROFILES.concat(customProfiles.filter(p => !BASE_PROFILES.includes(p)));
   const PROFILE = (() => { try { const p = localStorage.getItem('ru.profile'); return PROFILES.includes(p) ? p : 'Albert'; } catch (e) { return 'Albert'; } })();
   // A new profile name: 1-20 letters (Latin or Cyrillic), digits, spaces, - or _, not already used (case ignored).
-  function checkProfileName(n) {
+  function checkProfileName(n, keep) {
     n = String(n || '').trim().replace(/\s+/g, ' ');
     if (!n) return [null, 'Type a name first.'];
     if (n.length > 20) return [null, 'Use 20 characters or fewer.'];
     if (!/^[\p{L}\p{N} _-]+$/u.test(n)) return [null, 'Use letters, numbers, spaces, - or _ only.'];
-    if (PROFILES.some(p => p.toLowerCase() === n.toLowerCase())) return [null, 'That profile already exists.'];
+    if (PROFILES.some(p => p !== keep && p.toLowerCase() === n.toLowerCase())) return [null, 'That profile already exists.'];
     return [n, ''];
   }
   function switchProfile(p) { try { localStorage.setItem('ru.profile', p); } catch (e) {} location.reload(); }
@@ -336,7 +340,8 @@
   const PFX = PROFILE === 'Albert' ? 'ru.' : 'ru.' + PROFILE + '.';
   const store = {
     get(k, d) { try { const v = localStorage.getItem(PFX + k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } },
-    set(k, v) { try { localStorage.setItem(PFX + k, JSON.stringify(v)); } catch (e) {} }
+    set(k, v) { if (store.frozen) return; try { localStorage.setItem(PFX + k, JSON.stringify(v)); } catch (e) {} },
+    frozen: false
   };
   const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
   const today = () => C.dayNumber();
@@ -394,26 +399,51 @@
     const custom = !BASE_PROFILES.includes(PROFILE);
     $('setMenu').innerHTML = `<div class="head">Profile</div><div class="profrow">${PROFILES.map(p => `<button data-prof="${esc(p)}" aria-pressed="${p === PROFILE}">${esc(p)}</button>`).join('')}<button id="profAdd" title="Create a new profile">+ New</button></div>` +
       `<div class="profnew hide" id="profNew"><input id="profName" maxlength="20" placeholder="Name" autocomplete="off"><button id="profOk">Add</button></div><div class="note err" id="profErr"></div>` +
-      (custom ? `<label id="profDel">Remove profile “${esc(PROFILE)}”</label>` : '') + SETTINGS.map(([k, label]) => k === '#' ? `<div class="head">${label}</div>` :
+      `<div class="profacts">${custom ? '<button id="profRen">Rename</button>' : ''}<button id="profReset">Reset progress</button>${custom ? '<button id="profDel">Delete</button>' : ''}</div>` + SETTINGS.map(([k, label]) => k === '#' ? `<div class="head">${label}</div>` :
       `<label><input type="checkbox" data-k="${k}"${SET[k] ? ' checked' : ''}>${label}</label>`).join('') +
       '<div class="note">Tap any line to show all three layers for it and hear it. Drag the dashed corner to resize the keys.</div>' +
       '<label id="chkLink" style="border-top:1px solid var(--g5);margin-top:4px">🔧 Sound & microphone check</label>' +
       '<label id="credLink">📚 Credits & references</label>';
     $('credLink').addEventListener('click', () => { $('setMenu').classList.add('hide'); state.mode = 'credits'; render(); });
     $('setMenu').querySelectorAll('[data-prof]').forEach(b => b.addEventListener('click', () => { if (b.dataset.prof !== PROFILE) switchProfile(b.dataset.prof); }));
-    $('profAdd').addEventListener('click', () => { $('profNew').classList.toggle('hide'); $('profName').focus(); });
-    const addProfile = () => {
-      const [n, err] = checkProfileName($('profName').value);
+    let nameMode = 'new';
+    const openName = (mode, value) => {
+      nameMode = mode; $('profOk').textContent = mode === 'new' ? 'Add' : 'Save';
+      $('profNew').classList.remove('hide'); $('profName').value = value || ''; $('profErr').textContent = ''; $('profName').focus();
+    };
+    $('profAdd').addEventListener('click', () => (nameMode === 'new' && !$('profNew').classList.contains('hide')) ? $('profNew').classList.add('hide') : openName('new'));
+    if (custom) $('profRen').addEventListener('click', () => openName('rename', PROFILE));
+    const submitName = () => {
+      const [n, err] = checkProfileName($('profName').value, nameMode === 'rename' ? PROFILE : null);
       $('profErr').textContent = err;
       if (!n) return;
-      try { localStorage.setItem('ru.profiles', JSON.stringify(customProfiles.concat([n]))); } catch (e) {}
+      store.frozen = true;
+      try {
+        if (nameMode === 'new') localStorage.setItem('ru.profiles', JSON.stringify(customProfiles.concat([n])));
+        else if (n !== PROFILE) {
+          // Move this profile's saved data to the new name
+          const np = 'ru.' + n + '.';
+          Object.keys(localStorage).filter(k => k.startsWith(PFX)).forEach(k => { localStorage.setItem(np + k.slice(PFX.length), localStorage.getItem(k)); localStorage.removeItem(k); });
+          localStorage.setItem('ru.profiles', JSON.stringify(customProfiles.map(p => p === PROFILE ? n : p)));
+        }
+      } catch (e) {}
       switchProfile(n);
     };
-    $('profOk').addEventListener('click', addProfile);
-    $('profName').addEventListener('keydown', e => { e.stopPropagation(); if (e.key === 'Enter') addProfile(); });
-    if (custom) $('profDel').addEventListener('click', e => {
-      const el = e.currentTarget;
-      if (!el.dataset.sure) { el.dataset.sure = '1'; el.textContent = `Tap again to remove “${PROFILE}” and all its progress on this device`; return; }
+    $('profOk').addEventListener('click', submitName);
+    $('profName').addEventListener('keydown', e => { e.stopPropagation(); if (e.key === 'Enter') submitName(); });
+    // Two taps to confirm anything that deletes progress
+    const confirmTwice = (el, msg, fn) => el.addEventListener('click', () => {
+      if (!el.dataset.sure) { el.dataset.sure = '1'; el.textContent = 'Tap again'; $('profErr').textContent = msg; return; }
+      fn();
+    });
+    confirmTwice($('profReset'), `This clears ${esc(PROFILE)}'s progress (settings stay).`, async () => {
+      store.frozen = true;
+      try { ['progress'].forEach(k => localStorage.removeItem(PFX + k)); } catch (e) {}
+      if (cloud.ok) { try { await cloud.db.doc('data/users/' + cloud.id + '/' + CLOUD_DOC).set({ xp: 0, cards: {}, newDone: { day: 0, n: 0 }, time: {}, units: {}, alpha: {}, speak: {}, listen: {}, days: [], updated: Date.now() }); } catch (err) {} }
+      location.reload();
+    });
+    if (custom) confirmTwice($('profDel'), `This deletes ${esc(PROFILE)} and all its progress and settings.`, () => {
+      store.frozen = true;
       try {
         Object.keys(localStorage).filter(k => k.startsWith(PFX)).forEach(k => localStorage.removeItem(k));
         localStorage.setItem('ru.profiles', JSON.stringify(customProfiles.filter(p => p !== PROFILE)));
