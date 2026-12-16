@@ -7836,11 +7836,11 @@
 {
 "id": "w0580",
 "ru": "ра́да",
-"en": "glad",
-"pos": "noun",
+"en": "glad (fem. of рад)",
+"pos": "adj",
 "rank": 615,
 "level": "A1",
-"g": "m",
+"g": null,
 "ex": null
 },
 {
@@ -12323,7 +12323,7 @@
 {
 "id": "w0918",
 "ru": "по-мо́ему",
-"en": "in my opinon",
+"en": "in my opinion",
 "pos": "adv",
 "rank": 977,
 "level": "A2",
@@ -16698,7 +16698,7 @@
 {
 "id": "w1278",
 "ru": "лаборато́рия",
-"en": "labouratory",
+"en": "laboratory",
 "pos": "noun",
 "rank": 1337,
 "level": "A2",
@@ -38790,7 +38790,7 @@
 {
 "id": "w3236",
 "ru": "мо́щный",
-"en": "powerful, strong, vigourous",
+"en": "powerful, strong, vigorous",
 "pos": "adj",
 "rank": 3295,
 "level": "B1",
@@ -57943,7 +57943,7 @@
 "pos": "noun",
 "rank": 5071,
 "level": "B2",
-"g": "m",
+"g": "f",
 "ex": null
 },
 {
@@ -62808,7 +62808,7 @@
 "pos": "noun",
 "rank": 5526,
 "level": "B2",
-"g": "m",
+"g": "f",
 "ex": null
 },
 {
@@ -66764,7 +66764,7 @@
 "pos": "noun",
 "rank": 5900,
 "level": "B2",
-"g": "n",
+"g": "m",
 "ex": {
 "ru": "В сле́дующий раз я принесу́ молото́к.",
 "en": "Next time, I'll bring a hammer."
@@ -77777,7 +77777,7 @@
 {
 "id": "w6881",
 "ru": "энерги́чный",
-"en": "energetic, vigourous",
+"en": "energetic, vigorous",
 "pos": "adj",
 "rank": 6940,
 "level": "B2",
@@ -77940,7 +77940,7 @@
 },
 {
 "id": "w6897",
-"ru": "пу́стынный",
+"ru": "пусты́нный",
 "en": "desert, uninhabited, deserted",
 "pos": "adj",
 "rank": 6956,
@@ -86377,7 +86377,7 @@
 "pos": "noun",
 "rank": 7756,
 "level": "C1",
-"g": "n",
+"g": "f",
 "ex": null
 },
 {
@@ -101352,7 +101352,7 @@
 "pos": "noun",
 "rank": 9184,
 "level": "C1",
-"g": "m",
+"g": "f",
 "ex": null
 },
 {
@@ -101906,7 +101906,7 @@
 "pos": "noun",
 "rank": 9237,
 "level": "C1",
-"g": "m",
+"g": "f",
 "ex": null
 },
 {

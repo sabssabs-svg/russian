@@ -546,13 +546,13 @@
     url(text, voice, ks) { const v = this.pick(text, voice, ks); return v === null ? null : 'data/audio/' + (v ? v + '/' : '') + this.key(ks ? text.normalize('NFC') : text) + '.mp3'; },
     extraVoices() { return this.voices ? Object.keys(this.voices) : []; },
     has(lines, voices, ks) { return lines.every((l, i) => this.pick(l, voices && voices[i], ks) !== null); },
-    stop() { if (this.a) { try { this.a.pause(); } catch (e) {} this.a = null; } },
+    stop() { if (this.a) { const o = this.a; this.a = null; try { o.onended = o.onerror = null; o.pause(); o.removeAttribute('src'); o.load(); } catch (e) {} } },   // release the media player (browsers cap how many may exist)
     play(lines, onLine, rate, isCurrent, voices, ks) {
       return new Promise(res => {
         let i = 0;
         const next = () => {
           if (!isCurrent() || i >= lines.length) return res();
-          const a = new Audio(this.url(lines[i], voices && voices[i], ks)); this.a = a;
+          this.stop(); const a = new Audio(this.url(lines[i], voices && voices[i], ks)); this.a = a;
           a.playbackRate = rate; onLine && onLine(i);
           a.onended = () => { i++; next(); };
           a.onerror = () => { Diag.log('clip error: ' + lines[i].slice(0, 30)); res('err'); };
@@ -634,7 +634,7 @@
           onLine && onLine(i);
           u.onstart = () => Diag.log('tts start: ' + lines[i].slice(0, 30));
           u.onend = () => { Diag.log('tts end'); i++; next(); };
-          u.onerror = e => { Diag.log('tts error: ' + (e && e.error)); if (e && e.error && e.error !== 'interrupted' && e.error !== 'canceled') fb('The phone voice failed (' + e.error + '). See ⚙ → Sound & microphone check.', 'bad'); res(); };
+          u.onerror = e => { Diag.log('tts error: ' + (e && e.error)); if (e && e.error && e.error !== 'interrupted' && e.error !== 'canceled') { if (!Voice.warned) { Voice.warned = true; const f = $('fb'), cur = f.textContent; fb((cur ? cur + ' · ' : '') + 'The phone voice failed (' + e.error + '). See ⚙ → Sound & microphone check.', cur ? (f.classList.contains('good') ? 'good' : 'bad') : 'bad'); } } res(); };
           Diag.log('tts speak (voice: ' + (this.ruVoice ? this.ruVoice.name + ' / ' + this.ruVoice.lang : 'none, lang ru-RU') + ')');
           this.keep = u;                                                  // stops Chrome dropping the utterance early
           speechSynthesis.speak(u);
@@ -1403,9 +1403,9 @@
   }
   function wordsCount() {
     const w = state.words, d = today();
-    const due = Object.keys(P.cards).filter(id => P.cards[id].due <= d).length + (w.again ? w.again.length : 0);
+    const ids = deckIds(), due = ids.filter(id => P.cards[id] && P.cards[id].due <= d).length + (w.again ? w.again.length : 0);   // this deck only
     const nw = Math.max(0, w.newPer - (P.newDone.day === d ? P.newDone.n : 0));
-    counter(`Due ${due} · New ${Math.min(nw, DATA.vocab.words.length - Object.keys(P.cards).length)} · Done ${w.doneToday}`);
+    counter(`Due ${due} · New ${Math.min(nw, ids.filter(id => !P.cards[id]).length)} · Done ${w.doneToday}`);
   }
   function drawWord() {
     SayBar.hide();
@@ -1586,7 +1586,7 @@
       card.appendChild(line(g.checked ? it.ru || [].concat(it.answer)[0] : null, it.en, { big: true, speak: g.checked, force: true }));
     } else {
       const prompt = g.checked ? it.ru.replace(/_{2,}/, [].concat(it.answer)[0]) : it.ru;
-      card.appendChild(line(prompt, it.en, { big: true, speak: g.checked, force: g.checked }));
+      card.appendChild(line(prompt, it.en, { big: true, speak: g.checked, force: g.checked || !/_{2,}/.test(it.ru) }));   // no gap: the question is in the English line
       if (it.hint && !g.checked) { const h = document.createElement('div'); h.className = 'sub'; h.lang = 'ru'; h.textContent = '(' + stressAware(it.hint) + ')'; card.appendChild(h); }
     }
     st.appendChild(card);
