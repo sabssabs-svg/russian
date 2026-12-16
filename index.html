@@ -53,7 +53,7 @@
   #modeWrap, #setWrap { position: relative; }
   #modeBtn { min-width: 130px; justify-content: space-between; }
   #setBtn { min-width: 32px; }
-  #setMenu { left: auto; right: 0; padding: 6px 0; min-width: 250px; }
+  #setMenu { left: auto; right: 0; padding: 6px 0; min-width: 250px; max-height: 80vh; overflow-y: auto; }
   #setMenu label { display: flex; align-items: center; gap: 8px; padding: 5px 12px; cursor: pointer; white-space: nowrap; }
   #setMenu label:hover { background: var(--g2); }
   #setMenu input { width: 16px; height: 16px; margin: 0; accent-color: var(--ink); }
@@ -61,7 +61,13 @@
   #setMenu .head { font-size: 12px; color: var(--g8); padding: 6px 12px 2px; border-top: 1px solid var(--g5); margin-top: 4px; }
   #setMenu .head:first-child { border-top: 0; margin-top: 0; }
   .profrow { display: flex; gap: 6px; padding: 4px 12px 6px; }
+  .profrow { flex-wrap: wrap; }
   .profrow button { flex: 1; }
+  #setMenu .profnew { display: flex; gap: 6px; padding: 2px 12px 4px; }
+  #setMenu .profnew.hide { display: none; }
+  #setMenu .profnew input { font: inherit; padding: 2px 6px; border: 1px solid var(--ink); border-radius: 0; min-width: 0; flex: 1; background: var(--bg); color: var(--ink); }
+  #setMenu .err { color: var(--bad, #c00); padding-top: 0; }
+  #setMenu .err:empty { display: none; }
   #profTag { font-size: 13px; color: var(--g8); }
 
   #main { padding: 16px 10px 10px; display: flex; flex-direction: column; align-items: center; min-height: 340px; }
@@ -256,6 +262,7 @@
     #counter { font-size: 16px; }
   }
   @media (max-width: 600px) {
+    #setMenu { position: fixed; left: 8px; right: 8px; top: 56px; min-width: 0; max-height: calc(100vh - 70px); overflow-y: auto; }
     select { max-width: 46vw; }
     .letter .glyph { font-size: 56px; }
     .letter { min-width: 80px; }
@@ -311,8 +318,20 @@
   const $ = id => document.getElementById(id);
   const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const TOUCH = matchMedia('(pointer: coarse)').matches;
-  const PROFILES = ['Albert', 'Test'];
+  const BASE_PROFILES = ['Albert', 'Test'];
+  const customProfiles = (() => { try { const a = JSON.parse(localStorage.getItem('ru.profiles') || '[]'); return Array.isArray(a) ? a.filter(x => typeof x === 'string') : []; } catch (e) { return []; } })();
+  const PROFILES = BASE_PROFILES.concat(customProfiles.filter(p => !BASE_PROFILES.includes(p)));
   const PROFILE = (() => { try { const p = localStorage.getItem('ru.profile'); return PROFILES.includes(p) ? p : 'Albert'; } catch (e) { return 'Albert'; } })();
+  // A new profile name: 1-20 letters (Latin or Cyrillic), digits, spaces, - or _, not already used (case ignored).
+  function checkProfileName(n) {
+    n = String(n || '').trim().replace(/\s+/g, ' ');
+    if (!n) return [null, 'Type a name first.'];
+    if (n.length > 20) return [null, 'Use 20 characters or fewer.'];
+    if (!/^[\p{L}\p{N} _-]+$/u.test(n)) return [null, 'Use letters, numbers, spaces, - or _ only.'];
+    if (PROFILES.some(p => p.toLowerCase() === n.toLowerCase())) return [null, 'That profile already exists.'];
+    return [n, ''];
+  }
+  function switchProfile(p) { try { localStorage.setItem('ru.profile', p); } catch (e) {} location.reload(); }
   // Albert keeps the original keys (so earlier progress carries over); other profiles get their own prefix
   const PFX = PROFILE === 'Albert' ? 'ru.' : 'ru.' + PROFILE + '.';
   const store = {
@@ -372,19 +391,37 @@
     buildKeyboard();
   }
   function buildSettings() {
-    $('setMenu').innerHTML = `<div class="head">Profile</div><div class="profrow">${PROFILES.map(p => `<button data-prof="${p}" aria-pressed="${p === PROFILE}">${p}</button>`).join('')}</div>` + SETTINGS.map(([k, label]) => k === '#' ? `<div class="head">${label}</div>` :
+    const custom = !BASE_PROFILES.includes(PROFILE);
+    $('setMenu').innerHTML = `<div class="head">Profile</div><div class="profrow">${PROFILES.map(p => `<button data-prof="${esc(p)}" aria-pressed="${p === PROFILE}">${esc(p)}</button>`).join('')}<button id="profAdd" title="Create a new profile">+ New</button></div>` +
+      `<div class="profnew hide" id="profNew"><input id="profName" maxlength="20" placeholder="Name" autocomplete="off"><button id="profOk">Add</button></div><div class="note err" id="profErr"></div>` +
+      (custom ? `<label id="profDel">Remove profile “${esc(PROFILE)}”</label>` : '') + SETTINGS.map(([k, label]) => k === '#' ? `<div class="head">${label}</div>` :
       `<label><input type="checkbox" data-k="${k}"${SET[k] ? ' checked' : ''}>${label}</label>`).join('') +
       '<div class="note">Tap any line to show all three layers for it and hear it. Drag the dashed corner to resize the keys.</div>' +
       '<label id="chkLink" style="border-top:1px solid var(--g5);margin-top:4px">🔧 Sound & microphone check</label>' +
       '<label id="credLink">📚 Credits & references</label>';
     $('credLink').addEventListener('click', () => { $('setMenu').classList.add('hide'); state.mode = 'credits'; render(); });
-    $('setMenu').querySelectorAll('[data-prof]').forEach(b => b.addEventListener('click', () => {
-      if (b.dataset.prof === PROFILE) return;
-      try { localStorage.setItem('ru.profile', b.dataset.prof); } catch (e) {}
-      location.reload();
-    }));
+    $('setMenu').querySelectorAll('[data-prof]').forEach(b => b.addEventListener('click', () => { if (b.dataset.prof !== PROFILE) switchProfile(b.dataset.prof); }));
+    $('profAdd').addEventListener('click', () => { $('profNew').classList.toggle('hide'); $('profName').focus(); });
+    const addProfile = () => {
+      const [n, err] = checkProfileName($('profName').value);
+      $('profErr').textContent = err;
+      if (!n) return;
+      try { localStorage.setItem('ru.profiles', JSON.stringify(customProfiles.concat([n]))); } catch (e) {}
+      switchProfile(n);
+    };
+    $('profOk').addEventListener('click', addProfile);
+    $('profName').addEventListener('keydown', e => { e.stopPropagation(); if (e.key === 'Enter') addProfile(); });
+    if (custom) $('profDel').addEventListener('click', e => {
+      const el = e.currentTarget;
+      if (!el.dataset.sure) { el.dataset.sure = '1'; el.textContent = `Tap again to remove “${PROFILE}” and all its progress on this device`; return; }
+      try {
+        Object.keys(localStorage).filter(k => k.startsWith(PFX)).forEach(k => localStorage.removeItem(k));
+        localStorage.setItem('ru.profiles', JSON.stringify(customProfiles.filter(p => p !== PROFILE)));
+      } catch (err) {}
+      switchProfile('Albert');
+    });
     $('chkLink').addEventListener('click', () => { $('setMenu').classList.add('hide'); state.mode = 'check'; renderCheck(); });
-    $('setMenu').querySelectorAll('input').forEach(i => i.addEventListener('change', () => {
+    $('setMenu').querySelectorAll('input[data-k]').forEach(i => i.addEventListener('change', () => {
       SET[i.dataset.k] = i.checked; store.set('settings', SET); applySettings();
       if (i.dataset.k === 'sayBar') SayBar.closed = !i.checked;
       if (['stress', 'translit', 'alphaDone', 'sayBar'].includes(i.dataset.k)) render();
@@ -400,7 +437,7 @@
     clearTimeout(saveT); saveT = setTimeout(cloudSave, 4000);
   }
   const cloud = { db: null, id: null, ok: false };
-  const CLOUD_DOC = PROFILE === 'Albert' ? 'progress' : 'progress-' + PROFILE.toLowerCase();
+  const CLOUD_DOC = PROFILE === 'Albert' ? 'progress' : 'progress-' + (PROFILE.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-|-$/g, '') || 'x');
   function mergeProgress(r) {
     if (!r) return;
     for (const id in r.cards || {}) { const a = P.cards[id], b = r.cards[id]; if (!a || (b.last > a.last) || (b.last === a.last && b.reps > a.reps)) P.cards[id] = b; }

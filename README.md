@@ -27,6 +27,7 @@ For a Russian voice that starts instantly: phone Settings → General management
 - Voice: your device's Russian voice.
 - Speech recognition: Chrome's own recogniser, set to Russian (needs an internet connection).
 - Record and compare: in Speaking, **● Record** yourself, then **Compare** plays the model voice followed by your recording.
+- Profiles: Albert and Test are always there; ⚙ → **+ New** adds more, each with its own progress and settings. A profile you added can be removed from ⚙ (Albert and Test can't).
 - Progress is saved on that device only. It is not shared between phone and computer, and clearing the browser's site data erases it.
 
 ## Updating
