@@ -2,9 +2,15 @@
 const CACHE = 'ru-e8f7793474';
 const FILES = ['./', 'index.html', 'core.js', 'phonetic.js', 'data/alphabet.json', 'data/vocab.json', 'data/units.json', 'data/listening.json', 'icon-192.png', 'manifest.webmanifest'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting())); });
-self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
+const AUDIO = 'ru-audio-1';   // recorded clips: kept across app updates
+self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE && k !== AUDIO).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', e => {
   if (e.request.method !== 'GET' || new URL(e.request.url).origin !== location.origin) return;
+  // A clip never changes once made (its name is a hash of the text): play the saved copy straight away, fetch once otherwise
+  if (/\/data\/audio\/[^/]+\/[0-9a-f]{16}\.mp3$/.test(new URL(e.request.url).pathname)) {
+    e.respondWith(caches.open(AUDIO).then(c => c.match(e.request.url).then(hit => hit || fetch(e.request.url).then(r => { if (r.ok && r.status === 200) c.put(e.request.url, r.clone()); return r; }))));
+    return;
+  }
   e.respondWith(fetch(e.request).then(r => { if (r.ok) { const copy = r.clone(); caches.open(CACHE).then(c => c.put(e.request, copy)); } return r; })
     .catch(() => caches.match(e.request, { ignoreSearch: true }).then(r => r || caches.match('index.html'))));
 });

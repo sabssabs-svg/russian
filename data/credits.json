@@ -68,11 +68,6 @@
      "license": "OpenRAIL-M"
     },
     {
-     "text": "Ear-training voice “dmitri”: Piper text-to-speech",
-     "url": "https://github.com/rhasspy/piper",
-     "license": "Voice CC0, engine MIT"
-    },
-    {
      "text": "Ear-training voices “elena” and “dasha”: RHVoice",
      "url": "https://github.com/RHVoice/RHVoice",
      "license": "elena GPL-3, dasha CC BY-SA"
