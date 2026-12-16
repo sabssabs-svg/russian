@@ -952,9 +952,11 @@
     const kb = $('keyboard'); kb.innerHTML = ''; keyEls = {};
     const layout = SET.soundKeys ? 'phonetic' : 'jcuken';
     const avail = Math.min($('main').clientWidth - 24, 900);
-    const KW = kbKW || Math.max(24, Math.min(54, Math.floor((avail - 12 * 4) / 13)));
-    kb.style.fontSize = Math.round(KW * 0.5) + 'px';
     const rows = layout === 'phonetic' ? phoneticRows() : C.JCUKEN.map(r => r.map(([l, c]) => [l, c]));
+    // Size keys so the longest row always fits the screen (the narrow Fold cover screen included).
+    const n = Math.max(...rows.map(r => r.length)), fit = Math.floor((avail - (n - 1) * 4) / n);
+    const KW = Math.max(16, Math.min(kbKW || Math.min(54, fit), fit));
+    kb.style.fontSize = Math.round(KW * 0.5) + 'px';
     rows.forEach(r => {
       const row = document.createElement('div'); row.className = 'krow';
       r.forEach(([l, code]) => row.appendChild(makeKey(l, code ? C.codeLabel(code) : '', KW, KW, () => typeChar(l))));
