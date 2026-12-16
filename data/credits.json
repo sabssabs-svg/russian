@@ -63,14 +63,19 @@
    "title": "Audio",
    "items": [
     {
-     "text": "Recorded clips made with Piper text-to-speech",
-     "url": "https://github.com/rhasspy/piper",
-     "license": "MIT"
+     "text": "Main voices (male and female) and three extra ear-training voices: Supertonic text-to-speech",
+     "url": "https://github.com/supertone-inc/supertonic",
+     "license": "OpenRAIL-M"
     },
     {
-     "text": "Voice: “irina” (Russian), trained on RHVoice data",
+     "text": "Ear-training voice “dmitri”: Piper text-to-speech",
+     "url": "https://github.com/rhasspy/piper",
+     "license": "Voice CC0, engine MIT"
+    },
+    {
+     "text": "Ear-training voices “elena” and “dasha”: RHVoice",
      "url": "https://github.com/RHVoice/RHVoice",
-     "license": "GPLv2"
+     "license": "elena GPL-3, dasha CC BY-SA"
     },
     {
      "text": "Fallback: your device’s own voice, or the Claude voice inside Claude."
