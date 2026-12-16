@@ -890,12 +890,17 @@
         try { await navigator.clipboard.writeText(code); msg('Copied. Paste it on the other device: ⚙ → Move progress.', true); }
         catch (e) { const t = $('xfCode'); t.focus(); t.select(); try { document.execCommand('copy'); msg('Copied.', true); } catch (x) { msg('Select the code in the box and copy it by hand.'); } }
       }),
-      btn('Save as text file', 'Download a readable file holding the code', () => {
+      btn('Save as text file', 'Download a readable file holding the code', async () => {
         const txt = [`Russian Practice — progress for ${PROFILE}`, `Saved ${when.toLocaleString()}`, '', ...XF.summary(P), '',
           'To load it: open the app on the other device, choose this profile, then ⚙ → Move progress to another device → Open a saved file (or paste the code below).', '',
           '-----BEGIN PROGRESS CODE-----', ...(code.match(/.{1,76}/g) || []), '-----END PROGRESS CODE-----', ''].join('\n');
+        const name = `Russian progress ${PROFILE} ${stamp}.txt`;
+        if (!STANDALONE) {                                          // inside Claude the page saves through the downloads capability
+          try { const dl = window.claude && claude.use ? await claude.use('downloads') : null;
+            if (dl) { await dl.save({ filename: name, data: new Blob([txt], { type: 'text/plain' }) }); msg('Saved.', true); return; } } catch (e) { msg('Not saved. You can copy the code instead.'); return; }
+        }
         const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], { type: 'text/plain' }));
-        a.download = `Russian progress ${PROFILE} ${stamp}.txt`; document.body.appendChild(a); a.click(); a.remove();
+        a.download = name; document.body.appendChild(a); a.click(); a.remove();
         setTimeout(() => URL.revokeObjectURL(a.href), 5000); msg('Saved to your downloads.', true);
       }));
     const load = async text => {
