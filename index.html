@@ -190,6 +190,11 @@
   form.say input { flex: 1; font: inherit; font-size: 18px; padding: 6px 8px; border: 1px solid var(--ink); background: var(--bg); color: var(--ink); }
   .checks { list-style: none; padding-left: 0; }
   .checks .got { color: var(--good); }
+  .wtask { border: 1px solid var(--g5); padding: 8px; margin: 6px 0; }
+  .wtask textarea { width: 100%; font: inherit; font-size: 17px; margin-top: 6px; padding: 6px; border: 1px solid var(--g7); background: var(--bg); color: var(--ink); }
+  .reading .line .cy { font-size: 19px; line-height: 1.45; }
+  .native { border: 1px solid var(--g6); background: var(--g1); padding: 8px; margin: 8px 0; }
+  .native a { color: var(--ink); }
   .kv { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 14px; margin: 10px 0; }
 
   /* Mic */
@@ -518,7 +523,9 @@
   }, 5000);
   function xp(n) { P.xp = (P.xp || 0) + n; }
   function LOG() { const d = today(); P.log = P.log || {}; for (const k in P.log) if (+k < d - 30) delete P.log[k]; return (P.log[d] = P.log[d] || { rev: 0, newW: 0, hard: [], dOk: 0, dN: 0, let: [], sN: 0, sSum: 0 }); }
-  const mins = (d, m) => Math.floor(((P.time[d] || {})[m] || 0) / 60);
+  // Plan slots group several modes
+  const SLOT = { speaking: ['speaking', 'roleplay'], grammar: ['grammar'], reading: ['reading'] };
+  const mins = (d, m) => Math.floor((SLOT[m] || [m]).reduce((a, x) => a + ((P.time[d] || {})[x] || 0), 0) / 60);
 
   /* ---------- Speech out ---------- */
   /* ---------- Recorded clips (standalone build ships data/audio) ---------- */
@@ -734,30 +741,24 @@
   $('sbClose').addEventListener('click', () => { SayBar.closed = true; $('sayBar').classList.add('hide'); document.body.classList.remove('sb-on'); fb('Pronunciation bar hidden. Turn it back on in ⚙ (Floating pronunciation bar).'); SET.sayBar = false; store.set('settings', SET); buildSettings(); });
 
   /* ---------- Dictionary card (tap a word) ---------- */
+  // Offline dictionary, loaded in small per-letter pieces as needed (data/dict/c-<letter>.json, f-<letter>.json)
   const Dict = {
-    lem: null, forms: null, loading: null,
-    load() {
-      if (this.loading) return this.loading;
-      this.loading = (async () => {
-        let d = null;
-        const [c, f] = await Promise.all([loadJSON('data/dict-core.json'), loadJSON('data/dict-forms.json')]);
-        if (c) d = { lemmas: c.lemmas || c, forms: (f && (f.forms || f)) || {} };
-        this.lem = (d && d.lemmas) || {}; this.forms = (d && d.forms) || {};
-      })();
-      return this.loading;
+    lem: {}, forms: {}, got: {},
+    shard(kind, k) {
+      const b = /^[а-яё]/.test(k) ? k[0] : '_', id = kind + '-' + b;
+      if (!this.got[id]) this.got[id] = loadJSON('data/dict/' + id + '.json').then(d => { Object.assign(kind === 'c' ? this.lem : this.forms, d || {}); });
+      return this.got[id];
     },
     key: w => C.stripStress(w).toLowerCase().replace(/[^а-яё-]/g, ''),
-    // returns list of entries {lemmaKey, e, viaForm}
-    find(word) {
-      const k = this.key(word), out = [], seen = new Set();
-      const push = (lk, via) => { if (seen.has(lk)) return; const e = this.lem && this.lem[lk]; if (e) { seen.add(lk); out.push({ lk, e, via }); } };
-      push(k); push(k.replace(/ё/g, 'е'));
-      const f = this.forms && (this.forms[k] || this.forms[k.replace(/ё/g, 'е')]);
-      [].concat(f || []).forEach(lk => push(lk, k));
-      if (!out.length) {   // fall back to the word list and unit words
-        const h = heardDict()[C.norm(word)];
-        if (h) out.push({ lk: k, e: { ru: h.ru, en: h.en }, via: null });
-      }
+    async entry(lk) { await this.shard('c', lk); return this.lem[lk]; },
+    // returns list of entries {lk, e, via}
+    async find(word) {
+      const k = this.key(word), k2 = k.replace(/ё/g, 'е'), out = [], seen = new Set();
+      await Promise.all([this.shard('f', k), this.shard('c', k)]);
+      const cands = [[k], [k2]];
+      [].concat(this.forms[k] || this.forms[k2] || []).forEach(lk => cands.push([lk, k]));
+      for (const [lk, via] of cands) { if (seen.has(lk)) continue; const e = await this.entry(lk); if (e) { seen.add(lk); out.push({ lk, e, via }); } }
+      if (!out.length) { const h = heardDict()[C.norm(word)]; if (h) out.push({ lk: k, e: { ru: h.ru, en: h.en }, via: null }); }
       return out;
     }
   };
@@ -769,8 +770,7 @@
     const pop = $('wordPop'), body = $('wpBody');
     pop.classList.remove('hide'); document.body.classList.add('wp-on');
     body.innerHTML = `<div class="meta">Looking up “${esc(word)}”…</div>`;
-    await Dict.load();
-    const hits = Dict.find(word);
+    const hits = await Dict.find(word);
     body.innerHTML = '';
     if (history.length) body.appendChild(btn(ICON.prev + ' ' + esc(history[history.length - 1]), 'Back', () => openWord(history[history.length - 1], history.slice(0, -1))));
     if (!hits.length) {
@@ -919,7 +919,7 @@
   async function loadJSON(p) { try { const r = await fetch(p); if (!r.ok) throw 0; return await r.json(); } catch (e) { return null; } }
 
   /* ---------- State ---------- */
-  const MODES = [['today', 'Today'], ['progress', 'Progress'], ['alphabet', 'Alphabet'], ['words', 'Words'], ['grammar', 'Grammar'], ['listening', 'Listening'], ['speaking', 'Speaking'], ['ear', 'Ear training'], ['roleplay', 'Conversation']];
+  const MODES = [['today', 'Today'], ['progress', 'Progress'], ['alphabet', 'Alphabet'], ['words', 'Words'], ['grammar', 'Grammar'], ['reading', 'Reading'], ['listening', 'Listening'], ['speaking', 'Speaking'], ['ear', 'Ear training'], ['roleplay', 'Conversation']];
   const state = Object.assign({ mode: 'today', started: false, input: '', kbWanted: false, rate: 1,
     alpha: { task: 'see', set: 'all', count: 1, letters: [], idx: 0, score: 0, wrong: false, review: false, missed: [] },
     words: { dir: 'ru-en', newPer: 10, queue: [], cur: null, revealed: false, doneToday: 0, typedOk: null },
@@ -1074,7 +1074,7 @@
   })();
 
   /* ================= Mode: Today ================= */
-  const MODE_LABEL = { alphabet: 'Alphabet', words: 'Words (flashcards)', grammar: 'Grammar', listening: 'Listening', speaking: 'Speaking' };
+  const MODE_LABEL = { alphabet: 'Alphabet', words: 'Words (flashcards)', grammar: 'Grammar (incl. mixed review)', listening: 'Listening', reading: 'Graded reading', ear: 'Ear training', speaking: 'Speaking / conversation' };
   function alphabetDone() {
     if (SET.alphaDone) return true;
     const L = DATA.alphabet ? DATA.alphabet.letters : [];
@@ -1119,6 +1119,7 @@
     box.appendChild(hb);
     hb.querySelector('#hbCue').value = P.plan.cue || ''; hb.querySelector('#hbTime').value = P.plan.time || '';
     hb.querySelectorAll('input').forEach(i => i.addEventListener('change', () => { P.plan.cue = $('hbCue').value.trim(); P.plan.time = $('hbTime').value; save(); }));
+    hb.appendChild(btn('Tutor notes (this week)', 'What you found hard this week, to take to a tutor', renderTutor));
     if (gd) { const g = btn(`Review ${gd} grammar item${gd > 1 ? 's' : ''}`, 'Spaced, mixed grammar review', () => { state.gram.part = 'mixed'; setMode('grammar'); }); hb.appendChild(g); }
     const ph = document.createElement('div'); ph.className = 'meta';
     ph.innerHTML = 'Minutes count automatically while you practise in each mode. ' +
@@ -1149,7 +1150,8 @@
     (DATA.vocab ? DATA.vocab.words : []).forEach(w => { const o = out[w.level]; if (o) { o.w[1]++; o.w[0] += wordScore(w.id); } });
     (DATA.units ? DATA.units.units : []).forEach(u => { const o = out[u.level]; if (o) { o.g[1]++; if ((P.units[u.id] || {}).passed) o.g[0]++; } });
     (DATA.listening ? DATA.listening.items : []).forEach(it => { const o = out[it.level]; if (o) { o.l[1]++; if (P.listen[it.id]) o.l[0]++; } });
-    LEVELS.forEach(([lv]) => { const o = out[lv], parts = [o.a, o.w, o.g, o.l].filter(x => x && x[1]); o.pct = parts.length ? Math.round(100 * parts.reduce((a, x) => a + x[0] / x[1], 0) / parts.length) : 0; o.has = parts.length > 0; });
+    (DATA.reading ? DATA.reading.items : []).forEach(it => { const o = out[String(it.level).replace('+', '')]; if (o) { o.r = o.r || [0, 0]; o.r[1]++; if ((P.read || {})[it.id]) o.r[0]++; } });
+    LEVELS.forEach(([lv]) => { const o = out[lv], parts = [o.a, o.w, o.g, o.l, o.r].filter(x => x && x[1]); o.pct = parts.length ? Math.round(100 * parts.reduce((a, x) => a + x[0] / x[1], 0) / parts.length) : 0; o.has = parts.length > 0; });
     return out;
   }
   function currentLevel(st) { let cur = 'A1'; for (const [lv] of LEVELS) { if (!st[lv].has) break; cur = lv; if (st[lv].pct < 80) break; } return cur; }
@@ -1164,13 +1166,42 @@
       <div class="path">${LEVELS.map(([lv, name, can]) => { const o = st[lv]; return `<div class="lvl${lv === cur ? ' cur' : ''}">
         <div class="big">${ring(o.pct, 92, '', lv)}</div>
         <div class="lbody"><div class="lh"><b>${lv}</b> ${esc(name)}</div><div class="meta">${esc(can)}</div>
-        ${o.has ? `<div class="minis">${[['a', 'Alphabet'], ['w', 'Words'], ['g', 'Grammar'], ['l', 'Listening']].filter(([k]) => o[k] && o[k][1]).map(([k, n]) => `<div class="mini">${ring(pc(o[k][0], o[k][1]), 52, n, '')}<div class="rn">${Math.round(o[k][0])}/${o[k][1]}</div></div>`).join('')}</div>` : '<div class="meta">No app content at this level yet: native books, films and conversation.</div>'}</div>
+        ${o.has ? `<div class="minis">${[['a', 'Alphabet'], ['w', 'Words'], ['g', 'Grammar'], ['r', 'Reading'], ['l', 'Listening']].filter(([k]) => o[k] && o[k][1]).map(([k, n]) => `<div class="mini">${ring(pc(o[k][0], o[k][1]), 52, n, '')}<div class="rn">${Math.round(o[k][0])}/${o[k][1]}</div></div>`).join('')}</div>` : '<div class="meta">No app content at this level yet: native books, films and conversation.</div>'}</div>
       </div>`; }).join('')}</div>
       <h3 style="font-size:15px;margin:14px 0 4px">Last 14 days (minutes)</h3><div class="days">${Array.from({ length: 14 }, (_, i) => d - 13 + i).map(x => { const m = Object.values(P.time[x] || {}).reduce((a, b) => a + b, 0) / 60; return `<span title="${Math.round(m)} min"><i style="height:${Math.min(100, Math.round(m / 0.6))}%"></i></span>`; }).join('')}</div>
-      <div class="meta">How it is measured: a word counts fully once you have remembered it for 3+ weeks and half while you are still learning it; a grammar unit counts when its drill is passed (80%); a listening text when you finish it; a letter when you get it right 3 times in a row.</div>`;
+      <div class="meta">How it is measured: a word counts fully once you have remembered it for 3+ weeks and half while you are still learning it; a grammar unit counts when its drill is passed (80%); a listening or reading text when you finish it; a letter when you get it right 3 times in a row.</div>`;
     const st0 = $('stage'); st0.innerHTML = ''; st0.appendChild(box);
     counter(`Level ${cur}`);
     actions([]);
+  }
+
+  /* ---------- Tutor notes: this week's difficulties ---------- */
+  function tutorData() {
+    const d = today(), words = new Set(), gram = new Set(), say = new Set(), letters = new Set();
+    let mins = 0;
+    for (let x = d - 6; x <= d; x++) {
+      const g = (P.log || {})[x]; mins += Object.values(P.time[x] || {}).reduce((a, b) => a + b, 0) / 60;
+      if (!g) continue;
+      (g.hard || []).forEach(i => words.add(i)); (g.gmiss || []).forEach(i => gram.add(i)); (g.smiss || []).forEach(i => say.add(i)); (g.let || []).forEach(i => letters.add(i));
+    }
+    return { mins: Math.round(mins), words: [...words].map(wordById).filter(Boolean), gram: [...gram].map(i => gramIndex()[i]).filter(Boolean), say: [...say], letters: [...letters] };
+  }
+  function renderTutor() {
+    state.mode = 'tutor'; $('modeName').textContent = 'Tutor notes';
+    showKeyboard(false); tools([]); ctx([]); fb(''); SayBar.hide(); counter('');
+    const t = tutorData(), st = $('stage'); st.innerHTML = '';
+    const box = document.createElement('div'); box.className = 'notes';
+    const fill = it => (it.type === 'translate' ? [].concat(it.answer)[0] : it.ru.replace(/_{2,}/, [].concat(it.answer)[0]));
+    box.innerHTML = `<h2>Tutor notes — last 7 days</h2><div class="meta">${t.mins} minutes studied. Show this to your tutor, or practise these out loud together.</div>`;
+    const sec = (title, arr, f) => { if (!arr.length) return; const h = document.createElement('h3'); h.style.cssText = 'font-size:15px;margin:12px 0 4px'; h.textContent = title; box.appendChild(h); arr.slice(0, 30).forEach(x => box.appendChild(f(x))); };
+    sec('Words you forgot', t.words, w => line(w.ru, w.en));
+    sec('Grammar you missed', t.gram, it => { const l = line(fill(it), it.en); l.insertAdjacentHTML('afterbegin', `<div class="meta">${esc(it._unit || '')}</div>`); return l; });
+    sec('Lines that were hard to say', t.say, r => line(r, ''));
+    if (t.letters.length) { const p = document.createElement('div'); p.innerHTML = `<h3 style="font-size:15px;margin:12px 0 4px">Letters missed</h3><div class="cy" lang="ru">${t.letters.map(esc).join(' ')}</div>`; box.appendChild(p); }
+    if (!t.words.length && !t.gram.length && !t.say.length) box.insertAdjacentHTML('beforeend', '<div class="meta">Nothing hard recorded this week yet.</div>');
+    st.appendChild(box);
+    const text = ['Russian practice — last 7 days (' + t.mins + ' min)', '', 'Words I forgot:', ...t.words.map(w => '- ' + C.stripStress(w.ru) + ' — ' + w.en), '', 'Grammar I missed:', ...t.gram.map(it => '- ' + C.stripStress(fill(it)) + (it.en ? ' (' + it.en + ')' : '')), '', 'Hard to say:', ...t.say.map(r => '- ' + C.stripStress(r))].join('\n');
+    actions([{ label: 'Copy as text', on: () => { try { navigator.clipboard.writeText(text).then(() => fb('Copied — paste it into a message to your tutor.', 'good'), () => fb('Could not copy here.', 'bad')); } catch (e) { fb('Could not copy here.', 'bad'); } } }, { label: 'Back', on: () => setMode('today') }]);
   }
 
   /* ---------- End-of-session recap ---------- */
@@ -1431,6 +1462,18 @@
     }
     if (w.revealed && x.note) { const n = document.createElement('div'); n.className = 'wpNote'; n.textContent = (REG[x.reg] ? REG[x.reg] + ': ' : '') + x.note; card.appendChild(n); }
     if (w.revealed && x.ex) { const e = line(x.ex.ru, x.ex.en); e.style.marginTop = '10px'; card.appendChild(e); }
+    if (w.revealed) {   // aspect partner and, where the word list has none, an example from the dictionary
+      const id = x.id;
+      Dict.entry(Dict.key(x.ru)).then(e => {
+        if (!e || !state.words.cur || state.words.cur.id !== id || !state.words.revealed) return;
+        if (x.aspect || e.aspect) {
+          const a = document.createElement('div'); a.className = 'sub';
+          a.innerHTML = `${(x.aspect || e.aspect) === 'pf' ? 'Perfective (completed action)' : 'Imperfective (process / repeated)'}${e.pair ? ` · pair: <span lang="ru">${wordSpans(show(e.pair))}</span>` : ''}`;
+          card.appendChild(a);
+        }
+        if (!x.ex && e.ex && e.ex[0]) { const l2 = line(e.ex[0].ru, e.ex[0].en); l2.style.marginTop = '10px'; card.appendChild(l2); }
+      });
+    }
     st.appendChild(card);
     if (!w.revealed) {
       fb('');
@@ -1508,6 +1551,7 @@
       box.appendChild(wl);
     }
     st.appendChild(box);
+    writingTasks(u, box);
     const best = (P.units[u.id] || {}).best;
     counter(best != null ? `Best drill: ${best}%` : '');
     actions([{ label: 'Start drill', on: () => { state.gram.part = 'drill'; saveUI(); renderGrammar(); } }]);
@@ -1555,6 +1599,36 @@
     });
     st.appendChild(box);
     actions(m.chosen ? [{ label: 'Next (Enter)', on: () => { m.idx++; m.chosen = null; fb(''); meaningDraw(); } }] : []);
+  }
+  /* Writing tasks: write, then compare with a model (or have Claude correct it inside Claude) */
+  function writingTasks(u, box) {
+    const W = DATA.writing && DATA.writing[u.id]; if (!W || !W.length) return;
+    P.wr = P.wr || {};
+    const h = document.createElement('h3'); h.style.cssText = 'font-size:15px;margin:14px 0 4px'; h.textContent = 'Write'; box.appendChild(h);
+    W.forEach((t, i) => {
+      const id = u.id + ':' + i, d = document.createElement('div'); d.className = 'wtask';
+      d.innerHTML = `<div><b>${esc(t.task)}</b>${t.focus ? ` <span class="meta">— ${esc(t.focus)}</span>` : ''}</div><textarea lang="ru" rows="3" placeholder="Write in Russian (switch your keyboard to Russian)…"></textarea><div class="row" style="justify-content:flex-start"></div><div class="wout"></div>`;
+      const ta = d.querySelector('textarea'), row = d.querySelector('.row'), out = d.querySelector('.wout');
+      ta.value = (P.wr[id] && P.wr[id].text) || '';
+      ta.addEventListener('change', () => { P.wr[id] = Object.assign(P.wr[id] || {}, { text: ta.value, day: today() }); save(); });
+      row.appendChild(btn('Show model answer', 'Compare yours with a model', () => { out.innerHTML = ''; out.appendChild(line(t.model, t.model_en)); }));
+      if (SAMPLE !== false && window.claude) row.appendChild(btn('Check with Claude', 'Claude corrects your text (inside Claude only)', async () => {
+        if (!ta.value.trim()) return fb('Write something first.', 'bad');
+        if (SAMPLE === null) { try { SAMPLE = (await claude.use('sample')) || false; } catch (e) { SAMPLE = false; } }
+        if (!SAMPLE) return fb('Checking needs this page opened inside Claude.', 'bad');
+        out.innerHTML = '<div class="meta">Checking…</div>';
+        try {
+          const r = await SAMPLE.json(`You are a kind, precise Russian teacher. Learner level about ${t.level || u.level}. Task: ${t.task}. Grammar focus: ${t.focus || u.title}.
+Learner's text:
+${ta.value}
+Return JSON: {"corrected": "the text corrected minimally, with stress marks (U+0301) on words of 2+ syllables", "en": "English translation of the corrected text", "notes": ["each correction explained in one short English line"], "praise": "one short line on what was good"}`);
+          out.innerHTML = ''; out.appendChild(line(String(r.corrected || ''), String(r.en || '')));
+          const ul = document.createElement('ul'); ul.innerHTML = [].concat(r.notes || []).map(x => `<li>${esc(String(x))}</li>`).join('') + (r.praise ? `<li class="meta">${esc(String(r.praise))}</li>` : ''); out.appendChild(ul);
+          P.wr[id] = Object.assign(P.wr[id] || {}, { text: ta.value, day: today(), checked: 1 }); save();
+        } catch (e) { out.innerHTML = ''; fb('Could not reach Claude: ' + ((e && e.code) || 'error'), 'bad'); }
+      }));
+      box.appendChild(d);
+    });
   }
   /* Try first: guess before the lesson, then read the explanation */
   function pretest(u) {
@@ -1626,6 +1700,7 @@
   // Every grammar answer also feeds the spaced review: 3 first try, 2 second try, 1 missed
   function gramRecord(it, rating) {
     if (!it || !it._id) return;
+    if (rating === 1) { const lg = LOG(); lg.gmiss = lg.gmiss || []; if (!lg.gmiss.includes(it._id)) lg.gmiss.push(it._id); }
     P.gcards = P.gcards || {};
     const f = C.fsrsReview || C.review;
     P.gcards[it._id] = f(P.gcards[it._id], rating, today()).card;
@@ -1767,6 +1842,52 @@ Answer as JSON: {"ru": "your reply in Russian", "en": "English translation", "fi
     renderRoleplay();
   }
 
+  /* Native human recordings (LibriVox) for a literary text, if any */
+  function nativeBox(item) {
+    if (!DATA.native) return null;
+    const hay = (item.title || '') + ' ' + (item.source || '');
+    const w = DATA.native.works.find(x => x.match.some(m => hay.includes(m)));
+    if (!w) return null;
+    const d = document.createElement('div'); d.className = 'native';
+    d.innerHTML = `<div><b>Native recording</b> — ${esc(w.title)}, read by ${esc(w.reader)} <span class="meta">(${esc(w.license)}; whole chapters)</span></div>`;
+    const row = document.createElement('div'); row.className = 'row'; row.style.justifyContent = 'flex-start';
+    if (STANDALONE) {
+      const sel = document.createElement('select'); sel.innerHTML = w.parts.map((p, i) => `<option value="${i}">${esc(p[0])}</option>`).join('');
+      const au = document.createElement('audio'); au.controls = true; au.preload = 'none'; au.src = w.parts[0][1]; au.style.maxWidth = '100%';
+      sel.addEventListener('change', () => { au.src = w.parts[+sel.value][1]; au.play().catch(() => {}); });
+      row.appendChild(sel); d.appendChild(row); d.appendChild(au);
+    } else {
+      w.parts.forEach(p => { const a = document.createElement('a'); a.href = p[1]; a.target = '_blank'; a.rel = 'noopener'; a.textContent = p[0]; row.appendChild(a); });
+      d.appendChild(row);
+    }
+    return d;
+  }
+
+  /* ================= Mode: Graded reading ================= */
+  function renderReading() {
+    const R = state.read = state.read || { item: (store.get('ui', {}).read || 0) };
+    if (!DATA.reading) { ctx([]); return msg('The graded reading texts are not available yet.'); }
+    const I = DATA.reading.items; R.item = Math.min(R.item, I.length - 1);
+    P.read = P.read || {};
+    const lv = [...new Set(I.map(x => x.level))];
+    const opts = lv.map(l => ({ label: l, group: I.map((x, i) => [i, x]).filter(([, x]) => x.level === l).map(([i, x]) => { const c = coverage(x); return [i, `${x.title}${P.read[x.id] ? ' ✓' : ''}${c != null ? ` · ${c}% known` : ''}`]; }) }));
+    const sugg = (() => { let best = null; I.forEach((x, i) => { if (P.read[x.id]) return; const c = coverage(x); if (c == null) return; const d = Math.abs(c - 95); if (!best || d < best.d) best = { i, d, c }; }); return best; })();
+    ctx([select('', opts, R.item, v => { R.item = +v; const u = store.get('ui', {}); u.read = R.item; store.set('ui', u); renderReading(); }),
+      sugg ? btn('Suggest next', `Unread text where you know about ${sugg.c}% of the words (aim: about 95%)`, () => { R.item = sugg.i; renderReading(); }) : null]);
+    const it = I[R.item]; showKeyboard(false); fb('');
+    tools([btn(ICON.play + ' Read to me', 'Play every line', () => Voice.say(it.lines.map(l => l.ru), i => { document.querySelectorAll('#stage .line').forEach((el, j) => el.classList.toggle('now', j === i)); SayBar.set(it.lines[i].ru, it.lines[i].en); })), btn(ICON.stop + ' Stop', 'Stop', () => Voice.stop())]);
+    const st = $('stage'); st.innerHTML = '';
+    const box = document.createElement('div'); box.className = 'notes reading';
+    const c = coverage(it);
+    box.innerHTML = `<h2>${esc(it.title)}</h2><div class="meta">${esc(it.level)} · ${esc(it.source || '')}${c != null ? ` · you know about ${c}% of the words` : ''}</div><div class="meta">Read for meaning first. Tap any word for its dictionary card; tap a line to hear it and see its translation.</div>`;
+    { const nb = nativeBox(it); if (nb) box.appendChild(nb); }
+    it.lines.forEach(l => { const el = line(l.ru, l.en); el.addEventListener('click', () => SayBar.set(l.ru, l.en)); box.appendChild(el); });
+    st.appendChild(box);
+    sayAction(it.lines[0].ru, it.lines[0].en);
+    counter(`${Object.keys(P.read).length} / ${I.length} read`);
+    actions([{ label: 'Finished reading ✓', on: () => { P.read[it.id] = today(); save(); const n = sugg && sugg.i !== R.item ? sugg.i : Math.min(I.length - 1, R.item + 1); R.item = n; renderReading(); } }]);
+  }
+
   /* ================= Mode: Listening ================= */
   // Share of a text's running words you already know (from your reviewed words), via the dictionary's form index
   function knownLemmas() {
@@ -1776,11 +1897,10 @@ Answer as JSON: {"ru": "your reply in Russian", "en": "English translation", "fi
   }
   const COMMON = new Set('и в не на я он с что а по это она как к но они мы у вы так же от за ты бы из о то для да нет ну вот'.split(' '));
   function coverage(item) {
-    if (!Dict.lem) return null;
+    const L = DATA.lemmas && DATA.lemmas[item.id]; if (!L) return null;
     const K = coverage.k || (coverage.k = knownLemmas());
-    let n = 0, k = 0;
-    item.lines.forEach(l => (C.stripStress(l.ru).toLowerCase().match(/[а-яё]+/g) || []).forEach(w => { n++; const f = Dict.forms[w]; const lem = [].concat(f || w); if (COMMON.has(w) || lem.some(x => K.has(x))) k++; }));
-    return n ? Math.round(100 * k / n) : null;
+    let k = 0; for (const w in L.l) if (COMMON.has(w) || K.has(w)) k += L.l[w];
+    return L.n ? Math.round(100 * k / L.n) : null;
   }
   function suggestText() {
     const I = DATA.listening.items; let best = null;
@@ -1794,13 +1914,12 @@ Answer as JSON: {"ru": "your reply in Russian", "en": "English translation", "fi
   }
   function renderListening() {
     const L = state.lis;
-    if (!Dict.lem && SET.tapWords) Dict.load().then(() => { coverage.k = null; if (state.mode === 'listening' && L.how === 'read') renderListening(); });
     coverage.k = null;
     if (!DATA.listening) { ctx([]); return msg('The listening texts did not load.'); }
     L.item = Math.min(L.item, DATA.listening.items.length - 1);
     ctx([
       select('', lisOpts(), L.item, v => { L.item = +v; L.idx = 0; saveUI(); renderListening(); }),
-      (() => { const sg = Dict.lem && suggestText(); return sg ? btn('Suggest a text', `Unread text where you know about ${sg.c}% of the words (aim: ~95%)`, () => { L.item = sg.i; L.idx = 0; saveUI(); renderListening(); }) : null; })(),
+      (() => { const sg = suggestText(); return sg ? btn('Suggest a text', `Unread text where you know about ${sg.c}% of the words (aim: ~95%)`, () => { L.item = sg.i; L.idx = 0; saveUI(); renderListening(); }) : null; })(),
       select('', [['read', 'Read along'], ['dict', 'Dictation']], L.how, v => { L.how = v; L.idx = 0; saveUI(); renderListening(); }),
       select('Speed', [[0.7, '0.7×'], [0.85, '0.85×'], [1, '1×']], state.rate, v => { state.rate = +v; saveUI(); })
     ]);
@@ -1817,6 +1936,7 @@ Answer as JSON: {"ru": "your reply in Russian", "en": "English translation", "fi
     const st = $('stage'); st.innerHTML = '';
     const box = document.createElement('div'); box.className = 'notes';
     box.innerHTML = `<h2>${esc(it.title)}</h2><div class="meta">${esc(it.level)} · ${esc(it.source || '')}${it.license && it.license !== it.source ? ' · ' + esc(it.license) : ''}</div>`;
+    { const nb = nativeBox(it); if (nb) box.appendChild(nb); }
     it.lines.forEach((ln, i) => {
       const el = line(ln.ru, ln.en);
       if (ln.who) el.querySelector('.cy') && el.querySelector('.cy').insertAdjacentHTML('afterbegin', `<b>${esc(ln.who)}:</b> `);
@@ -1953,7 +2073,7 @@ Answer as JSON: {"ru": "your reply in Russian", "en": "English translation", "fi
       if (latin) r.words = C.diffWords(ru, '').words.map((w, i) => ({ word: w.word, ok: !!(r.words[i] && r.words[i].ok) }));
       if (!best || r.score > best.score) best = Object.assign(r, { heard: t });
     });
-    if (best) { xp(best.score >= 70 ? 3 : 1); const k = C.norm(ru); P.speak[k] = Math.max(P.speak[k] || 0, best.score); const lg = LOG(); lg.sN++; lg.sSum += best.score; save(); }
+    if (best) { xp(best.score >= 70 ? 3 : 1); if (best.score < 70) { const lg = LOG(); lg.smiss = lg.smiss || []; if (!lg.smiss.includes(ru) && lg.smiss.length < 40) lg.smiss.push(ru); } const k = C.norm(ru); P.speak[k] = Math.max(P.speak[k] || 0, best.score); const lg = LOG(); lg.sN++; lg.sSum += best.score; save(); }
     return best;
   }
   // "Say it" anywhere: listen, score, report in the feedback line. done(result) is optional.
@@ -2013,11 +2133,12 @@ Answer as JSON: {"ru": "your reply in Russian", "en": "English translation", "fi
     Voice.stop(); clearTimeout(state.alpha.timer);
     SayBar.hide();
     if (state.mode === 'check') { $('modeName').textContent = 'Check'; return renderCheck(); }
+    if (state.mode === 'tutor') return renderTutor();
     if (state.mode === 'credits') { $('modeName').textContent = 'Credits'; return renderCredits(); }
     $('modeName').textContent = MODES.find(m => m[0] === state.mode)[1];
     fb(''); setInput(''); state.inputLocked = false;
     if (state.mode !== 'listening') tools([]);
-    ({ today: renderToday, progress: renderProgressPage, ear: renderEar, roleplay: renderRoleplay, alphabet: renderAlphabet, words: renderWords, grammar: renderGrammar, listening: renderListening, speaking: renderSpeaking })[state.mode]();
+    ({ today: renderToday, progress: renderProgressPage, ear: renderEar, reading: renderReading, roleplay: renderRoleplay, alphabet: renderAlphabet, words: renderWords, grammar: renderGrammar, listening: renderListening, speaking: renderSpeaking })[state.mode]();
     renderProgress();
     buildMenu();
   }
@@ -2079,8 +2200,8 @@ Answer as JSON: {"ru": "your reply in Russian", "en": "English translation", "fi
 
   /* ---------- Boot ---------- */
   async function boot() {
-    const [a, v, u, l, ear, mean, pre, rp, sl] = await Promise.all(['data/alphabet.json', 'data/vocab.json', 'data/units.json', 'data/listening.json', 'data/ear.json', 'data/meaning.json', 'data/pretest.json', 'data/roleplays.json', 'data/slang.json'].map(loadJSON));
-    Object.assign(DATA, { alphabet: a, vocab: v, units: u, listening: l, ear, meaning: mean, pretest: pre, roleplays: rp, slang: sl });
+    const [a, v, u, l, ear, mean, pre, rp, sl, lem, rd, wr, nat] = await Promise.all(['data/alphabet.json', 'data/vocab.json', 'data/units.json', 'data/listening.json', 'data/ear.json', 'data/meaning.json', 'data/pretest.json', 'data/roleplays.json', 'data/slang.json', 'data/lemmas.json', 'data/reading.json', 'data/writing.json', 'data/native.json'].map(loadJSON));
+    Object.assign(DATA, { alphabet: a, vocab: v, units: u, listening: l, ear, meaning: mean, pretest: pre, roleplays: rp, slang: sl, lemmas: lem, reading: rd, writing: wr, native: nat });
     $('profTag').textContent = PROFILE;
     $('wpClose').addEventListener('click', closeWord);
     $('wordPop').addEventListener('click', e => { if (e.target.id === 'wordPop') closeWord(); });

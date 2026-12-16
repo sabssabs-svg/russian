@@ -1,0 +1,11 @@
+{"note":"Human recordings from LibriVox (public domain), streamed from archive.org. Whole chapters, not line-by-line.",
+ "works":[
+  {"match":["Белые ночи","White Nights"],"title":"Достоевский — Белые ночи","reader":"Valery Yakovlev","license":"Public domain (LibriVox)","page":"https://librivox.org/557","parts":[
+   ["First Night","https://www.archive.org/download/white_nights_librivox/1-fm-dostoevsky-belye-nochi-night1_64kb.mp3"],
+   ["Second Night, part 1","https://www.archive.org/download/white_nights_librivox/2-fm-dostoevsky-belye-nochi-night2-part1_64kb.mp3"],
+   ["Second Night, part 2","https://www.archive.org/download/white_nights_librivox/3-fm-dostoevsky-belye-nochi-night2-part2_64kb.mp3"],
+   ["Nastenka's story","https://www.archive.org/download/white_nights_librivox/4-fm-dostoevsky-belye-nochi-history_of_nastenka_64kb.mp3"],
+   ["Third Night","https://www.archive.org/download/white_nights_librivox/5-fm-dostoevsky-belye-nochi-night3_64kb.mp3"],
+   ["Fourth Night","https://www.archive.org/download/white_nights_librivox/6-fm-dostoevsky-belye-nochi-night4_64kb.mp3"],
+   ["Morning","https://www.archive.org/download/white_nights_librivox/7-fm-dostoevsky-belye-nochi-morning_64kb.mp3"]]}
+ ]}

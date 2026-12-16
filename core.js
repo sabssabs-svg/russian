@@ -245,13 +245,14 @@
 
   // ---- Daily plan (from the study outline) ----
   // getDay(): 0 Sun … 6 Sat
+  // Daily plan (60 min). Slots: words, alphabet, grammar (incl. mixed review, meaning, writing), listening, reading, ear, speaking (incl. conversation)
   function planFor(weekday, alphabetDone) {
-    const first = alphabetDone ? ['grammar', 15] : ['alphabet', 15];
+    if (!alphabetDone) return { label: 'Weeks 1–2: alphabet and sounds', items: [['words', 10], ['alphabet', 15], ['ear', 10], ['listening', 15], ['speaking', 10]] };
     const P = {
-      weekday: { label: 'Weekday', items: [['words', 15], first, ['listening', 20], ['speaking', 10]] },
-      fri: { label: 'Friday: tutor day', items: [['words', 15], ['listening', 15], ['speaking', 30]] },
-      sat: { label: 'Saturday: long input', items: [['words', 15], ['listening', 60]] },
-      sun: { label: 'Sunday: fluency (replay easy material)', items: [['words', 15], ['listening', 30], ['speaking', 10]] }
+      weekday: { label: 'Weekday', items: [['words', 15], ['grammar', 15], ['reading', 10], ['listening', 5], ['ear', 5], ['speaking', 10]] },
+      fri: { label: 'Friday: tutor day', items: [['words', 15], ['grammar', 10], ['speaking', 35]] },
+      sat: { label: 'Saturday: long reading and listening', items: [['words', 15], ['reading', 25], ['listening', 20]] },
+      sun: { label: 'Sunday: review and fluency', items: [['words', 15], ['grammar', 10], ['listening', 25], ['ear', 10]] }
     };
     if (weekday === 5) return P.fri;
     if (weekday === 6) return P.sat;
