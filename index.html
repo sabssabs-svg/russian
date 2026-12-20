@@ -567,7 +567,7 @@
   function xp(n) { P.xp = (P.xp || 0) + n; }
   function LOG() { const d = today(); P.log = P.log || {}; for (const k in P.log) if (+k < d - 30) delete P.log[k]; return (P.log[d] = P.log[d] || { rev: 0, newW: 0, hard: [], dOk: 0, dN: 0, let: [], sN: 0, sSum: 0 }); }
   // Plan slots group several modes
-  const SLOT = { speaking: ['speaking', 'roleplay'], grammar: ['grammar'], reading: ['reading'] };
+  const SLOT = { speaking: ['speaking', 'roleplay', 'practice', 'freechat'], grammar: ['grammar'], reading: ['reading'] };
   const mins = (d, m) => Math.floor((SLOT[m] || [m]).reduce((a, x) => a + ((P.time[d] || {})[x] || 0), 0) / 60);
 
   /* ---------- Speech out ---------- */
@@ -1049,7 +1049,7 @@
   async function loadJSON(p) { try { const r = await fetch(p); if (!r.ok) throw 0; return await r.json(); } catch (e) { return null; } }
 
   /* ---------- State ---------- */
-  const MODES = [['today', 'Today'], ['progress', 'Progress'], ['alphabet', 'Alphabet'], ['words', 'Words'], ['grammar', 'Grammar'], ['reading', 'Reading'], ['listening', 'Listening'], ['video', 'Video library'], ['speaking', 'Speaking'], ['ear', 'Ear training']];
+  const MODES = [['today', 'Today'], ['progress', 'Progress'], ['alphabet', 'Alphabet'], ['words', 'Words'], ['grammar', 'Grammar'], ['reading', 'Reading'], ['listening', 'Listening'], ['video', 'Video library'], ['speaking', 'Speaking'], ['practice', 'Tutor'], ['ear', 'Ear training']];
   const state = Object.assign({ mode: 'today', started: false, input: '', kbWanted: false, rate: 1,
     alpha: { task: 'see', set: 'all', count: 1, letters: [], idx: 0, score: 0, wrong: false, review: false, missed: [] },
     words: { dir: 'ru-en', newPer: 10, queue: [], cur: null, revealed: false, doneToday: 0, typedOk: null },
@@ -1935,6 +1935,143 @@ Return JSON: {"corrected": "the text corrected minimally, with stress marks (U+0
     actions([{ html: ICON.spk + ' Replay', on: earPlay }].concat(E.chosen ? [{ label: 'Next (Enter)', on: () => { E.idx++; E.chosen = null; fb(''); earDraw(); earPlay(); } }] : []));
   }
 
+  /* ================= Mode: Tutor (scripted conversations; free chat on this device) ================= */
+  const LV_RANK = { A1: 0, A2: 1, B1: 2, B2: 3, C1: 4 };
+  async function renderPractice() {
+    showKeyboard(false);
+    if (!DATA.dialogues) {
+      msg('Loading the tutor…'); DATA.dialogues = await loadJSON('data/dialogues.json');
+      if (state.mode !== 'practice') return;
+      if (!DATA.dialogues) return msg('The tutor could not be loaded. Check your connection and try again.');
+    }
+    const I = DATA.dialogues.items; P.tutorDone = P.tutorDone || {};
+    const lvl = currentLevel(levelStats()).replace('+', '');
+    const T = state.tut = state.tut || { i: Math.max(0, I.findIndex(x => x.level === lvl && !P.tutorDone[x.id])), step: 0, log: [], tries: 0, first: 0, help: false };
+    const opts = ['A1', 'A2', 'B1', 'B2', 'C1'].map(l => ({ label: l, group: I.map((x, i) => [i, x]).filter(([, x]) => x.level === l).map(([i, x]) => [i, `${x.title}${P.tutorDone[x.id] ? ' ✓' : ''}`]) })).filter(g => g.group.length);
+    ctx([select('', opts, T.i, v => { state.tut = { i: +v, step: 0, log: [], tries: 0, first: 0, help: false }; render(); })]);
+    tools([btn('More ways to practise →', 'Free chat on this device, the voice tutor, or a prompt for Claude', () => setMode('roleplay'))]);
+    const d = I[T.i], turns = d.turns, st = $('stage'); st.innerHTML = '';
+    if (!T.log.length) T.log.push({ who: 'bot', ru: turns[0].bot.ru, en: turns[0].bot.en, speak: true });
+    const head = document.createElement('div'); head.className = 'notes';
+    head.innerHTML = `<h2>${esc(d.title)}</h2><div class="meta">${esc(d.level)} · You talk to ${esc(d.role)}.</div><div class="wpNote"><b>Your task:</b> ${esc(d.goal)}</div>`;
+    st.appendChild(head);
+    const chat = document.createElement('div'); chat.className = 'chat'; chat.id = 'tutChat';
+    T.log.forEach(m => {
+      if (m.note) { const f = document.createElement('div'); f.className = 'fix'; f.innerHTML = m.note; chat.appendChild(f); return; }
+      const el = line(m.ru, m.en, { force: m.who === 'me' }); el.classList.add(m.who === 'bot' ? 'bot' : 'me'); chat.appendChild(el);
+    });
+    st.appendChild(chat);
+    const cur = turns[T.step];
+    const done = !cur || !cur.hint;
+    if (done) {
+      // finished: the last tutor line has been shown
+      if (!P.tutorDone[d.id]) { P.tutorDone[d.id] = today(); save(); }
+      const asks = turns.filter(t => t.hint).length;
+      const end = document.createElement('div'); end.className = 'notes';
+      end.innerHTML = `<h2>Done ✓</h2><div class="meta">Right first time: ${T.first} of ${asks}. Phrases from this conversation (tap to hear):</div>`;
+      const wl = document.createElement('div'); wl.className = 'wlist';
+      turns.filter(t => t.hint).forEach(t => wl.appendChild(line(t.say[0].ru.replace(/\{(name|place|any)\}/g, '…'), t.say[0].en.replace(/\{(name|place|any)\}/g, '…'))));
+      end.appendChild(wl); st.appendChild(end);
+      const nxt = I.findIndex((x, i) => i !== T.i && !P.tutorDone[x.id] && LV_RANK[x.level] >= LV_RANK[d.level]);
+      actions([{ label: 'Practise again', on: () => { state.tut = { i: T.i, step: 0, log: [], tries: 0, first: 0, help: false }; render(); } }]
+        .concat(nxt >= 0 ? [{ label: 'Next: ' + I[nxt].title, on: () => { state.tut = { i: nxt, step: 0, log: [], tries: 0, first: 0, help: false }; render(); } }] : []));
+      counter(`${Object.keys(P.tutorDone).length} / ${I.length} done`);
+      speakLast(T); chat.lastChild && chat.lastChild.scrollIntoView({ block: 'nearest' });
+      return;
+    }
+    const card = document.createElement('div'); card.className = 'notes'; card.id = 'tutTurn';
+    card.innerHTML = `<div class="wpLab">Your turn</div><div>${esc(cur.hint)}</div>`;
+    if (T.help || T.tries >= 2) { const wl = document.createElement('div'); wl.className = 'wlist'; cur.say.forEach(a => wl.appendChild(line(a.ru.replace(/\{(name|place|any)\}/g, '…'), a.en.replace(/\{(name|place|any)\}/g, '…')))); card.appendChild(wl); }
+    const form = document.createElement('form'); form.className = 'say';
+    form.innerHTML = '<input id="tutIn" lang="ru" autocomplete="off" placeholder="Answer in Russian (type or tap the mic)…"><button type="submit">Send</button>';
+    form.addEventListener('submit', e => { e.preventDefault(); const t = $('tutIn').value.trim(); if (t) tutorAnswer(t); });
+    card.appendChild(form); st.appendChild(card);
+    actions((Ear.available() ? [{ html: ICON.mic + ' Speak', cls: 'micb', on: () => Ear.start({ state: () => fb('Listening…'), partial: t => { $('tutIn').value = t; }, final: a => { $('tutIn').value = a[0]; }, end: err => { fb(''); if (!err && $('tutIn').value.trim()) tutorAnswer($('tutIn').value.trim()); else if (err) fb(earMsg(err), 'bad'); } }) }] : [])
+      .concat([{ label: T.help ? 'Hide help' : 'Help', on: () => { T.help = !T.help; render(); } },
+        { label: 'Skip', on: () => { T.log.push({ who: 'me', ru: cur.say[0].ru.replace(/\{(name|place|any)\}/g, '…'), en: '(skipped) ' + cur.say[0].en }); tutorNext(T, turns); } },
+        { label: 'Start over', on: () => { state.tut = { i: T.i, step: 0, log: [], tries: 0, first: 0, help: false }; render(); } }]));
+    counter(`${Object.keys(P.tutorDone).length} / ${I.length} done`);
+    speakLast(T);
+    chat.lastChild && chat.lastChild.scrollIntoView({ block: 'nearest' });
+  }
+  function speakLast(T) { const m = T.log.filter(x => !x.note).slice(-1)[0]; if (m && m.who === 'bot' && m.speak) { m.speak = false; Voice.say(m.ru); } }
+  function tutorNext(T, turns) {
+    T.step++; T.tries = 0; T.help = false;
+    const nb = turns[T.step]; if (nb) T.log.push({ who: 'bot', ru: nb.bot.ru, en: nb.bot.en, speak: true });
+    render();
+  }
+  function tutorAnswer(text) {
+    const T = state.tut, d = DATA.dialogues.items[T.i], turns = d.turns, cur = turns[T.step];
+    const r = C.tutorMatch(text, cur), model = cur.say[r.best];
+    T.log.push({ who: 'me', ru: text, en: '' });
+    if (r.ok) {
+      if (!T.tries) T.first++;
+      const slot = /\{(name|place|any)\}/.test(model.ru);
+      if (r.cov < 1 || (!slot && C.norm(text) !== C.norm(model.ru))) T.log.push({ note: '✓ Good. A natural way to say it: <b lang="ru">' + esc(C.stripStress(model.ru).replace(/\{(name|place|any)\}/g, '…')) + '</b>' });
+      tutorNext(T, turns); return;
+    }
+    T.tries++;
+    T.log.push({ note: T.tries >= 2 ? 'Not quite. Here are some answers that work: pick one and say it.' : 'Not quite. Try again: ' + esc(cur.hint) });
+    render();
+  }
+
+  /* Free chat with a small language model that runs inside the browser (WebGPU). Nothing leaves the device after the download. */
+  const FreeChat = {
+    engine: null, loading: null, model: 'Qwen2.5-1.5B-Instruct-q4f16_1-MLC', msgs: [], busy: false,
+    supported() { return !!navigator.gpu; },
+    system(lvl) {
+      return `You are a friendly Russian conversation partner for an English-speaking learner at about CEFR ${lvl}. Speak Russian only, in 1-2 short sentences, using simple words for ${lvl}. Ask one question at a time about everyday topics. If the learner makes a mistake, repeat their idea back correctly in your reply. If they write English, give them the Russian phrase they need in one short line, then continue in Russian.`;
+    },
+    async load(onProgress) {
+      if (this.engine) return this.engine;
+      if (!this.loading) this.loading = (async () => {
+        const webllm = await import('https://esm.run/@mlc-ai/web-llm');
+        this.engine = await webllm.CreateMLCEngine(this.model, { initProgressCallback: p => onProgress && onProgress(p) });
+        return this.engine;
+      })().catch(e => { this.loading = null; throw e; });
+      return this.loading;
+    },
+    async reply(lvl) {
+      const r = await this.engine.chat.completions.create({ messages: [{ role: 'system', content: this.system(lvl) }].concat(this.msgs.slice(-12)), temperature: 0.6, max_tokens: 120 });
+      return (r.choices[0].message.content || '').trim();
+    },
+  };
+  function renderFreeChat() {
+    showKeyboard(false);
+    tools([btn('← Tutor', 'Back to the scripted tutor', () => setMode('practice'))]); ctx([]);
+    const lvl = currentLevel(levelStats()), st = $('stage'); st.innerHTML = '';
+    const head = document.createElement('div'); head.className = 'notes';
+    head.innerHTML = `<h2>Free chat on this device</h2><div class="meta">A small AI model runs inside this browser: free and unlimited, and nothing you say leaves the device. The first time it downloads about 1 GB. It needs a recent desktop browser with WebGPU (Chrome or Edge); phones may not manage it. Its Russian is simpler and less reliable than the scripted tutor's, so treat corrections with care.</div>`;
+    st.appendChild(head);
+    if (!FreeChat.supported()) { const n = document.createElement('div'); n.className = 'meta'; n.textContent = 'This browser has no WebGPU, so the on-device model cannot run here. Try Chrome or Edge on a computer.'; st.appendChild(n); actions([]); counter(''); return; }
+    const chat = document.createElement('div'); chat.className = 'chat';
+    if (!FreeChat.msgs.length) FreeChat.msgs.push({ role: 'assistant', content: 'Привет! Давай поговорим по-русски. Как у тебя дела?' });
+    FreeChat.msgs.forEach(m => { const el = line(m.content, '', { force: true }); el.classList.add(m.role === 'assistant' ? 'bot' : 'me'); chat.appendChild(el); });
+    st.appendChild(chat);
+    if (!FreeChat.engine) {
+      const b = document.createElement('div'); b.className = 'meta'; b.id = 'fcProg'; st.appendChild(b);
+      actions([{ label: FreeChat.loading ? 'Loading…' : 'Download and start (about 1 GB)', on: async () => {
+        if (FreeChat.loading) return;
+        try { await FreeChat.load(p => { const e = $('fcProg'); if (e) e.textContent = p.text || ''; }); if (state.mode === 'freechat') render(); }
+        catch (e) { fb('The model could not start: ' + ((e && e.message) || e), 'bad'); if (state.mode === 'freechat') render(); }
+      } }]);
+      counter(''); return;
+    }
+    const form = document.createElement('form'); form.className = 'say';
+    form.innerHTML = '<input id="fcIn" lang="ru" autocomplete="off" placeholder="Write in Russian (or tap the mic)…"><button type="submit">Send</button>';
+    const send = async t => {
+      if (FreeChat.busy) return; FreeChat.busy = true; FreeChat.msgs.push({ role: 'user', content: t }); render(); fb('…');
+      try { const a = await FreeChat.reply(lvl); FreeChat.msgs.push({ role: 'assistant', content: a }); fb(''); }
+      catch (e) { fb('The model stopped: ' + ((e && e.message) || e), 'bad'); }
+      FreeChat.busy = false; if (state.mode === 'freechat') { render(); const last = FreeChat.msgs[FreeChat.msgs.length - 1]; if (last.role === 'assistant') Voice.say(last.content); }
+    };
+    form.addEventListener('submit', e => { e.preventDefault(); const t = $('fcIn').value.trim(); if (t) send(t); });
+    st.appendChild(form);
+    actions((Ear.available() ? [{ html: ICON.mic + ' Speak', cls: 'micb', on: () => Ear.start({ state: () => fb('Listening…'), partial: t => { $('fcIn').value = t; }, final: a => { $('fcIn').value = a[0]; }, end: err => { fb(''); if (!err && $('fcIn').value.trim()) send($('fcIn').value.trim()); else if (err) fb(earMsg(err), 'bad'); } }) }] : [])
+      .concat([{ label: 'New chat', on: () => { FreeChat.msgs = []; render(); } }]));
+    counter(''); chat.lastChild && chat.lastChild.scrollIntoView({ block: 'nearest' });
+  }
+
   /* ================= Role-play prompt: take a scenario into Claude ================= */
   let SAMPLE = null;   // Claude sampling, used by the writing check when the page runs inside Claude
   // Not a core mode: reached from Speaking. Builds a prompt at the learner's level to paste into a Claude chat.
@@ -1990,10 +2127,10 @@ Start now with your first line: ${sc.opening.ru}`;
     const pre = document.createElement('textarea'); pre.className = 'xfCode'; pre.readOnly = true; pre.rows = 9; pre.value = text; pre.style.width = '100%'; pre.style.marginTop = '10px';
     st.appendChild(pre);
     counter('');
-    actions([{ label: '🎙 Start the tutor', on: () => startTutor(sc, sc ? sc.level : lvl) },
+    actions([{ label: 'Free chat on this device', on: () => setMode('freechat') }, { label: '🎙 Voice tutor (ElevenLabs)', on: () => startTutor(sc, sc ? sc.level : lvl) },
       { label: 'Copy prompt', on: async () => { try { await navigator.clipboard.writeText(text); fb('Copied. Paste it into a new Claude chat.', 'good'); } catch (e) { pre.focus(); pre.select(); fb('Select the text above and copy it.', 'bad'); } } },
       { label: 'Open Claude', on: () => { window.open('https://claude.ai/new', '_blank', 'noopener'); } },
-      { label: 'Back to Speaking', on: () => setMode('speaking') }]);
+      { label: 'Back to Tutor', on: () => setMode('practice') }]);
   }
 
   /* Native human recordings (LibriVox) for a literary text, if any */
@@ -2295,7 +2432,7 @@ Start now with your first line: ${sc.opening.ru}`;
     const curL = DATA.listening ? DATA.listening.items[state.lis.item] : null, curU = DATA.units ? DATA.units.units[state.gram.unit] : null;
     ctx([select('From', [['words', 'My words'], ['grammar', 'Grammar: ' + (curU ? curU.title : '')], ['listening', 'Listening: ' + (curL ? curL.title : '')], ['alphabet', 'Alphabet words']], s.src,
       v => { s.src = v; saveUI(); renderSpeaking(); })]);
-    tools([btn('Role-play / tutor →', 'Practise a conversation with the voice tutor, or get a prompt for Claude', () => setMode('roleplay'))]);
+    tools([btn('Tutor →', 'Practise conversations with the tutor', () => setMode('practice'))]);
     showKeyboard(false);
     s.lines = spkLines(); s.idx = 0; s.result = null; s.scores = [];
     spkDraw();
@@ -2406,10 +2543,11 @@ Start now with your first line: ${sc.opening.ru}`;
     if (state.mode === 'credits') { $('modeName').textContent = 'Credits'; return renderCredits(); }
     if (state.mode === 'transfer') { $('modeName').textContent = 'Move progress'; return renderTransfer(); }
     if (state.mode === 'roleplay') { $('modeName').textContent = 'Role-play'; return renderRoleplay(); }
+    if (state.mode === 'freechat') { $('modeName').textContent = 'Free chat'; return renderFreeChat(); }
     $('modeName').textContent = MODES.find(m => m[0] === state.mode)[1];
     fb(''); setInput(''); state.inputLocked = false;
     if (state.mode !== 'listening') tools([]);
-    ({ today: renderToday, progress: renderProgressPage, ear: renderEar, reading: renderReading, roleplay: renderRoleplay, alphabet: renderAlphabet, words: renderWords, grammar: renderGrammar, listening: renderListening, speaking: renderSpeaking, video: renderVideo })[state.mode]();
+    ({ today: renderToday, progress: renderProgressPage, ear: renderEar, reading: renderReading, roleplay: renderRoleplay, alphabet: renderAlphabet, words: renderWords, grammar: renderGrammar, listening: renderListening, speaking: renderSpeaking, video: renderVideo, practice: renderPractice })[state.mode]();
     renderProgress();
     buildMenu();
   }
@@ -2521,7 +2659,7 @@ Start now with your first line: ${sc.opening.ru}`;
     Clips.init(); Voice.init(); Ear.init().then(() => { if (!Ear.dict) return; if (state.mode === 'speaking') spkDraw(); else if (state.mode !== 'alphabet' || state.alpha.score === 0) render(); }); cloudInit();
   }
   boot();
-  window.RU = { state, P, SET, DATA, C, Voice, Ear, Vid, render, setMode, typeChar };
+  window.RU = { state, P, SET, DATA, C, Voice, Ear, Vid, FreeChat, render, setMode, typeChar };
 })();
 </script>
 </body>

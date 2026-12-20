@@ -1,0 +1,1804 @@
+{
+ "about": "Scripted tutor dialogues, original writing for this app.",
+ "items": [
+  {
+   "id": "t01",
+   "level": "A1",
+   "title": "Meeting someone new",
+   "role": "Нина, a student at a party",
+   "goal": "Give your name, say where you're from and what you do.",
+   "turns": [
+    {
+     "bot": {
+      "ru": "Приве́т! Я Ни́на. А как тебя́ зову́т?",
+      "en": "Hi! I'm Nina. And what's your name?"
+     },
+     "hint": "Say your name.",
+     "keys": [
+      [
+       "зов",
+       "я"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "Меня́ зову́т {name}.",
+       "en": "My name is {name}."
+      },
+      {
+       "ru": "Я {name}.",
+       "en": "I'm {name}."
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "О́чень прия́тно! Отку́да ты?",
+      "en": "Nice to meet you! Where are you from?"
+     },
+     "hint": "Say where you're from.",
+     "keys": [
+      [
+       "из"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "Я из Австра́лии.",
+       "en": "I'm from Australia."
+      },
+      {
+       "ru": "Я из {place}.",
+       "en": "I'm from {place}."
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "Здо́рово! А что ты де́лаешь? Ты рабо́таешь и́ли у́чишься?",
+      "en": "Great! And what do you do? Do you work or study?"
+     },
+     "hint": "Say whether you work or study.",
+     "keys": [
+      [
+       "работ",
+       "уч",
+       "студент"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "Я рабо́таю в больни́це.",
+       "en": "I work in a hospital."
+      },
+      {
+       "ru": "Я учу́сь в университе́те.",
+       "en": "I study at university."
+      },
+      {
+       "ru": "Я рабо́таю и учу́сь.",
+       "en": "I work and study."
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "А почему́ ты у́чишь ру́сский язы́к?",
+      "en": "And why are you learning Russian?"
+     },
+     "hint": "Give a simple reason.",
+     "keys": [
+      [
+       "интерес",
+       "люб",
+       "хоч",
+       "друг",
+       "друз",
+       "потому"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "Потому́ что э́то интере́сно.",
+       "en": "Because it's interesting."
+      },
+      {
+       "ru": "Я люблю́ ру́сскую литерату́ру.",
+       "en": "I love Russian literature."
+      },
+      {
+       "ru": "У меня́ есть ру́сские друзья́.",
+       "en": "I have Russian friends."
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "Молоде́ц! Ты хорошо́ говори́шь. Пока́!",
+      "en": "Well done! You speak well. Bye!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "t02",
+   "level": "A1",
+   "title": "In a café",
+   "role": "Марина, a waitress",
+   "goal": "Order a drink and something to eat, then ask for the bill.",
+   "turns": [
+    {
+     "bot": {
+      "ru": "Здра́вствуйте! Что вы хоти́те?",
+      "en": "Hello! What would you like?"
+     },
+     "hint": "Order a drink.",
+     "keys": [
+      [
+       "чай",
+       "кофе",
+       "сок",
+       "вод",
+       "какао"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "Чай, пожа́луйста.",
+       "en": "Tea, please."
+      },
+      {
+       "ru": "Ко́фе с молоко́м, пожа́луйста.",
+       "en": "Coffee with milk, please."
+      },
+      {
+       "ru": "Я хочу́ чай.",
+       "en": "I'd like tea."
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "Хорошо́. Что-нибу́дь ещё?",
+      "en": "Fine. Anything else?"
+     },
+     "hint": "Order something to eat.",
+     "keys": [
+      [
+       "пирож",
+       "бутерброд",
+       "сырник",
+       "блин",
+       "салат",
+       "суп",
+       "торт"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "Оди́н пирожо́к с капу́стой, пожа́луйста.",
+       "en": "One cabbage pirozhok, please."
+      },
+      {
+       "ru": "Ещё блины́, пожа́луйста.",
+       "en": "And bliny, please."
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "Коне́чно. Э́то всё?",
+      "en": "Of course. Is that all?"
+     },
+     "hint": "Say yes, that's all.",
+     "keys": [
+      [
+       "да",
+       "все",
+       "все",
+       "спасибо"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "Да, всё. Спаси́бо.",
+       "en": "Yes, that's all. Thank you."
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "Пожа́луйста! Прия́тного аппети́та.",
+      "en": "Here you are! Enjoy your meal."
+     },
+     "hint": "Ask for the bill.",
+     "keys": [
+      [
+       "счет",
+       "счет",
+       "сколько",
+       "стоит"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "Счёт, пожа́луйста.",
+       "en": "The bill, please."
+      },
+      {
+       "ru": "Ско́лько э́то сто́ит?",
+       "en": "How much is it?"
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "Три́ста рубле́й. Спаси́бо, до свида́ния!",
+      "en": "Three hundred roubles. Thank you, goodbye!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "t03",
+   "level": "A1",
+   "title": "At the shop",
+   "role": "Олег, a shop assistant",
+   "goal": "Buy bread, milk and apples and pay by card.",
+   "turns": [
+    {
+     "bot": {
+      "ru": "До́брый день! Что вам ну́жно?",
+      "en": "Good afternoon! What do you need?"
+     },
+     "hint": "Ask for bread.",
+     "keys": [
+      [
+       "хлеб"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "Хлеб, пожа́луйста.",
+       "en": "Bread, please."
+      },
+      {
+       "ru": "Мне ну́жен хлеб.",
+       "en": "I need bread."
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "Бе́лый и́ли чёрный?",
+      "en": "White or rye?"
+     },
+     "hint": "Choose one.",
+     "keys": [
+      [
+       "бел",
+       "черн",
+       "черн"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "Чёрный, пожа́луйста.",
+       "en": "Rye, please."
+      },
+      {
+       "ru": "Бе́лый, пожа́луйста.",
+       "en": "White, please."
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "Хорошо́. Что ещё?",
+      "en": "Fine. What else?"
+     },
+     "hint": "Ask for milk and apples.",
+     "keys": [
+      [
+       "молок",
+       "яблок"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "Молоко́ и я́блоки, пожа́луйста.",
+       "en": "Milk and apples, please."
+      },
+      {
+       "ru": "Ещё молоко́ и я́блоки.",
+       "en": "Also milk and apples."
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "Ско́лько я́блок?",
+      "en": "How many apples?"
+     },
+     "hint": "Say a number.",
+     "keys": [
+      [
+       "один",
+       "два",
+       "две",
+       "три",
+       "четыр",
+       "пять",
+       "шесть",
+       "кило"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "Пять, пожа́луйста.",
+       "en": "Five, please."
+      },
+      {
+       "ru": "Оди́н килогра́мм.",
+       "en": "One kilo."
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "Всё вме́сте — пятьсо́т рубле́й. Нали́чными и́ли ка́ртой?",
+      "en": "All together, five hundred roubles. Cash or card?"
+     },
+     "hint": "Say you'll pay by card.",
+     "keys": [
+      [
+       "карт"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "Ка́ртой, пожа́луйста.",
+       "en": "By card, please."
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "Спаси́бо! Всего́ до́брого!",
+      "en": "Thank you! All the best!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "t04",
+   "level": "A2",
+   "title": "Asking the way",
+   "role": "Прохожий, a passer-by",
+   "goal": "Ask how to get to the metro and check how far it is.",
+   "turns": [
+    {
+     "bot": {
+      "ru": "Да? Вы что-то хоте́ли?",
+      "en": "Yes? Did you want something?"
+     },
+     "hint": "Excuse yourself and ask where the metro is.",
+     "keys": [
+      [
+       "метро"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "Извини́те, где метро́?",
+       "en": "Excuse me, where is the metro?"
+      },
+      {
+       "ru": "Скажи́те, пожа́луйста, как пройти́ к метро́?",
+       "en": "Could you tell me how to get to the metro?"
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "Метро́? Иди́те пря́мо, пото́м нале́во.",
+      "en": "The metro? Go straight on, then left."
+     },
+     "hint": "Ask if it's far.",
+     "keys": [
+      [
+       "далеко",
+       "близко",
+       "сколько",
+       "долго"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "Э́то далеко́?",
+       "en": "Is it far?"
+      },
+      {
+       "ru": "Ско́лько идти́?",
+       "en": "How long is the walk?"
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "Нет, недалеко́. Мину́т пять пешко́м.",
+      "en": "No, not far. About five minutes on foot."
+     },
+     "hint": "Check: straight on, then left?",
+     "keys": [
+      [
+       "прямо",
+       "налево"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "Зна́чит, пря́мо, пото́м нале́во?",
+       "en": "So, straight on, then left?"
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "Да, пра́вильно. А пото́м вы уви́дите большу́ю бу́кву «М».",
+      "en": "Yes, right. And then you'll see a big letter \"M\"."
+     },
+     "hint": "Thank them.",
+     "keys": [
+      [
+       "спасибо",
+       "благодар"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "Большо́е спаси́бо!",
+       "en": "Thank you very much!"
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "Не за что! Уда́чи!",
+      "en": "You're welcome! Good luck!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "t05",
+   "level": "A2",
+   "title": "Booking a hotel room",
+   "role": "Администратор, hotel reception",
+   "goal": "Book a room for two nights and ask about breakfast.",
+   "turns": [
+    {
+     "bot": {
+      "ru": "Гости́ница «Во́лга», до́брый ве́чер! Чем могу́ помо́чь?",
+      "en": "Hotel Volga, good evening! How can I help?"
+     },
+     "hint": "Say you'd like to book a room.",
+     "keys": [
+      [
+       "номер",
+       "комнат"
+      ],
+      [
+       "брон",
+       "хоч",
+       "нуж",
+       "мож"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "Я хочу́ заброни́ровать но́мер.",
+       "en": "I'd like to book a room."
+      },
+      {
+       "ru": "Мо́жно заброни́ровать но́мер?",
+       "en": "Can I book a room?"
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "Коне́чно. На каки́е чи́сла?",
+      "en": "Of course. For which dates?"
+     },
+     "hint": "Say: from Friday, for two nights.",
+     "keys": [
+      [
+       "пятниц",
+       "суббот",
+       "числ",
+       "ноч",
+       "дн"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "С пя́тницы на две но́чи.",
+       "en": "From Friday, for two nights."
+      },
+      {
+       "ru": "На две но́чи, с пя́тницы до воскресе́нья.",
+       "en": "For two nights, from Friday to Sunday."
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "Одноме́стный и́ли двухме́стный но́мер?",
+      "en": "Single or double room?"
+     },
+     "hint": "Choose a room.",
+     "keys": [
+      [
+       "одномест",
+       "двухмест",
+       "один",
+       "двоих"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "Одноме́стный, пожа́луйста.",
+       "en": "A single, please."
+      },
+      {
+       "ru": "Двухме́стный. Нас дво́е.",
+       "en": "A double. There are two of us."
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "Хорошо́. Э́то пять ты́сяч рубле́й за ночь.",
+      "en": "Fine. That's five thousand roubles a night."
+     },
+     "hint": "Ask if breakfast is included.",
+     "keys": [
+      [
+       "завтрак"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "За́втрак вхо́дит в сто́имость?",
+       "en": "Is breakfast included?"
+      },
+      {
+       "ru": "А за́втрак включён?",
+       "en": "And is breakfast included?"
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "Да, за́втрак с семи́ до десяти́. Как ва́ша фами́лия?",
+      "en": "Yes, breakfast is from seven to ten. What's your surname?"
+     },
+     "hint": "Give your surname.",
+     "keys": [
+      [
+       "{any}"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "Моя́ фами́лия {name}.",
+       "en": "My surname is {name}."
+      },
+      {
+       "ru": "{name}.",
+       "en": "{name}."
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "Спаси́бо, всё гото́во. Ждём вас в пя́тницу!",
+      "en": "Thank you, it's all done. We look forward to seeing you on Friday!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "t06",
+   "level": "A2",
+   "title": "Making weekend plans",
+   "role": "Саша, a friend",
+   "goal": "Agree what to do on Saturday, and when and where to meet.",
+   "turns": [
+    {
+     "bot": {
+      "ru": "Приве́т! Что ты де́лаешь в суббо́ту?",
+      "en": "Hi! What are you doing on Saturday?"
+     },
+     "hint": "Say you're free / have no plans.",
+     "keys": [
+      [
+       "ничего",
+       "свобод",
+       "не знаю",
+       "план"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "Ничего́. Я свобо́ден.",
+       "en": "Nothing. I'm free."
+      },
+      {
+       "ru": "Пока́ не зна́ю. А что?",
+       "en": "I don't know yet. Why?"
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "Дава́й схо́дим в кино́ и́ли в музе́й?",
+      "en": "Shall we go to the cinema or a museum?"
+     },
+     "hint": "Choose one.",
+     "keys": [
+      [
+       "кино",
+       "музей"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "Дава́й в кино́!",
+       "en": "Let's go to the cinema!"
+      },
+      {
+       "ru": "Лу́чше в музе́й.",
+       "en": "Better the museum."
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "Отли́чно! Во ско́лько встре́тимся?",
+      "en": "Great! What time shall we meet?"
+     },
+     "hint": "Suggest a time.",
+     "keys": [
+      [
+       "час",
+       "утр",
+       "вечер",
+       "днем",
+       "днем",
+       "в"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "В два часа́.",
+       "en": "At two o'clock."
+      },
+      {
+       "ru": "Дава́й в шесть ве́чера.",
+       "en": "Let's say six in the evening."
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "Хорошо́. А где?",
+      "en": "Fine. And where?"
+     },
+     "hint": "Suggest a place.",
+     "keys": [
+      [
+       "у",
+       "около",
+       "на",
+       "в"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "У метро́.",
+       "en": "By the metro."
+      },
+      {
+       "ru": "О́коло кинотеа́тра.",
+       "en": "Near the cinema."
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "Договори́лись! До суббо́ты!",
+      "en": "Deal! See you on Saturday!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "t07",
+   "level": "B1",
+   "title": "Seeing a doctor",
+   "role": "Доктор Смирнов, a GP",
+   "goal": "Describe your symptoms and understand what to do.",
+   "turns": [
+    {
+     "bot": {
+      "ru": "Прохо́дите, сади́тесь. На что жа́луетесь?",
+      "en": "Come in, sit down. What seems to be the problem?"
+     },
+     "hint": "Say you have a sore throat and a temperature.",
+     "keys": [
+      [
+       "бол",
+       "горл",
+       "температур",
+       "каш",
+       "насморк"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "У меня́ боли́т го́рло и температу́ра.",
+       "en": "I have a sore throat and a temperature."
+      },
+      {
+       "ru": "У меня́ си́льный ка́шель.",
+       "en": "I have a bad cough."
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "Поня́тно. И давно́ э́то у вас?",
+      "en": "I see. And how long have you had it?"
+     },
+     "hint": "Say how long.",
+     "keys": [
+      [
+       "дн",
+       "недел",
+       "вчера",
+       "позавчера"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "Уже́ три дня.",
+       "en": "Three days now."
+      },
+      {
+       "ru": "Со вчера́шнего дня.",
+       "en": "Since yesterday."
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "Кака́я у вас температу́ра?",
+      "en": "What's your temperature?"
+     },
+     "hint": "Give a number.",
+     "keys": [
+      [
+       "тридцать",
+       "38",
+       "37",
+       "39",
+       "градус"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "Три́дцать во́семь.",
+       "en": "Thirty-eight."
+      },
+      {
+       "ru": "О́коло тридцати́ восьми́ гра́дусов.",
+       "en": "About thirty-eight degrees."
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "Э́то просту́да. Вот реце́пт. Пе́йте мно́го тёплого и отдыха́йте.",
+      "en": "It's a cold. Here's a prescription. Drink lots of warm drinks and rest."
+     },
+     "hint": "Ask how often to take the medicine.",
+     "keys": [
+      [
+       "как",
+       "сколько"
+      ],
+      [
+       "принимать",
+       "пить",
+       "раз"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "Как ча́сто принима́ть лека́рство?",
+       "en": "How often should I take the medicine?"
+      },
+      {
+       "ru": "Ско́лько раз в день его́ пить?",
+       "en": "How many times a day should I take it?"
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "Три ра́за в день по́сле еды́. Е́сли не ста́нет лу́чше, приходи́те в пя́тницу.",
+      "en": "Three times a day after meals. If you're not better, come back on Friday."
+     },
+     "hint": "Thank the doctor.",
+     "keys": [
+      [
+       "спасибо"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "Спаси́бо, до́ктор. До свида́ния.",
+       "en": "Thank you, doctor. Goodbye."
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "Выздора́вливайте!",
+      "en": "Get well soon!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "t08",
+   "level": "B1",
+   "title": "Returning a faulty purchase",
+   "role": "Марина, a shop assistant",
+   "goal": "Return a kettle that stopped working and ask for a refund or exchange.",
+   "turns": [
+    {
+     "bot": {
+      "ru": "Здра́вствуйте! Чем могу́ помо́чь?",
+      "en": "Hello! How can I help?"
+     },
+     "hint": "Say you bought this kettle a week ago.",
+     "keys": [
+      [
+       "купил",
+       "покупал"
+      ],
+      [
+       "чайник",
+       "это"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "Я купи́л э́тот ча́йник неде́лю наза́д.",
+       "en": "I bought this kettle a week ago."
+      },
+      {
+       "ru": "Неде́лю наза́д я купи́ла у вас э́тот ча́йник.",
+       "en": "A week ago I bought this kettle from you."
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "Так. А в чём пробле́ма?",
+      "en": "Right. And what's the problem?"
+     },
+     "hint": "Say it stopped working.",
+     "keys": [
+      [
+       "работ",
+       "сломал",
+       "включ"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "Он переста́л рабо́тать.",
+       "en": "It stopped working."
+      },
+      {
+       "ru": "Он не включа́ется.",
+       "en": "It won't switch on."
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "Поня́тно. У вас есть чек?",
+      "en": "I see. Do you have the receipt?"
+     },
+     "hint": "Say yes, here it is.",
+     "keys": [
+      [
+       "вот",
+       "да",
+       "есть"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "Да, вот чек.",
+       "en": "Yes, here's the receipt."
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "Хорошо́. Хоти́те поменя́ть на друго́й и́ли верну́ть де́ньги?",
+      "en": "Fine. Would you like to exchange it or get a refund?"
+     },
+     "hint": "Choose.",
+     "keys": [
+      [
+       "поменя",
+       "обменя",
+       "верну",
+       "деньг",
+       "друг"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "Я бы хоте́л верну́ть де́ньги.",
+       "en": "I'd like a refund."
+      },
+      {
+       "ru": "Лу́чше поменя́ть на друго́й.",
+       "en": "I'd rather exchange it."
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "Без пробле́м. Подожди́те мину́тку, пожа́луйста.",
+      "en": "No problem. Wait a moment, please."
+     }
+    }
+   ]
+  },
+  {
+   "id": "t09",
+   "level": "B1",
+   "title": "Talking about your city",
+   "role": "Ира, a new colleague from Kazan",
+   "goal": "Describe where you live, what you like and what's not so good.",
+   "turns": [
+    {
+     "bot": {
+      "ru": "Слу́шай, а где ты живёшь?",
+      "en": "Listen, where do you live?"
+     },
+     "hint": "Say where you live.",
+     "keys": [
+      [
+       "жив",
+       "живу"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "Я живу́ в Си́днее, в райо́не Са́ммер Хилл.",
+       "en": "I live in Sydney, in Summer Hill."
+      },
+      {
+       "ru": "Я живу́ в {place}.",
+       "en": "I live in {place}."
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "А како́й э́то го́род? Большо́й?",
+      "en": "What kind of city is it? Big?"
+     },
+     "hint": "Describe it.",
+     "keys": [
+      [
+       "больш",
+       "маленьк",
+       "красив",
+       "шумн",
+       "тих",
+       "зелен",
+       "зелен"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "О́чень большо́й и краси́вый, там мно́го па́рков.",
+       "en": "Very big and beautiful, with lots of parks."
+      },
+      {
+       "ru": "Небольшо́й, но о́чень зелёный.",
+       "en": "Not big, but very green."
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "Что тебе́ там бо́льше всего́ нра́вится?",
+      "en": "What do you like most there?"
+     },
+     "hint": "Say what you like.",
+     "keys": [
+      [
+       "нрав",
+       "люб",
+       "пляж",
+       "мор",
+       "кафе",
+       "парк",
+       "погод"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "Мне нра́вится, что ря́дом мо́ре.",
+       "en": "I like that the sea is close."
+      },
+      {
+       "ru": "Мне нра́вится пого́да и пля́жи.",
+       "en": "I like the weather and the beaches."
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "А что тебе́ не нра́вится?",
+      "en": "And what don't you like?"
+     },
+     "hint": "Name something you don't like.",
+     "keys": [
+      [
+       "не",
+       "дорог",
+       "пробк",
+       "шум",
+       "плох"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "Там всё о́чень до́рого.",
+       "en": "Everything is very expensive there."
+      },
+      {
+       "ru": "Мне не нра́вятся про́бки.",
+       "en": "I don't like the traffic jams."
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "Понима́ю. У нас в Каза́ни то же са́мое!",
+      "en": "I understand. Same here in Kazan!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "t10",
+   "level": "B2",
+   "title": "A job interview",
+   "role": "Ольга Сергеевна, HR manager",
+   "goal": "Talk about your experience, a strength and why you want the job.",
+   "turns": [
+    {
+     "bot": {
+      "ru": "До́брый день! Расскажи́те, пожа́луйста, немно́го о себе́.",
+      "en": "Good afternoon! Please tell me a little about yourself."
+     },
+     "hint": "Describe your current job and experience.",
+     "keys": [
+      [
+       "работа",
+       "опыт",
+       "лет",
+       "год"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "Я рабо́таю администра́тором в больни́це уже́ не́сколько лет.",
+       "en": "I've worked as an administrator in a hospital for several years."
+      },
+      {
+       "ru": "У меня́ большо́й о́пыт рабо́ты с людьми́.",
+       "en": "I have a lot of experience working with people."
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "Интере́сно. Каки́е у вас си́льные сто́роны?",
+      "en": "Interesting. What are your strengths?"
+     },
+     "hint": "Name a strength.",
+     "keys": [
+      [
+       "умею",
+       "умен",
+       "организ",
+       "ответствен",
+       "внимат",
+       "быстро",
+       "команд"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "Я хорошо́ организу́ю рабо́ту и уме́ю реша́ть пробле́мы.",
+       "en": "I organise work well and can solve problems."
+      },
+      {
+       "ru": "Я внима́тельный и отве́тственный.",
+       "en": "I'm careful and responsible."
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "Мо́жете привести́ приме́р?",
+      "en": "Can you give an example?"
+     },
+     "hint": "Give a short example.",
+     "keys": [
+      [
+       "однажды",
+       "когда",
+       "например",
+       "недавно"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "Наприме́р, я со́здал но́вую систе́му учёта, и рабо́та ста́ла быстре́е.",
+       "en": "For example, I set up a new record-keeping system and the work got faster."
+      },
+      {
+       "ru": "Неда́вно я помо́г колле́гам реши́ть сло́жную пробле́му с расписа́нием.",
+       "en": "Recently I helped colleagues solve a difficult scheduling problem."
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "А почему́ вы хоти́те рабо́тать и́менно у нас?",
+      "en": "And why do you want to work here in particular?"
+     },
+     "hint": "Explain why.",
+     "keys": [
+      [
+       "потому",
+       "интерес",
+       "хочу",
+       "развива",
+       "компани"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "Потому́ что ва́ша компа́ния мне интере́сна и я хочу́ развива́ться.",
+       "en": "Because your company interests me and I want to develop."
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "Хорошо́. У вас есть вопро́сы ко мне?",
+      "en": "Good. Do you have any questions for me?"
+     },
+     "hint": "Ask about the working hours.",
+     "keys": [
+      [
+       "график",
+       "час",
+       "расписан",
+       "работ"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "Како́й у вас гра́фик рабо́ты?",
+       "en": "What are your working hours?"
+      },
+      {
+       "ru": "Мо́жно узна́ть о гра́фике рабо́ты?",
+       "en": "Could I ask about the working hours?"
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "С девяти́ до шести́, пятидне́вка. Спаси́бо, мы вам позвони́м.",
+      "en": "Nine to six, five days a week. Thank you, we'll call you."
+     }
+    }
+   ]
+  },
+  {
+   "id": "t11",
+   "level": "B2",
+   "title": "Complaining to a landlord",
+   "role": "Виктор Петрович, your landlord",
+   "goal": "The heating has been broken for a week: politely insist on a repair date.",
+   "turns": [
+    {
+     "bot": {
+      "ru": "Алло́, слу́шаю вас.",
+      "en": "Hello, I'm listening."
+     },
+     "hint": "Say the heating hasn't worked for a week.",
+     "keys": [
+      [
+       "отоплен",
+       "батаре"
+      ],
+      [
+       "недел",
+       "дн"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "У нас уже́ неде́лю не рабо́тает отопле́ние.",
+       "en": "Our heating hasn't worked for a week."
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "Да? Я не знал.",
+      "en": "Really? I didn't know."
+     },
+     "hint": "Say you already called on Monday.",
+     "keys": [
+      [
+       "звонил",
+       "звонила",
+       "говорил",
+       "писал"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "Я звони́л вам в понеде́льник.",
+       "en": "I called you on Monday."
+      },
+      {
+       "ru": "Я уже́ говори́л вам об э́том в понеде́льник.",
+       "en": "I already told you about it on Monday."
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "А, да, по́мню. Но ма́стер сейча́с о́чень за́нят.",
+      "en": "Ah yes, I remember. But the repairman is very busy now."
+     },
+     "hint": "Say politely it can't go on like this.",
+     "keys": [
+      [
+       "больше",
+       "так",
+       "холодно",
+       "невозможно"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "Так бо́льше продолжа́ться не мо́жет. В кварти́ре о́чень хо́лодно.",
+       "en": "This can't go on. It's very cold in the flat."
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "Понима́ю, понима́ю... Мо́жет быть, на сле́дующей неде́ле?",
+      "en": "I understand... Maybe next week?"
+     },
+     "hint": "Insist on a specific date, before the weekend.",
+     "keys": [
+      [
+       "дат",
+       "когда",
+       "до",
+       "завтра",
+       "пятниц"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "Дава́йте договори́мся о конкре́тной да́те. Лу́чше до пя́тницы.",
+       "en": "Let's agree a specific date. Before Friday would be better."
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "Хорошо́, ма́стер придёт в четве́рг у́тром.",
+      "en": "All right, the repairman will come on Thursday morning."
+     },
+     "hint": "Confirm and thank him.",
+     "keys": [
+      [
+       "спасибо",
+       "хорошо",
+       "договорились"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "Договори́лись. Спаси́бо, бу́ду ждать.",
+       "en": "Agreed. Thank you, I'll be expecting him."
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "До свида́ния!",
+      "en": "Goodbye!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "t12",
+   "level": "B2",
+   "title": "Discussing a film",
+   "role": "Дима, a friend",
+   "goal": "Give your opinion of a film, disagree with Dima and give reasons.",
+   "turns": [
+    {
+     "bot": {
+      "ru": "Ну что, как тебе́ фильм?",
+      "en": "So, how did you like the film?"
+     },
+     "hint": "Give your overall opinion.",
+     "keys": [
+      [
+       "понрав",
+       "нрав",
+       "отлич",
+       "скучн",
+       "интерес",
+       "хорош",
+       "плох"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "Мне о́чень понра́вилось, осо́бенно му́зыка.",
+       "en": "I really liked it, especially the music."
+      },
+      {
+       "ru": "Че́стно говоря́, мне бы́ло ску́чно.",
+       "en": "To be honest, I was bored."
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "А по-мо́ему, концо́вка сла́бая. Ты согла́сен?",
+      "en": "I think the ending is weak. Do you agree?"
+     },
+     "hint": "Disagree.",
+     "keys": [
+      [
+       "не"
+      ],
+      [
+       "соглас"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "Я с тобо́й не согла́сен.",
+       "en": "I don't agree with you."
+      },
+      {
+       "ru": "Нет, не согла́сен. По-мо́ему, концо́вка си́льная.",
+       "en": "No, I don't agree. I think the ending is strong."
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "Почему́?",
+      "en": "Why?"
+     },
+     "hint": "Give a reason.",
+     "keys": [
+      [
+       "потому",
+       "ведь",
+       "так как",
+       "неожидан",
+       "логич",
+       "актер",
+       "актер"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "Потому́ что она́ неожи́данная, но логи́чная.",
+       "en": "Because it's unexpected but logical."
+      },
+      {
+       "ru": "Актёры сыгра́ли блестя́ще.",
+       "en": "The actors were brilliant."
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "Мо́жет быть. А что тебе́ не понра́вилось?",
+      "en": "Maybe. And what didn't you like?"
+     },
+     "hint": "Name one weak point.",
+     "keys": [
+      [
+       "не",
+       "длинн",
+       "медлен",
+       "скучн",
+       "слаб",
+       "непонят"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "Пе́рвая полови́на сли́шком дли́нная.",
+       "en": "The first half is too long."
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "Да, тут я с тобо́й согла́сен!",
+      "en": "Yes, I agree with you there!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "t13",
+   "level": "C1",
+   "title": "Debating remote work",
+   "role": "Анна, a team lead",
+   "goal": "Argue for flexible remote work, answer an objection and propose a compromise.",
+   "turns": [
+    {
+     "bot": {
+      "ru": "Я счита́ю, что всем пора́ верну́ться в о́фис. Удалёнка себя́ не оправда́ла.",
+      "en": "I think it's time everyone came back to the office. Remote work hasn't justified itself."
+     },
+     "hint": "Disagree politely, with a reason.",
+     "keys": [
+      [
+       "соглас",
+       "позволь",
+       "не уверен",
+       "сомнева"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "Позво́ль с тобо́й не согласи́ться: мно́гие до́ма рабо́тают эффекти́внее.",
+       "en": "Allow me to disagree: many people work more efficiently at home."
+      },
+      {
+       "ru": "Я не уве́рен. Иссле́дования пока́зывают, что производи́тельность не па́дает.",
+       "en": "I'm not sure. Research shows productivity doesn't fall."
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "Но кома́нда теря́ет связь. Лю́ди почти́ не обща́ются.",
+      "en": "But the team loses its connection. People hardly talk to each other."
+     },
+     "hint": "Acknowledge the point.",
+     "keys": [
+      [
+       "прав",
+       "соглас",
+       "понима",
+       "отчасти"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "Тут ты отча́сти права́. Живо́го обще́ния действи́тельно не хвата́ет.",
+       "en": "You're partly right there. There really isn't enough face-to-face contact."
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "Вот и́менно. И но́вых сотру́дников сло́жно обуча́ть.",
+      "en": "Exactly. And new staff are hard to train."
+     },
+     "hint": "Answer the objection.",
+     "keys": [
+      [
+       "можно",
+       "наставник",
+       "встреч",
+       "онлайн",
+       "первы"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "Э́то мо́жно реши́ть: в пе́рвые ме́сяцы новички́ мо́гут рабо́тать в о́фисе.",
+       "en": "That can be solved: in their first months newcomers can work in the office."
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "Хм. И что ты предлага́ешь?",
+      "en": "Hmm. So what do you suggest?"
+     },
+     "hint": "Propose a compromise.",
+     "keys": [
+      [
+       "компромисс",
+       "дн",
+       "гибрид",
+       "два",
+       "три"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "Дава́й найдём компроми́сс: два дня в о́фисе, три дня из до́ма.",
+       "en": "Let's find a compromise: two days in the office, three at home."
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "Ну что ж, звучи́т разу́мно. Обсу́дим на собра́нии.",
+      "en": "Well, that sounds reasonable. Let's discuss it at the meeting."
+     }
+    }
+   ]
+  },
+  {
+   "id": "t14",
+   "level": "C1",
+   "title": "A radio interview about the 1990s",
+   "role": "Ведущий, a radio host",
+   "goal": "Explain how life changed after 1991, with an example, and weigh hopes against hardships.",
+   "turns": [
+    {
+     "bot": {
+      "ru": "До́брый ве́чер! Как, по-ва́шему, измени́лась жизнь люде́й по́сле девяно́сто пе́рвого го́да?",
+      "en": "Good evening! How, in your view, did people's lives change after 1991?"
+     },
+     "hint": "Start with a general statement.",
+     "keys": [
+      [
+       "прежде",
+       "изменил",
+       "все",
+       "все",
+       "свобод",
+       "перемен"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "Пре́жде всего́ ну́жно сказа́ть, что измени́лось почти́ всё.",
+       "en": "First of all it should be said that almost everything changed."
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "Наприме́р?",
+      "en": "For example?"
+     },
+     "hint": "Give a concrete example.",
+     "keys": [
+      [
+       "например",
+       "цены",
+       "работ",
+       "магазин",
+       "ваучер",
+       "границ"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "Наприме́р, по́сле о́тпуска цен в январе́ девяно́сто второ́го мно́гие потеря́ли сбереже́ния.",
+       "en": "For example, after prices were freed in January 1992, many people lost their savings."
+      },
+      {
+       "ru": "Появи́лась возмо́жность свобо́дно е́здить за грани́цу.",
+       "en": "It became possible to travel abroad freely."
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "То есть э́то бы́ло тяжёлое вре́мя?",
+      "en": "So it was a hard time?"
+     },
+     "hint": "Say it was both: hopes and hardships.",
+     "keys": [
+      [
+       "вместе",
+       "одновременно",
+       "с одной",
+       "но",
+       "однако",
+       "надежд"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "С одно́й стороны́, э́то бы́ло вре́мя наде́жд, с друго́й — огро́мных тру́дностей.",
+       "en": "On the one hand it was a time of hope, on the other, of huge hardship."
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "А как вы оце́ниваете э́то вре́мя сего́дня?",
+      "en": "And how do you assess that time today?"
+     },
+     "hint": "Give a balanced conclusion.",
+     "keys": [
+      [
+       "трудно",
+       "однозначн",
+       "сложн",
+       "зависит"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "Тру́дно дать однозна́чный отве́т: мно́гое зави́сит от того́, кого́ спроси́ть.",
+       "en": "It's hard to give a clear-cut answer: a lot depends on whom you ask."
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "Спаси́бо, э́то был о́чень интере́сный разгово́р.",
+      "en": "Thank you, it was a very interesting conversation."
+     }
+    }
+   ]
+  },
+  {
+   "id": "t15",
+   "level": "C1",
+   "title": "Defending a classic novel",
+   "role": "Лев, a book club member",
+   "goal": "Defend a classic against \"it's overrated\", with an example, and concede one point.",
+   "turns": [
+    {
+     "bot": {
+      "ru": "Че́стно говоря́, «Война́ и мир» — э́то ску́чно и сли́шком дли́нно. Её переоце́нивают.",
+      "en": "To be honest, War and Peace is boring and far too long. It's overrated."
+     },
+     "hint": "Respond to the criticism.",
+     "keys": [
+      [
+       "понима",
+       "но",
+       "соглас",
+       "переоцен"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "Я понима́ю, почему́ так мо́жет показа́ться, но я с э́тим не согла́сен.",
+       "en": "I understand why it might seem so, but I don't agree."
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "Хорошо́, а что в ней тако́го осо́бенного?",
+      "en": "All right, what's so special about it?"
+     },
+     "hint": "Give an example from the book.",
+     "keys": [
+      [
+       "возьм",
+       "например",
+       "наташ",
+       "пьер",
+       "болконск",
+       "сцен",
+       "бородин"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "Возьмём, к приме́ру, сце́ну Бороди́нского сраже́ния глаза́ми Пье́ра.",
+       "en": "Take, for example, the Battle of Borodino seen through Pierre's eyes."
+      },
+      {
+       "ru": "Наприме́р, то, как меня́ется Ната́ша на протяже́нии рома́на.",
+       "en": "For example, the way Natasha changes over the course of the novel."
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "Ла́дно. Но филосо́фские гла́вы об исто́рии невозмо́жно чита́ть!",
+      "en": "Fine. But the philosophical chapters on history are unreadable!"
+     },
+     "hint": "Concede that point.",
+     "keys": [
+      [
+       "отчасти",
+       "соглас",
+       "прав",
+       "согласен",
+       "допуска"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "Тут я с тобо́й отча́сти согла́сен: они́ действи́тельно тяжелова́ты.",
+       "en": "I partly agree with you there: they really are rather heavy."
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "Вот ви́дишь. Так в чём же тогда́ це́нность рома́на?",
+      "en": "You see. So where does the novel's value lie?"
+     },
+     "hint": "Sum up your view.",
+     "keys": [
+      [
+       "в том",
+       "ценност",
+       "заключа",
+       "главное"
+      ]
+     ],
+     "say": [
+      {
+       "ru": "Це́нность рома́на в том, что он пока́зывает жизнь целико́м, а не отде́льные эпизо́ды.",
+       "en": "The novel's value is that it shows life as a whole, not separate episodes."
+      }
+     ]
+    },
+    {
+     "bot": {
+      "ru": "Убеди́л. Пожа́луй, перечита́ю.",
+      "en": "You've convinced me. I might reread it."
+     }
+    }
+   ]
+  }
+ ]
+}

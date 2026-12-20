@@ -260,7 +260,26 @@
     return P.weekday;
   }
 
-  root.RUCore = { stripStress, norm, words, isCorrect, diffWords, dayNumber, newCard, review, preview, buildQueue,
+
+  // ---- Scripted tutor: does a learner's reply fit the step? ----
+  // turn.keys: groups of stems; every group needs one stem that starts a word (or, if it has a space, appears as a phrase).
+  // turn.say: model answers; {name} {place} {any} stand for any words. Returns {ok, best, cov}: best = closest model, cov = share of its words used.
+  function tutorMatch(text, turn) {
+    const t = norm(text || '');
+    const ws = t ? t.split(' ') : [];
+    const has = k => k === '{any}' ? ws.length > 0 : (k.includes(' ') ? (' ' + t + ' ').includes(' ' + k + ' ') || t.includes(k) : ws.some(w => w.startsWith(k)));
+    const keysOk = ws.length > 0 && (turn.keys || []).every(g => g.some(has));
+    let best = 0, cov = 0;
+    (turn.say || []).forEach((m, i) => {
+      const mw = norm(m.ru.replace(/\{(name|place|any)\}/g, ' ')).split(' ').filter(Boolean);
+      if (!mw.length) return;
+      const hit = mw.filter(x => ws.some(w => w.slice(0, 4) === x.slice(0, 4))).length / mw.length;
+      if (hit > cov) { cov = hit; best = i; }
+    });
+    return { ok: keysOk, best, cov: Math.round(cov * 100) / 100 };
+  }
+
+  root.RUCore = { tutorMatch, stripStress, norm, words, isCorrect, diffWords, dayNumber, newCard, review, preview, buildQueue,
                   fsrsNewCard, fsrsMigrate, fsrsReview, fsrsPreview, fsrsInterval, retrievability, buildMixedReview, itemGroup,
                   FSRS_W, FSRS_RETENTION, FSRS_MAX_IVL,
                   JCUKEN, PHONETIC_KEYS, codeLabel, letterForCode, codeForLetter, planFor };
