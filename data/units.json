@@ -8394,6 +8394,83 @@
       "Мы перешли́ че́рез у́лицу."
      ],
      "ru": "Мы перешли́ у́лицу."
+    },
+    {
+     "type": "fill",
+     "ru": "Он ___ из ко́мнаты.",
+     "hint": "вы́йти (past)",
+     "answer": [
+      "вы́шел"
+     ],
+     "en": "He went out of the room."
+    },
+    {
+     "type": "fill",
+     "ru": "Когда́ вы ___ в Москву́?",
+     "hint": "прие́хать",
+     "answer": [
+      "прие́дете"
+     ],
+     "en": "When will you arrive in Moscow?"
+    },
+    {
+     "type": "fill",
+     "ru": "Мы ___ мост.",
+     "hint": "перейти́ (past)",
+     "answer": [
+      "перешли́"
+     ],
+     "en": "We crossed the bridge."
+    },
+    {
+     "type": "fill",
+     "ru": "Она́ ___ в магази́н на мину́ту.",
+     "hint": "зайти́ (past)",
+     "answer": [
+      "зашла́"
+     ],
+     "en": "She popped into the shop for a minute."
+    },
+    {
+     "type": "choose",
+     "ru": "По́езд ___ в де́сять.",
+     "options": [
+      "пришёл",
+      "прие́хал",
+      "пришло́"
+     ],
+     "answer": "пришёл",
+     "en": "The train arrived at ten."
+    },
+    {
+     "type": "choose",
+     "ru": "Он ___ от нас в про́шлом году́.",
+     "options": [
+      "ушёл",
+      "ушла́",
+      "ушли́"
+     ],
+     "answer": "ушёл",
+     "en": "He left us last year."
+    },
+    {
+     "type": "choose",
+     "ru": "Мы ___ из кино́ и пошли́ в кафе́.",
+     "options": [
+      "вы́шли",
+      "вошли́",
+      "пришли́"
+     ],
+     "answer": "вы́шли",
+     "en": "We came out of the cinema and went to a café."
+    },
+    {
+     "type": "translate",
+     "ru": "Когда́ ты придёшь?",
+     "answer": [
+      "Когда́ ты придёшь?"
+     ],
+     "en": "When will you come? (ты)"
     }
    ]
   },
@@ -8701,6 +8778,83 @@
       "В больши́х города́х."
      ],
      "ru": "В больши́х города́х."
+    },
+    {
+     "type": "fill",
+     "ru": "Мы встре́тились с ___.",
+     "hint": "друзья́",
+     "answer": [
+      "друзья́ми"
+     ],
+     "en": "We met up with friends."
+    },
+    {
+     "type": "fill",
+     "ru": "Я пишу́ пи́сьма ___.",
+     "hint": "ба́бушки",
+     "answer": [
+      "ба́бушкам"
+     ],
+     "en": "I'm writing letters to my grandmothers."
+    },
+    {
+     "type": "fill",
+     "ru": "Они́ живу́т в ___.",
+     "hint": "дере́вни",
+     "answer": [
+      "деревня́х"
+     ],
+     "en": "They live in villages."
+    },
+    {
+     "type": "fill",
+     "ru": "Мы ду́маем о ___.",
+     "hint": "де́ти",
+     "answer": [
+      "де́тях"
+     ],
+     "en": "We're thinking about the children."
+    },
+    {
+     "type": "choose",
+     "ru": "Я дал кни́ги ___.",
+     "options": [
+      "студе́нты",
+      "студе́нтам",
+      "студе́нтами"
+     ],
+     "answer": "студе́нтам",
+     "en": "I gave the books to the students."
+    },
+    {
+     "type": "choose",
+     "ru": "С ___ ты разгова́ривал?",
+     "options": [
+      "кто",
+      "кем",
+      "кому́"
+     ],
+     "answer": "кем",
+     "en": "Who were you talking to?"
+    },
+    {
+     "type": "choose",
+     "ru": "___ вы звони́те?",
+     "options": [
+      "Кто",
+      "Кого́",
+      "Кому́"
+     ],
+     "answer": "Кому́",
+     "en": "Who are you phoning?"
+    },
+    {
+     "type": "translate",
+     "ru": "Я люблю́ гуля́ть по ста́рым у́лицам.",
+     "answer": [
+      "Я люблю́ гуля́ть по ста́рым у́лицам."
+     ],
+     "en": "I love walking along old streets."
     }
    ]
   },
@@ -9024,6 +9178,82 @@
       "Не ну́жно ждать."
      ],
      "ru": "Не на́до ждать."
+    },
+    {
+     "type": "fill",
+     "ru": "Не ___ свет! Я чита́ю.",
+     "hint": "выключа́ть / вы́ключить",
+     "answer": [
+      "выключа́й",
+      "выключа́йте"
+     ],
+     "en": "Don't turn the light off! I'm reading."
+    },
+    {
+     "type": "fill",
+     "ru": "Смотри́, не ___ ключи́!",
+     "hint": "забыва́ть / забы́ть",
+     "answer": [
+      "забу́дь"
+     ],
+     "en": "Mind you don't forget the keys!"
+    },
+    {
+     "type": "fill",
+     "ru": "Я зако́нчил ___ отчёт.",
+     "hint": "писа́ть / написа́ть",
+     "answer": [
+      "писа́ть"
+     ],
+     "en": "I finished writing the report."
+    },
+    {
+     "type": "fill",
+     "ru": "Ему́ не удало́сь ___ рабо́ту.",
+     "hint": "находи́ть / найти́",
+     "answer": [
+      "найти́"
+     ],
+     "en": "He didn't manage to find a job."
+    },
+    {
+     "type": "choose",
+     "ru": "Не на́до ___: я уже́ купи́л.",
+     "options": [
+      "покупа́ть",
+      "купи́ть"
+     ],
+     "answer": "покупа́ть",
+     "en": "No need to buy any: I've already bought some."
+    },
+    {
+     "type": "choose",
+     "ru": "Не ___, пожа́луйста, мне ску́чно одному́.",
+     "options": [
+      "уходи́",
+      "уйди́"
+     ],
+     "answer": "уходи́",
+     "en": "Please don't go, I'm bored on my own."
+    },
+    {
+     "type": "choose",
+     "ru": "Пора́ ___ домо́й.",
+     "options": [
+      "е́хать",
+      "пое́хать"
+     ],
+     "answer": "е́хать",
+     "en": "It's time to go home."
+    },
+    {
+     "type": "translate",
+     "ru": "Не опа́здывай!",
+     "answer": [
+      "Не опа́здывай!",
+      "Не опа́здывайте!"
+     ],
+     "en": "Don't be late!"
     }
    ]
   },
@@ -9388,6 +9618,80 @@
       "Вы во́дите маши́ну?"
      ],
      "ru": "Вы во́дите маши́ну?"
+    },
+    {
+     "type": "fill",
+     "ru": "Куда́ ты ___?",
+     "hint": "бежа́ть",
+     "answer": [
+      "бежи́шь"
+     ],
+     "en": "Where are you running to?"
+    },
+    {
+     "type": "fill",
+     "ru": "Пти́цы ___ на юг.",
+     "hint": "лете́ть",
+     "answer": [
+      "летя́т"
+     ],
+     "en": "The birds are flying south."
+    },
+    {
+     "type": "fill",
+     "ru": "Он ка́ждый день ___ соба́ку в парк.",
+     "hint": "води́ть",
+     "answer": [
+      "во́дит"
+     ],
+     "en": "He takes the dog to the park every day."
+    },
+    {
+     "type": "fill",
+     "ru": "Мы ___ в бассе́йне по суббо́там.",
+     "hint": "пла́вать",
+     "answer": [
+      "пла́ваем"
+     ],
+     "en": "We swim in the pool on Saturdays."
+    },
+    {
+     "type": "choose",
+     "ru": "Смотри́, по реке́ ___ кора́бль.",
+     "options": [
+      "плывёт",
+      "пла́вает"
+     ],
+     "answer": "плывёт",
+     "en": "Look, a ship is sailing down the river."
+    },
+    {
+     "type": "choose",
+     "ru": "Я всегда́ ___ с собо́й зонт.",
+     "options": [
+      "несу́",
+      "ношу́"
+     ],
+     "answer": "ношу́",
+     "en": "I always carry an umbrella with me."
+    },
+    {
+     "type": "choose",
+     "ru": "Вчера́ я ___ в магази́н.",
+     "options": [
+      "шёл",
+      "ходи́л"
+     ],
+     "answer": "ходи́л",
+     "en": "Yesterday I went to the shop (and came back)."
+    },
+    {
+     "type": "translate",
+     "ru": "Куда́ ты лети́шь?",
+     "answer": [
+      "Куда́ ты лети́шь?"
+     ],
+     "en": "Where are you flying to? (ты)"
     }
    ]
   },
@@ -9732,6 +10036,84 @@
       "Я рад тебя́ ви́деть!"
      ],
      "ru": "Рад вас ви́деть!"
+    },
+    {
+     "type": "fill",
+     "ru": "Я ___ тебе́ за по́мощь.",
+     "hint": "благода́рный",
+     "answer": [
+      "благода́рен",
+      "благода́рна"
+     ],
+     "en": "I'm grateful for your help."
+    },
+    {
+     "type": "fill",
+     "ru": "Он ___ на отца́.",
+     "hint": "похо́жий",
+     "answer": [
+      "похо́ж"
+     ],
+     "en": "He looks like his father."
+    },
+    {
+     "type": "fill",
+     "ru": "Мы ___ с ва́ми.",
+     "hint": "согла́сный",
+     "answer": [
+      "согла́сны"
+     ],
+     "en": "We agree with you."
+    },
+    {
+     "type": "fill",
+     "ru": "Она́ ___ результа́том.",
+     "hint": "дово́льный",
+     "answer": [
+      "дово́льна"
+     ],
+     "en": "She is pleased with the result."
+    },
+    {
+     "type": "choose",
+     "ru": "Э́та ку́ртка мне ___.",
+     "options": [
+      "вели́к",
+      "велика́",
+      "велико́"
+     ],
+     "answer": "велика́",
+     "en": "This jacket is too big for me."
+    },
+    {
+     "type": "choose",
+     "ru": "Мы ___ к уро́ку.",
+     "options": [
+      "гото́в",
+      "гото́ва",
+      "гото́вы"
+     ],
+     "answer": "гото́вы",
+     "en": "We're ready for the lesson."
+    },
+    {
+     "type": "choose",
+     "ru": "Ты ___?",
+     "options": [
+      "уве́рен",
+      "уве́ренный",
+      "уве́ренно"
+     ],
+     "answer": "уве́рен",
+     "en": "Are you sure? (to a man)"
+    },
+    {
+     "type": "translate",
+     "ru": "Она́ больна́.",
+     "answer": [
+      "Она́ больна́."
+     ],
+     "en": "She is ill."
     }
    ]
   },
@@ -10075,6 +10457,86 @@
       "Намно́го лу́чше!"
      ],
      "ru": "Гора́здо лу́чше!"
+    },
+    {
+     "type": "fill",
+     "ru": "Москва́ ___ Петербу́рга.",
+     "hint": "большо́й",
+     "answer": [
+      "бо́льше"
+     ],
+     "en": "Moscow is bigger than St Petersburg."
+    },
+    {
+     "type": "fill",
+     "ru": "Говори́те ___, пожа́луйста.",
+     "hint": "гро́мкий",
+     "answer": [
+      "гро́мче"
+     ],
+     "en": "Please speak louder."
+    },
+    {
+     "type": "fill",
+     "ru": "Э́то ___ день в мое́й жи́зни.",
+     "hint": "the best",
+     "answer": [
+      "лу́чший",
+      "са́мый лу́чший",
+      "са́мый хоро́ший"
+     ],
+     "en": "This is the best day of my life."
+    },
+    {
+     "type": "fill",
+     "ru": "Сестра́ ___ бра́та на два го́да.",
+     "hint": "молодо́й",
+     "answer": [
+      "мла́дше",
+      "моло́же"
+     ],
+     "en": "The sister is two years younger than the brother."
+    },
+    {
+     "type": "choose",
+     "ru": "Он бе́гает ___ всех.",
+     "options": [
+      "быстре́е",
+      "бы́стрый",
+      "бы́стро"
+     ],
+     "answer": "быстре́е",
+     "en": "He runs faster than everyone."
+    },
+    {
+     "type": "choose",
+     "ru": "Э́то ___ высо́кое зда́ние в го́роде.",
+     "options": [
+      "са́мое",
+      "бо́лее",
+      "о́чень"
+     ],
+     "answer": "са́мое",
+     "en": "This is the tallest building in the city."
+    },
+    {
+     "type": "choose",
+     "ru": "Ста́ло ___ холодне́е.",
+     "options": [
+      "ещё",
+      "бо́лее",
+      "са́мый"
+     ],
+     "answer": "ещё",
+     "en": "It got even colder."
+    },
+    {
+     "type": "translate",
+     "ru": "Чем бо́льше, тем лу́чше.",
+     "answer": [
+      "Чем бо́льше, тем лу́чше."
+     ],
+     "en": "The more, the better."
     }
    ]
   },
@@ -10405,6 +10867,83 @@
       "По понеде́льникам я рабо́таю до́ма."
      ],
      "ru": "По понеде́льникам я рабо́таю до́ма."
+    },
+    {
+     "type": "fill",
+     "ru": "Я позвоню́ тебе́ че́рез ___.",
+     "hint": "неде́ля",
+     "answer": [
+      "неде́лю"
+     ],
+     "en": "I'll ring you in a week."
+    },
+    {
+     "type": "fill",
+     "ru": "Мы бы́ли там в про́шлом ___.",
+     "hint": "год",
+     "answer": [
+      "году́"
+     ],
+     "en": "We were there last year."
+    },
+    {
+     "type": "fill",
+     "ru": "Он прие́хал два дня ___.",
+     "hint": "ago",
+     "answer": [
+      "наза́д"
+     ],
+     "en": "He arrived two days ago."
+    },
+    {
+     "type": "fill",
+     "ru": "Магази́н закры́т с ча́су до ___.",
+     "hint": "два",
+     "answer": [
+      "двух"
+     ],
+     "en": "The shop is closed from one till two."
+    },
+    {
+     "type": "choose",
+     "ru": "Я рабо́таю ___ утра́ до ве́чера.",
+     "options": [
+      "с",
+      "в",
+      "на"
+     ],
+     "answer": "с",
+     "en": "I work from morning till evening."
+    },
+    {
+     "type": "choose",
+     "ru": "Мы пое́дем туда́ ___ неде́лю.",
+     "options": [
+      "на",
+      "за",
+      "че́рез"
+     ],
+     "answer": "на",
+     "en": "We're going there for a week."
+    },
+    {
+     "type": "choose",
+     "ru": "Они́ познако́мились ___ 2015 году́.",
+     "options": [
+      "в",
+      "на",
+      "с"
+     ],
+     "answer": "в",
+     "en": "They met in 2015."
+    },
+    {
+     "type": "translate",
+     "ru": "Я жду тебя́ уже́ час.",
+     "answer": [
+      "Я жду тебя́ уже́ час."
+     ],
+     "en": "I've been waiting for you for an hour. (ты)"
     }
    ]
   },
@@ -10704,6 +11243,83 @@
       "Пошли́ куда́-нибудь."
      ],
      "ru": "Пойдём куда́-нибудь."
+    },
+    {
+     "type": "fill",
+     "ru": "___ звони́л?",
+     "hint": "anyone",
+     "answer": [
+      "Кто-нибудь"
+     ],
+     "en": "Did anyone ring?"
+    },
+    {
+     "type": "fill",
+     "ru": "Я ___ не ви́дел.",
+     "hint": "no one",
+     "answer": [
+      "никого́"
+     ],
+     "en": "I didn't see anyone."
+    },
+    {
+     "type": "fill",
+     "ru": "Он ___ не е́здил.",
+     "hint": "nowhere",
+     "answer": [
+      "никуда́"
+     ],
+     "en": "He didn't go anywhere."
+    },
+    {
+     "type": "fill",
+     "ru": "Мне ___ спать.",
+     "hint": "nowhere (to)",
+     "answer": [
+      "не́где"
+     ],
+     "en": "I've got nowhere to sleep."
+    },
+    {
+     "type": "choose",
+     "ru": "Я ___ слы́шал э́ту пе́сню.",
+     "options": [
+      "где-то",
+      "где-нибудь",
+      "нигде́"
+     ],
+     "answer": "где-то",
+     "en": "I've heard this song somewhere."
+    },
+    {
+     "type": "choose",
+     "ru": "Позвони́ мне ___ ве́чером.",
+     "options": [
+      "как-то",
+      "когда́-нибудь",
+      "нибудь"
+     ],
+     "answer": "когда́-нибудь",
+     "en": "Ring me some evening."
+    },
+    {
+     "type": "choose",
+     "ru": "Он ___ не бои́тся.",
+     "options": [
+      "ничего́",
+      "не́чего",
+      "что-то"
+     ],
+     "answer": "ничего́",
+     "en": "He isn't afraid of anything."
+    },
+    {
+     "type": "translate",
+     "ru": "Я ничего́ не зна́ю.",
+     "answer": [
+      "Я ничего́ не зна́ю."
+     ],
+     "en": "I don't know anything."
     }
    ]
   },
@@ -11001,6 +11617,84 @@
       "Я зна́ю, чего́ ты хо́чешь."
      ],
      "ru": "Я зна́ю, что ты хо́чешь."
+    },
+    {
+     "type": "fill",
+     "ru": "Э́то де́вушка, ___ я тебе́ говори́л.",
+     "hint": "кото́рый (о + prep.)",
+     "answer": [
+      "о кото́рой"
+     ],
+     "en": "This is the girl I told you about."
+    },
+    {
+     "type": "fill",
+     "ru": "Го́род, в ___ мы живём, о́чень краси́вый.",
+     "hint": "кото́рый",
+     "answer": [
+      "кото́ром"
+     ],
+     "en": "The town we live in is very beautiful."
+    },
+    {
+     "type": "fill",
+     "ru": "Я зна́ю челове́ка, ___ э́то сде́лал.",
+     "hint": "кото́рый",
+     "answer": [
+      "кото́рый"
+     ],
+     "en": "I know the man who did it."
+    },
+    {
+     "type": "fill",
+     "ru": "Где фильм, ___ ты хоте́л посмотре́ть?",
+     "hint": "кото́рый",
+     "answer": [
+      "кото́рый"
+     ],
+     "en": "Where is the film you wanted to watch?"
+    },
+    {
+     "type": "choose",
+     "ru": "Э́то мой друг, ___ брат живёт в Москве́.",
+     "options": [
+      "чей",
+      "кото́рый",
+      "кото́рого"
+     ],
+     "answer": "чей",
+     "en": "This is my friend whose brother lives in Moscow."
+    },
+    {
+     "type": "choose",
+     "ru": "Все, ___ пришли́, получи́ли пода́рки.",
+     "options": [
+      "кто",
+      "что",
+      "кото́рые"
+     ],
+     "answer": "кто",
+     "en": "Everyone who came got a present."
+    },
+    {
+     "type": "choose",
+     "ru": "Я сде́лал всё, ___ ты проси́л.",
+     "options": [
+      "что",
+      "что́бы",
+      "кото́рый"
+     ],
+     "answer": "что",
+     "en": "I did everything you asked."
+    },
+    {
+     "type": "translate",
+     "ru": "Э́то дом, где я роди́лся.",
+     "answer": [
+      "Э́то дом, где я роди́лся.",
+      "Э́то дом, в кото́ром я роди́лся."
+     ],
+     "en": "This is the house where I was born. (I = male)"
     }
    ]
   },
@@ -11264,6 +11958,82 @@
       "Я изуча́ю ру́сский язы́к, что́бы чита́ть Толсто́го."
      ],
      "ru": "Я учу́ ру́сский, что́бы чита́ть Толсто́го."
+    },
+    {
+     "type": "fill",
+     "ru": "Я хочу́, что́бы вы ___ мне.",
+     "hint": "помо́чь",
+     "answer": [
+      "помогли́"
+     ],
+     "en": "I want you to help me."
+    },
+    {
+     "type": "fill",
+     "ru": "Ма́ма сказа́ла, что́бы мы ___ домо́й ра́но.",
+     "hint": "прийти́",
+     "answer": [
+      "пришли́"
+     ],
+     "en": "Mum told us to come home early."
+    },
+    {
+     "type": "fill",
+     "ru": "Я пришёл, что́бы ___ тебе́.",
+     "hint": "помо́чь",
+     "answer": [
+      "помо́чь"
+     ],
+     "en": "I've come to help you."
+    },
+    {
+     "type": "fill",
+     "ru": "Ну́жно, что́бы все ___ во́время.",
+     "hint": "прийти́",
+     "answer": [
+      "пришли́"
+     ],
+     "en": "Everyone needs to come on time."
+    },
+    {
+     "type": "choose",
+     "ru": "Я ду́маю, ___ он придёт.",
+     "options": [
+      "что",
+      "что́бы"
+     ],
+     "answer": "что",
+     "en": "I think he will come."
+    },
+    {
+     "type": "choose",
+     "ru": "Он попроси́л, ___ я позвони́л.",
+     "options": [
+      "что",
+      "что́бы"
+     ],
+     "answer": "что́бы",
+     "en": "He asked me to ring."
+    },
+    {
+     "type": "choose",
+     "ru": "Я хочу́ ___ в Москву́.",
+     "options": [
+      "пое́хать",
+      "пое́хал",
+      "что́бы пое́хал"
+     ],
+     "answer": "пое́хать",
+     "en": "I want to go to Moscow."
+    },
+    {
+     "type": "translate",
+     "ru": "Я хочу́, что́бы ты пришёл.",
+     "answer": [
+      "Я хочу́, что́бы ты пришёл.",
+      "Я хочу́, что́бы ты пришла́."
+     ],
+     "en": "I want you to come. (ты)"
     }
    ]
   },
