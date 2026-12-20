@@ -5204,6 +5204,255 @@
    ]
   },
   {
+   "id": "l198",
+   "title": "A voicemail from Lena",
+   "level": "A2",
+   "kind": "monologue",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Приве́т, Са́ша, э́то Ле́на.",
+     "en": "Hi, Sasha, it's Lena.",
+     "who": null
+    },
+    {
+     "ru": "Я тебе́ звони́ла, но ты не отвеча́ешь.",
+     "en": "I rang you, but you're not answering.",
+     "who": null
+    },
+    {
+     "ru": "Слу́шай, за́втра я не могу́ пойти́ в кино́.",
+     "en": "Listen, I can't go to the cinema tomorrow.",
+     "who": null
+    },
+    {
+     "ru": "У меня́ заболе́ла ма́ма, и я е́ду к ней.",
+     "en": "My mum's fallen ill and I'm going to see her.",
+     "who": null
+    },
+    {
+     "ru": "Мо́жет быть, пойдём в суббо́ту?",
+     "en": "Maybe we could go on Saturday?",
+     "who": null
+    },
+    {
+     "ru": "Фильм идёт до конца́ ме́сяца.",
+     "en": "The film's on until the end of the month.",
+     "who": null
+    },
+    {
+     "ru": "Биле́ты я ещё не купи́ла, так что всё норма́льно.",
+     "en": "I haven't bought the tickets yet, so it's all fine.",
+     "who": null
+    },
+    {
+     "ru": "Позвони́ мне ве́чером, хорошо́?",
+     "en": "Ring me this evening, OK?",
+     "who": null
+    },
+    {
+     "ru": "Ну всё, пока́!",
+     "en": "Right, bye!",
+     "who": null
+    }
+   ]
+  },
+  {
+   "id": "l199",
+   "title": "At the station",
+   "level": "A2",
+   "kind": "monologue",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Уважа́емые пассажи́ры!",
+     "en": "Dear passengers!",
+     "who": null
+    },
+    {
+     "ru": "По́езд но́мер со́рок два Москва́ — Санкт-Петербу́рг опа́здывает на три́дцать мину́т.",
+     "en": "Train number forty-two, Moscow to St Petersburg, is running thirty minutes late.",
+     "who": null
+    },
+    {
+     "ru": "По́езд прибу́дет на тре́тий путь в двена́дцать часо́в два́дцать мину́т.",
+     "en": "The train will arrive at platform three at 12:20.",
+     "who": null
+    },
+    {
+     "ru": "Про́сим проще́ния.",
+     "en": "We apologise.",
+     "who": null
+    },
+    {
+     "ru": "Пассажи́ров по́езда но́мер пятна́дцать про́сим пройти́ на поса́дку.",
+     "en": "Passengers for train number fifteen, please proceed to boarding.",
+     "who": null
+    },
+    {
+     "ru": "По́езд отправля́ется с пе́рвого пути́ че́рез де́сять мину́т.",
+     "en": "The train departs from platform one in ten minutes.",
+     "who": null
+    },
+    {
+     "ru": "Не забыва́йте свои́ ве́щи.",
+     "en": "Don't forget your belongings.",
+     "who": null
+    },
+    {
+     "ru": "Спаси́бо за внима́ние.",
+     "en": "Thank you for your attention.",
+     "who": null
+    }
+   ]
+  },
+  {
+   "id": "l200",
+   "title": "At the chemist's",
+   "level": "A2",
+   "kind": "dialogue",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Здра́вствуйте. У вас есть что-нибудь от головно́й бо́ли?",
+     "en": "Hello. Do you have anything for a headache?",
+     "who": "A"
+    },
+    {
+     "ru": "Да, коне́чно. Вот э́ти табле́тки о́чень хоро́шие.",
+     "en": "Yes, of course. These tablets are very good.",
+     "who": "B"
+    },
+    {
+     "ru": "Ско́лько они́ сто́ят?",
+     "en": "How much are they?",
+     "who": "A"
+    },
+    {
+     "ru": "Две́сти рубле́й.",
+     "en": "Two hundred roubles.",
+     "who": "B"
+    },
+    {
+     "ru": "А как их принима́ть?",
+     "en": "And how do I take them?",
+     "who": "A"
+    },
+    {
+     "ru": "Одну́ табле́тку по́сле еды́, три ра́за в день.",
+     "en": "One tablet after meals, three times a day.",
+     "who": "B"
+    },
+    {
+     "ru": "А де́тям их мо́жно дава́ть?",
+     "en": "Can they be given to children?",
+     "who": "A"
+    },
+    {
+     "ru": "Нет, то́лько взро́слым. Для дете́й есть други́е.",
+     "en": "No, only adults. There are different ones for children.",
+     "who": "B"
+    },
+    {
+     "ru": "Поня́тно. И ещё да́йте, пожа́луйста, во́ду без га́за.",
+     "en": "I see. And could I also have some still water, please?",
+     "who": "A"
+    },
+    {
+     "ru": "Пожа́луйста. Всего́ две́сти пятьдеся́т рубле́й.",
+     "en": "Here you are. Two hundred and fifty roubles altogether.",
+     "who": "B"
+    },
+    {
+     "ru": "Мо́жно ка́ртой?",
+     "en": "Can I pay by card?",
+     "who": "A"
+    },
+    {
+     "ru": "Коне́чно.",
+     "en": "Of course.",
+     "who": "B"
+    }
+   ]
+  },
+  {
+   "id": "l201",
+   "title": "Booking a taxi",
+   "level": "A2",
+   "kind": "dialogue",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Алло́, э́то такси́?",
+     "en": "Hello, is that the taxi company?",
+     "who": "A"
+    },
+    {
+     "ru": "Да, здра́вствуйте. Куда́ вам ну́жно е́хать?",
+     "en": "Yes, hello. Where do you need to go?",
+     "who": "B"
+    },
+    {
+     "ru": "В аэропо́рт.",
+     "en": "To the airport.",
+     "who": "A"
+    },
+    {
+     "ru": "Отку́да вас забра́ть?",
+     "en": "Where should we pick you up from?",
+     "who": "B"
+    },
+    {
+     "ru": "У́лица Пу́шкина, дом семь.",
+     "en": "Number seven, Pushkin Street.",
+     "who": "A"
+    },
+    {
+     "ru": "На како́е вре́мя?",
+     "en": "For what time?",
+     "who": "B"
+    },
+    {
+     "ru": "На за́втра, на шесть утра́.",
+     "en": "For tomorrow, six in the morning.",
+     "who": "A"
+    },
+    {
+     "ru": "Хорошо́. У вас мно́го веще́й?",
+     "en": "All right. Do you have a lot of luggage?",
+     "who": "B"
+    },
+    {
+     "ru": "Два больши́х чемода́на.",
+     "en": "Two big suitcases.",
+     "who": "A"
+    },
+    {
+     "ru": "Тогда́ мы пришлём большу́ю маши́ну. Э́то бу́дет сто́ить ты́сячу две́сти рубле́й.",
+     "en": "Then we'll send a big car. That will cost twelve hundred roubles.",
+     "who": "B"
+    },
+    {
+     "ru": "Хорошо́, спаси́бо.",
+     "en": "Fine, thank you.",
+     "who": "A"
+    },
+    {
+     "ru": "Води́тель позвони́т вам у́тром. До свида́ния!",
+     "en": "The driver will ring you in the morning. Goodbye!",
+     "who": "B"
+    }
+   ]
+  },
+  {
    "id": "l044",
    "title": "A postcard from Sydney",
    "level": "A2",
@@ -7729,6 +7978,813 @@
    ]
   },
   {
+   "id": "l202",
+   "title": "A message from the clinic",
+   "level": "B1",
+   "kind": "monologue",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "До́брый день! Вас беспоко́ит администра́тор поликли́ники «Здоро́вье», меня́ зову́т О́льга.",
+     "en": "Good afternoon! This is Olga, the receptionist at the Zdorovye medical centre.",
+     "who": null
+    },
+    {
+     "ru": "Я звоню́ по по́воду ва́шей за́писи к врачу́ на четве́рг.",
+     "en": "I'm calling about your appointment with the doctor on Thursday.",
+     "who": null
+    },
+    {
+     "ru": "К сожале́нию, до́ктор Смирно́в в четве́рг не смо́жет вас приня́ть — он заболе́л.",
+     "en": "Unfortunately Dr Smirnov won't be able to see you on Thursday — he's ill.",
+     "who": null
+    },
+    {
+     "ru": "Мы мо́жем предложи́ть вам друго́е вре́мя: пя́тницу в де́сять утра́ и́ли понеде́льник по́сле обе́да.",
+     "en": "We can offer you another time: Friday at ten in the morning or Monday afternoon.",
+     "who": null
+    },
+    {
+     "ru": "Ну, и́ли, е́сли вам удо́бно, в тот же день вас мо́жет приня́ть друго́й врач.",
+     "en": "Or, if it suits you, another doctor can see you on the same day.",
+     "who": null
+    },
+    {
+     "ru": "Пожа́луйста, перезвони́те нам, когда́ смо́жете.",
+     "en": "Please call us back when you can.",
+     "who": null
+    },
+    {
+     "ru": "Наш но́мер: во́семь, четы́реста девяно́сто пять, сто два́дцать три, со́рок пять, шестьдеся́т семь.",
+     "en": "Our number is 8 495 123 45 67.",
+     "who": null
+    },
+    {
+     "ru": "Мы рабо́таем ка́ждый день с восьми́ до восьми́.",
+     "en": "We're open every day from eight till eight.",
+     "who": null
+    },
+    {
+     "ru": "Спаси́бо, всего́ до́брого!",
+     "en": "Thank you, all the best!",
+     "who": null
+    }
+   ]
+  },
+  {
+   "id": "l203",
+   "title": "Airport announcements",
+   "level": "B1",
+   "kind": "monologue",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Внима́ние! Начина́ется регистра́ция на рейс три́ста двена́дцать Москва́ — Каза́нь.",
+     "en": "Attention! Check-in is now open for flight 312, Moscow to Kazan.",
+     "who": null
+    },
+    {
+     "ru": "Регистра́ция прохо́дит у сто́ек с пя́той по девя́тую.",
+     "en": "Check-in is at desks five to nine.",
+     "who": null
+    },
+    {
+     "ru": "Пассажи́ров ре́йса девятьсо́т во́семь в Сочи́ про́сим сро́чно пройти́ к вы́ходу но́мер шестна́дцать.",
+     "en": "Passengers on flight 908 to Sochi, please go immediately to gate sixteen.",
+     "who": null
+    },
+    {
+     "ru": "Поса́дка на рейс зака́нчивается.",
+     "en": "Boarding for this flight is closing.",
+     "who": null
+    },
+    {
+     "ru": "Пассажи́ра Ивано́ва, кото́рый лети́т в Новосиби́рск, про́сим подойти́ к вы́ходу но́мер три.",
+     "en": "Passenger Ivanov, travelling to Novosibirsk, please come to gate three.",
+     "who": null
+    },
+    {
+     "ru": "Рейс пятьсо́т со́рок в Екатеринбу́рг заде́рживается из-за плохо́й пого́ды.",
+     "en": "Flight 540 to Yekaterinburg is delayed because of bad weather.",
+     "who": null
+    },
+    {
+     "ru": "Самолёт вы́летит в восемна́дцать три́дцать.",
+     "en": "The plane will now depart at 18:30.",
+     "who": null
+    },
+    {
+     "ru": "Напомина́ем, что кури́ть в зда́нии аэропо́рта запрещено́.",
+     "en": "We remind you that smoking is not permitted in the airport building.",
+     "who": null
+    },
+    {
+     "ru": "Пожа́луйста, не оставля́йте свои́ ве́щи.",
+     "en": "Please do not leave your belongings behind.",
+     "who": null
+    }
+   ]
+  },
+  {
+   "id": "l204",
+   "title": "The weather forecast",
+   "level": "B1",
+   "kind": "monologue",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "До́брое у́тро! Слу́шайте прогно́з пого́ды на выходны́е.",
+     "en": "Good morning! Here's the weather forecast for the weekend.",
+     "who": null
+    },
+    {
+     "ru": "Ну что, друзья́, ле́то наконе́ц-то возвраща́ется.",
+     "en": "Well, friends, summer is finally coming back.",
+     "who": null
+    },
+    {
+     "ru": "В суббо́ту бу́дет со́лнечно и тепло́, до двадцати́ пяти́ гра́дусов.",
+     "en": "On Saturday it'll be sunny and warm, up to twenty-five degrees.",
+     "who": null
+    },
+    {
+     "ru": "Ве́тер сла́бый, дождя́ не ожида́ется.",
+     "en": "Light winds, no rain expected.",
+     "who": null
+    },
+    {
+     "ru": "Так что, е́сли вы собира́лись на да́чу, — са́мое вре́мя.",
+     "en": "So if you were planning to go to the dacha, now's the time.",
+     "who": null
+    },
+    {
+     "ru": "А вот в воскресе́нье пого́да изме́нится.",
+     "en": "On Sunday, though, the weather will change.",
+     "who": null
+    },
+    {
+     "ru": "По́сле обе́да приду́т ту́чи, возмо́жны гро́зы и си́льный ве́тер.",
+     "en": "In the afternoon clouds will come in, with possible thunderstorms and strong winds.",
+     "who": null
+    },
+    {
+     "ru": "Температу́ра упадёт до пятна́дцати гра́дусов.",
+     "en": "The temperature will drop to fifteen degrees.",
+     "who": null
+    },
+    {
+     "ru": "Кста́ти, не забу́дьте зонт, е́сли пойдёте гуля́ть.",
+     "en": "By the way, don't forget an umbrella if you're going out for a walk.",
+     "who": null
+    },
+    {
+     "ru": "В нача́ле сле́дующей неде́ли бу́дет холодне́е, но су́хо.",
+     "en": "At the start of next week it'll be cooler but dry.",
+     "who": null
+    },
+    {
+     "ru": "С ва́ми был Анто́н Бело́в. Хоро́ших выходны́х!",
+     "en": "That was Anton Belov. Have a good weekend!",
+     "who": null
+    }
+   ]
+  },
+  {
+   "id": "l205",
+   "title": "City news: a new metro station",
+   "level": "B1",
+   "kind": "monologue",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Городски́е но́вости.",
+     "en": "City news.",
+     "who": null
+    },
+    {
+     "ru": "Сего́дня у́тром в на́шем го́роде откры́лась но́вая ста́нция метро́ — «Се́верная».",
+     "en": "This morning a new metro station opened in our city — Severnaya.",
+     "who": null
+    },
+    {
+     "ru": "Её стро́или почти́ четы́ре го́да.",
+     "en": "It took almost four years to build.",
+     "who": null
+    },
+    {
+     "ru": "Тепе́рь жи́тели се́верных райо́нов смо́гут дое́хать до це́нтра за два́дцать мину́т.",
+     "en": "Now residents of the northern districts will be able to get to the centre in twenty minutes.",
+     "who": null
+    },
+    {
+     "ru": "Ра́ньше доро́га на авто́бусе занима́ла бо́льше ча́са.",
+     "en": "Before, the journey by bus took over an hour.",
+     "who": null
+    },
+    {
+     "ru": "На откры́тии вы́ступил мэр го́рода.",
+     "en": "The mayor spoke at the opening.",
+     "who": null
+    },
+    {
+     "ru": "Он сказа́л, что до конца́ го́да откро́ются ещё две ста́нции.",
+     "en": "He said that two more stations would open by the end of the year.",
+     "who": null
+    },
+    {
+     "ru": "Пе́рвые пассажи́ры бы́ли дово́льны.",
+     "en": "The first passengers were pleased.",
+     "who": null
+    },
+    {
+     "ru": "«Ну наконе́ц-то! Я ждала́ э́того де́сять лет», — рассказа́ла нам пенсионе́рка А́нна Петро́вна.",
+     "en": "\"Well, at last! I've waited ten years for this,\" pensioner Anna Petrovna told us.",
+     "who": null
+    },
+    {
+     "ru": "Пра́вда, дово́льны не все: не́которые жи́тели жа́луются на шум от строи́тельства.",
+     "en": "Admittedly, not everyone is happy: some residents complain about the noise from the building work.",
+     "who": null
+    },
+    {
+     "ru": "Ста́нция рабо́тает с шести́ утра́ до ча́са но́чи.",
+     "en": "The station is open from six in the morning until one at night.",
+     "who": null
+    }
+   ]
+  },
+  {
+   "id": "l206",
+   "title": "Viewing a flat",
+   "level": "B1",
+   "kind": "dialogue",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Вот, проходи́те. Э́то гости́ная.",
+     "en": "Here, come in. This is the living room.",
+     "who": "A"
+    },
+    {
+     "ru": "О, кака́я све́тлая! А о́кна куда́ выхо́дят?",
+     "en": "Oh, it's so bright! And which way do the windows face?",
+     "who": "B"
+    },
+    {
+     "ru": "Во двор, поэ́тому здесь ти́хо.",
+     "en": "Onto the courtyard, so it's quiet here.",
+     "who": "A"
+    },
+    {
+     "ru": "Э́то хорошо́. А ме́бель остаётся?",
+     "en": "That's good. And is the furniture staying?",
+     "who": "B"
+    },
+    {
+     "ru": "Да, всё остаётся: дива́н, шкаф, стол. На ку́хне есть холоди́льник и стира́льная маши́на.",
+     "en": "Yes, everything stays: the sofa, the wardrobe, the table. In the kitchen there's a fridge and a washing machine.",
+     "who": "A"
+    },
+    {
+     "ru": "А ско́лько сто́ит в ме́сяц?",
+     "en": "And how much is it a month?",
+     "who": "B"
+    },
+    {
+     "ru": "Со́рок ты́сяч плюс коммуна́льные услу́ги.",
+     "en": "Forty thousand plus bills.",
+     "who": "A"
+    },
+    {
+     "ru": "Ну, э́то немно́го до́рого. А о цене́ мо́жно договори́ться?",
+     "en": "Well, that's a bit expensive. Is the price negotiable?",
+     "who": "B"
+    },
+    {
+     "ru": "Е́сли бу́дете снима́ть на год, могу́ сде́лать три́дцать во́семь.",
+     "en": "If you rent for a year, I can do thirty-eight.",
+     "who": "A"
+    },
+    {
+     "ru": "А с живо́тными мо́жно? У меня́ ко́шка.",
+     "en": "And are pets allowed? I have a cat.",
+     "who": "B"
+    },
+    {
+     "ru": "Ко́шку мо́жно, я сам люблю́ ко́шек.",
+     "en": "A cat's fine, I love cats myself.",
+     "who": "A"
+    },
+    {
+     "ru": "Договори́лись. А когда́ мо́жно въе́хать?",
+     "en": "Deal. And when can I move in?",
+     "who": "B"
+    },
+    {
+     "ru": "Да хоть с пе́рвого числа́.",
+     "en": "From the first of the month, if you like.",
+     "who": "A"
+    }
+   ]
+  },
+  {
+   "id": "l207",
+   "title": "At the doctor's",
+   "level": "B1",
+   "kind": "dialogue",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Здра́вствуйте, сади́тесь. На что жа́луетесь?",
+     "en": "Hello, have a seat. What seems to be the problem?",
+     "who": "A"
+    },
+    {
+     "ru": "Зна́ете, уже́ три дня боли́т го́рло, и температу́ра три́дцать во́семь.",
+     "en": "Well, my throat's been sore for three days, and I've got a temperature of thirty-eight.",
+     "who": "B"
+    },
+    {
+     "ru": "Ка́шель есть?",
+     "en": "Do you have a cough?",
+     "who": "A"
+    },
+    {
+     "ru": "Да, осо́бенно по ноча́м. Я из-за него́ почти́ не сплю.",
+     "en": "Yes, especially at night. I'm hardly sleeping because of it.",
+     "who": "B"
+    },
+    {
+     "ru": "Откро́йте рот, скажи́те «а-а».",
+     "en": "Open your mouth and say \"ah\".",
+     "who": "A"
+    },
+    {
+     "ru": "Так, го́рло кра́сное. Дава́йте я послу́шаю лёгкие. Дыши́те глу́бже.",
+     "en": "Right, your throat's red. Let me listen to your lungs. Breathe in deeply.",
+     "who": "A"
+    },
+    {
+     "ru": "Ну, в лёгких всё чи́сто, э́то хорошо́.",
+     "en": "Well, your lungs are clear, that's good.",
+     "who": "A"
+    },
+    {
+     "ru": "А что э́то, грипп?",
+     "en": "So what is it, flu?",
+     "who": "B"
+    },
+    {
+     "ru": "Скоре́е всего́, обы́чная просту́да.",
+     "en": "Most likely an ordinary cold.",
+     "who": "A"
+    },
+    {
+     "ru": "Пе́йте бо́льше тёплой воды́ и ча́я с лимо́ном, и три дня лежи́те до́ма.",
+     "en": "Drink plenty of warm water and tea with lemon, and stay in bed at home for three days.",
+     "who": "A"
+    },
+    {
+     "ru": "А для рабо́ты мне нужна́ спра́вка?",
+     "en": "And do I need a certificate for work?",
+     "who": "B"
+    },
+    {
+     "ru": "Да, я вам вы́пишу больни́чный. Е́сли че́рез три дня не ста́нет лу́чше, приходи́те сно́ва.",
+     "en": "Yes, I'll write you a sick note. If you're not better in three days, come back.",
+     "who": "A"
+    }
+   ]
+  },
+  {
+   "id": "l208",
+   "title": "Planning a weekend away",
+   "level": "B1",
+   "kind": "dialogue",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Слу́шай, а дава́й в суббо́ту съе́здим куда́-нибудь за го́род?",
+     "en": "Listen, how about we go somewhere out of town on Saturday?",
+     "who": "A"
+    },
+    {
+     "ru": "Дава́й! А куда́?",
+     "en": "Let's! Where to?",
+     "who": "B"
+    },
+    {
+     "ru": "Ну, наприме́р, в Су́здаль. Я там ни ра́зу не был.",
+     "en": "Well, Suzdal, for example. I've never been there.",
+     "who": "A"
+    },
+    {
+     "ru": "А э́то далеко́?",
+     "en": "Is it far?",
+     "who": "B"
+    },
+    {
+     "ru": "На маши́не ча́са три. Мо́жно вы́ехать ра́но у́тром и верну́ться в воскресе́нье.",
+     "en": "About three hours by car. We could leave early in the morning and come back on Sunday.",
+     "who": "A"
+    },
+    {
+     "ru": "Зна́чит, на́до иска́ть гости́ницу.",
+     "en": "So we need to find a hotel.",
+     "who": "B"
+    },
+    {
+     "ru": "Да, я вчера́ смотре́л — есть недорога́я, пря́мо в це́нтре.",
+     "en": "Yes, I looked yesterday — there's an inexpensive one right in the centre.",
+     "who": "A"
+    },
+    {
+     "ru": "Отли́чно. А что там де́лать, кро́ме церкве́й?",
+     "en": "Great. And what is there to do apart from churches?",
+     "who": "B"
+    },
+    {
+     "ru": "Ну, гуля́ть, ката́ться на велосипе́дах. Кста́ти, там де́лают о́чень вку́сную медову́ху.",
+     "en": "Well, walk around, ride bikes. By the way, they make really good mead there.",
+     "who": "A"
+    },
+    {
+     "ru": "Тогда́ я не за рулём!",
+     "en": "Then I'm not driving!",
+     "who": "B"
+    },
+    {
+     "ru": "Ла́дно, ла́дно, поведу́ я.",
+     "en": "All right, all right, I'll drive.",
+     "who": "A"
+    },
+    {
+     "ru": "Договори́лись. То́лько дава́й вы́едем не сли́шком ра́но, хорошо́?",
+     "en": "Deal. Just let's not leave too early, OK?",
+     "who": "B"
+    }
+   ]
+  },
+  {
+   "id": "l209",
+   "title": "Returning a jacket",
+   "level": "B1",
+   "kind": "dialogue",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "До́брый день. Я хоте́ла бы верну́ть э́ту ку́ртку.",
+     "en": "Good afternoon. I'd like to return this jacket.",
+     "who": "A"
+    },
+    {
+     "ru": "Здра́вствуйте. А что с ней не так?",
+     "en": "Hello. What's wrong with it?",
+     "who": "B"
+    },
+    {
+     "ru": "Понима́ете, я купи́ла её в суббо́ту, а до́ма уви́дела, что мо́лния не рабо́тает.",
+     "en": "You see, I bought it on Saturday, and at home I noticed the zip doesn't work.",
+     "who": "A"
+    },
+    {
+     "ru": "Ой, действи́тельно. Чек у вас сохрани́лся?",
+     "en": "Oh, so it doesn't. Have you still got the receipt?",
+     "who": "B"
+    },
+    {
+     "ru": "Да, вот он.",
+     "en": "Yes, here it is.",
+     "who": "A"
+    },
+    {
+     "ru": "Хорошо́. Вы хоти́те её поменя́ть и́ли верну́ть де́ньги?",
+     "en": "All right. Would you like to exchange it or get a refund?",
+     "who": "B"
+    },
+    {
+     "ru": "А есть така́я же, но друго́го цве́та?",
+     "en": "Have you got the same one in a different colour?",
+     "who": "A"
+    },
+    {
+     "ru": "Сейча́с посмотрю́… Есть си́няя и чёрная, ва́шего разме́ра.",
+     "en": "Let me have a look… There's a blue one and a black one in your size.",
+     "who": "B"
+    },
+    {
+     "ru": "Ну, тогда́ дава́йте чёрную. Мо́жно приме́рить?",
+     "en": "Well, the black one then. Can I try it on?",
+     "who": "A"
+    },
+    {
+     "ru": "Коне́чно, вон там, сле́ва.",
+     "en": "Of course, over there on the left.",
+     "who": "B"
+    },
+    {
+     "ru": "Отли́чно, сиди́т хорошо́. Беру́.",
+     "en": "Great, it fits well. I'll take it.",
+     "who": "A"
+    },
+    {
+     "ru": "Ну и замеча́тельно. Цена́ та же, так что бо́льше плати́ть не ну́жно.",
+     "en": "Wonderful. The price is the same, so there's nothing more to pay.",
+     "who": "B"
+    }
+   ]
+  },
+  {
+   "id": "l210",
+   "title": "Podcast: learning a language on your own",
+   "level": "B1",
+   "kind": "dialogue",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Всем приве́т! С ва́ми подка́ст «Говори́м свобо́дно», и я, Ка́тя.",
+     "en": "Hi everyone! This is the \"Speaking Freely\" podcast, and I'm Katya.",
+     "who": "A"
+    },
+    {
+     "ru": "Сего́дня у нас в гостя́х Макси́м. Он вы́учил англи́йский за два го́да, сам, без ку́рсов.",
+     "en": "Today our guest is Maxim. He learnt English in two years, on his own, without any courses.",
+     "who": "A"
+    },
+    {
+     "ru": "Приве́т! Ну, «вы́учил» — э́то гро́мко ска́зано. Я до сих пор учу́.",
+     "en": "Hi! Well, \"learnt\" is putting it strongly. I'm still learning.",
+     "who": "B"
+    },
+    {
+     "ru": "Хорошо́, но ты же свобо́дно говори́шь. С чего́ ты на́чал?",
+     "en": "OK, but you do speak fluently. Where did you start?",
+     "who": "A"
+    },
+    {
+     "ru": "Зна́ешь, с сериа́лов. Снача́ла смотре́л с ру́сскими субти́трами, пото́м с англи́йскими.",
+     "en": "You know, with TV series. At first I watched with Russian subtitles, then with English ones.",
+     "who": "B"
+    },
+    {
+     "ru": "А грамма́тику учи́л?",
+     "en": "And did you study grammar?",
+     "who": "A"
+    },
+    {
+     "ru": "Коне́чно, но немно́го. Пятна́дцать мину́т ка́ждый день, не бо́льше.",
+     "en": "Of course, but not much. Fifteen minutes every day, no more.",
+     "who": "B"
+    },
+    {
+     "ru": "А что бы́ло са́мое тру́дное?",
+     "en": "And what was the hardest thing?",
+     "who": "A"
+    },
+    {
+     "ru": "Наве́рное, говори́ть. Я о́чень боя́лся оши́бок.",
+     "en": "Probably speaking. I was really scared of making mistakes.",
+     "who": "B"
+    },
+    {
+     "ru": "Ну а пото́м по́нял: оши́бки — э́то норма́льно, без них ника́к.",
+     "en": "But then I realised: mistakes are normal, you can't do without them.",
+     "who": "B"
+    },
+    {
+     "ru": "Отли́чный сове́т! Кста́ти, а что ты сейча́с слу́шаешь?",
+     "en": "Great advice! By the way, what are you listening to now?",
+     "who": "A"
+    },
+    {
+     "ru": "Вот как раз подка́сты. Ка́ждый день, в метро́.",
+     "en": "Podcasts, actually. Every day, on the metro.",
+     "who": "B"
+    },
+    {
+     "ru": "Зна́чит, и наш то́же. Спаси́бо, Макси́м!",
+     "en": "So ours too, then. Thank you, Maxim!",
+     "who": "A"
+    }
+   ]
+  },
+  {
+   "id": "l211",
+   "title": "Moving a meeting",
+   "level": "B1",
+   "kind": "dialogue",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Алло́, Ири́на? Э́то Дми́трий из отде́ла прода́ж.",
+     "en": "Hello, Irina? It's Dmitry from the sales department.",
+     "who": "A"
+    },
+    {
+     "ru": "Да, Дми́трий, слу́шаю.",
+     "en": "Yes, Dmitry, go ahead.",
+     "who": "B"
+    },
+    {
+     "ru": "Слу́шай, я по по́воду за́втрашней встре́чи с клие́нтами.",
+     "en": "Listen, it's about tomorrow's meeting with the clients.",
+     "who": "A"
+    },
+    {
+     "ru": "Они́ попроси́ли перенести́ её на час по́зже.",
+     "en": "They've asked to move it an hour later.",
+     "who": "A"
+    },
+    {
+     "ru": "Зна́чит, не в де́сять, а в оди́ннадцать?",
+     "en": "So not at ten but at eleven?",
+     "who": "B"
+    },
+    {
+     "ru": "Да. Тебе́ удо́бно?",
+     "en": "Yes. Is that all right for you?",
+     "who": "A"
+    },
+    {
+     "ru": "Вообще́-то в оди́ннадцать у меня́ друга́я встре́ча, но я попро́бую её перенести́.",
+     "en": "Actually, I've got another meeting at eleven, but I'll try to move it.",
+     "who": "B"
+    },
+    {
+     "ru": "Спаси́бо, ты мне о́чень помо́жешь.",
+     "en": "Thanks, you'll really be helping me out.",
+     "who": "A"
+    },
+    {
+     "ru": "Не за что. А презента́ция гото́ва?",
+     "en": "No problem. Is the presentation ready?",
+     "who": "B"
+    },
+    {
+     "ru": "Почти́. Ве́чером пришлю́ тебе́, посмо́тришь?",
+     "en": "Almost. I'll send it to you this evening — will you have a look?",
+     "who": "A"
+    },
+    {
+     "ru": "Коне́чно. То́лько не о́чень по́здно, ла́дно?",
+     "en": "Of course. Just not too late, OK?",
+     "who": "B"
+    },
+    {
+     "ru": "Договори́лись. До за́втра!",
+     "en": "Deal. See you tomorrow!",
+     "who": "A"
+    }
+   ]
+  },
+  {
+   "id": "l212",
+   "title": "Lost luggage",
+   "level": "B1",
+   "kind": "dialogue",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Здра́вствуйте. Мой чемода́н не прилете́л.",
+     "en": "Hello. My suitcase hasn't arrived.",
+     "who": "A"
+    },
+    {
+     "ru": "Здра́вствуйте. Каки́м ре́йсом вы лете́ли?",
+     "en": "Hello. What flight were you on?",
+     "who": "B"
+    },
+    {
+     "ru": "Из Ло́ндона, че́рез Стамбу́л.",
+     "en": "From London, via Istanbul.",
+     "who": "A"
+    },
+    {
+     "ru": "Поня́тно. Тало́н на бага́ж у вас есть?",
+     "en": "I see. Have you got the baggage tag?",
+     "who": "B"
+    },
+    {
+     "ru": "Да, вот.",
+     "en": "Yes, here.",
+     "who": "A"
+    },
+    {
+     "ru": "Опиши́те, пожа́луйста, ваш чемода́н.",
+     "en": "Please describe your suitcase.",
+     "who": "B"
+    },
+    {
+     "ru": "Большо́й, кра́сный, на колёсах. На ру́чке жёлтая ле́нта.",
+     "en": "Big, red, on wheels. There's a yellow ribbon on the handle.",
+     "who": "A"
+    },
+    {
+     "ru": "Так, я ви́жу в систе́ме: ваш чемода́н оста́лся в Стамбу́ле.",
+     "en": "Right, I can see in the system: your suitcase stayed in Istanbul.",
+     "who": "B"
+    },
+    {
+     "ru": "Ну вот! А когда́ он бу́дет здесь?",
+     "en": "Oh, great! And when will it be here?",
+     "who": "A"
+    },
+    {
+     "ru": "За́втра, у́тренним ре́йсом. Мы привезём его́ вам домо́й и́ли в гости́ницу.",
+     "en": "Tomorrow, on the morning flight. We'll bring it to your home or your hotel.",
+     "who": "B"
+    },
+    {
+     "ru": "А что мне де́лать сего́дня? Там все мои́ ве́щи.",
+     "en": "And what am I supposed to do today? All my things are in there.",
+     "who": "A"
+    },
+    {
+     "ru": "Купи́те са́мое необходи́мое, мы вернём вам де́ньги. То́лько сохрани́те че́ки.",
+     "en": "Buy the essentials and we'll refund you. Just keep the receipts.",
+     "who": "B"
+    }
+   ]
+  },
+  {
+   "id": "l213",
+   "title": "Arts news: a street music festival",
+   "level": "B1",
+   "kind": "monologue",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Но́вости культу́ры.",
+     "en": "Arts news.",
+     "who": null
+    },
+    {
+     "ru": "В э́ти выходны́е в городско́м па́рке пройдёт фестива́ль у́личной му́зыки.",
+     "en": "This weekend a street music festival will take place in the city park.",
+     "who": null
+    },
+    {
+     "ru": "Вы́ступят бо́льше тридцати́ групп из ра́зных городо́в Росси́и.",
+     "en": "More than thirty bands from different Russian cities will perform.",
+     "who": null
+    },
+    {
+     "ru": "Вход свобо́дный, но лу́чше приходи́ть пора́ньше: в про́шлом году́ мест не хвати́ло.",
+     "en": "Entry is free, but it's best to come early: last year there wasn't enough room.",
+     "who": null
+    },
+    {
+     "ru": "Кро́ме конце́ртов, для дете́й бу́дут и́гры и ко́нкурсы.",
+     "en": "Besides the concerts, there'll be games and competitions for children.",
+     "who": null
+    },
+    {
+     "ru": "Кста́ти, е́сли пойдёт дождь, конце́рты перенесу́т в Дом культу́ры.",
+     "en": "By the way, if it rains, the concerts will be moved to the House of Culture.",
+     "who": null
+    },
+    {
+     "ru": "Фестива́ль начнётся в суббо́ту в двена́дцать часо́в дня, а зако́нчится в воскресе́нье ве́чером больши́м конце́ртом.",
+     "en": "The festival starts on Saturday at twelve noon and ends on Sunday evening with a big concert.",
+     "who": null
+    },
+    {
+     "ru": "Вся програ́мма есть на са́йте городско́й администра́ции.",
+     "en": "The full programme is on the city council's website.",
+     "who": null
+    },
+    {
+     "ru": "А тепе́рь — о пого́де.",
+     "en": "And now for the weather.",
+     "who": null
+    }
+   ]
+  },
+  {
    "id": "l120",
    "title": "Running a marathon",
    "level": "B1",
@@ -9481,6 +10537,407 @@
     {
      "ru": "— Я ещё доберу́сь до тебя́! — грози́т ему́ Очуме́лов и, запа́хиваясь в шине́ль, продолжа́ет свой путь по база́рной пло́щади.",
      "en": "'I'll get you yet!' Ochumelov threatens him and, wrapping his greatcoat around him, continues on his way across the market square.",
+     "who": null
+    }
+   ]
+  },
+  {
+   "id": "l214",
+   "title": "The evening news",
+   "level": "B2",
+   "kind": "monologue",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "До́брый ве́чер, в эфи́ре вече́рние но́вости. Ко́ротко о гла́вном.",
+     "en": "Good evening, this is the evening news. The main stories in brief.",
+     "who": null
+    },
+    {
+     "ru": "Прави́тельство объяви́ло о повыше́нии пе́нсий с пе́рвого января́.",
+     "en": "The government has announced a rise in pensions from the first of January.",
+     "who": null
+    },
+    {
+     "ru": "По слова́м мини́стра, пе́нсии вы́растут в сре́днем на семь проце́нтов.",
+     "en": "According to the minister, pensions will rise by seven per cent on average.",
+     "who": null
+    },
+    {
+     "ru": "Экспе́рты, впро́чем, счита́ют, что э́того недоста́точно: це́ны расту́т быстре́е.",
+     "en": "Experts, however, believe this isn't enough: prices are rising faster.",
+     "who": null
+    },
+    {
+     "ru": "В Санкт-Петербу́рге из-за си́льного ве́тра подня́лся у́ровень воды́ в Неве́.",
+     "en": "In St Petersburg, strong winds have raised the water level in the Neva.",
+     "who": null
+    },
+    {
+     "ru": "Жи́телей райо́нов у зали́ва про́сят быть осторо́жными и не подходи́ть бли́зко к воде́.",
+     "en": "Residents of districts near the gulf are asked to be careful and not to go close to the water.",
+     "who": null
+    },
+    {
+     "ru": "Учёные из Новосиби́рска разрабо́тали тест, кото́рый позволя́ет за пятна́дцать мину́т обнару́жить ви́рус гри́ппа.",
+     "en": "Scientists in Novosibirsk have developed a test that can detect the flu virus in fifteen minutes.",
+     "who": null
+    },
+    {
+     "ru": "Испыта́ния показа́ли то́чность бо́лее девяно́ста проце́нтов.",
+     "en": "Trials showed an accuracy of over ninety per cent.",
+     "who": null
+    },
+    {
+     "ru": "И о спо́рте: «Зени́т» вы́играл у «Спарта́ка» со счётом три — два и тепе́рь занима́ет пе́рвое ме́сто в табли́це.",
+     "en": "And sport: Zenit beat Spartak three–two and are now top of the table.",
+     "who": null
+    },
+    {
+     "ru": "Подро́бнее об э́тих и други́х новостя́х — по́сле рекла́мы.",
+     "en": "More on these and other stories after the break.",
+     "who": null
+    }
+   ]
+  },
+  {
+   "id": "l215",
+   "title": "Podcast: working from home",
+   "level": "B2",
+   "kind": "dialogue",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Ита́к, те́ма сего́дняшнего вы́пуска — удалённая рабо́та. Оле́г, ты уже́ три го́да рабо́таешь из до́ма. Дово́лен?",
+     "en": "So, today's episode is about remote work. Oleg, you've been working from home for three years now. Are you happy with it?",
+     "who": "A"
+    },
+    {
+     "ru": "В це́лом да. Не на́до тра́тить два ча́са в день на доро́гу — э́то, зна́ешь, огро́мный плюс.",
+     "en": "On the whole, yes. Not having to spend two hours a day commuting is, you know, a huge plus.",
+     "who": "B"
+    },
+    {
+     "ru": "А ми́нусы?",
+     "en": "And the downsides?",
+     "who": "A"
+    },
+    {
+     "ru": "Ну, во-пе́рвых, грани́ца ме́жду рабо́той и о́тдыхом постепе́нно исчеза́ет.",
+     "en": "Well, firstly, the line between work and rest gradually disappears.",
+     "who": "B"
+    },
+    {
+     "ru": "Ноутбу́к всегда́ ря́дом, и вот ты уже́ отвеча́ешь на пи́сьма в оди́ннадцать ве́чера.",
+     "en": "Your laptop's always nearby, and before you know it you're answering emails at eleven at night.",
+     "who": "B"
+    },
+    {
+     "ru": "Знако́мо. И как ты с э́тим бо́решься?",
+     "en": "Sounds familiar. And how do you deal with it?",
+     "who": "A"
+    },
+    {
+     "ru": "Я завёл себе́ пра́вило: в семь часо́в закрыва́ю ноутбу́к, и всё. Хоть пожа́р.",
+     "en": "I've made myself a rule: at seven I shut the laptop, and that's it. Even if the place is on fire.",
+     "who": "B"
+    },
+    {
+     "ru": "Стро́го! А обще́ния с колле́гами не хвата́ет?",
+     "en": "Strict! And don't you miss contact with colleagues?",
+     "who": "A"
+    },
+    {
+     "ru": "Вот э́то, пожа́луй, гла́вная пробле́ма. Разгово́ры по ви́део живо́е обще́ние не заменя́ют.",
+     "en": "That's probably the main problem. Video calls are no substitute for face-to-face contact.",
+     "who": "B"
+    },
+    {
+     "ru": "Поэ́тому раз в неде́лю мы всей кома́ндой встреча́емся в о́фисе — про́сто что́бы поговори́ть.",
+     "en": "So once a week the whole team meets at the office — just to talk.",
+     "who": "B"
+    },
+    {
+     "ru": "То есть идеа́льный вариа́нт — э́то что-то посереди́не?",
+     "en": "So the ideal option is something in between?",
+     "who": "A"
+    },
+    {
+     "ru": "И́менно. Как говори́тся, всё хорошо́ в ме́ру.",
+     "en": "Exactly. As they say, everything in moderation.",
+     "who": "B"
+    }
+   ]
+  },
+  {
+   "id": "l216",
+   "title": "A job interview",
+   "level": "B2",
+   "kind": "dialogue",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Расскажи́те, пожа́луйста, немно́го о себе́.",
+     "en": "Please tell us a little about yourself.",
+     "who": "A"
+    },
+    {
+     "ru": "Коне́чно. Я око́нчила экономи́ческий факульте́т и после́дние пять лет рабо́таю в слу́жбе доста́вки.",
+     "en": "Of course. I graduated in economics and for the last five years I've been working for a delivery company.",
+     "who": "B"
+    },
+    {
+     "ru": "Почему́ вы реши́ли смени́ть рабо́ту?",
+     "en": "Why did you decide to change jobs?",
+     "who": "A"
+    },
+    {
+     "ru": "Че́стно говоря́, я уже́ вы́росла из свое́й до́лжности. Мне хо́чется бо́льше отве́тственности.",
+     "en": "To be honest, I've outgrown my position. I'd like more responsibility.",
+     "who": "B"
+    },
+    {
+     "ru": "Поня́тно. А каки́м свои́м достиже́нием вы горди́тесь бо́льше всего́?",
+     "en": "I see. And which of your achievements are you proudest of?",
+     "who": "A"
+    },
+    {
+     "ru": "Пожа́луй, тем, что мне удало́сь сократи́ть расхо́ды на доста́вку почти́ на треть.",
+     "en": "Probably the fact that I managed to cut delivery costs by almost a third.",
+     "who": "B"
+    },
+    {
+     "ru": "Непло́хо. А что вы де́лаете, когда́ в кома́нде конфли́кт?",
+     "en": "Not bad. And what do you do when there's conflict in the team?",
+     "who": "A"
+    },
+    {
+     "ru": "Стара́юсь снача́ла вы́слушать о́бе сто́роны, а пото́м уже́ иска́ть компроми́сс.",
+     "en": "I try to hear both sides first, and only then look for a compromise.",
+     "who": "B"
+    },
+    {
+     "ru": "А где вы ви́дите себя́ че́рез пять лет?",
+     "en": "And where do you see yourself in five years?",
+     "who": "A"
+    },
+    {
+     "ru": "Наде́юсь, руководи́телем отде́ла — е́сли, коне́чно, у вас бу́дет така́я возмо́жность.",
+     "en": "Heading a department, I hope — if such an opportunity comes up here, of course.",
+     "who": "B"
+    },
+    {
+     "ru": "Хорошо́. У вас есть к нам вопро́сы?",
+     "en": "Good. Do you have any questions for us?",
+     "who": "A"
+    },
+    {
+     "ru": "Да. Скажи́те, пожа́луйста, есть ли у вас обуче́ние для сотру́дников?",
+     "en": "Yes. Could you tell me whether you offer training for staff?",
+     "who": "B"
+    }
+   ]
+  },
+  {
+   "id": "l217",
+   "title": "Audio guide: Morning in a Pine Forest",
+   "level": "B2",
+   "kind": "monologue",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Добро́ пожа́ловать в Третьяко́вскую галере́ю. Пе́ред ва́ми карти́на Ива́на Ши́шкина «У́тро в сосно́вом лесу́».",
+     "en": "Welcome to the Tretyakov Gallery. In front of you is Ivan Shishkin's painting \"Morning in a Pine Forest\".",
+     "who": null
+    },
+    {
+     "ru": "Э́то, пожа́луй, одна́ из са́мых изве́стных карти́н в Росси́и.",
+     "en": "This is probably one of the best-known paintings in Russia.",
+     "who": null
+    },
+    {
+     "ru": "Её зна́ют да́же те, кто никогда́ не был в музе́е, — благодаря́ конфе́там «Ми́шка косола́пый».",
+     "en": "Even people who've never set foot in a museum know it — thanks to the \"Mishka Kosolapy\" sweets.",
+     "who": null
+    },
+    {
+     "ru": "Ши́шкин был ма́стером пейза́жа: он писа́л лес так то́чно, что его́ карти́ны называ́ли «портре́тами дере́вьев».",
+     "en": "Shishkin was a master of landscape: he painted forests so precisely that his pictures were called \"portraits of trees\".",
+     "who": null
+    },
+    {
+     "ru": "Интере́сно, что медве́дей на э́той карти́не написа́л не он.",
+     "en": "Interestingly, he didn't paint the bears in this picture.",
+     "who": null
+    },
+    {
+     "ru": "Их написа́л его́ друг, худо́жник Константи́н Сави́цкий.",
+     "en": "They were painted by his friend, the artist Konstantin Savitsky.",
+     "who": null
+    },
+    {
+     "ru": "Снача́ла карти́ну подписа́ли о́ба худо́жника.",
+     "en": "At first both artists signed the painting.",
+     "who": null
+    },
+    {
+     "ru": "Одна́ко Па́вел Третьяко́в, купи́в карти́ну, стёр по́дпись Сави́цкого.",
+     "en": "However, Pavel Tretyakov, after buying the painting, erased Savitsky's signature.",
+     "who": null
+    },
+    {
+     "ru": "Он счита́л, что гла́вное в карти́не — лес, а зна́чит, а́втор — Ши́шкин.",
+     "en": "He believed the main thing in the painting was the forest, which meant the author was Shishkin.",
+     "who": null
+    },
+    {
+     "ru": "Обрати́те внима́ние на свет: у́тренний тума́н ещё не ушёл, и со́лнце то́лько начина́ет свети́ть сквозь дере́вья.",
+     "en": "Notice the light: the morning mist hasn't lifted yet, and the sun is only just starting to shine through the trees.",
+     "who": null
+    },
+    {
+     "ru": "Что́бы перейти́ к сле́дующей карти́не, нажми́те кно́пку «Да́лее».",
+     "en": "To move on to the next painting, press the \"Next\" button.",
+     "who": null
+    }
+   ]
+  },
+  {
+   "id": "l218",
+   "title": "A pedestrian street?",
+   "level": "B2",
+   "kind": "dialogue",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Ты слы́шал? На́шу у́лицу хотя́т сде́лать пешехо́дной.",
+     "en": "Have you heard? They want to make our street pedestrian-only.",
+     "who": "A"
+    },
+    {
+     "ru": "Слы́шал. По-мо́ему, давно́ пора́. Тут же дыша́ть не́чем от маши́н.",
+     "en": "I have. I think it's long overdue. You can hardly breathe here for the cars.",
+     "who": "B"
+    },
+    {
+     "ru": "Тебе́ легко́ говори́ть, у тебя́ маши́ны нет. А мне где маши́ну ста́вить?",
+     "en": "That's easy for you to say, you haven't got a car. Where am I supposed to park?",
+     "who": "A"
+    },
+    {
+     "ru": "Ну, говоря́т, постро́ят подзе́мную стоя́нку ря́дом с пло́щадью.",
+     "en": "Well, they say they'll build an underground car park near the square.",
+     "who": "B"
+    },
+    {
+     "ru": "«Говоря́т»! Её уже́ пять лет обеща́ют постро́ить.",
+     "en": "\"They say\"! They've been promising to build it for five years.",
+     "who": "A"
+    },
+    {
+     "ru": "Ла́дно, но посмотри́, что ста́ло с у́лицами, отку́да уже́ убра́ли маши́ны. Там кафе́, лю́ди гуля́ют, де́ти на велосипе́дах.",
+     "en": "All right, but look what's happened to the streets where they've already got rid of the cars. There are cafés, people strolling, kids on bikes.",
+     "who": "B"
+    },
+    {
+     "ru": "А магази́ны? Мне знако́мый расска́зывал, что они́ ста́ли ме́ньше зараба́тывать, потому́ что к ним ста́ло тру́дно подъе́хать.",
+     "en": "And the shops? An acquaintance told me they started earning less because it became hard to drive up to them.",
+     "who": "A"
+    },
+    {
+     "ru": "Э́то понача́лу. Пото́м обы́чно наоборо́т: пешехо́дов бо́льше — зна́чит, и покупа́телей бо́льше.",
+     "en": "That's only at first. Afterwards it's usually the other way round: more pedestrians means more customers.",
+     "who": "B"
+    },
+    {
+     "ru": "Мо́жет быть. Но реша́ть таки́е ве́щи на́до вме́сте с жи́телями, а не за нас.",
+     "en": "Maybe. But things like that should be decided together with residents, not for us.",
+     "who": "A"
+    },
+    {
+     "ru": "Вот тут я с тобо́й по́лностью согла́сен. Кста́ти, в четве́рг бу́дет собра́ние жи́телей.",
+     "en": "Now there I completely agree with you. By the way, there's a residents' meeting on Thursday.",
+     "who": "B"
+    },
+    {
+     "ru": "Пра́вда? Тогда́ пойду́ и скажу́ всё, что ду́маю.",
+     "en": "Really? Then I'll go and say everything I think.",
+     "who": "A"
+    },
+    {
+     "ru": "То́лько без кри́ка, ла́дно?",
+     "en": "Just no shouting, OK?",
+     "who": "B"
+    }
+   ]
+  },
+  {
+   "id": "l219",
+   "title": "A voicemail from the landlord",
+   "level": "B2",
+   "kind": "monologue",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Здра́вствуйте, А́нна, э́то Ви́ктор Па́влович, хозя́ин кварти́ры.",
+     "en": "Hello, Anna, it's Viktor Pavlovich, your landlord.",
+     "who": null
+    },
+    {
+     "ru": "Звоню́ вот по како́му по́воду.",
+     "en": "I'm ringing about the following.",
+     "who": null
+    },
+    {
+     "ru": "Сосе́ди сни́зу жа́луются, что у них на потолке́ появи́лось мо́крое пятно́.",
+     "en": "The downstairs neighbours are complaining that a damp patch has appeared on their ceiling.",
+     "who": null
+    },
+    {
+     "ru": "Похо́же, где-то течёт труба́ — скоре́е всего́, в ва́нной.",
+     "en": "It looks as if a pipe is leaking somewhere — most likely in the bathroom.",
+     "who": null
+    },
+    {
+     "ru": "Я договори́лся с санте́хником, он мо́жет прийти́ за́втра ме́жду двумя́ и четырьмя́.",
+     "en": "I've arranged for a plumber; he can come tomorrow between two and four.",
+     "who": null
+    },
+    {
+     "ru": "Е́сли вы бу́дете на рабо́те, ничего́ стра́шного, у меня́ есть свои́ ключи́.",
+     "en": "If you're at work, that's no problem, I have my own keys.",
+     "who": null
+    },
+    {
+     "ru": "Но я бы, коне́чно, предпочёл, что́бы кто-то был до́ма.",
+     "en": "But of course I'd prefer someone to be at home.",
+     "who": null
+    },
+    {
+     "ru": "И ещё: пожа́луйста, до его́ прихо́да не по́льзуйтесь стира́льной маши́ной.",
+     "en": "And another thing: please don't use the washing machine until he's been.",
+     "who": null
+    },
+    {
+     "ru": "На вся́кий слу́чай: е́сли уви́дите во́ду на полу́, сра́зу закро́йте кран под ра́ковиной.",
+     "en": "Just in case: if you see water on the floor, turn off the tap under the sink straight away.",
+     "who": null
+    },
+    {
+     "ru": "Перезвони́те мне, когда́ смо́жете. Спаси́бо, до свида́ния.",
+     "en": "Ring me back when you can. Thank you, goodbye.",
      "who": null
     }
    ]
@@ -15022,6 +16479,564 @@
      "ru": "— Отнесли́ вы письмо́?.. Гри́ша, я тебя́ спра́шиваю, о́тдал ты письмо́?",
      "en": "'Did you take the letter?.. Grisha, I'm asking you, did you hand over the letter?'",
      "who": null
+    }
+   ]
+  },
+  {
+   "id": "l220",
+   "title": "Lecture: the forgetting curve",
+   "level": "C1",
+   "kind": "monologue",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Ита́к, колле́ги, сего́дня мы поговори́м о том, как и почему́ мы забыва́ем.",
+     "en": "So, colleagues, today we'll talk about how and why we forget.",
+     "who": null
+    },
+    {
+     "ru": "В конце́ девятна́дцатого ве́ка неме́цкий психо́лог Ге́рман Эббинга́уз провёл се́рию экспериме́нтов на са́мом себе́.",
+     "en": "At the end of the nineteenth century the German psychologist Hermann Ebbinghaus carried out a series of experiments on himself.",
+     "who": null
+    },
+    {
+     "ru": "Он учи́л наизу́сть бессмы́сленные сло́ги и проверя́л, ско́лько из них по́мнит че́рез час, че́рез день, че́рез неде́лю.",
+     "en": "He memorised nonsense syllables and checked how many of them he remembered after an hour, a day, a week.",
+     "who": null
+    },
+    {
+     "ru": "Результа́т, в о́бщем-то, оказа́лся дово́льно гру́стным.",
+     "en": "The result, on the whole, was rather depressing.",
+     "who": null
+    },
+    {
+     "ru": "Больша́я часть материа́ла забыва́ется в пе́рвые же часы́, а зате́м мы забыва́ем всё ме́дленнее.",
+     "en": "Most of the material is forgotten within the first few hours, and after that we forget more and more slowly.",
+     "who": null
+    },
+    {
+     "ru": "Э́ту зави́симость впосле́дствии назва́ли «криво́й забыва́ния».",
+     "en": "This relationship later became known as the \"forgetting curve\".",
+     "who": null
+    },
+    {
+     "ru": "Одна́ко — и э́то, пожа́луй, са́мое ва́жное — Эббинга́уз обнару́жил и обра́тное.",
+     "en": "However — and this is perhaps the most important point — Ebbinghaus also discovered the reverse.",
+     "who": null
+    },
+    {
+     "ru": "Ка́ждое повторе́ние де́лает криву́ю ме́нее круто́й: материа́л сохраня́ется в па́мяти всё до́льше.",
+     "en": "Each repetition makes the curve less steep: the material stays in memory for longer and longer.",
+     "who": null
+    },
+    {
+     "ru": "Отсю́да и при́нцип интерва́льных повторе́ний, на кото́ром осно́ваны мно́гие совреме́нные приложе́ния для изуче́ния языко́в.",
+     "en": "Hence the principle of spaced repetition, on which many modern language-learning apps are based.",
+     "who": null
+    },
+    {
+     "ru": "Повторя́ть ну́жно не тогда́, когда́ удо́бно, а и́менно тогда́, когда́ вы вот-вот забу́дете.",
+     "en": "You should review not when it's convenient, but precisely when you're about to forget.",
+     "who": null
+    },
+    {
+     "ru": "Парадо́кс в том, что чем трудне́е вспо́мнить, тем лу́чше пото́м по́мнишь.",
+     "en": "The paradox is that the harder something is to recall, the better you remember it afterwards.",
+     "who": null
+    },
+    {
+     "ru": "К э́тому эффе́кту — так называ́емой «жела́тельной тру́дности» — мы вернёмся на сле́дующей ле́кции.",
+     "en": "We'll come back to this effect — so-called \"desirable difficulty\" — in the next lecture.",
+     "who": null
+    }
+   ]
+  },
+  {
+   "id": "l221",
+   "title": "Lecture: the 1918 spelling reform",
+   "level": "C1",
+   "kind": "monologue",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Сего́дня речь пойдёт о рефо́рме ру́сского правописа́ния ты́сяча девятьсо́т восемна́дцатого го́да.",
+     "en": "Today we'll be talking about the Russian spelling reform of 1918.",
+     "who": null
+    },
+    {
+     "ru": "При́нято счита́ть, что её приду́мали большевики́. Э́то не совсе́м так.",
+     "en": "It's commonly believed that the Bolsheviks came up with it. That's not quite true.",
+     "who": null
+    },
+    {
+     "ru": "Прое́кт рефо́рмы гото́вили учёные Акаде́мии нау́к ещё с нача́ла ве́ка, задо́лго до револю́ции.",
+     "en": "Scholars at the Academy of Sciences had been preparing the reform since the start of the century, long before the revolution.",
+     "who": null
+    },
+    {
+     "ru": "Но́вая власть лишь воспо́льзовалась гото́вым прое́ктом и ввела́ его́ в де́йствие — причём дово́льно жёсткими ме́тодами.",
+     "en": "The new government merely made use of a ready-made project and put it into effect — and by fairly harsh methods.",
+     "who": null
+    },
+    {
+     "ru": "Из алфави́та исче́зло не́сколько ста́рых букв.",
+     "en": "Several old letters disappeared from the alphabet.",
+     "who": null
+    },
+    {
+     "ru": "Отмени́ли и твёрдый знак, кото́рый ра́ньше писа́ли на конце́ слов по́сле согла́сных.",
+     "en": "The hard sign, previously written after consonants at the end of words, was also abolished.",
+     "who": null
+    },
+    {
+     "ru": "Говоря́т, что в типогра́фиях да́же отбира́ли металли́ческие твёрдые зна́ки, и како́е-то вре́мя вме́сто них ста́вили апостро́ф.",
+     "en": "It's said that the metal type for the hard sign was even confiscated from printing houses, and for a while an apostrophe was used in its place.",
+     "who": null
+    },
+    {
+     "ru": "Эмигра́ция, кста́ти, но́вое правописа́ние до́лго не признава́ла.",
+     "en": "The émigré community, incidentally, refused to accept the new spelling for a long time.",
+     "who": null
+    },
+    {
+     "ru": "Мно́гие изда́тельства в эмигра́ции печа́тали кни́ги по ста́рым пра́вилам вплоть до середи́ны ве́ка.",
+     "en": "Many émigré publishers printed books under the old rules right up to the middle of the century.",
+     "who": null
+    },
+    {
+     "ru": "Так правописа́ние на вре́мя ста́ло своего́ ро́да полити́ческим зна́ком: по ней мо́жно бы́ло определи́ть, на чьей стороне́ а́втор.",
+     "en": "So for a while spelling became a kind of political marker: you could tell from it whose side an author was on.",
+     "who": null
+    },
+    {
+     "ru": "Любопы́тно, что спо́ры о рефо́рме иду́т до сих пор, хотя́ до́воды сторо́н с тех пор, в су́щности, не измени́лись.",
+     "en": "Curiously, the debate about the reform is still going on, although each side's arguments have essentially not changed since then.",
+     "who": null
+    }
+   ]
+  },
+  {
+   "id": "l222",
+   "title": "Podcast: translating idioms",
+   "level": "C1",
+   "kind": "dialogue",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Сего́дня у нас в сту́дии перево́дчик худо́жественной литерату́ры Еле́на Серге́евна. До́брый день!",
+     "en": "Today in the studio we have literary translator Elena Sergeyevna. Good afternoon!",
+     "who": "A"
+    },
+    {
+     "ru": "Здра́вствуйте.",
+     "en": "Hello.",
+     "who": "B"
+    },
+    {
+     "ru": "Скажи́те, что для перево́дчика са́мое сло́жное? Наверняка́ не грамма́тика.",
+     "en": "Tell us, what's the hardest thing for a translator? Surely not grammar.",
+     "who": "A"
+    },
+    {
+     "ru": "Коне́чно нет. Са́мое сло́жное — то, что ме́жду строк: ю́мор, игра́ слов, культу́рные намёки.",
+     "en": "Of course not. The hardest thing is what lies between the lines: humour, wordplay, cultural allusions.",
+     "who": "B"
+    },
+    {
+     "ru": "Возьмём, к приме́ру, выраже́ние «как снег на го́лову». Буква́льно его́ не переведёшь — полу́чится абсу́рд.",
+     "en": "Take, for example, the expression \"like snow on your head\". You can't translate it literally — you'd get nonsense.",
+     "who": "B"
+    },
+    {
+     "ru": "И как же быть?",
+     "en": "So what do you do?",
+     "who": "A"
+    },
+    {
+     "ru": "Иска́ть похо́жее выраже́ние — с тем же смы́слом, пусть и с други́м о́бразом. В англи́йском, ска́жем, вме́сто сне́га бу́дет си́нее не́бо.",
+     "en": "Look for a similar expression — one with the same meaning, even if the image is different. In English, say, instead of snow you get the blue sky: \"out of the blue\".",
+     "who": "B"
+    },
+    {
+     "ru": "А быва́ет, что тако́го выраже́ния нет вообще́?",
+     "en": "And does it happen that there's no such expression at all?",
+     "who": "A"
+    },
+    {
+     "ru": "Сплошь и ря́дом. Тогда́ прихо́дится чем-то же́ртвовать: ли́бо то́чностью, ли́бо интона́цией.",
+     "en": "All the time. Then you have to sacrifice something: either accuracy or tone.",
+     "who": "B"
+    },
+    {
+     "ru": "По́мните, у Чуко́вского есть замеча́тельная кни́га «Высо́кое иску́сство»? Он там как раз пи́шет, что буква́льный перево́д зачасту́ю ока́зывается са́мым неве́рным.",
+     "en": "Remember Chukovsky's wonderful book \"A High Art\"? He writes there precisely that a literal translation often turns out to be the least faithful.",
+     "who": "B"
+    },
+    {
+     "ru": "Получа́ется, хоро́ший перево́дчик — то́же немно́го а́втор?",
+     "en": "So a good translator is something of an author too?",
+     "who": "A"
+    },
+    {
+     "ru": "В како́м-то смы́сле да. Но а́втор, кото́рый обя́зан остава́ться неви́димым. Вот в чём парадо́кс на́шей профе́ссии.",
+     "en": "In a sense, yes. But an author who is obliged to remain invisible. That's the paradox of our profession.",
+     "who": "B"
+    }
+   ]
+  },
+  {
+   "id": "l223",
+   "title": "Radio interview: thawing permafrost",
+   "level": "C1",
+   "kind": "dialogue",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "В эфи́ре програ́мма «Разгово́ры о нау́ке». Наш гость — учёный Андре́й Ковалёв, кото́рый мно́го лет изуча́ет ве́чную мерзлоту́.",
+     "en": "This is \"Conversations about Science\". Our guest is the scientist Andrei Kovalyov, who has spent many years studying permafrost.",
+     "who": "A"
+    },
+    {
+     "ru": "Андре́й, для нача́ла объясни́те на́шим слу́шателям, что тако́е ве́чная мерзлота́.",
+     "en": "Andrei, to begin with, could you explain to our listeners what permafrost is?",
+     "who": "A"
+    },
+    {
+     "ru": "Е́сли говори́ть про́сто, э́то земля́, кото́рая не та́ет да́же ле́том — по кра́йней ме́ре два го́да подря́д.",
+     "en": "To put it simply, it's ground that doesn't thaw even in summer — for at least two years in a row.",
+     "who": "B"
+    },
+    {
+     "ru": "В Росси́и она́ занима́ет приме́рно две тре́ти террито́рии.",
+     "en": "In Russia it covers roughly two-thirds of the country.",
+     "who": "B"
+    },
+    {
+     "ru": "И что с ней происходи́т сейча́с?",
+     "en": "And what's happening to it now?",
+     "who": "A"
+    },
+    {
+     "ru": "Она́ та́ет, причём быстре́е, чем предска́зывали ещё лет два́дцать наза́д.",
+     "en": "It's thawing, and faster than was predicted even twenty or so years ago.",
+     "who": "B"
+    },
+    {
+     "ru": "После́дствия уже́ хорошо́ видны́: по сте́нам домо́в иду́т тре́щины, доро́ги прова́ливаются.",
+     "en": "The consequences are already plain to see: cracks are running up the walls of houses, roads are caving in.",
+     "who": "B"
+    },
+    {
+     "ru": "Но ведь э́то не то́лько ме́стная пробле́ма?",
+     "en": "But it isn't just a local problem, is it?",
+     "who": "A"
+    },
+    {
+     "ru": "Разуме́ется. В мерзлоте́ накопи́лось огро́мное коли́чество оста́тков расте́ний. Когда́ она́ та́ет, они́ гнию́т и выделя́ют га́зы, из-за кото́рых стано́вится ещё тепле́е.",
+     "en": "Of course. A huge amount of plant remains has built up in the permafrost. When it thaws, they rot and release gases that make it warmer still.",
+     "who": "B"
+    },
+    {
+     "ru": "То есть получа́ется за́мкнутый круг?",
+     "en": "So it's a vicious circle?",
+     "who": "A"
+    },
+    {
+     "ru": "И́менно так. Чем тепле́е, тем быстре́е та́ет мерзлота́, а чем быстре́е она́ та́ет, тем тепле́е стано́вится.",
+     "en": "Exactly. The warmer it gets, the faster the permafrost thaws, and the faster it thaws, the warmer it gets.",
+     "who": "B"
+    },
+    {
+     "ru": "Мо́жно ли что-то с э́тим сде́лать?",
+     "en": "Can anything be done about it?",
+     "who": "A"
+    },
+    {
+     "ru": "Останови́ть э́тот проце́сс мы, увы́, не в си́лах. Но подгото́виться к нему́ мо́жно: стро́ить ина́че, постоя́нно следи́ть за состоя́нием земли́.",
+     "en": "Stopping the process, alas, is beyond us. But we can prepare for it: build differently, and keep a constant eye on the state of the ground.",
+     "who": "B"
+    }
+   ]
+  },
+  {
+   "id": "l224",
+   "title": "Analysis: the housing market",
+   "level": "C1",
+   "kind": "monologue",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Ры́нок жилья́ в кру́пных города́х пережива́ет непросты́е времена́.",
+     "en": "The housing market in big cities is going through difficult times.",
+     "who": null
+    },
+    {
+     "ru": "С одно́й стороны́, це́ны на но́вые кварти́ры за после́дние три го́да вы́росли почти́ в полтора́ ра́за.",
+     "en": "On the one hand, prices for new flats have risen almost one and a half times over the past three years.",
+     "who": null
+    },
+    {
+     "ru": "С друго́й — дохо́ды населе́ния за ни́ми я́вно не успева́ют.",
+     "en": "On the other, people's incomes are clearly failing to keep up.",
+     "who": null
+    },
+    {
+     "ru": "В результа́те всё бо́льше молоды́х семе́й отка́зываются от поку́пки и предпочита́ют снима́ть.",
+     "en": "As a result, more and more young families are giving up on buying and choosing to rent instead.",
+     "who": null
+    },
+    {
+     "ru": "Специали́сты свя́зывают рост цен пре́жде всего́ с высо́кими ста́вками по ипоте́ке.",
+     "en": "Specialists link the rise in prices above all to high mortgage rates.",
+     "who": null
+    },
+    {
+     "ru": "Строи́тельные компа́нии, в свою́ о́чередь, жа́луются на рост цен на материа́лы и на то, что не хвата́ет рабо́чих.",
+     "en": "Building companies, in turn, complain about the rising cost of materials and a shortage of workers.",
+     "who": null
+    },
+    {
+     "ru": "Тем не ме́нее ре́зкого паде́ния цен в ближа́йшее вре́мя экспе́рты не ожида́ют.",
+     "en": "Nevertheless, experts don't expect a sharp fall in prices any time soon.",
+     "who": null
+    },
+    {
+     "ru": "Скоре́е, ры́нок ждёт споко́йный пери́од: це́ны бу́дут стоя́ть на ме́сте, а сде́лок ста́нет ме́ньше.",
+     "en": "Rather, the market is in for a quiet period: prices will stand still and there'll be fewer sales.",
+     "who": null
+    },
+    {
+     "ru": "Для покупа́телей э́то, как ни стра́нно, мо́жет оказа́ться не ху́дшим сцена́рием.",
+     "en": "For buyers, oddly enough, this may not be the worst scenario.",
+     "who": null
+    },
+    {
+     "ru": "Ведь при стаби́льных це́нах и расту́щих зарпла́тах жильё постепе́нно стано́вится досту́пнее.",
+     "en": "After all, with stable prices and rising wages, housing gradually becomes more affordable.",
+     "who": null
+    }
+   ]
+  },
+  {
+   "id": "l225",
+   "title": "Debate: the classics at school",
+   "level": "C1",
+   "kind": "dialogue",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Дава́йте че́стно: заче́м подро́стку пятна́дцати лет «Война́ и мир»? Он её всё равно́ не прочита́ет.",
+     "en": "Let's be honest: why does a fifteen-year-old need War and Peace? He won't read it anyway.",
+     "who": "A"
+    },
+    {
+     "ru": "Прости́те, но э́то дово́льно стра́нный аргуме́нт. Подро́сток и табли́цу умноже́ния учи́ть не хо́чет.",
+     "en": "Forgive me, but that's a rather odd argument. A teenager doesn't want to learn his times tables either.",
+     "who": "B"
+    },
+    {
+     "ru": "Табли́ца умноже́ния ему́ пригоди́тся в жи́зни. А рассужде́ния Толсто́го о филосо́фии исто́рии — вряд ли.",
+     "en": "The times tables will come in handy in life. Tolstoy's musings on the philosophy of history — hardly.",
+     "who": "A"
+    },
+    {
+     "ru": "Вот тут я с ва́ми категори́чески не согла́сна. Литерату́ра у́чит не фа́ктам, а уме́нию поня́ть друго́го челове́ка.",
+     "en": "There I categorically disagree with you. Literature teaches not facts but the ability to understand another person.",
+     "who": "B"
+    },
+    {
+     "ru": "Согла́сен, но для э́того мо́жно чита́ть и совреме́нных а́второв, кото́рые говоря́т с подро́стками на их языке́.",
+     "en": "Agreed, but for that you can read contemporary authors who speak to teenagers in their own language.",
+     "who": "A"
+    },
+    {
+     "ru": "Мо́жно. Одна́ко кла́ссика даёт то, чего́ совреме́нная литерату́ра дать не мо́жет, — о́бщий культу́рный код.",
+     "en": "You can. But the classics give something contemporary literature can't — a shared cultural code.",
+     "who": "B"
+    },
+    {
+     "ru": "Когда́ челове́к говори́т «Счастли́вые часо́в не наблюда́ют», его́ понима́ют все, от Калинингра́да до Владивосто́ка.",
+     "en": "When someone says \"Happy people don't watch the clock\", everyone understands them, from Kaliningrad to Vladivostok.",
+     "who": "B"
+    },
+    {
+     "ru": "Ну, «понима́ют» — гро́мко ска́зано. Полови́на да́же не зна́ет, отку́да э́та цита́та.",
+     "en": "Well, \"understand\" is putting it strongly. Half of them don't even know where the quote comes from.",
+     "who": "A"
+    },
+    {
+     "ru": "Тем бо́лее есть смысл им объясни́ть!",
+     "en": "All the more reason to explain it to them!",
+     "who": "B"
+    },
+    {
+     "ru": "Хорошо́, предлага́ю компроми́сс: кла́ссику оста́вить, но сократи́ть спи́сок и дать учи́телю свобо́ду вы́бора.",
+     "en": "All right, I propose a compromise: keep the classics, but shorten the list and give teachers freedom of choice.",
+     "who": "A"
+    },
+    {
+     "ru": "На э́то я, пожа́луй, гото́ва согласи́ться. Лишь бы литерату́ра не превраща́лась в чте́ние кра́тких содержа́ний.",
+     "en": "That I'm probably prepared to agree to. As long as literature doesn't turn into reading plot summaries.",
+     "who": "B"
+    }
+   ]
+  },
+  {
+   "id": "l226",
+   "title": "Lecture: the bystander effect",
+   "level": "C1",
+   "kind": "monologue",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "В ма́рте ты́сяча девятьсо́т шестьдеся́т четвёртого го́да в Нью-Йо́рке была́ уби́та молода́я же́нщина, Ки́тти Дженове́зе.",
+     "en": "In March 1964 a young woman, Kitty Genovese, was murdered in New York.",
+     "who": null
+    },
+    {
+     "ru": "Газе́ты написа́ли, что за нападе́нием наблюда́ли три́дцать во́семь сосе́дей и никто́ не вы́звал поли́цию.",
+     "en": "The papers reported that thirty-eight neighbours watched the attack and nobody called the police.",
+     "who": null
+    },
+    {
+     "ru": "По́зже вы́яснилось, что на са́мом де́ле свиде́телей бы́ло гора́здо ме́ньше.",
+     "en": "It later emerged that there had in fact been far fewer witnesses.",
+     "who": null
+    },
+    {
+     "ru": "Но исто́рия уже́ успе́ла привле́чь внима́ние двух америка́нских психо́логов.",
+     "en": "But the story had already caught the attention of two American psychologists.",
+     "who": null
+    },
+    {
+     "ru": "Они́ провели́ се́рию экспериме́нтов и пришли́ к вы́воду, кото́рый понача́лу каза́лся стра́нным.",
+     "en": "They carried out a series of experiments and came to a conclusion that at first seemed strange.",
+     "who": null
+    },
+    {
+     "ru": "Чем бо́льше свиде́телей, тем ме́ньше вероя́тность, что кто-то из них помо́жет.",
+     "en": "The more witnesses there are, the less likely it is that any of them will help.",
+     "who": null
+    },
+    {
+     "ru": "Э́то явле́ние получи́ло назва́ние «эффе́кт свиде́теля».",
+     "en": "This phenomenon became known as the \"bystander effect\".",
+     "who": null
+    },
+    {
+     "ru": "Объясня́ется оно́, в ча́стности, тем, что отве́тственность как бы де́лится ме́жду все́ми: ка́ждый полага́ет, что вмеша́ется кто-то друго́й.",
+     "en": "It's explained, in part, by the way responsibility gets spread across everyone: each person assumes someone else will step in.",
+     "who": null
+    },
+    {
+     "ru": "Кро́ме того́, в нея́сной ситуа́ции мы смо́трим на поведе́ние окружа́ющих.",
+     "en": "Besides that, in an unclear situation we look at how the people around us behave.",
+     "who": null
+    },
+    {
+     "ru": "А е́сли все вокру́г ничего́ не де́лают, зна́чит, вро́де бы, ничего́ стра́шного не происходи́т.",
+     "en": "And if everyone around is doing nothing, then it seems nothing terrible is happening.",
+     "who": null
+    },
+    {
+     "ru": "Практи́ческий вы́вод отсю́да просто́й: е́сли вам нужна́ по́мощь в толпе́, обраща́йтесь к конкре́тному челове́ку.",
+     "en": "The practical lesson is simple: if you need help in a crowd, speak to one specific person.",
+     "who": null
+    },
+    {
+     "ru": "Не «помоги́те кто-нибудь», а «вы, в си́ней ку́ртке, вы́зовите ско́рую».",
+     "en": "Not \"somebody help\", but \"you, in the blue jacket, call an ambulance\".",
+     "who": null
+    }
+   ]
+  },
+  {
+   "id": "l227",
+   "title": "Podcast: why we put things off",
+   "level": "C1",
+   "kind": "dialogue",
+   "source": "Original (written for this app)",
+   "license": "Original (written for this app)",
+   "audio": null,
+   "lines": [
+    {
+     "ru": "Друзья́, приве́т! Э́то подка́ст «Голова́ в поря́дке», и сего́дня поговори́м о том, что знако́мо ка́ждому, — о прокрастина́ции.",
+     "en": "Hi, friends! This is the \"Head in Order\" podcast, and today we're talking about something everyone knows — procrastination.",
+     "who": "A"
+    },
+    {
+     "ru": "То есть о том, как мы откла́дываем дела́ на пото́м. Я, че́стно говоря́, э́тот вы́пуск запи́сываю на неде́лю по́зже, чем плани́ровал.",
+     "en": "That is, how we put things off until later. To be honest, I'm recording this episode a week later than I planned.",
+     "who": "B"
+    },
+    {
+     "ru": "Ну ты даёшь! Слу́шай, а ведь при́нято счита́ть, что прокрастина́ция — э́то про́сто лень.",
+     "en": "You're a fine one! Listen, it's commonly thought that procrastination is just laziness.",
+     "who": "A"
+    },
+    {
+     "ru": "И э́то, кста́ти, распространённое заблужде́ние. Лени́вому челове́ку всё равно́, а тот, кто откла́дывает, страда́ет.",
+     "en": "And that, incidentally, is a common misconception. A lazy person doesn't care, whereas someone who procrastinates suffers.",
+     "who": "B"
+    },
+    {
+     "ru": "Иссле́дования пока́зывают, что де́ло скоре́е в эмо́циях: мы избега́ем не са́мой зада́чи, а неприя́тных чувств, кото́рые она́ вызыва́ет.",
+     "en": "Research suggests it's more about emotions: we avoid not the task itself but the unpleasant feelings it stirs up.",
+     "who": "B"
+    },
+    {
+     "ru": "Наприме́р, стра́ха, что полу́чится пло́хо?",
+     "en": "Such as the fear that it'll turn out badly?",
+     "who": "A"
+    },
+    {
+     "ru": "Вот-вот. Кста́ти, и́менно поэ́тому те, кто стреми́тся всё де́лать идеа́льно, откла́дывают осо́бенно ча́сто.",
+     "en": "Exactly. That's why, incidentally, people who try to do everything perfectly put things off especially often.",
+     "who": "B"
+    },
+    {
+     "ru": "И что же де́лать? То́лько не говори́ «возьми́ себя́ в ру́ки».",
+     "en": "So what can you do? Just don't say \"pull yourself together\".",
+     "who": "A"
+    },
+    {
+     "ru": "Ни в ко́ем слу́чае! Оди́н из са́мых поле́зных приёмов — сде́лать пе́рвый шаг как мо́жно ме́ньше.",
+     "en": "Certainly not! One of the most useful techniques is to make the first step as small as possible.",
+     "who": "B"
+    },
+    {
+     "ru": "Не «напишу́ докла́д», а «откро́ю файл и напишу́ оди́н абза́ц». Как пра́вило, трудне́е всего́ нача́ть.",
+     "en": "Not \"I'll write my report\" but \"I'll open the file and write one paragraph\". As a rule, the hardest part is getting started.",
+     "who": "B"
+    },
+    {
+     "ru": "А ещё, говоря́т, помога́ет не руга́ть себя́.",
+     "en": "And they say it also helps not to beat yourself up.",
+     "who": "A"
+    },
+    {
+     "ru": "Соверше́нно ве́рно. Чем бо́льше мы себя́ руга́ем, тем сильне́е хо́чется сбежа́ть от зада́чи. Так что бу́дьте к себе́ добре́е.",
+     "en": "Quite right. The more we tell ourselves off, the more we want to run away from the task. So be kinder to yourselves.",
+     "who": "B"
+    },
+    {
+     "ru": "Отли́чный фина́л. А я пойду́ наконе́ц разбира́ть по́чту.",
+     "en": "A great note to end on. And I'm off to finally sort through my email.",
+     "who": "A"
     }
    ]
   },

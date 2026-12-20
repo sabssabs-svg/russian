@@ -1447,7 +1447,8 @@
   }
   // Today's new words: the most useful unlearned word sets the theme; others from that theme among the next few hundred
   function themedFresh(n, d) {
-    const un = DATA.vocab.words.filter(x => !P.cards[x.id]).slice(0, 400);
+    const LVI = { A1: 0, A2: 1, B1: 2, B2: 3, C1: 4 };   // easier levels first, then frequency (words the texts need early were moved down a level)
+    const un = DATA.vocab.words.filter(x => !P.cards[x.id]).sort((a, b) => (LVI[a.level] ?? 5) - (LVI[b.level] ?? 5) || a.rank - b.rank).slice(0, 400);
     if (!un.length) return [];
     P.newTheme = P.newTheme && P.newTheme.day === d ? P.newTheme : { day: d, theme: un[0].theme };
     const th = un.filter(x => x.theme === P.newTheme.theme), rest = un.filter(x => x.theme !== P.newTheme.theme);
