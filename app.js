@@ -467,7 +467,7 @@
     }
   };
   const REG = { slang: 'Slang', colloquial: 'Casual / spoken', bookish: 'Bookish / formal', archaic: 'Old-fashioned' };
-  const POS = { noun: 'noun', verb: 'verb', adj: 'adjective', adv: 'adverb', pron: 'pronoun', prep: 'preposition', conj: 'conjunction', num: 'number', particle: 'particle', phrase: 'phrase', interj: 'interjection' };
+  const POS = { noun: 'noun', verb: 'verb', adj: 'adjective', adv: 'adverb', pron: 'pronoun', prep: 'preposition', conj: 'conjunction', num: 'number', particle: 'particle', phrase: 'phrase', interj: 'interjection', name: 'name' };
   function vocabEntry(ru) { const k = C.norm(ru); return DATA.vocab ? DATA.vocab.words.find(w => C.norm(w.ru) === k) : null; }
   async function openWord(word, history) {
     history = history || [];
