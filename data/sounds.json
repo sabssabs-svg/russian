@@ -1,0 +1,480 @@
+{
+ "note": "Trouble sounds for English speakers: original tips. ear = matching ear-training set id.",
+ "sounds": [
+  {
+   "id": "y-i",
+   "title": "ы and и",
+   "ear": "y-i",
+   "tip": "For ы, pull your tongue back and keep your lips spread, as if saying the i in 'bit' with the tongue pushed towards 'oo'. и is like the ee in 'see'. ы comes after hard consonants; и softens the consonant before it.",
+   "pairs": [
+    [
+     "бы́л",
+     "би́л"
+    ],
+    [
+     "мы́ло",
+     "ми́ло"
+    ],
+    [
+     "вы́ть",
+     "ви́ть"
+    ]
+   ],
+   "ex": [
+    "ты́",
+    "сы́н",
+    "вы́"
+   ]
+  },
+  {
+   "id": "hard-soft",
+   "title": "Hard and soft consonants",
+   "ear": "hard-soft",
+   "tip": "A soft consonant is said with the middle of the tongue raised towards the roof of the mouth, as if a light y sound is fused into it. A hard one keeps the tongue low and back. The difference changes meaning, so practise it at the ends of words.",
+   "pairs": [
+    [
+     "ма́т",
+     "ма́ть"
+    ],
+    [
+     "бра́т",
+     "бра́ть"
+    ],
+    [
+     "у́гол",
+     "у́голь"
+    ]
+   ],
+   "ex": [
+    "де́нь",
+    "со́ль",
+    "пя́ть"
+   ]
+  },
+  {
+   "id": "sh-shch",
+   "title": "ш and щ",
+   "ear": "sh-shch",
+   "tip": "ш is hard: tongue tip up and back, lips slightly rounded, a dark 'sh'. щ is a long, soft 'sh', with the tongue flat and high, closer to the 'sh sh' in 'fresh sheep' said as one sound.",
+   "pairs": [
+    [
+     "ши́т",
+     "щи́т"
+    ]
+   ],
+   "ex": [
+    "щи́",
+    "ещё",
+    "о́вощи"
+   ]
+  },
+  {
+   "id": "zh-sh",
+   "title": "ж and ш",
+   "ear": "zh-sh",
+   "tip": "Both are always hard, with the tongue pulled back. ж is the voiced pair of ш, like the s in 'measure' but darker. At the end of a word ж is said as ш.",
+   "pairs": [
+    [
+     "жа́р",
+     "ша́р"
+    ],
+    [
+     "жи́ть",
+     "ши́ть"
+    ]
+   ],
+   "ex": [
+    "жена́",
+    "жи́знь",
+    "но́ж"
+   ]
+  },
+  {
+   "id": "r-l",
+   "title": "The rolled р, and л",
+   "ear": "r-l",
+   "tip": "р is a tongue-tip trill or tap against the ridge behind the top teeth, never the English r. Start from a quick 'd' in 'ladder' and let it flap. Hard л is dark: the tongue tip on the teeth and the back of the tongue raised.",
+   "pairs": [
+    [
+     "ра́к",
+     "ла́к"
+    ],
+    [
+     "ро́к",
+     "ло́к"
+    ]
+   ],
+   "ex": [
+    "ры́ба",
+    "хорошо́",
+    "ло́дка"
+   ]
+  },
+  {
+   "id": "ts-s",
+   "title": "ц",
+   "ear": "ts-s",
+   "tip": "ц is one quick sound, 'ts' as in 'cats', always hard. Don't add a vowel after the t.",
+   "pairs": [
+    [
+     "це́ль",
+     "се́ль"
+    ]
+   ],
+   "ex": [
+    "у́лица",
+    "отце́",
+    "конце́рт"
+   ]
+  },
+  {
+   "id": "kh-k",
+   "title": "х",
+   "ear": "kh-k",
+   "tip": "х is a rough breath at the back of the mouth, as in Scottish 'loch'. Keep the tongue near the soft palate without closing it; к closes it fully.",
+   "pairs": [
+    [
+     "хо́рь",
+     "ко́рь"
+    ]
+   ],
+   "ex": [
+    "хле́б",
+    "хорошо́",
+    "сме́х"
+   ]
+  },
+  {
+   "id": "e-e",
+   "title": "э and е",
+   "ear": "e-e",
+   "tip": "э is the e in 'met' after a hard consonant or at the start of a word. е adds a y-glide at the start of a word or after a vowel, and softens the consonant before it.",
+   "pairs": [
+    [
+     "э́ль",
+     "е́ль"
+    ]
+   ],
+   "ex": [
+    "э́то",
+    "э́тот",
+    "е́сть"
+   ]
+  },
+  {
+   "id": "stress",
+   "title": "Stress changes meaning",
+   "ear": "stress",
+   "tip": "The stressed vowel is longer, louder and full; the others shrink. Learn every word with its stress mark and say the stressed syllable clearly longer.",
+   "pairs": [
+    [
+     "за́мок",
+     "замо́к"
+    ],
+    [
+     "мука́",
+     "му́ка"
+    ]
+   ],
+   "ex": [
+    "молоко́",
+    "го́род",
+    "вода́"
+   ]
+  },
+  {
+   "id": "stress-place",
+   "title": "Hearing where the stress falls",
+   "ear": "stress-place",
+   "tip": "Listen for the longest vowel. Clap on it while you repeat the word, then say it again without clapping.",
+   "pairs": [
+    [
+     "пла́чу",
+     "плачу́"
+    ],
+    [
+     "по́лки",
+     "полки́"
+    ]
+   ],
+   "ex": [
+    "хорошо́",
+    "ко́мната",
+    "каранда́ш"
+   ]
+  },
+  {
+   "id": "reduce-o",
+   "title": "Unstressed о sounds like а",
+   "ear": null,
+   "tip": "Only a stressed о is a full 'o'. Just before the stress it sounds like a short 'a'; further away it becomes a weak 'uh'. So молоко́ is 'muh-la-KO'.",
+   "pairs": [
+    [
+     "вода́",
+     "во́ды"
+    ],
+    [
+     "гора́",
+     "го́ры"
+    ]
+   ],
+   "ex": [
+    "молоко́",
+    "хорошо́",
+    "Москва́"
+   ]
+  },
+  {
+   "id": "reduce-e",
+   "title": "Unstressed е and я sound like и",
+   "ear": null,
+   "tip": "Away from the stress, е and я shrink to a short 'i' sound: сестра́ is 'si-STRA', язы́к is 'yi-ZYK'. Only stressed е keeps its full 'ye'.",
+   "pairs": [
+    [
+     "река́",
+     "ре́ки"
+    ],
+    [
+     "пятно́",
+     "пя́тна"
+    ]
+   ],
+   "ex": [
+    "сестра́",
+    "язы́к",
+    "тепло́"
+   ]
+  },
+  {
+   "id": "devoice",
+   "title": "Voiced consonants at the end of a word",
+   "ear": null,
+   "tip": "At the end of a word б, в, г, д, ж, з are said as п, ф, к, т, ш, с. So хле́б sounds like 'khlyep' and го́род like 'go-rat'.",
+   "pairs": [
+    [
+     "ко́д",
+     "ко́т"
+    ],
+    [
+     "лу́г",
+     "лу́к"
+    ]
+   ],
+   "ex": [
+    "хле́б",
+    "го́род",
+    "но́ж"
+   ],
+   "same": true
+  },
+  {
+   "id": "assim",
+   "title": "Consonants change their neighbours",
+   "ear": null,
+   "tip": "Before a voiceless consonant, a voiced one becomes voiceless (ло́дка sounds like 'lotka'). Before б, г, д, ж or з, a voiceless one becomes voiced (сде́лать sounds like 'zdelat''). л, м, н, р and в don't cause this.",
+   "pairs": [
+    [
+     "пру́д",
+     "пру́т"
+    ]
+   ],
+   "ex": [
+    "ло́дка",
+    "сде́лать",
+    "вчера́"
+   ]
+  },
+  {
+   "id": "ch",
+   "title": "ч",
+   "ear": null,
+   "tip": "ч is always soft: like 'ch' in 'cheese' but with the tongue flatter and further forward. Don't round the lips.",
+   "pairs": [
+    [
+     "чи́н",
+     "ши́н"
+    ]
+   ],
+   "ex": [
+    "ча́с",
+    "ве́чер",
+    "чи́стый"
+   ]
+  },
+  {
+   "id": "shto",
+   "title": "что and конечно",
+   "ear": null,
+   "tip": "In что, чтобы and коне́чно the ч is said as ш: 'shto', 'kanyeshna'. Spelling stays the same.",
+   "pairs": [
+    [
+     "что́",
+     "ча́с"
+    ]
+   ],
+   "ex": [
+    "что́",
+    "что́бы",
+    "коне́чно"
+   ]
+  },
+  {
+   "id": "y-glide",
+   "title": "е, ё, ю, я at the start of a word or after a vowel",
+   "ear": null,
+   "tip": "In these places the letter starts with a clear 'y': я́блоко is 'yablaka', моя́ is 'ma-YA'. After a consonant there is no separate y; the consonant goes soft instead.",
+   "pairs": [
+    [
+     "я́ма",
+     "ма́ма"
+    ]
+   ],
+   "ex": [
+    "я́блоко",
+    "моя́",
+    "ёлка"
+   ]
+  },
+  {
+   "id": "soft-l",
+   "title": "Soft ль",
+   "ear": null,
+   "tip": "For ль, press the front of the tongue against the ridge behind the teeth with the middle raised, like the l in 'million'. It is lighter and higher than the dark hard л.",
+   "pairs": [
+    [
+     "у́гол",
+     "у́голь"
+    ],
+    [
+     "бы́л",
+     "бы́ль"
+    ]
+   ],
+   "ex": [
+    "со́ль",
+    "люби́ть",
+    "бо́ль"
+   ]
+  },
+  {
+   "id": "soft-t-d",
+   "title": "Soft ть and дь",
+   "ear": null,
+   "tip": "Soft т and д are made with the tongue flat against the top teeth and gums, with a tiny hiss on release. They must not become English 'ch' or 'j'.",
+   "pairs": [
+    [
+     "ма́т",
+     "ма́ть"
+    ],
+    [
+     "бы́т",
+     "бы́ть"
+    ]
+   ],
+   "ex": [
+    "тётя",
+    "дя́дя",
+    "пя́ть"
+   ]
+  },
+  {
+   "id": "y-sound",
+   "title": "й",
+   "ear": null,
+   "tip": "й is a short 'y' that closes a vowel, like the y in 'boy'. ой, ей, ий and ай are each one syllable.",
+   "pairs": [],
+   "ex": [
+    "мо́й",
+    "чай",
+    "но́вый"
+   ]
+  },
+  {
+   "id": "hard-sign",
+   "title": "Signs between consonant and vowel (ъ, ь)",
+   "ear": null,
+   "tip": "A ъ or ь before е, ё, ю, я keeps a separate 'y' sound: подъе́зд is 'pad-YEST', семья́ is 'sim-YA'.",
+   "pairs": [
+    [
+     "се́мя",
+     "семья́"
+    ]
+   ],
+   "ex": [
+    "подъе́зд",
+    "семья́",
+    "пла́тье"
+   ]
+  },
+  {
+   "id": "unaspirated",
+   "title": "п, т, к without a puff of air",
+   "ear": null,
+   "tip": "English p, t, k at the start of a word have a puff of air. Russian ones don't. Hold a hand in front of your mouth: there should be almost no breath on па́па or ко́т.",
+   "pairs": [
+    [
+     "па́р",
+     "ба́р"
+    ]
+   ],
+   "ex": [
+    "па́па",
+    "та́м",
+    "ко́т"
+   ]
+  },
+  {
+   "id": "clusters",
+   "title": "Consonant clusters",
+   "ear": null,
+   "tip": "Russian allows clusters like вз, вств, здр. Say them without adding a vowel in between: в-з-гля́д is one syllable at the start.",
+   "pairs": [],
+   "ex": [
+    "здра́вствуйте",
+    "взгля́д",
+    "встре́ча"
+   ]
+  },
+  {
+   "id": "silent",
+   "title": "Silent letters",
+   "ear": null,
+   "tip": "Some consonant clusters drop a sound: the first в in здра́вствуйте, the л in со́лнце, the д in пра́здник. Say them as 'zdrastvuyte', 'sontse', 'praznik'.",
+   "pairs": [],
+   "ex": [
+    "здра́вствуйте",
+    "со́лнце",
+    "пра́здник"
+   ]
+  },
+  {
+   "id": "ogo",
+   "title": "г said as в in -ого, -его",
+   "ear": null,
+   "tip": "In the endings -ого and -его (and in сего́дня) the г is said as в: 'nova-va', 'sivodnya'.",
+   "pairs": [],
+   "ex": [
+    "сего́дня",
+    "его́",
+    "ничего́"
+   ]
+  },
+  {
+   "id": "intonation",
+   "title": "Yes/no question intonation",
+   "ear": null,
+   "tip": "A yes/no question has the same words as a statement. The voice jumps up sharply on the word being asked about, then drops: Ты до́ма? rises on до́ма.",
+   "pairs": [
+    [
+     "Ты до́ма.",
+     "Ты до́ма?"
+    ]
+   ],
+   "ex": [
+    "Ты до́ма?",
+    "Э́то А́нна?",
+    "Вы рабо́таете?"
+   ]
+  }
+ ]
+}
