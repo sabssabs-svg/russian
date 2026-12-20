@@ -16382,6 +16382,57 @@
       "Она́ преподава́тельница."
      ],
      "ru": "Она́ учи́тельница."
+    },
+    {
+     "type": "fill",
+     "ru": "Он ___ все де́ньги за неде́лю.",
+     "hint": "рас- + тра́тить (past)",
+     "answer": [
+      "растра́тил"
+     ],
+     "en": "He spent all the money in a week."
+    },
+    {
+     "type": "fill",
+     "ru": "Мы ___ пиро́г до конца́.",
+     "hint": "до- + есть (past)",
+     "answer": [
+      "дое́ли"
+     ],
+     "en": "We finished the pie."
+    },
+    {
+     "type": "choose",
+     "ru": "Како́й ми́лый ___!",
+     "options": [
+      "ко́тик",
+      "коти́ще",
+      "кот"
+     ],
+     "answer": "ко́тик",
+     "en": "What a sweet little cat!"
+    },
+    {
+     "type": "choose",
+     "ru": "Он рабо́тает ___ в шко́ле.",
+     "options": [
+      "учи́телем",
+      "уче́ние",
+      "учи́тельство"
+     ],
+     "answer": "учи́телем",
+     "en": "He works as a teacher at a school."
+    },
+    {
+     "type": "choose",
+     "ru": "Мне ну́жен ___ — я хочу́ купи́ть маши́ну.",
+     "options": [
+      "сове́т",
+      "сове́тник",
+      "сове́товать"
+     ],
+     "answer": "сове́т",
+     "en": "I need some advice: I want to buy a car."
     }
    ]
   },
@@ -16660,6 +16711,55 @@
       "Как раз э́то я и име́ю в виду́."
      ],
      "ru": "И́менно э́то я и име́ю в виду́."
+    },
+    {
+     "type": "fill",
+     "ru": "Мы встре́тились ___ там, где договори́лись.",
+     "hint": "exactly",
+     "answer": [
+      "и́менно",
+      "как раз"
+     ],
+     "en": "We met exactly where we had agreed."
+    },
+    {
+     "type": "choose",
+     "ru": "— Кто написа́л «Войну́ и мир»? — ___",
+     "options": [
+      "«Войну́ и мир» написа́л Толсто́й.",
+      "Толсто́й «Войну́ и мир» написа́л."
+     ],
+     "answer": "«Войну́ и мир» написа́л Толсто́й.",
+     "en": "Who wrote War and Peace? — Tolstoy wrote it."
+    },
+    {
+     "type": "choose",
+     "ru": "— Что сде́лал Толсто́й? — ___",
+     "options": [
+      "Толсто́й написа́л рома́н.",
+      "Рома́н написа́л Толсто́й."
+     ],
+     "answer": "Толсто́й написа́л рома́н.",
+     "en": "What did Tolstoy do? — He wrote a novel."
+    },
+    {
+     "type": "choose",
+     "ru": "___ он и пришёл — бо́льше никто́.",
+     "options": [
+      "То́лько",
+      "Уже́",
+      "Ещё"
+     ],
+     "answer": "То́лько",
+     "en": "Only he came — no one else."
+    },
+    {
+     "type": "translate",
+     "ru": "На столе́ лежа́ла кни́га.",
+     "answer": [
+      "На столе́ лежа́ла кни́га."
+     ],
+     "en": "There was a book lying on the table."
     }
    ]
   },
@@ -16951,6 +17051,55 @@
       "Вот твои́ ключи́."
      ],
      "ru": "Вот ва́ши ключи́."
+    },
+    {
+     "type": "fill",
+     "ru": "Да ___! Не мо́жет быть!",
+     "hint": "well, come on",
+     "answer": [
+      "ну"
+     ],
+     "en": "No way! It can't be!"
+    },
+    {
+     "type": "fill",
+     "ru": "Он ___ зна́ет, а молчи́т.",
+     "hint": "after all, you know",
+     "answer": [
+      "ведь"
+     ],
+     "en": "He knows, you know, but he says nothing."
+    },
+    {
+     "type": "choose",
+     "ru": "Иди́-___ сюда́!",
+     "options": [
+      "ка",
+      "же",
+      "ли"
+     ],
+     "answer": "ка",
+     "en": "Come here a minute!"
+    },
+    {
+     "type": "choose",
+     "ru": "Я-___ зна́ю, а вот он нет.",
+     "options": [
+      "то",
+      "же",
+      "ка"
+     ],
+     "answer": "то",
+     "en": "I do know, but he doesn't."
+    },
+    {
+     "type": "translate",
+     "ru": "Ну что ж, пойдём.",
+     "answer": [
+      "Ну что ж, пойдём.",
+      "Ну что же, пойдём."
+     ],
+     "en": "Well then, let's go."
     }
    ]
   },
@@ -17274,6 +17423,47 @@
       "Приве́т, ма́ма!"
      ],
      "ru": "Мам, приве́т!"
+    },
+    {
+     "type": "choose",
+     "ru": "— Как жизнь? — ___",
+     "options": [
+      "Потихо́ньку.",
+      "Потихо́нький.",
+      "Ти́хий."
+     ],
+     "answer": "Потихо́ньку.",
+     "en": "How's life? — Getting by."
+    },
+    {
+     "type": "choose",
+     "ru": "— Спаси́бо! — ___",
+     "options": [
+      "Не́ за что.",
+      "Ни за что́.",
+      "Не за чем."
+     ],
+     "answer": "Не́ за что.",
+     "en": "Thanks! — Don't mention it."
+    },
+    {
+     "type": "choose",
+     "ru": "— Пока́! — ___",
+     "options": [
+      "Дава́й!",
+      "Дай!",
+      "Дава́йте!"
+     ],
+     "answer": "Дава́й!",
+     "en": "Bye! — See you!"
+    },
+    {
+     "type": "translate",
+     "ru": "Без пробле́м.",
+     "answer": [
+      "Без пробле́м."
+     ],
+     "en": "No problem."
     }
    ]
   },
@@ -17581,6 +17771,55 @@
       "в тече́ние го́да"
      ],
      "ru": "в тече́ние го́да"
+    },
+    {
+     "type": "fill",
+     "ru": "___ информа́ции, по́езд опа́здывает.",
+     "hint": "according to",
+     "answer": [
+      "По"
+     ],
+     "en": "According to the information, the train is late."
+    },
+    {
+     "type": "fill",
+     "ru": "Заседа́ние состои́тся ___ понеде́льник.",
+     "hint": "on",
+     "answer": [
+      "в"
+     ],
+     "en": "The meeting will take place on Monday."
+    },
+    {
+     "type": "choose",
+     "ru": "Про́сим ___ моби́льные телефо́ны.",
+     "options": [
+      "вы́ключить",
+      "выключа́йте",
+      "выключе́ние"
+     ],
+     "answer": "вы́ключить",
+     "en": "Please switch off your mobile phones."
+    },
+    {
+     "type": "choose",
+     "ru": "___ с э́тим, мы меня́ем расписа́ние.",
+     "options": [
+      "В свя́зи",
+      "Из-за",
+      "Благодаря́"
+     ],
+     "answer": "В свя́зи",
+     "en": "In view of this, we are changing the timetable."
+    },
+    {
+     "type": "translate",
+     "ru": "В заключе́ние хочу́ сказа́ть спаси́бо.",
+     "answer": [
+      "В заключе́ние хочу́ сказа́ть спаси́бо.",
+      "В заключе́ние я хочу́ сказа́ть спаси́бо."
+     ],
+     "en": "In conclusion, I want to say thank you."
     }
    ]
   },
@@ -17920,6 +18159,56 @@
       "Он, вероя́тно, уста́л."
      ],
      "ru": "Он, должно́ быть, уста́л."
+    },
+    {
+     "type": "choose",
+     "ru": "___ челове́к был че́стен.",
+     "options": [
+      "Сей",
+      "И́бо",
+      "Ко́ли"
+     ],
+     "answer": "Сей",
+     "en": "This man was honest."
+    },
+    {
+     "type": "choose",
+     "ru": "Она́ подняла́ ___ к не́бу.",
+     "options": [
+      "о́чи",
+      "уста́",
+      "чело́"
+     ],
+     "answer": "о́чи",
+     "en": "She raised her eyes to the sky."
+    },
+    {
+     "type": "fill",
+     "ru": "Он не мо́лвил ни ___ сло́ва.",
+     "hint": "one (archaic)",
+     "answer": [
+      "еди́ного"
+     ],
+     "en": "He did not say a single word."
+    },
+    {
+     "type": "choose",
+     "ru": "___ что, я вас извещу́.",
+     "options": [
+      "Е́жели",
+      "И́бо",
+      "Сей"
+     ],
+     "answer": "Е́жели",
+     "en": "Should anything happen, I'll let you know."
+    },
+    {
+     "type": "translate",
+     "ru": "Ми́лостивый госуда́рь!",
+     "answer": [
+      "Ми́лостивый госуда́рь!"
+     ],
+     "en": "Dear Sir! (old letter)"
     }
    ]
   },
@@ -18240,6 +18529,59 @@
       "вопроси́тельный знак"
      ],
      "ru": "вопроси́тельный знак"
+    },
+    {
+     "type": "choose",
+     "ru": "Я зна́ю где он живёт.",
+     "options": [
+      "где",
+      "он",
+      "нигде́"
+     ],
+     "answer": "где",
+     "en": "I know where he lives. — Comma before which word?"
+    },
+    {
+     "type": "choose",
+     "ru": "Он уста́л но рабо́тал.",
+     "options": [
+      "но",
+      "рабо́тал",
+      "нигде́"
+     ],
+     "answer": "но",
+     "en": "He was tired but kept working. — Comma before which word?"
+    },
+    {
+     "type": "choose",
+     "ru": "Он пришёл домо́й и лёг спать.",
+     "options": [
+      "и",
+      "лёг",
+      "нигде́"
+     ],
+     "answer": "нигде́",
+     "en": "He came home and went to bed. (one subject: no comma) — Comma before which word?"
+    },
+    {
+     "type": "choose",
+     "ru": "Кста́ти я ви́дел его́ вчера́.",
+     "options": [
+      "одна́",
+      "две",
+      "ни одно́й"
+     ],
+     "answer": "одна́",
+     "en": "By the way, I saw him yesterday. — How many commas?"
+    },
+    {
+     "type": "fill",
+     "ru": "Знак «.» называ́ется ___.",
+     "hint": "full stop",
+     "answer": [
+      "то́чка"
+     ],
+     "en": "The sign «.» is called a full stop."
     }
    ]
   }
