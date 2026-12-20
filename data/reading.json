@@ -4453,7 +4453,7 @@
      "en": "The station still hadn't called. Her own suitcase seemed to have vanished for good."
     },
     {
-     "ru": "В среду́ ве́чером зазвони́л телефо́н. Но́мер был незнако́мый.",
+     "ru": "В сре́ду ве́чером зазвони́л телефо́н. Но́мер был незнако́мый.",
      "en": "On Wednesday evening the phone rang. It was an unfamiliar number."
     },
     {
@@ -13125,6 +13125,980 @@
      "en": "But the very sharpness of these debates shows that in Russia the past is still a living topic, and by no means a museum piece."
     }
    ]
+  },
+  {
+   "id": "r113",
+   "title": "Новая квартира (1/5)",
+   "level": "A1",
+   "kind": "story",
+   "source": "Original (written for this app)",
+   "license": "Original text and translation written for this app",
+   "words": 88,
+   "coverage": {
+    "vocab_at_level": 73.2,
+    "with_everyday": 87.8,
+    "at_next_level": 97.6
+   },
+   "lines": [
+    {
+     "ru": "Меня́ зову́т Э́мма. Я из А́нглии, из Манче́стера.",
+     "en": "My name is Emma. I'm from England, from Manchester."
+    },
+    {
+     "ru": "Сейча́с я живу́ в Москве́ и учу́сь в университе́те.",
+     "en": "Now I live in Moscow and study at university."
+    },
+    {
+     "ru": "У меня́ есть сосе́дка. Её зову́т Ле́на.",
+     "en": "I have a flatmate. Her name is Lena."
+    },
+    {
+     "ru": "Ле́на — ру́сская. Она́ рабо́тает в ба́нке.",
+     "en": "Lena is Russian. She works at a bank."
+    },
+    {
+     "ru": "На́ша кварти́ра на пя́том этаже́. Дом ста́рый, но лифт рабо́тает.",
+     "en": "Our flat is on the fifth floor. The building is old, but the lift works."
+    },
+    {
+     "ru": "В кварти́ре две ко́мнаты, ку́хня и ва́нная.",
+     "en": "The flat has two rooms, a kitchen and a bathroom."
+    },
+    {
+     "ru": "Моя́ ко́мната ма́ленькая, но све́тлая.",
+     "en": "My room is small but bright."
+    },
+    {
+     "ru": "Там стоя́т крова́ть, стол и шкаф.",
+     "en": "There's a bed, a desk and a wardrobe in it."
+    },
+    {
+     "ru": "Окно́ смо́трит во двор. Во дворе́ растёт большо́е де́рево.",
+     "en": "The window looks onto the courtyard. A big tree grows in the courtyard."
+    },
+    {
+     "ru": "Ве́чером Ле́на ста́вит ча́йник, и мы сиди́м на ку́хне.",
+     "en": "In the evening Lena puts the kettle on, and we sit in the kitchen."
+    },
+    {
+     "ru": "Ле́на говори́т ме́дленно, и я всё понима́ю.",
+     "en": "Lena speaks slowly, and I understand everything."
+    },
+    {
+     "ru": "Я ду́маю, э́то хоро́шее нача́ло.",
+     "en": "I think it's a good start."
+    }
+   ],
+   "series": "Flatmate in Moscow",
+   "part": 1
+  },
+  {
+   "id": "r114",
+   "title": "Дорога в университет (2/5)",
+   "level": "A1",
+   "kind": "story",
+   "source": "Original (written for this app)",
+   "license": "Original text and translation written for this app",
+   "words": 93,
+   "coverage": {
+    "vocab_at_level": 79.5,
+    "with_everyday": 88.6,
+    "at_next_level": 95.5
+   },
+   "lines": [
+    {
+     "ru": "Сего́дня вто́рник. Э́то мой пе́рвый день в университе́те.",
+     "en": "Today is Tuesday. It's my first day at university."
+    },
+    {
+     "ru": "У́тром Ле́на говори́т: «Я то́же е́ду в центр. Пое́хали вме́сте!»",
+     "en": "In the morning Lena says, \"I'm going to the centre too. Let's go together!\""
+    },
+    {
+     "ru": "Ста́нция метро́ недалеко́, на на́шей у́лице.",
+     "en": "The metro station isn't far; it's on our street."
+    },
+    {
+     "ru": "В метро́ о́чень мно́го люде́й. Все спеша́т.",
+     "en": "There are a lot of people on the metro. Everyone is in a hurry."
+    },
+    {
+     "ru": "Ле́на пока́зывает мне ка́рту метро́.",
+     "en": "Lena shows me the metro map."
+    },
+    {
+     "ru": "«Смотри́, вот на́ша ста́нция, а вот твой университе́т».",
+     "en": "\"Look, here's our station, and here's your university.\""
+    },
+    {
+     "ru": "Мы е́дем два́дцать мину́т. Ста́нции в Москве́ о́чень краси́вые, как музе́и.",
+     "en": "We travel for twenty minutes. The stations in Moscow are very beautiful, like museums."
+    },
+    {
+     "ru": "Пото́м Ле́на е́дет на рабо́ту, а я иду́ в университе́т.",
+     "en": "Then Lena goes on to work, and I walk to the university."
+    },
+    {
+     "ru": "Моя́ гру́ппа небольша́я. В ней студе́нты из Кита́я, Ита́лии и Брази́лии.",
+     "en": "My group is small. It has students from China, Italy and Brazil."
+    },
+    {
+     "ru": "Преподава́тель говори́т то́лько по-ру́сски. Э́то тру́дно, но интере́сно.",
+     "en": "The teacher speaks only Russian. It's hard but interesting."
+    },
+    {
+     "ru": "Ве́чером я е́ду домо́й одна́. И я не теря́юсь!",
+     "en": "In the evening I travel home on my own. And I don't get lost!"
+    }
+   ],
+   "series": "Flatmate in Moscow",
+   "part": 2
+  },
+  {
+   "id": "r115",
+   "title": "Магазин у дома (3/5)",
+   "level": "A1",
+   "kind": "story",
+   "source": "Original (written for this app)",
+   "license": "Original text and translation written for this app",
+   "words": 86,
+   "coverage": {
+    "vocab_at_level": 64.6,
+    "with_everyday": 81.7,
+    "at_next_level": 93.9
+   },
+   "lines": [
+    {
+     "ru": "В сре́ду по́сле университе́та я иду́ в магази́н.",
+     "en": "On Wednesday after university I go to the shop."
+    },
+    {
+     "ru": "Магази́н ря́дом, пря́мо в на́шем до́ме.",
+     "en": "The shop is close by, right in our building."
+    },
+    {
+     "ru": "Ле́на пи́шет спи́сок: хлеб, молоко́, сыр, я́йца и я́блоки.",
+     "en": "Lena writes a list: bread, milk, cheese, eggs and apples."
+    },
+    {
+     "ru": "Я беру́ корзи́ну и ищу́ хлеб.",
+     "en": "I take a basket and look for the bread."
+    },
+    {
+     "ru": "Здесь есть чёрный и бе́лый хлеб. Я беру́ чёрный.",
+     "en": "There's black bread and white bread here. I take the black."
+    },
+    {
+     "ru": "Молоко́ и сыр — в холоди́льнике.",
+     "en": "The milk and cheese are in the fridge."
+    },
+    {
+     "ru": "А где я́йца? Я не зна́ю, как спроси́ть.",
+     "en": "But where are the eggs? I don't know how to ask."
+    },
+    {
+     "ru": "Пото́м я вспомина́ю: «Извини́те, где я́йца?»",
+     "en": "Then I remember: \"Excuse me, where are the eggs?\""
+    },
+    {
+     "ru": "Продавщи́ца улыба́ется и пока́зывает: «Вот там, спра́ва».",
+     "en": "The shop assistant smiles and points: \"Over there, on the right.\""
+    },
+    {
+     "ru": "На ка́ссе я плачу́ ка́ртой.",
+     "en": "At the till I pay by card."
+    },
+    {
+     "ru": "До́ма Ле́на смо́трит в паке́т и смеётся.",
+     "en": "At home Lena looks in the bag and laughs."
+    },
+    {
+     "ru": "«Э́мма, молоде́ц! Но где я́блоки?»",
+     "en": "\"Well done, Emma! But where are the apples?\""
+    },
+    {
+     "ru": "Я́блоки, ка́жется, ещё в магази́не.",
+     "en": "The apples, it seems, are still in the shop."
+    }
+   ],
+   "series": "Flatmate in Moscow",
+   "part": 3
+  },
+  {
+   "id": "r116",
+   "title": "Гости на кухне (4/5)",
+   "level": "A1",
+   "kind": "story",
+   "source": "Original (written for this app)",
+   "license": "Original text and translation written for this app",
+   "words": 80,
+   "coverage": {
+    "vocab_at_level": 75.0,
+    "with_everyday": 90.3,
+    "at_next_level": 98.6
+   },
+   "lines": [
+    {
+     "ru": "В четве́рг у нас го́сти. Э́то друзья́ Ле́ны, А́ня и Макси́м.",
+     "en": "On Thursday we have guests. They're Lena's friends, Anya and Maxim."
+    },
+    {
+     "ru": "Я гото́влю у́жин, как до́ма в А́нглии: ры́бу и карто́шку.",
+     "en": "I cook dinner the way we do at home in England: fish and potatoes."
+    },
+    {
+     "ru": "Ле́на де́лает сала́т, а Макси́м прино́сит торт.",
+     "en": "Lena makes a salad, and Maxim brings a cake."
+    },
+    {
+     "ru": "А́ня хорошо́ говори́т по-англи́йски, но я прошу́: «Дава́йте говори́ть по-ру́сски!»",
+     "en": "Anya speaks English well, but I ask, \"Let's speak Russian!\""
+    },
+    {
+     "ru": "Все говоря́т ме́дленно и про́сто.",
+     "en": "Everyone speaks slowly and simply."
+    },
+    {
+     "ru": "Макси́м спра́шивает: «Э́мма, тебе́ нра́вится Москва́?»",
+     "en": "Maxim asks, \"Emma, do you like Moscow?\""
+    },
+    {
+     "ru": "«Да, о́чень! Но здесь всё большо́е: у́лицы, дома́, метро́».",
+     "en": "\"Yes, very much! But everything here is big: the streets, the buildings, the metro.\""
+    },
+    {
+     "ru": "А́ня смеётся: «А Манче́стер ма́ленький?»",
+     "en": "Anya laughs: \"And is Manchester small?\""
+    },
+    {
+     "ru": "«Нет, но Москва́ бо́льше».",
+     "en": "\"No, but Moscow is bigger.\""
+    },
+    {
+     "ru": "Ры́ба о́чень вку́сная, и все хотя́т ещё.",
+     "en": "The fish is very tasty, and everyone wants more."
+    },
+    {
+     "ru": "Мы сиди́м на ку́хне до полу́ночи.",
+     "en": "We sit in the kitchen until midnight."
+    }
+   ],
+   "series": "Flatmate in Moscow",
+   "part": 4
+  },
+  {
+   "id": "r117",
+   "title": "Письмо маме (5/5)",
+   "level": "A1",
+   "kind": "letter",
+   "source": "Original (written for this app)",
+   "license": "Original text and translation written for this app",
+   "words": 84,
+   "coverage": {
+    "vocab_at_level": 78.0,
+    "with_everyday": 90.2,
+    "at_next_level": 95.1
+   },
+   "lines": [
+    {
+     "ru": "Сего́дня воскресе́нье. Э́то коне́ц мое́й пе́рвой неде́ли в Москве́.",
+     "en": "Today is Sunday, the end of my first week in Moscow."
+    },
+    {
+     "ru": "Пого́да хоро́шая, и мы с Ле́ной идём в парк.",
+     "en": "The weather is nice, and Lena and I go to the park."
+    },
+    {
+     "ru": "Парк большо́й и зелёный. Там гуля́ют се́мьи с детьми́.",
+     "en": "The park is big and green. Families with children are out walking."
+    },
+    {
+     "ru": "Мы покупа́ем моро́женое и сиди́м на скаме́йке.",
+     "en": "We buy ice cream and sit on a bench."
+    },
+    {
+     "ru": "Ве́чером я пишу́ письмо́ ма́ме.",
+     "en": "In the evening I write to my mum."
+    },
+    {
+     "ru": "«Ма́ма, приве́т! У меня́ всё хорошо́.",
+     "en": "\"Hi Mum! Everything's fine here."
+    },
+    {
+     "ru": "Кварти́ра ма́ленькая, но ую́тная. Ле́на — о́чень хоро́шая сосе́дка.",
+     "en": "The flat is small but cosy. Lena is a really good flatmate."
+    },
+    {
+     "ru": "Я е́зжу на метро́ и не теря́юсь.",
+     "en": "I get around on the metro and don't get lost."
+    },
+    {
+     "ru": "Я сама́ хожу́ в магази́н и говорю́ по-ру́сски.",
+     "en": "I go to the shop on my own and speak Russian."
+    },
+    {
+     "ru": "Я да́же гото́влю у́жин для друзе́й!",
+     "en": "I even cook dinner for friends!"
+    },
+    {
+     "ru": "Ру́сский язы́к тру́дный, но я понима́ю всё бо́льше.",
+     "en": "Russian is hard, but I understand more and more."
+    },
+    {
+     "ru": "Целу́ю, Э́мма».",
+     "en": "Love, Emma.\""
+    }
+   ],
+   "series": "Flatmate in Moscow",
+   "part": 5
+  },
+  {
+   "id": "r118",
+   "title": "Едем на дачу (1/5)",
+   "level": "A1",
+   "kind": "story",
+   "source": "Original (written for this app)",
+   "license": "Original text and translation written for this app",
+   "words": 91,
+   "coverage": {
+    "vocab_at_level": 72.4,
+    "with_everyday": 80.5,
+    "at_next_level": 89.7
+   },
+   "lines": [
+    {
+     "ru": "Меня́ зову́т Со́ня. Мне двена́дцать лет.",
+     "en": "My name is Sonya. I'm twelve."
+    },
+    {
+     "ru": "Ле́том ка́ждую пя́тницу ве́чером мы е́дем на да́чу.",
+     "en": "Every Friday evening in summer we go to the dacha."
+    },
+    {
+     "ru": "Да́ча — э́то ма́ленький дом за го́родом.",
+     "en": "A dacha is a small house out of town."
+    },
+    {
+     "ru": "На́ша да́ча недалеко́, в дере́вне у реки́.",
+     "en": "Our dacha isn't far away; it's in a village by a river."
+    },
+    {
+     "ru": "Па́па кладёт в маши́ну су́мки.",
+     "en": "Dad puts the bags in the car."
+    },
+    {
+     "ru": "Ма́ма берёт проду́кты, а я беру́ кни́ги и соба́ку.",
+     "en": "Mum takes the food, and I take some books and the dog."
+    },
+    {
+     "ru": "На́шу соба́ку зову́т Бу́блик. Он ма́ленький и о́чень весёлый.",
+     "en": "Our dog is called Bublik. He's small and very cheerful."
+    },
+    {
+     "ru": "Мы е́дем два часа́. Бу́блик спит, а я смотрю́ в окно́.",
+     "en": "We drive for two hours. Bublik sleeps, and I look out of the window."
+    },
+    {
+     "ru": "За окно́м поля́, леса́ и ма́ленькие дере́вни.",
+     "en": "Outside there are fields, forests and little villages."
+    },
+    {
+     "ru": "На да́че нас ждёт ба́бушка. Она́ живёт там всё ле́то.",
+     "en": "Grandma is waiting for us at the dacha. She lives there all summer."
+    },
+    {
+     "ru": "Ба́бушка стои́т у кали́тки и улыба́ется.",
+     "en": "Grandma stands at the gate and smiles."
+    },
+    {
+     "ru": "«Ну, наконе́ц! У́жин уже́ на столе́!»",
+     "en": "\"Well, at last! Dinner is already on the table!\""
+    }
+   ],
+   "series": "Weekend at the dacha",
+   "part": 1
+  },
+  {
+   "id": "r119",
+   "title": "Бабушкин огород (2/5)",
+   "level": "A1",
+   "kind": "story",
+   "source": "Original (written for this app)",
+   "license": "Original text and translation written for this app",
+   "words": 85,
+   "coverage": {
+    "vocab_at_level": 54.9,
+    "with_everyday": 75.6,
+    "at_next_level": 86.6
+   },
+   "lines": [
+    {
+     "ru": "В суббо́ту у́тром мы идём в сад. У ба́бушки большо́й огоро́д.",
+     "en": "On Saturday morning we go out into the garden. Grandma has a big vegetable patch."
+    },
+    {
+     "ru": "Там расту́т помидо́ры, огурцы́, карто́шка и лук.",
+     "en": "Tomatoes, cucumbers, potatoes and onions grow there."
+    },
+    {
+     "ru": "А ещё у неё есть я́блони и клубни́ка.",
+     "en": "And she also has apple trees and strawberries."
+    },
+    {
+     "ru": "Ба́бушка говори́т: «Со́ня, вот тебе́ ведро́. Собира́й огурцы́».",
+     "en": "Grandma says, \"Sonya, here's a bucket for you. Pick the cucumbers.\""
+    },
+    {
+     "ru": "Я собира́ю огурцы́, а Бу́блик бе́гает ря́дом.",
+     "en": "I pick cucumbers, and Bublik runs around nearby."
+    },
+    {
+     "ru": "Па́па копа́ет карто́шку. Э́то тяжёлая рабо́та.",
+     "en": "Dad digs up potatoes. It's hard work."
+    },
+    {
+     "ru": "Ма́ма полива́ет цветы́.",
+     "en": "Mum waters the flowers."
+    },
+    {
+     "ru": "Пото́м я иду́ собира́ть клубни́ку.",
+     "en": "Then I go to pick strawberries."
+    },
+    {
+     "ru": "Одна́ я́года в ведро́, одна́ — в рот.",
+     "en": "One berry in the bucket, one in my mouth."
+    },
+    {
+     "ru": "Ба́бушка ви́дит и смеётся: «Ничего́, ешь! Клубни́ки мно́го».",
+     "en": "Grandma sees and laughs: \"That's fine, eat up! There are plenty of strawberries.\""
+    },
+    {
+     "ru": "На обе́д мы еди́м сала́т. Огурцы́ и помидо́ры — на́ши, с огоро́да.",
+     "en": "For lunch we eat a salad. The cucumbers and tomatoes are ours, from the garden."
+    },
+    {
+     "ru": "Э́то са́мый вку́сный сала́т!",
+     "en": "It's the tastiest salad ever!"
+    }
+   ],
+   "series": "Weekend at the dacha",
+   "part": 2
+  },
+  {
+   "id": "r120",
+   "title": "На речке (3/5)",
+   "level": "A1",
+   "kind": "story",
+   "source": "Original (written for this app)",
+   "license": "Original text and translation written for this app",
+   "words": 88,
+   "coverage": {
+    "vocab_at_level": 71.8,
+    "with_everyday": 78.8,
+    "at_next_level": 87.1
+   },
+   "lines": [
+    {
+     "ru": "По́сле обе́да о́чень жа́рко.",
+     "en": "After lunch it's very hot."
+    },
+    {
+     "ru": "Па́па говори́т: «Идём на ре́чку!»",
+     "en": "Dad says, \"Let's go to the river!\""
+    },
+    {
+     "ru": "Ре́чка недалеко́, за дере́вней. Мы идём пешко́м че́рез по́ле.",
+     "en": "The river isn't far, just past the village. We walk across a field."
+    },
+    {
+     "ru": "Бу́блик бежи́т пе́рвый. Он о́чень лю́бит во́ду.",
+     "en": "Bublik runs ahead. He loves water."
+    },
+    {
+     "ru": "Вода́ холо́дная, но чи́стая.",
+     "en": "The water is cold but clean."
+    },
+    {
+     "ru": "Я пла́ваю, а па́па сиди́т на берегу́ и ло́вит ры́бу.",
+     "en": "I swim, and Dad sits on the bank and fishes."
+    },
+    {
+     "ru": "Ма́ма лежи́т на траве́ и чита́ет кни́гу.",
+     "en": "Mum lies on the grass and reads a book."
+    },
+    {
+     "ru": "Бу́блик то́же пла́вает. Он плывёт ко мне и ла́ет.",
+     "en": "Bublik swims too. He swims over to me and barks."
+    },
+    {
+     "ru": "Па́па сиди́т уже́ час, но ры́ба не клюёт.",
+     "en": "Dad has been sitting there for an hour, but the fish aren't biting."
+    },
+    {
+     "ru": "«Ничего́, — говори́т па́па. — Рыба́лка — э́то не ры́ба, э́то о́тдых».",
+     "en": "\"Never mind,\" says Dad. \"Fishing isn't about the fish; it's about relaxing.\""
+    },
+    {
+     "ru": "Мы идём домо́й мо́крые и счастли́вые.",
+     "en": "We walk home wet and happy."
+    },
+    {
+     "ru": "А на у́жин у нас бу́дет не ры́ба, а шашлы́к!",
+     "en": "And for dinner we're having shashlik, not fish!"
+    }
+   ],
+   "series": "Weekend at the dacha",
+   "part": 3
+  },
+  {
+   "id": "r121",
+   "title": "Вечер в саду (4/5)",
+   "level": "A1",
+   "kind": "story",
+   "source": "Original (written for this app)",
+   "license": "Original text and translation written for this app",
+   "words": 83,
+   "coverage": {
+    "vocab_at_level": 67.5,
+    "with_everyday": 81.2,
+    "at_next_level": 91.2
+   },
+   "lines": [
+    {
+     "ru": "Ве́чером па́па де́лает шашлы́к.",
+     "en": "In the evening Dad makes shashlik."
+    },
+    {
+     "ru": "Он стои́т у манга́ла, а Бу́блик сиди́т ря́дом и ждёт.",
+     "en": "He stands at the barbecue, and Bublik sits beside him and waits."
+    },
+    {
+     "ru": "Ма́ма и ба́бушка несу́т на стол хлеб, о́вощи и зе́лень.",
+     "en": "Mum and Grandma carry bread, vegetables and fresh herbs to the table."
+    },
+    {
+     "ru": "Мы у́жинаем на у́лице, в саду́.",
+     "en": "We have dinner outside, in the garden."
+    },
+    {
+     "ru": "Шашлы́к горя́чий и о́чень вку́сный.",
+     "en": "The shashlik is hot and very tasty."
+    },
+    {
+     "ru": "Пото́м ба́бушка ста́вит самова́р.",
+     "en": "Then Grandma puts the samovar on."
+    },
+    {
+     "ru": "Мы пьём чай с варе́ньем. Варе́нье то́же ба́бушкино, из ви́шни.",
+     "en": "We drink tea with jam. The jam is Grandma's too, made from cherries."
+    },
+    {
+     "ru": "Стано́вится темно́ и ти́хо.",
+     "en": "It gets dark and quiet."
+    },
+    {
+     "ru": "Здесь нет маши́н, то́лько пти́цы и ве́тер.",
+     "en": "There are no cars here, only birds and the wind."
+    },
+    {
+     "ru": "Я смотрю́ на не́бо. Там о́чень мно́го звёзд.",
+     "en": "I look up at the sky. There are so many stars."
+    },
+    {
+     "ru": "В Москве́ я их не ви́жу.",
+     "en": "In Moscow I can't see them."
+    },
+    {
+     "ru": "Ба́бушка говори́т: «Вот поэ́тому я и люблю́ да́чу».",
+     "en": "Grandma says, \"That's exactly why I love the dacha.\""
+    }
+   ],
+   "series": "Weekend at the dacha",
+   "part": 4
+  },
+  {
+   "id": "r122",
+   "title": "Дождь и блины (5/5)",
+   "level": "A1",
+   "kind": "story",
+   "source": "Original (written for this app)",
+   "license": "Original text and translation written for this app",
+   "words": 80,
+   "coverage": {
+    "vocab_at_level": 67.9,
+    "with_everyday": 88.5,
+    "at_next_level": 92.3
+   },
+   "lines": [
+    {
+     "ru": "В воскресе́нье у́тром идёт дождь.",
+     "en": "On Sunday morning it's raining."
+    },
+    {
+     "ru": "На ре́чку нельзя́, в саду́ то́же мо́кро.",
+     "en": "We can't go to the river, and the garden is wet too."
+    },
+    {
+     "ru": "Мы сиди́м до́ма. Па́па чита́ет, ма́ма спит.",
+     "en": "We stay indoors. Dad reads; Mum sleeps."
+    },
+    {
+     "ru": "Ба́бушка у́чит меня́ печь блины́.",
+     "en": "Grandma teaches me to make bliny."
+    },
+    {
+     "ru": "Пе́рвый блин у меня́ некраси́вый.",
+     "en": "My first blin doesn't look nice."
+    },
+    {
+     "ru": "«Пе́рвый блин ко́мом, — говори́т ба́бушка. — Так все говоря́т».",
+     "en": "\"The first blin is always a flop,\" says Grandma. \"Everyone says so.\""
+    },
+    {
+     "ru": "Второ́й блин уже́ хоро́ший, а тре́тий — отли́чный!",
+     "en": "The second blin is already good, and the third is excellent!"
+    },
+    {
+     "ru": "Пото́м мы все игра́ем в ка́рты. Ба́бушка всегда́ выи́грывает.",
+     "en": "Then we all play cards. Grandma always wins."
+    },
+    {
+     "ru": "Днём дождь конча́ется, и мы е́дем в Москву́.",
+     "en": "In the afternoon the rain stops, and we drive back to Moscow."
+    },
+    {
+     "ru": "В маши́не у нас я́блоки, огурцы́ и ба́нка варе́нья.",
+     "en": "In the car we have apples, cucumbers and a jar of jam."
+    },
+    {
+     "ru": "Бу́блик спит. Я то́же почти́ сплю.",
+     "en": "Bublik is asleep. I'm almost asleep too."
+    },
+    {
+     "ru": "До пя́тницы, да́ча!",
+     "en": "See you on Friday, dacha!"
+    }
+   ],
+   "series": "Weekend at the dacha",
+   "part": 5
+  },
+  {
+   "id": "r123",
+   "title": "Скоро праздник (1/5)",
+   "level": "A1",
+   "kind": "story",
+   "source": "Original (written for this app)",
+   "license": "Original text and translation written for this app",
+   "words": 101,
+   "coverage": {
+    "vocab_at_level": 72.0,
+    "with_everyday": 89.2,
+    "at_next_level": 92.5
+   },
+   "lines": [
+    {
+     "ru": "В суббо́ту у мое́й жены́ день рожде́ния.",
+     "en": "On Saturday it's my wife's birthday."
+    },
+    {
+     "ru": "Её зову́т Ма́ша. Ей бу́дет три́дцать пять лет.",
+     "en": "Her name is Masha. She'll be thirty-five."
+    },
+    {
+     "ru": "Я хочу́ сде́лать для неё пра́здник до́ма.",
+     "en": "I want to throw her a party at home."
+    },
+    {
+     "ru": "На́ша дочь А́ля то́же хо́чет помога́ть. Ей семь лет.",
+     "en": "Our daughter Alya wants to help too. She's seven."
+    },
+    {
+     "ru": "Сего́дня среда́. Ма́ша на рабо́те, а мы с А́лей сиди́м на ку́хне и пи́шем план.",
+     "en": "Today is Wednesday. Masha is at work, and Alya and I sit in the kitchen and write a plan."
+    },
+    {
+     "ru": "Го́сти: ба́бушка, де́душка, тётя Све́та и две подру́ги Ма́ши.",
+     "en": "The guests: Grandma, Grandpa, Aunt Sveta and two of Masha's friends."
+    },
+    {
+     "ru": "Что мы гото́вим? Ма́ша лю́бит ры́бу и о́вощи.",
+     "en": "What are we cooking? Masha likes fish and vegetables."
+    },
+    {
+     "ru": "А́ля говори́т: «И торт! Большо́й шокола́дный торт!»",
+     "en": "Alya says, \"And a cake! A big chocolate cake!\""
+    },
+    {
+     "ru": "Я не уме́ю печь то́рты, но А́ля говори́т: «Ничего́, па́па, мы же вме́сте!»",
+     "en": "I can't bake cakes, but Alya says, \"Never mind, Dad, we're doing it together!\""
+    },
+    {
+     "ru": "Мы пи́шем спи́сок: ры́ба, о́вощи, мука́, я́йца, шокола́д, сли́вки.",
+     "en": "We write a list: fish, vegetables, flour, eggs, chocolate, cream."
+    },
+    {
+     "ru": "И са́мое гла́вное: э́то секре́т. Ма́ша ничего́ не зна́ет.",
+     "en": "And the most important thing: it's a secret. Masha doesn't know anything."
+    }
+   ],
+   "series": "A birthday at home",
+   "part": 1
+  },
+  {
+   "id": "r124",
+   "title": "На рынке (2/5)",
+   "level": "A1",
+   "kind": "story",
+   "source": "Original (written for this app)",
+   "license": "Original text and translation written for this app",
+   "words": 87,
+   "coverage": {
+    "vocab_at_level": 62.7,
+    "with_everyday": 78.3,
+    "at_next_level": 86.7
+   },
+   "lines": [
+    {
+     "ru": "В четве́рг по́сле шко́лы мы с А́лей идём на ры́нок.",
+     "en": "On Thursday after school Alya and I go to the market."
+    },
+    {
+     "ru": "Ры́нок недалеко́, на сосе́дней у́лице. Там шу́мно и мно́го люде́й.",
+     "en": "The market isn't far, on the next street. It's noisy and full of people."
+    },
+    {
+     "ru": "Снача́ла мы покупа́ем о́вощи: помидо́ры, огурцы́, пе́рец и зе́лень.",
+     "en": "First we buy vegetables: tomatoes, cucumbers, peppers and herbs."
+    },
+    {
+     "ru": "Продаве́ц спра́шивает: «Что ещё?» А́ля говори́т: «Лимо́н, пожа́луйста!»",
+     "en": "The stallholder asks, \"Anything else?\" Alya says, \"A lemon, please!\""
+    },
+    {
+     "ru": "Пото́м мы идём в ры́бный ряд. Здесь лежи́т све́жая ры́ба.",
+     "en": "Then we go to the fish stalls. There's fresh fish laid out here."
+    },
+    {
+     "ru": "Я выбира́ю большо́го лосо́ся.",
+     "en": "I choose a big salmon."
+    },
+    {
+     "ru": "«Ско́лько сто́ит?» — «Две ты́сячи рубле́й».",
+     "en": "\"How much is it?\" \"Two thousand roubles.\""
+    },
+    {
+     "ru": "Э́то до́рого, но пра́здник есть пра́здник.",
+     "en": "It's expensive, but a celebration is a celebration."
+    },
+    {
+     "ru": "Ря́дом же́нщина продаёт цветы́. А́ля говори́т ти́хо: «Па́па, ма́ма лю́бит тюльпа́ны».",
+     "en": "Next to us a woman is selling flowers. Alya says quietly, \"Dad, Mum loves tulips.\""
+    },
+    {
+     "ru": "Мы берём бе́лые тюльпа́ны.",
+     "en": "We get some white tulips."
+    },
+    {
+     "ru": "Цветы́ мы пря́чем у сосе́дки. Ма́ша ничего́ не должна́ ви́деть!",
+     "en": "We hide the flowers at our neighbour's. Masha mustn't see a thing!"
+    }
+   ],
+   "series": "A birthday at home",
+   "part": 2
+  },
+  {
+   "id": "r125",
+   "title": "В супермаркете (3/5)",
+   "level": "A1",
+   "kind": "story",
+   "source": "Original (written for this app)",
+   "license": "Original text and translation written for this app",
+   "words": 80,
+   "coverage": {
+    "vocab_at_level": 61.0,
+    "with_everyday": 70.1,
+    "at_next_level": 74.0
+   },
+   "lines": [
+    {
+     "ru": "В пя́тницу ве́чером мы идём в суперма́ркет.",
+     "en": "On Friday evening we go to the supermarket."
+    },
+    {
+     "ru": "Ма́ше мы говори́м: «Мы идём гуля́ть».",
+     "en": "We tell Masha, \"We're going for a walk.\""
+    },
+    {
+     "ru": "А́ля берёт теле́жку и чита́ет спи́сок. Она́ чита́ет ме́дленно, но хорошо́.",
+     "en": "Alya takes a trolley and reads the list. She reads slowly but well."
+    },
+    {
+     "ru": "«Мука́, я́йца, са́хар, ма́сло».",
+     "en": "\"Flour, eggs, sugar, butter.\""
+    },
+    {
+     "ru": "Пото́м мы и́щем шокола́д. Тут есть го́рький, бе́лый, моло́чный…",
+     "en": "Then we look for chocolate. There's dark, white, milk…"
+    },
+    {
+     "ru": "А́ля хо́чет всё, но мы берём го́рький.",
+     "en": "Alya wants all of it, but we take dark."
+    },
+    {
+     "ru": "А где сли́вки? Я спра́шиваю продавца́.",
+     "en": "And where's the cream? I ask a shop assistant."
+    },
+    {
+     "ru": "«Сли́вки — в моло́чном отде́ле, сле́ва».",
+     "en": "\"The cream is in the dairy section, on the left.\""
+    },
+    {
+     "ru": "Ещё нам нужны́ све́чи для то́рта.",
+     "en": "We also need candles for the cake."
+    },
+    {
+     "ru": "Мы берём све́чи-ци́фры: три и пять.",
+     "en": "We get number candles: a three and a five."
+    },
+    {
+     "ru": "На ка́ссе А́ля кладёт проду́кты на ле́нту.",
+     "en": "At the till Alya puts the shopping on the belt."
+    },
+    {
+     "ru": "До́ма мы пря́чем паке́т на балко́не.",
+     "en": "At home we hide the bag on the balcony."
+    }
+   ],
+   "series": "A birthday at home",
+   "part": 3
+  },
+  {
+   "id": "r126",
+   "title": "Мы готовим (4/5)",
+   "level": "A1",
+   "kind": "story",
+   "source": "Original (written for this app)",
+   "license": "Original text and translation written for this app",
+   "words": 81,
+   "coverage": {
+    "vocab_at_level": 59.7,
+    "with_everyday": 80.5,
+    "at_next_level": 85.7
+   },
+   "lines": [
+    {
+     "ru": "Суббо́та, у́тро. Ма́ша идёт в сало́н красоты́. Э́то пода́рок от ба́бушки.",
+     "en": "Saturday morning. Masha goes to a beauty salon. It's a present from Grandma."
+    },
+    {
+     "ru": "У нас есть три часа́.",
+     "en": "We have three hours."
+    },
+    {
+     "ru": "А́ля мо́ет о́вощи, а я ре́жу их для сала́та.",
+     "en": "Alya washes the vegetables, and I chop them for the salad."
+    },
+    {
+     "ru": "Пото́м я кладу́ ры́бу в духо́вку.",
+     "en": "Then I put the fish in the oven."
+    },
+    {
+     "ru": "Са́мое тру́дное — э́то торт. Мы чита́ем реце́пт в интерне́те.",
+     "en": "The hardest part is the cake. We read the recipe online."
+    },
+    {
+     "ru": "А́ля разбива́ет я́йца. Одно́ яйцо́ па́дает на пол.",
+     "en": "Alya cracks the eggs. One egg falls on the floor."
+    },
+    {
+     "ru": "«Ничего́, — говорю́ я. — Яи́ц мно́го».",
+     "en": "\"Never mind,\" I say. \"We've got plenty of eggs.\""
+    },
+    {
+     "ru": "Торт печётся со́рок мину́т. На ку́хне па́хнет шокола́дом.",
+     "en": "The cake bakes for forty minutes. The kitchen smells of chocolate."
+    },
+    {
+     "ru": "Пото́м мы украша́ем торт я́годами.",
+     "en": "Then we decorate the cake with berries."
+    },
+    {
+     "ru": "Торт не о́чень ро́вный, но о́чень краси́вый.",
+     "en": "The cake isn't very even, but it's very pretty."
+    },
+    {
+     "ru": "В два часа́ звони́т Ма́ша: «Я е́ду домо́й!»",
+     "en": "At two o'clock Masha rings: \"I'm on my way home!\""
+    }
+   ],
+   "series": "A birthday at home",
+   "part": 4
+  },
+  {
+   "id": "r127",
+   "title": "С днём рождения! (5/5)",
+   "level": "A1",
+   "kind": "story",
+   "source": "Original (written for this app)",
+   "license": "Original text and translation written for this app",
+   "words": 91,
+   "coverage": {
+    "vocab_at_level": 63.1,
+    "with_everyday": 72.6,
+    "at_next_level": 86.9
+   },
+   "lines": [
+    {
+     "ru": "В три часа́ прихо́дят го́сти.",
+     "en": "At three o'clock the guests arrive."
+    },
+    {
+     "ru": "Ба́бушка и де́душка несу́т пиро́г, а тётя Све́та — большу́ю коро́бку.",
+     "en": "Grandma and Grandpa bring a pie, and Aunt Sveta a big box."
+    },
+    {
+     "ru": "Мы выключа́ем свет и ждём.",
+     "en": "We switch off the light and wait."
+    },
+    {
+     "ru": "Ма́ша открыва́ет дверь. «Сюрпри́з! С днём рожде́ния!»",
+     "en": "Masha opens the door. \"Surprise! Happy birthday!\""
+    },
+    {
+     "ru": "Снача́ла Ма́ша не понима́ет, а пото́м смеётся и пла́чет.",
+     "en": "At first Masha doesn't understand, and then she laughs and cries."
+    },
+    {
+     "ru": "А́ля да́рит ма́ме тюльпа́ны.",
+     "en": "Alya gives Mum the tulips."
+    },
+    {
+     "ru": "Мы сади́мся за стол. Ры́ба и сала́т всем нра́вятся.",
+     "en": "We sit down at the table. Everyone likes the fish and the salad."
+    },
+    {
+     "ru": "Де́душка встаёт и говори́т тост: «За Ма́шу! Здоро́вья и сча́стья!»",
+     "en": "Grandpa stands up and makes a toast: \"To Masha! Health and happiness!\""
+    },
+    {
+     "ru": "Пото́м А́ля несёт торт. Горя́т све́чи: три и пять.",
+     "en": "Then Alya brings in the cake. The candles are lit: a three and a five."
+    },
+    {
+     "ru": "Ма́ша задува́ет све́чи и спра́шивает: «А кто гото́вил торт?»",
+     "en": "Masha blows out the candles and asks, \"So who made the cake?\""
+    },
+    {
+     "ru": "А́ля го́рдо говори́т: «Мы с па́пой!»",
+     "en": "Alya says proudly, \"Dad and me!\""
+    },
+    {
+     "ru": "«Э́то мой са́мый лу́чший день рожде́ния», — говори́т Ма́ша.",
+     "en": "\"This is my best birthday ever,\" says Masha."
+    }
+   ],
+   "series": "A birthday at home",
+   "part": 5
   }
  ]
 }

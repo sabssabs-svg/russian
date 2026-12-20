@@ -82,18 +82,40 @@
         ['review', check ? 15 : 20, 'Weekly review', "This week's words, missed grammar and weak sounds"],
         ['test', check ? 15 : 10, check ? 'Level check' : 'Weekly test', check ? 'Every 4th Sunday: see which level fits now' : '20 quick questions on this week']] };
     }
-    const behind = (ctx.dueWords || 0) > 60;   // after missed days, reviews first, less new material
-    const w = ctx.weak && ctx.weak[0];
+    // Adapts within fixed bounds, so the day stays 30 minutes and every part keeps a place:
+    // more weak spots -> longer drill (3-8 min); a review backlog -> more reviews, less new (Words 8-12, Grammar 3-7)
+    const behind = (ctx.dueWords || 0) > 60;
+    const weak = ctx.weak || [], w = weak[0], nWeak = weak.length;
+    const drill = nWeak >= 3 ? 8 : nWeak ? 5 : 3;
+    let words = behind ? 12 : 8, gram = 30 - words - drill - 6 - 4;
+    if (gram < 3) { words -= 3 - gram; gram = 3; }
+    const gw = weak.find(x => x.kind === 'g'), sw = weak.find(x => x.kind === 'snd');
     return { label: 'Core 30 minutes', items: [
-      ['words', behind ? 12 : 8, 'Reviews and new words', (ctx.dueWords || 0) + ' words due' + (behind ? ', so less new today' : '')],
-      ['coach', 5, 'Weak spot', w ? 'Drill: ' + w.label : 'Find your weak spots'],
-      ['grammar', behind ? 3 : 7, 'Grammar step', ctx.gramDue ? ctx.gramDue + ' grammar items due, then the next unit' : 'Next unit'],
-      ['reading', 6, 'Listen and read', 'A text where you know most words'],
-      ['speaking', 4, 'Speak', 'Tutor or shadowing']] };
+      ['words', words, 'Reviews and new words', (ctx.dueWords || 0) + ' words due' + (behind ? ', so fewer new words today' : '') + (ctx.newPer ? ` · ${ctx.newPer} new` + (ctx.newWhy ? ` (${ctx.newWhy})` : '') : '')],
+      ['coach', drill, 'Weak spot', w ? 'Drill: ' + w.label + (nWeak > 1 ? ` (+${nWeak - 1} more)` : '') : 'Nothing weak yet: a quick sound check'],
+      ['grammar', gram, 'Grammar step', gw ? 'First: ' + gw.label.replace('Grammar: ', '') + ', then new' : ctx.gramDue ? ctx.gramDue + ' grammar items due, then the next unit' : 'Next unit'],
+      ['reading', 6, 'Listen and read', 'A text where you know 95–98% of the words'],
+      ['speaking', 4, 'Speak', sw ? 'Shadow lines, then check: ' + sw.label.replace('Sound: ', '') : 'Tutor or shadowing']] };
   }
+  // New words per day, nudged to keep word recall near 85-90% (Wilson et al. 2019; FSRS default 90% retention):
+  // recall under 80% over the last week -> 5 fewer; over 92% with a small backlog -> 5 more; within the user's range 5-20.
+  function adaptNew(P, day, base, due) {
+    const ev = rec(P).ev.filter(([d, k]) => d > day - 7 && k.startsWith('w:'));
+    if (ev.length < 40) return { n: base, why: '' };
+    const acc = ev.reduce((a, e) => a + e[2], 0) / ev.length;
+    if (acc < 0.8) return { n: Math.max(5, base - 5), why: 'recall ' + Math.round(acc * 100) + '% this week' };
+    if (acc > 0.92 && (due || 0) < 40) return { n: Math.min(20, base + 5), why: 'recall ' + Math.round(acc * 100) + '% this week' };
+    return { n: base, why: '' };
+  }
+  // Nation's four strands: roughly equal time for meaning-focused input, output, language-focused study and fluency
+  const STRAND = { reading: 'input', listening: 'input', video: 'input', speaking: 'output', practice: 'output', freechat: 'output', roleplay: 'output',
+    words: 'study', grammar: 'study', alphabet: 'study', ear: 'study', coach: 'study', review: 'study', test: 'study', free: 'fluency', shadow: 'fluency' };
+  function strands(mins) { const o = { input: 0, output: 0, study: 0, fluency: 0 }; Object.entries(mins).forEach(([m, v]) => { if (STRAND[m]) o[STRAND[m]] += v; }); return o; }
   // pool: [[mode, title]]; mins: minutes this week per mode; boosts: {mode: reason}
+  // pool: [[mode, title, strand?]]; ranked by the least-used strand this week, then least-used mode
   function planOptional(pool, mins, boosts) {
-    return pool.map(([m, t]) => ({ mode: m, title: t, why: (boosts || {})[m] || '', score: (mins[m] || 0) - ((boosts || {})[m] ? 60 : 0) }))
+    const st = strands(mins);
+    return pool.map(([m, t, sd]) => ({ mode: m, title: t, why: (boosts || {})[m] || '', score: st[sd || STRAND[m]] * 0.5 + (mins[m] || 0) - ((boosts || {})[m] ? 60 : 0) }))
       .sort((a, b) => a.score - b.score);
   }
   function levelCheckDue(P, day, weekday) {
@@ -158,6 +180,6 @@
   }
   function saveTest(P, t) { rec(P).tests.push(t); }
 
-  root.RULearner = { rec, log, logWords, weak, touched, missed, daysWithWork, soundsIn, migrate, acc, planCore, planOptional, levelCheckDue, weekTest, levelItems, levelStep, saveTest, LV };
+  root.RULearner = { adaptNew, strands, STRAND, rec, log, logWords, weak, touched, missed, daysWithWork, soundsIn, migrate, acc, planCore, planOptional, levelCheckDue, weekTest, levelItems, levelStep, saveTest, LV };
   if (typeof module !== 'undefined' && module.exports) module.exports = root.RULearner;
 })(typeof window !== 'undefined' ? window : globalThis);

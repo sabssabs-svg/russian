@@ -58,6 +58,8 @@
     ['auto', 'Speak automatically', true],
     ['slow', 'Slower speech', false],
     ['claudeVoice', 'Claude voice (clearer, but slower to start)', false],
+    ['offline', 'Offline speech recognition on this device (Whisper, ~80 MB once)', false],
+    ['phon', 'Sound checker after you speak (best on a computer, ~240 MB once)', false],
     ['#', 'Keyboard'],
     ['kb', 'On-screen keyboard', true],
     ['labels', 'Computer key letters on keys', !TOUCH],
@@ -207,7 +209,8 @@
   setInterval(() => {
     if (!state.started || document.hidden || Date.now() - lastAct > 90000 || state.mode === 'today') return;
     const d = today(); P.time[d] = P.time[d] || {};
-    P.time[d][state.mode] = (P.time[d][state.mode] || 0) + 5;
+    const tk = state.mode === 'reading' && state.read && state.read.free ? 'free' : state.mode;   // free reading counts as fluency practice
+    P.time[d][tk] = (P.time[d][tk] || 0) + 5;
     if (!P.days.includes(d)) P.days.push(d);
     store.set('progress', P);
     if (Math.random() < 0.08) { clearTimeout(saveT); saveT = setTimeout(cloudSave, 1000); }
@@ -633,11 +636,28 @@
     SR: window.SpeechRecognition || window.webkitSpeechRecognition || null,
     async init() { try { if (window.claude && claude.use) this.dict = await claude.use('dictation'); } catch (e) {} },
     blocked: false,
-    available() { return !this.blocked && !!(this.SR || this.dict); },
+    available() { return !this.blocked && !!(this.SR || this.dict || this.whisperOk()); },
+    whisperOk() { return !!(window.RUSpeech && RUSpeech.supported()); },
+    useWhisper() { return this.whisperOk() && (SET.offline || !(this.SR || this.dict)); },
+    // Offline: record, then Whisper on this device (downloads once)
+    async whisper(cb) {
+      this.on = true; this.lastSamples = null; cb.state(true);
+      try {
+        if (!RUSpeech.ready()) RUSpeech.load((f, label) => fb(`${label}: ${Math.round(f * 100)}% (first time only)`)).catch(() => {});
+        cb.partial('Recording… tap the microphone again to stop');
+        const samples = await RUSpeech.record(7000);
+        this.lastSamples = samples;
+        cb.partial('Listening back…');
+        const text = await RUSpeech.transcribe(samples);
+        this.on = false;
+        if (text) cb.final([text]); cb.end(text ? null : 'no-speech');
+      } catch (e) { this.on = false; Diag.log('whisper error: ' + (e && e.message)); if (e && e.name === 'NotAllowedError') this.blocked = true; cb.end(e && e.name === 'NotAllowedError' ? 'not-allowed' : 'unavailable'); }
+    },
     // Must be called straight from a click. cb.partial(text), cb.final(alternatives[]), cb.end(err)
     start(cb) {
       if (this.on) return this.stop();
       Voice.stop();
+      if (this.useWhisper()) return this.whisper(cb);
       if (this.dict) this.useDict = true;   // the page's frame blocks the browser's own microphone API, so prefer Claude dictation
       if (this.SR && !this.useDict) {
         try {
@@ -674,7 +694,7 @@
         d.start().catch(err => { this.on = false; const c = err && err.code || 'unavailable'; if (c !== 'dismissed') this.blocked = true; cb.end(c); });
       }
     },
-    stop() { try { this.rec && this.rec.stop(); } catch (e) {} try { this.useDict && this.dict && this.dict.stop(); } catch (e) {} }
+    stop() { try { window.RUSpeech && RUSpeech.stop(); } catch (e) {} try { this.rec && this.rec.stop(); } catch (e) {} try { this.useDict && this.dict && this.dict.stop(); } catch (e) {} }
   };
 
   /* ---------- Record and compare (standalone only) ---------- */
@@ -875,7 +895,8 @@
     P.short = P.short || {};
     const gd = gramDue().length;
     const due0 = DATA.vocab ? C.buildQueue(DATA.vocab.words.map(w => w.id), P.cards, d, state.words.newPer, P.newDone.day === d ? P.newDone.n : 0) : { due: [] };
-    const plan = LR.planCore({ alphaDone: alphabetDone(), weekday: wd, dueWords: due0.due.length, gramDue: gd, weak: coachList(), short: P.short[d], levelCheckDue: LR.levelCheckDue(P, d, wd) });
+    const ad = LR.adaptNew(P, d, state.words.newPer, due0.due.length);
+    const plan = LR.planCore({ newPer: ad.n, newWhy: ad.why, alphaDone: alphabetDone(), weekday: wd, dueWords: due0.due.length, gramDue: gd, weak: coachList(), short: P.short[d], levelCheckDue: LR.levelCheckDue(P, d, wd) });
     const st = $('stage'); st.innerHTML = '';
     // A weekly nudge to keep a copy: progress lives only in this browser
     const since = P.backupAt || (P.days && P.days.length ? (P.days[0] - d) * 864e5 + Date.now() : Date.now());
@@ -933,7 +954,7 @@
     box.appendChild(ph);
     st.appendChild(box);
     box.appendChild(recapBox());
-    st.querySelectorAll('[data-go]').forEach(b => b.addEventListener('click', () => { const m = b.dataset.go; if (m === 'test') state.testKind = LR.levelCheckDue(P, d, wd) ? 'level' : 'week'; if (m === 'review') state.rev = { range: 'week' }; setMode(m); }));
+    st.querySelectorAll('[data-go]').forEach(b => b.addEventListener('click', () => { let m = b.dataset.go; if (m === 'freeread') { state.read = Object.assign(state.read || { item: -1 }, { free: true, id: null }); m = 'reading'; } if (m === 'test') state.testKind = LR.levelCheckDue(P, d, wd) ? 'level' : 'week'; if (m === 'review') state.rev = { range: 'week' }; setMode(m); }));
     fb(''); actions([]);
     counter(`${doneMin} / ${total} min`);
   }
@@ -945,7 +966,8 @@
     if (LR.weak(P, 'snd:').length) boosts.ear = 'A weak sound to work on';
     if (!LR.touched(P, d - 6, d, 'tut:').length) boosts.practice = 'No tutor conversation this week yet';
     if (!(week.video > 0)) boosts.video = 'No video this week yet';
-    const pool = [['reading', 'More reading'], ['listening', 'Listening'], ['video', 'A video'], ['practice', 'Full tutor conversation'], ['ear', 'Ear training'], ['freechat', 'Free chat on this device']];
+    const pool = [['reading', 'More reading', 'input'], ['freeread', 'Free reading: easy texts, no questions', 'fluency'], ['listening', 'Listening', 'input'], ['video', 'A video', 'input'], ['practice', 'Full tutor conversation', 'output'], ['ear', 'Ear training', 'study'], ['freechat', 'Free chat on this device', 'output']];
+    week.freeread = week.free || 0;
     const opt = LR.planOptional(pool, week, boosts).slice(0, 4);
     return `<h3 style="font-size:15px;margin:14px 0 4px">Optional 30 minutes</h3><table class="plan">` + opt.map(o =>
       `<tr><td>${esc(o.title)}${o.why ? `<div class="meta">${esc(o.why)}</div>` : ''}</td><td>${Math.round(week[o.mode] || 0)} min this week</td><td></td><td><button data-go="${o.mode}">Open</button></td></tr>`).join('') + '</table>';
@@ -1379,9 +1401,19 @@
     const w = state.words, d = today();
     if (P.newDone.day !== d) P.newDone = { day: d, n: 0 };
     if (w.custom && w.custom.length) { w.queue = w.custom.splice(0); w.dueN = w.queue.length; w.newN = 0; return; }
-    const q = C.buildQueue(deckIds(), P.cards, d, w.newPer, P.newDone.n);
+    const np = w.deck === 'slang' ? w.newPer : LR.adaptNew(P, d, w.newPer, 0).n;
+    const q = C.buildQueue(deckIds(), P.cards, d, np, P.newDone.n);
+    if (w.deck !== 'slang' && q.fresh.length) q.fresh = themedFresh(q.fresh.length, d);   // new words in one theme a day (blocking helps vocabulary)
     w.queue = [...q.due, ...q.fresh].filter(id => id !== (w.cur && w.cur.id));
     w.dueN = q.due.length; w.newN = q.fresh.length;
+  }
+  // Today's new words: the most useful unlearned word sets the theme; others from that theme among the next few hundred
+  function themedFresh(n, d) {
+    const un = DATA.vocab.words.filter(x => !P.cards[x.id]).slice(0, 400);
+    if (!un.length) return [];
+    P.newTheme = P.newTheme && P.newTheme.day === d ? P.newTheme : { day: d, theme: un[0].theme };
+    const th = un.filter(x => x.theme === P.newTheme.theme), rest = un.filter(x => x.theme !== P.newTheme.theme);
+    return th.concat(rest).slice(0, n).map(x => x.id);
   }
   function wordsNext() {
     const w = state.words;
@@ -2425,8 +2457,26 @@ Start now with your first line: ${sc.opening.ru}`;
         else if (Ear.blocked) { fb('The microphone is not available here.', 'bad'); render(); return; }
         else fb(earMsg(err || 'no-speech'), 'bad');
         done && done(result);
+        if (result && SET.phon && Ear.lastSamples) soundCheck(ru, Ear.lastSamples);
       }
     });
+  }
+  // Compare the sounds you made with the app's recording of the same text, and name the sound to work on
+  const PHREF = {};
+  async function soundCheck(ru, samples) {
+    try {
+      const url = Clips.url(C.stripStress(ru).replace(/\s+/g, ' ').trim()); if (!url) return;
+      const ph = RUSpeech.phon;
+      if (!ph.ready()) fb('Loading the sound checker (first time only)…');
+      await ph.load((f, label) => fb(`${label}: ${Math.round(f * 100)}%`));
+      if (!PHREF[url]) PHREF[url] = await ph.phonemes(await RUSpeech.decode(await (await fetch(url)).blob()));
+      const r = ph.compare(PHREF[url], await ph.phonemes(samples));
+      const bad = r.score >= 90 ? [] : [...new Set(r.diffs.map(x => x.sound).filter(Boolean))];   // 90%+ counts as right: the checker itself isn't perfect
+      const ok = [...new Set(PHREF[url].map(RUSpeech.soundOf).filter(x => x && !bad.includes(x)))];
+      bad.forEach(id => LR.log(P, 'snd:' + id, false, today())); ok.forEach(id => LR.log(P, 'snd:' + id, true, today())); save();
+      const names = bad.map(id => soundById(id)).filter(Boolean).map(x => x.title);
+      fb(`Sound check: ${r.score}%` + (names.length ? '. Work on: ' + names.slice(0, 2).join('; ') + ' (see Coach)' : '. Sounds right.'), r.score >= 80 ? 'good' : 'bad');
+    } catch (e) { Diag.log('sound check error: ' + (e && e.message)); }
   }
   const EAR_MSG = { 'no-speech': 'Nothing heard.', 'audio-capture': 'No microphone found.', 'not-allowed': 'Microphone permission is blocked for this site.', 'service-not-allowed': 'Speech recognition is turned off on this phone.', network: 'Speech recognition needs an internet connection.', 'language-not-supported': 'Russian speech recognition is not installed on this phone.' };
   const earMsg = e => (EAR_MSG[e] || ('Speech recognition error: ' + e + '.')) + ' See ⚙ → Sound & microphone check.';
@@ -2589,5 +2639,5 @@ Start now with your first line: ${sc.opening.ru}`;
     Clips.init(); Voice.init(); Ear.init().then(() => { if (!Ear.dict) return; if (state.mode === 'speaking') spkDraw(); else if (state.mode !== 'alphabet' || state.alpha.score === 0) render(); }); cloudInit();
   }
   boot();
-  window.RU = { state, P, SET, DATA, C, LR, Voice, Ear, Vid, FreeChat, render, setMode, typeChar, coachList };
+  window.RU = { state, P, SET, DATA, C, LR, Voice, Ear, Vid, FreeChat, render, setMode, typeChar, coachList, sayCheck };
 })();

@@ -334,6 +334,50 @@
     .letter { min-width: 80px; }
     .big .cy { font-size: 32px; }
   }
+
+  /* ---- UI polish pass: centring, alignment, spacing ---- */
+  button { text-align: center; line-height: 1.25; }
+  button small { line-height: 1.2; }
+  .notes > button, .notes > .row + button { margin: 0 6px 6px 0; vertical-align: middle; }
+  .notes h2 { margin-top: 12px; }
+  .notes > h2:first-child { margin-top: 4px; }
+  .kv { align-items: center; }
+  .backupNote { margin-bottom: 4px; }
+  .habit > button { min-width: 230px; justify-content: center; }
+  /* plan tables: the same four columns in the core and optional tables */
+  table.plan { table-layout: fixed; }
+  table.plan td { vertical-align: middle; }
+  table.plan td:first-child { min-width: 0; overflow-wrap: anywhere; }
+  table.plan td:nth-child(2) { width: 140px; }
+  table.plan td:nth-child(3) { width: 160px; }
+  table.plan td:nth-child(4) { width: 84px; text-align: right; }
+  table.plan button { min-width: 64px; }
+  /* answer options: number tag kept out of the way so the answer is centred */
+  .opts button { position: relative; padding-left: 24px; padding-right: 24px; min-width: 0; flex: 0 1 calc(50% - 4px); max-width: 320px; }
+  .reading .card { max-width: none; }
+  .opts button > small:first-child { position: absolute; left: 8px; top: 50%; transform: translateY(-50%); }
+  table.plan tr.next .meta { font-weight: 400; }
+  .wpCard .line { padding-left: 0; padding-right: 0; border-left: 0; }
+  @media (pointer: coarse) { #sbClose { min-height: 40px; font-size: 16px; } }
+  @media (max-width: 600px) {
+    /* top bar: mode, counter and settings on the first row; per-mode controls below */
+    #modeWrap { order: 0; } #profTag { order: 1; } #counter { order: 2; } #setWrap { order: 3; }
+    #ctx > * { order: 5; }
+    #bar:has(#ctx > *)::after { content: ''; order: 4; flex-basis: 100%; height: 0; }
+    #bar { row-gap: 0; padding-top: 4px; padding-bottom: 4px; }
+    #bar > *, #ctx > * { margin-top: 4px; margin-bottom: 4px; }
+    #ctx { margin: 0; }
+    /* plan rows on phones: title on top, minutes and bar below, button on the right */
+    table.plan, table.plan tbody { display: block; }
+    table.plan tr { display: grid; grid-template-columns: auto 1fr auto; grid-template-areas: "t t b" "m p b"; column-gap: 10px; align-items: center; border-bottom: 1px solid var(--g4); padding: 8px 2px; }
+    table.plan td { border: 0; padding: 0 !important; width: auto !important; }
+    table.plan td:nth-child(1) { grid-area: t; }
+    table.plan td:nth-child(2) { grid-area: m; font-size: 14px; color: var(--g9); padding-top: 4px !important; }
+    table.plan td:nth-child(3) { grid-area: p; padding-top: 4px !important; }
+    table.plan td:nth-child(4) { grid-area: b; }
+    table.plan .bar-out { width: 100% !important; max-width: 140px; }
+    .habit > button { align-self: stretch; min-width: 0; }
+  }
 </style>
 </head>
 <body>
@@ -378,6 +422,7 @@
 <script src="core.js"></script>
 <script src="phonetic.js"></script>
 <script src="learner.js"></script>
+<script src="speech.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
