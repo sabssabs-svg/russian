@@ -2681,6 +2681,7 @@ Start now with your first line: ${sc.opening.ru}`;
 
   /* ---------- Boot ---------- */
   async function boot() {
+    const wd = setTimeout(() => { const pend = Object.entries(LOAD).filter(([, x]) => !x.done).map(([n]) => n); showCrash('Start-up is taking too long. Still waiting for: ' + (pend.join(', ') || 'nothing (stuck after loading)'), 'watchdog'); }, 25000);
     const [a, v, u, l, ear, mean, pre, rp, sl, lem, rd, wr, nat, snd] = await Promise.all(['data/alphabet.json', 'data/vocab.json', 'data/units.json', 'data/listening.json', 'data/ear.json', 'data/meaning.json', 'data/pretest.json', 'data/roleplays.json', 'data/slang.json', 'data/lemmas.json', 'data/reading.json', 'data/writing.json', 'data/native.json', 'data/sounds.json'].map(loadJSON));
     Object.assign(DATA, { alphabet: a, vocab: v, units: u, listening: l, ear, meaning: mean, pretest: pre, roleplays: rp, slang: sl, lemmas: lem, reading: rd, writing: wr, native: nat, sounds: snd });
     $('profTag').textContent = PROFILE;
@@ -2689,7 +2690,7 @@ Start now with your first line: ${sc.opening.ru}`;
     $('sbListen').innerHTML = ICON.spk; $('sbMic').innerHTML = ICON.mic + ' Say';
     SayBar.closed = !SET.sayBar;
     if (!MODES.some(m => m[0] === state.mode)) state.mode = 'today';
-    buildSettings(); applySettings(); render();
+    buildSettings(); applySettings(); render(); clearTimeout(wd);
     if (STANDALONE && 'serviceWorker' in navigator) { try { navigator.serviceWorker.register('sw.js'); } catch (e) {} }
     Clips.init(); Voice.init(); Ear.init().then(() => { if (!Ear.dict) return; if (state.mode === 'speaking') spkDraw(); else if (state.mode !== 'alphabet' || state.alpha.score === 0) render(); }); cloudInit();
   }
