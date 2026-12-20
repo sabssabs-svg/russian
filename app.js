@@ -734,7 +734,31 @@
 
   /* ---------- Data ---------- */
   const DATA = { sounds: null, alphabet: null, vocab: null, units: null, listening: null, ear: null, meaning: null, pretest: null, roleplays: null };
-  async function loadJSON(p) { try { const r = await fetch(p); if (!r.ok) throw 0; return await r.json(); } catch (e) { return null; } }
+  // Start-up downloads, shown as ASCII bars on the start screen; files already saved on the device load at once
+  const LOAD = {};
+  function loadDraw() {
+    const el = document.getElementById('loadBox'); if (!el) return;
+    const rows = Object.entries(LOAD), bar = (f, w) => '[' + '#'.repeat(Math.round(f * w)) + '.'.repeat(w - Math.round(f * w)) + ']';
+    const tot = rows.reduce((a, [, x]) => a + (x.total || 0), 0), got = rows.reduce((a, [, x]) => a + x.got, 0), done = rows.every(([, x]) => x.done);
+    const mb = b => (b / 1048576).toFixed(1).padStart(4) + ' MB';
+    const spin = g => { const i = Math.floor(g / 65536) % 10; return '[' + '.'.repeat(i) + '<=>' + '.'.repeat(9 - i) + ']'; };   // size unknown (compressed): show movement
+    el.textContent = done ? `all lessons loaded  ${mb(got)}  ✓` :
+      rows.map(([n, x]) => `${n.padEnd(11)} ${!x.done && !x.total ? spin(x.got) : bar(x.done ? 1 : x.got / x.total, 12)} ${x.done ? (x.cached ? 'saved' : 'done ') : mb(x.got)}`).join('\n') +
+      `\n${'total'.padEnd(11)} ${bar(tot ? got / tot : 0, 12)} ${mb(got)}${tot ? ' of ' + mb(tot).trim() : ''}`;
+  }
+  async function loadJSON(p) {
+    const name = p.replace(/^data\//, '').replace(/\.json$/, ''), x = LOAD[name] = { got: 0, total: 0, done: false };
+    try {
+      const t0 = performance.now(), r = await fetch(p); if (!r.ok) throw 0;
+      x.total = +r.headers.get('content-length') || 0;
+      if (!r.body || !r.body.getReader) { const j = await r.json(); x.done = true; loadDraw(); return j; }
+      const rd = r.body.getReader(), parts = [];
+      for (;;) { const { done, value } = await rd.read(); if (done) break; parts.push(value); x.got += value.length; loadDraw(); }
+      x.done = true; x.cached = performance.now() - t0 < 60; loadDraw();
+      const buf = new Uint8Array(x.got); let o = 0; parts.forEach(c => { buf.set(c, o); o += c.length; });
+      return JSON.parse(new TextDecoder().decode(buf));
+    } catch (e) { x.done = true; loadDraw(); return null; }
+  }
 
   /* ---------- State ---------- */
   const MODES = [['today', 'Today'], ['progress', 'Progress'], ['coach', 'Coach'], ['review', 'Review'], ['alphabet', 'Alphabet'], ['words', 'Words'], ['grammar', 'Grammar'], ['reading', 'Reading'], ['listening', 'Listening'], ['video', 'Video library'], ['speaking', 'Speaking'], ['practice', 'Tutor'], ['ear', 'Ear training']];
