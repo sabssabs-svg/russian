@@ -192,6 +192,17 @@
   .checks .got { color: var(--good); }
   .wtask { border: 1px solid var(--g5); padding: 8px; margin: 6px 0; }
   .wtask textarea { width: 100%; font: inherit; font-size: 17px; margin-top: 6px; padding: 6px; border: 1px solid var(--g7); background: var(--bg); color: var(--ink); }
+  /* phone fixes from review */
+  table.plan td:nth-child(2) { white-space: nowrap; }
+  #sbClose { min-height: 40px; min-width: 44px; }
+  #pkNew input { min-width: 0; }
+  .credits a, #stage a { overflow-wrap: anywhere; }
+  #hbCue, #hbTime { font-size: 16px; }
+  @media (pointer: coarse) {
+    #tools button { min-width: 44px; min-height: 40px; }
+    #actions button { min-height: 44px; }
+    .key { min-height: 40px; }
+  }
   /* video library */
   .vhead .meta { margin-bottom: 6px; }
   .vwrap { position: relative; width: var(--vw, 100%); min-width: 220px; max-width: calc(100vw - 16px); aspect-ratio: 16 / 9; left: 50%; transform: translateX(-50%); background: #000; border-radius: 8px; overflow: hidden; }
@@ -1232,7 +1243,7 @@
     // First visit: a three-line guide, hidden once dismissed or once practice has started
     if (!P.seenGuide && !(P.days || []).length && !Object.keys(P.cards).length) {
       const g = document.createElement('div'); g.className = 'backupNote';
-      g.innerHTML = '<span><b>New here?</b> Each day, work down the list below; the timers fill as you practise. Start with <b>Alphabet</b>: words, reading and grammar make more sense once you can read the letters. Tap any Russian word to see its dictionary card, and use ⚙ to turn the Cyrillic, phonetic and English lines on or off.</span>';
+      g.innerHTML = '<span><b>New here?</b> Each day, work down the list below; the timers fill as you practise. ' + (alphabetDone() ? 'Start with <b>Words</b> and the <b>Tutor</b>. ' : 'Start with <b>Alphabet</b>: words, reading and grammar make more sense once you can read the letters. ') + 'Tap any Russian word to see its dictionary card, and use ⚙ to turn the Cyrillic, phonetic and English lines on or off.</span>';
       g.append(btn('Start with the alphabet', 'Open Alphabet', () => { P.seenGuide = 1; save(); setMode('alphabet'); }), btn('Got it', 'Hide this', () => { P.seenGuide = 1; save(); g.remove(); }));
       st.appendChild(g);
     }
@@ -2002,7 +2013,13 @@ Return JSON: {"corrected": "the text corrected minimally, with stress marks (U+0
   }
   function tutorAnswer(text) {
     const T = state.tut, d = DATA.dialogues.items[T.i], turns = d.turns, cur = turns[T.step];
-    const r = C.tutorMatch(text, cur), model = cur.say[r.best];
+    let r = C.tutorMatch(text, cur);
+    if (/[a-z]/i.test(text) && !r.ok) {   // typed in Latin letters: compare against transliterated answers
+      const tr = x => PH.translit(x).toLowerCase().replace(/['ʹ]/g, '');
+      const lt = { keys: (cur.keys || []).map(g => g.map(k => k === '{any}' ? k : tr(k))), say: cur.say.map(a => ({ ru: tr(C.stripStress(a.ru).replace(/\{(name|place|any)\}/g, ' ')) })) };
+      const r2 = C.tutorMatch(text.toLowerCase().replace(/['ʹ]/g, ''), lt); if (r2.ok) r = Object.assign(r2, { cov: 0 });
+    }
+    const model = cur.say[r.best];
     T.log.push({ who: 'me', ru: text, en: '' });
     if (r.ok) {
       if (!T.tries) T.first++;
@@ -2173,9 +2190,11 @@ Start now with your first line: ${sc.opening.ru}`;
 
   /* ================= Mode: Graded reading ================= */
   function renderReading() {
-    const R = state.read = state.read || { item: (store.get('ui', {}).read || 0) };
+    const R = state.read = state.read || { item: (store.get('ui', {}).read ?? -1) };
     if (!DATA.reading) { ctx([]); return msg('The graded reading texts are not available yet.'); }
-    const I = DATA.reading.items; R.item = Math.min(R.item, I.length - 1);
+    const I = DATA.reading.items;
+    if (R.item < 0) { const lv0 = currentLevel(levelStats()).replace('+', ''); R.item = Math.max(0, I.findIndex(x => x.level === lv0 && !(P.read || {})[x.id])); }
+    R.item = Math.min(R.item, I.length - 1);
     P.read = P.read || {};
     const LV_ORDER = ['A1', 'A2', 'A2+', 'B1', 'B1+', 'B2', 'B2+', 'C1', 'C2'];
     const lv = [...new Set(I.map(x => x.level))].sort((a, b) => LV_ORDER.indexOf(a) - LV_ORDER.indexOf(b));
@@ -2242,14 +2261,16 @@ Start now with your first line: ${sc.opening.ru}`;
   };
   function fmtT(s) { s = Math.max(0, Math.floor(s)); const h = Math.floor(s / 3600), m = Math.floor(s / 60) % 60, x = String(s % 60).padStart(2, '0'); return h ? `${h}:${String(m).padStart(2, '0')}:${x}` : `${m}:${x}`; }
   async function renderVideo() {
-    const V = state.vid = state.vid || { i: store.get('ui', {}).vid || 0 };
+    const V = state.vid = state.vid || { i: store.get('ui', {}).vid ?? -1 };
     if (!DATA.videos) {
       msg('Loading the video library…');
       DATA.videos = await loadJSON('data/videos.json');
       if (state.mode !== 'video') return;
       if (!DATA.videos) return msg('The video library could not be loaded. Check your connection and try again.');
     }
-    const I = DATA.videos.items; V.i = Math.max(0, Math.min(V.i, I.length - 1));
+    const I = DATA.videos.items;
+    if (V.i < 0) { const rk = l => ['A1', 'A1+', 'A2', 'A2+', 'B1', 'B1+', 'B2', 'C1'].indexOf(l); V.i = I.reduce((b, x, i) => rk(x.level) < rk(I[b].level) ? i : b, 0); }
+    V.i = Math.max(0, Math.min(V.i, I.length - 1));
     P.vid = P.vid || {};
     const groups = [...new Set(I.map(x => x.era))];
     const opts = groups.map(g => ({ label: g, group: I.map((x, i) => [i, x]).filter(([, x]) => x.era === g).map(([i, x]) => [i, `${x.date.slice(0, 4)} · ${x.title}${P.vid[x.id] ? ' ✓' : ''}`]) }));
