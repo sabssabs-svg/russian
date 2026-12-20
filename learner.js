@@ -65,9 +65,10 @@
     const R = rec(P); if (R.migrated) return;
     const seed = (key, ok, total) => { const n = Math.min(total, H); if (!n) return; const good = Math.round(ok / Math.max(1, total) * n);
       for (let i = 0; i < n; i++) bump(R, key, i >= n - good ? 1 : 0, day); };
-    Object.entries(P.alpha || {}).forEach(([l, s]) => seed('let:' + l, s.ok || 0, (s.ok || 0) + (s.miss || 0)));
-    Object.entries(P.ear || {}).forEach(([id, s]) => seed('snd:' + id, s.ok || 0, s.n || 0));
-    Object.entries(P.cards || {}).forEach(([id, c]) => { if ((c.lapses || 0) >= 2) seed('w:' + id, 2, 2 + c.lapses); });
+    const obj = x => (x && typeof x === 'object' ? x : {});   // older profiles can hold odd values: skip them rather than fail
+    Object.entries(obj(P.alpha)).forEach(([l, s]) => { s = obj(s); seed('let:' + l, +s.ok || 0, (+s.ok || 0) + (+s.miss || 0)); });
+    Object.entries(obj(P.ear)).forEach(([id, s]) => { s = obj(s); seed('snd:' + id, +s.ok || 0, +s.n || 0); });
+    Object.entries(obj(P.cards)).forEach(([id, c]) => { c = obj(c); if ((+c.lapses || 0) >= 2) seed('w:' + id, 2, 2 + (+c.lapses)); });
     R.migrated = day;
   }
 

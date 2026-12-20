@@ -167,7 +167,7 @@
   /* ---------- Saved progress (this device, plus your account when available) ---------- */
   const P = Object.assign({ xp: 0, cards: {}, newDone: { day: 0, n: 0 }, time: {}, units: {}, alpha: {}, speak: {}, listen: {}, days: [] }, store.get('progress', {}));
   const LR = window.RULearner;
-  LR.migrate(P, C.dayNumber());
+  try { LR.migrate(P, C.dayNumber()); } catch (e) { showCrash(e, 'migrate'); }
   let saveT = null;
   function save() {
     P.updated = Date.now();
@@ -2553,6 +2553,21 @@ Start now with your first line: ${sc.opening.ru}`;
       default: return null;
     }
   }
+  // If something breaks, say so on screen with ways out, instead of a blank page
+  function showCrash(e, where) {
+    const msg = (e && (e.stack || e.message)) || String(e);
+    try { Diag.log('crash ' + (where || '') + ': ' + msg); } catch (x) {}
+    let box = document.getElementById('crash');
+    if (!box) { box = document.createElement('div'); box.id = 'crash'; box.style.cssText = 'position:fixed;left:8px;right:8px;bottom:8px;z-index:9999;background:#fff;color:#111;border:2px solid #111;padding:10px;font:13px/1.4 ui-monospace,Consolas,monospace;max-height:45vh;overflow:auto'; document.body.appendChild(box); }
+    box.innerHTML = '<b>Something went wrong.</b> Please send a screenshot of this.<br>' + String(msg).replace(/[<&]/g, c => c === '<' ? '&lt;' : '&amp;').slice(0, 600) + '<br>';
+    const b1 = document.createElement('button'); b1.textContent = 'Reload'; b1.onclick = () => location.reload();
+    const b2 = document.createElement('button'); b2.textContent = 'Reset app files (keeps progress)'; b2.onclick = async () => { try { for (const k of await caches.keys()) if (k !== 'ru-audio-1') await caches.delete(k); for (const r of await navigator.serviceWorker.getRegistrations()) await r.unregister(); } catch (x) {} location.reload(); };
+    const b3 = document.createElement('button'); b3.textContent = 'Close'; b3.onclick = () => box.remove();
+    [b1, b2, b3].forEach(b => { b.style.margin = '6px 6px 0 0'; box.appendChild(b); });
+  }
+  window.__appReady = 1;
+  window.addEventListener('error', e => showCrash(e.error || e.message, 'error'));
+  window.addEventListener('unhandledrejection', e => showCrash(e.reason, 'promise'));
   function render() {
     document.body.dataset.mode = state.mode;
     Voice.stop(); clearTimeout(state.alpha.timer); Vid.stop();
@@ -2567,8 +2582,8 @@ Start now with your first line: ${sc.opening.ru}`;
     $('modeName').textContent = MODES.find(m => m[0] === state.mode)[1];
     fb(''); setInput(''); state.inputLocked = false;
     if (state.mode !== 'listening') tools([]);
-    ({ today: renderToday, progress: renderProgressPage, ear: renderEar, reading: renderReading, roleplay: renderRoleplay, alphabet: renderAlphabet, words: renderWords, grammar: renderGrammar, listening: renderListening, speaking: renderSpeaking, video: renderVideo, practice: renderPractice, coach: renderCoach, review: renderReview })[state.mode]();
-    renderProgress();
+    try { ({ today: renderToday, progress: renderProgressPage, ear: renderEar, reading: renderReading, roleplay: renderRoleplay, alphabet: renderAlphabet, words: renderWords, grammar: renderGrammar, listening: renderListening, speaking: renderSpeaking, video: renderVideo, practice: renderPractice, coach: renderCoach, review: renderReview })[state.mode](); } catch (e) { showCrash(e, 'render ' + state.mode); }
+    try { renderProgress(); } catch (e) { showCrash(e, 'progress'); }
     buildMenu();
   }
   function setMode(m) { state.mode = m; saveUI(); closeMenu(); render(); }
@@ -2678,6 +2693,6 @@ Start now with your first line: ${sc.opening.ru}`;
     if (STANDALONE && 'serviceWorker' in navigator) { try { navigator.serviceWorker.register('sw.js'); } catch (e) {} }
     Clips.init(); Voice.init(); Ear.init().then(() => { if (!Ear.dict) return; if (state.mode === 'speaking') spkDraw(); else if (state.mode !== 'alphabet' || state.alpha.score === 0) render(); }); cloudInit();
   }
-  boot();
+  boot().catch(e => { showCrash(e, 'start-up'); try { buildSettings(); buildMenu(); } catch (x) {} });
   window.RU = { state, P, SET, DATA, C, LR, Voice, Ear, Vid, FreeChat, render, setMode, typeChar, coachList, sayCheck };
 })();

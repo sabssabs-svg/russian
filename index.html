@@ -440,6 +440,10 @@
 
 <script src="core.js"></script>
 <script src="phonetic.js"></script>
+<script>/* start-up safety net: show any early error instead of a blank page */
+window.__early = function (m) { if (window.__crashShown) return; window.__crashShown = 1; var d = document.createElement('div'); d.style.cssText = 'position:fixed;left:8px;right:8px;bottom:8px;z-index:9999;background:#fff;color:#111;border:2px solid #111;padding:10px;font:13px/1.4 monospace'; d.innerHTML = '<b>The app could not start.</b> Please send a screenshot.<br>' + String(m).replace(/</g, '&lt;').slice(0, 500) + '<br><button onclick="location.reload()">Reload</button> <button id=\'rst\'>Reset app files (keeps progress)</button>'; document.body.appendChild(d); document.getElementById('rst').onclick = function () { Promise.resolve(window.caches ? caches.keys().then(function (ks) { return Promise.all(ks.filter(function (k) { return k !== 'ru-audio-1'; }).map(function (k) { return caches.delete(k); })); }) : 0).then(function () { return navigator.serviceWorker ? navigator.serviceWorker.getRegistrations().then(function (rs) { return Promise.all(rs.map(function (r) { return r.unregister(); })); }) : 0; }).then(function () { location.reload(); }); }; };
+window.addEventListener('error', function (e) { if (!window.__appReady) window.__early((e.error && e.error.stack) || e.message + ' (' + (e.filename || '').split('/').pop() + ':' + e.lineno + ')'); });
+</script>
 <script src="learner.js"></script>
 <script src="speech.js"></script>
 <script src="app.js"></script>
