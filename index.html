@@ -266,6 +266,18 @@
   #footer a { color: inherit; }
   #sayBar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 25; background: var(--bg); border-top: 2px solid var(--ink); padding: 6px 10px calc(6px + env(safe-area-inset-bottom)); box-shadow: 0 -2px 8px var(--shadow); }
   body.sb-on { padding-bottom: 170px; }
+  /* Text art: monospace, grey, used sparingly */
+  #start pre.art { color: var(--ink); opacity: .55; }
+  pre.art { font-family: ui-monospace, "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; color: var(--g8); font-size: 12px; line-height: 1.15; margin: 0 auto 14px; width: max-content; max-width: 100%; overflow: hidden; text-align: left; user-select: none; }
+  .type { display: inline-block; overflow: hidden; white-space: nowrap; border-right: 2px solid currentColor; animation: type 1.2s steps(var(--n, 20)) both, caret .8s step-end 3 1.2s; }
+  @keyframes type { from { width: 0; } to { width: calc(var(--n, 20) * 1ch); } }
+  @keyframes caret { 50% { border-color: transparent; } }
+  .type.done { border-right-color: transparent; }
+  @media (prefers-reduced-motion: reduce) { .type { animation: none; border-right: 0; } }
+  /* Words: the card already shows the word, so the say bar is just the microphone and what was heard */
+  body[data-mode=words] #sbTarget { display: none; }
+  body[data-mode=words].sb-on { padding-bottom: 110px; }
+  body[data-mode=words] #sbMic { min-height: 44px; }
   .sbRow { max-width: 1000px; margin: 0 auto; display: flex; gap: 10px; align-items: center; }
   .sbText { flex: 1; min-width: 0; display: grid; grid-template-columns: auto 1fr; gap: 0 8px; align-items: baseline; }
   .sbLab { font-size: 11px; color: var(--g8); }
@@ -303,7 +315,7 @@
   .chips { display: flex; flex-wrap: wrap; gap: 6px; }
   .chip { border: 1px solid var(--g6); padding: 2px 8px; border-radius: 12px; color: var(--ink); text-decoration: none; }
   .wlink { color: var(--ink); }
-  #start { position: fixed; inset: 0; background: var(--veil); display: flex; align-items: center; justify-content: center; font-size: 18px; cursor: pointer; z-index: 30; }
+  #start { position: fixed; inset: 0; background: var(--veil); display: flex; align-items: center; justify-content: center; flex-direction: column; font-size: 18px; cursor: pointer; z-index: 30; }
   #pick { border: 2px solid var(--ink); background: var(--bg); padding: 18px 20px; max-width: 420px; width: calc(100% - 32px); display: flex; flex-direction: column; gap: 12px; cursor: default; }
   .pkTitle { font-size: 22px; }
   .pkList { display: flex; flex-wrap: wrap; gap: 8px; }
@@ -417,7 +429,13 @@
     <div class="sbBtns"><button id="sbListen" title="Hear it"></button><button id="sbMic" class="micb" title="Say it and check"></button><button id="sbClose" title="Hide">✕</button></div>
   </div>
 </div>
-<div id="start"><div id="pick"></div></div>
+<div id="start"><pre class="art" aria-hidden="true">     +         +         +
+    / \       / \       / \
+   (   )     (   )     (   )
+    \_/   +   \_/   +   \_/
+    |#|  / \  |#|  / \  |#|
+    |#| (___) |#| (___) |#|
+ ___|#|__|#|__|#|__|#|__|#|___</pre><div id="pick"></div></div>
 
 <script src="core.js"></script>
 <script src="phonetic.js"></script>

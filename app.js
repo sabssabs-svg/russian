@@ -38,7 +38,17 @@
   const PH = window.RuPhon || null;
   function phon(ru) {
     if (!PH || !ru) return '';
-    try { return SET.translit ? PH.translit(ru) : PH.phonetic(ru); } catch (e) { return ''; }
+    try { const r = addStress(ru); return SET.translit ? PH.translit(r) : PH.phonetic(r); } catch (e) { return ''; }
+  }
+  // Text without stress marks (your own typing, video captions): borrow each known word's stress so the vowels reduce correctly
+  function addStress(ru) {
+    if (/\u0301/.test(ru) || typeof heardDict !== 'function') return ru;
+    const d = heardDict();
+    return ru.replace(/[А-Яа-яЁё-]+/g, w => {
+      const hit = d[C.norm(w)]; if (!hit || C.stripStress(hit.ru).toLowerCase() !== w.toLowerCase()) return w;
+      const st = hit.ru.replace(/^[^А-Яа-яЁё]+|[^А-Яа-яЁё\u0301]+$/g, '');
+      return w[0] === w[0].toUpperCase() ? st[0].toUpperCase() + st.slice(1) : st;
+    });
   }
   const show = ru => (SET.stress ? ru : C.stripStress(ru));
 
@@ -643,7 +653,7 @@
     async whisper(cb) {
       this.on = true; this.lastSamples = null; cb.state(true);
       try {
-        if (!RUSpeech.ready()) RUSpeech.load((f, label) => fb(`${label}: ${Math.round(f * 100)}% (first time only)`)).catch(() => {});
+        if (!RUSpeech.ready()) RUSpeech.load((f, label) => fb(`${label} ${asciiBar(f)} (first time only)`)).catch(() => {});
         cb.partial('Recording… tap the microphone again to stop');
         const samples = await RUSpeech.record(7000);
         this.lastSamples = samples;
@@ -749,6 +759,10 @@
   }
 
   /* ---------- Small UI helpers ---------- */
+  // ASCII progress bar, e.g. [#######.............] 35%
+  const asciiBar = (f, w = 20) => '[' + '#'.repeat(Math.round(f * w)) + '.'.repeat(w - Math.round(f * w)) + '] ' + Math.round(f * 100) + '%';
+  // Typed-out heading (monospace width per character; motion off if the user prefers less)
+  const typed = t => `<span class="type" style="--n:${[...t].length};font-family:ui-monospace,Consolas,monospace" onanimationend="this.classList.add('done')">${esc(t)}</span>`;
   function fb(text, cls) { const f = $('fb'); f.className = cls || ''; f.textContent = text || ''; }
   function counter(t) { $('counter').textContent = t || ''; }
   function actions(btns) {
@@ -1012,7 +1026,7 @@
     if (K.sound && soundById(K.sound)) { st.appendChild(soundCard(soundById(K.sound))); actions([{ label: 'Back to weak spots', on: () => { K.sound = null; renderCoach(); } }]); counter('Coach'); return; }
     const list = coachList().slice(0, 5), box = document.createElement('div'); box.className = 'notes';
     box.innerHTML = `<h2>Your weak spots</h2>` + (list.length ? '<div class="meta">Anything you get right less than 70% of the time over your last tries. It leaves this list once you reach 85% over 20 more.</div>' :
-      '<div class="meta">None yet. Something shows up here once you have tried it 5 times and got under 70% of it. The ear drills below are a quick way to find out which sounds are hard for you.</div>');
+      '<pre class="art" aria-hidden="true">  .  *  .\n *  ( ^_^ )  *\n  .  *  .</pre><div class="meta">None yet. Something shows up here once you have tried it 5 times and got under 70% of it. The ear drills below are a quick way to find out which sounds are hard for you.</div>');
     const tb = document.createElement('table'); tb.className = 'plan';
     list.forEach(x => { const tr = document.createElement('tr'); tr.innerHTML = `<td>${esc(x.label)}</td><td>${Math.round(x.acc * 100)}% of last ${Math.min(20, x.n)}</td>`; const td = document.createElement('td'); td.appendChild(btn('Drill', 'Practise this', () => coachGo(x))); tr.appendChild(td); tb.appendChild(tr); });
     box.appendChild(tb);
@@ -1104,8 +1118,8 @@
     const T = state.test, st = $('stage');
     if (!T.saved && !LR.rec(P).tests.some(t => t.day === T.day && t.kind === T.kind)) { T.saved = 1; LR.saveTest(P, T.kind === 'level' ? { day: T.day, kind: 'level', result: T.lv.result || T.lv.level, seen: T.lv.seen } : { day: T.day, kind: 'week', score: T.ok, n: T.items.length, parts: T.parts }); save(); }
     const name = { w: 'Words', g: 'Grammar', e: 'Hearing sounds', s: 'Speaking' };
-    st.innerHTML = T.kind === 'level' ? `<div class="notes"><h2>Level check: ${esc(T.lv.result || T.lv.level)}</h2><div class="meta">${Object.entries(T.lv.seen).map(([l, n]) => `${l}: ${n}/5`).join(' · ')}. Your daily plan and suggested texts now aim here.</div></div>`
-      : `<div class="notes"><h2>Weekly test: ${T.ok} / ${T.items.length}</h2><table class="plan">${Object.entries(T.parts).map(([k, [a, b]]) => `<tr><td>${name[k]}</td><td>${a} / ${b}</td></tr>`).join('')}</table><div class="meta">Anything you missed comes back in your reviews and the coach.</div></div>`;
+    st.innerHTML = T.kind === 'level' ? `<div class="notes"><h2>${typed('Level check: ' + (T.lv.result || T.lv.level))}</h2><div class="meta">${Object.entries(T.lv.seen).map(([l, n]) => `${l}: ${n}/5`).join(' · ')}. Your daily plan and suggested texts now aim here.</div></div>`
+      : `<div class="notes"><h2>${typed(`Weekly test: ${T.ok} / ${T.items.length}`)}</h2><table class="plan">${Object.entries(T.parts).map(([k, [a, b]]) => `<tr><td>${name[k]}</td><td>${a} / ${b}</td></tr>`).join('')}</table><div class="meta">Anything you missed comes back in your reviews and the coach.</div></div>`;
     if (T.kind === 'level' && T.lv.result) P.levelSet = { level: T.lv.result, day: T.day };
     counter('Done'); actions([{ label: 'Back to Today', on: () => setMode('today') }, { label: 'Coach', on: () => setMode('coach') }]);
   }
@@ -2468,7 +2482,7 @@ Start now with your first line: ${sc.opening.ru}`;
       const url = Clips.url(C.stripStress(ru).replace(/\s+/g, ' ').trim()); if (!url) return;
       const ph = RUSpeech.phon;
       if (!ph.ready()) fb('Loading the sound checker (first time only)…');
-      await ph.load((f, label) => fb(`${label}: ${Math.round(f * 100)}%`));
+      await ph.load((f, label) => fb(`${label} ${asciiBar(f)}`));
       if (!PHREF[url]) PHREF[url] = await ph.phonemes(await RUSpeech.decode(await (await fetch(url)).blob()));
       const r = ph.compare(PHREF[url], await ph.phonemes(samples));
       const bad = r.score >= 90 ? [] : [...new Set(r.diffs.map(x => x.sound).filter(Boolean))];   // 90%+ counts as right: the checker itself isn't perfect
@@ -2515,6 +2529,7 @@ Start now with your first line: ${sc.opening.ru}`;
     }
   }
   function render() {
+    document.body.dataset.mode = state.mode;
     Voice.stop(); clearTimeout(state.alpha.timer); Vid.stop();
     SayBar.hide();
     if (state.mode === 'check') { $('modeName').textContent = 'Check'; return renderCheck(); }
