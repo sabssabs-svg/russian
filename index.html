@@ -209,6 +209,8 @@
   .vlist .vl { display: flex; gap: 10px; padding: 5px 4px; cursor: pointer; border-bottom: 1px solid var(--g3); }
   .vlist .vl .t { flex: 0 0 44px; color: var(--g6); font-size: 12px; padding-top: 3px; font-variant-numeric: tabular-nums; }
   .vlist .vl .x { flex: 1; }
+  .vlist .vl .ven { display: block; font-size: 13px; color: var(--g6); }
+  .capbar .en { font-size: 15px; color: var(--g7); margin-top: 2px; }
   #tools button.on { background: var(--ink); color: var(--bg, #fff); }
   .vlist .vl.now { background: var(--g2); }
   .reading .line .cy { font-size: 19px; line-height: 1.45; }
@@ -2055,7 +2057,7 @@ Start now with your first line: ${sc.opening.ru}`;
         if (i < 0) bar.innerHTML = '<div class="meta">Captions start when the speaking does.</div>';
         else {
           const tx = L[i][1], p = phon(tx);
-          bar.innerHTML = `<span class="when">${fmtT(L[i][0])}</span>` + (SET.cy || !SET.ph ? `<div class="cy" lang="ru">${wordSpans(show(tx))}</div>` : '') + (SET.ph && p ? `<div class="ph">${esc(p)}</div>` : '');
+          bar.innerHTML = `<span class="when">${fmtT(L[i][0])}</span>` + (SET.cy || !SET.ph ? `<div class="cy" lang="ru">${wordSpans(show(tx))}</div>` : '') + (SET.ph && p ? `<div class="ph">${esc(p)}</div>` : '') + (SET.en && L[i][2] ? `<div class="en">${esc(L[i][2])}</div>` : '');
         }
       }
       document.querySelectorAll('#vlist .vl.now').forEach(e => e.classList.remove('now'));
@@ -2084,7 +2086,7 @@ Start now with your first line: ${sc.opening.ru}`;
     const box = document.createElement('div'); box.className = 'notes vhead';
     box.innerHTML = `<h2>${esc(it.title)}</h2><div class="meta" lang="ru">${esc(it.title_ru)}</div>
       <div class="meta">${esc(it.date)} · ${esc(it.level)} · ${fmtT(it.len)} · ${esc(it.channel)}</div>
-      <div class="meta">Captions are YouTube's automatic Russian ones, tidied: expect the odd wrong word and no punctuation. Tap a word to look it up (the video pauses); tap a line below to jump there.</div>`;
+      <div class="meta">Captions are YouTube's automatic Russian ones with punctuation added by machine, and a machine English line: expect the odd wrong word. Tap a word to look it up (the video pauses); tap a line below to jump there.</div>`;
     st.appendChild(box);
     const wrap = document.createElement('div'); wrap.className = 'vwrap'; wrap.id = 'vwrap';
     if (ui.vidW) wrap.style.setProperty('--vw', ui.vidW + 'px');
@@ -2092,7 +2094,7 @@ Start now with your first line: ${sc.opening.ru}`;
     st.appendChild(wrap);
     const bar = document.createElement('div'); bar.className = 'capbar'; bar.id = 'capbar'; st.appendChild(bar);
     const list = document.createElement('div'); list.className = 'vlist'; list.id = 'vlist';
-    list.innerHTML = it.lines.map((l, i) => `<div class="vl" data-i="${i}"><span class="t">${fmtT(l[0])}</span><span class="x" lang="ru">${wordSpans(show(l[1]))}</span></div>`).join('');
+    list.innerHTML = it.lines.map((l, i) => `<div class="vl" data-i="${i}"><span class="t">${fmtT(l[0])}</span><span class="x"><span lang="ru">${wordSpans(show(l[1]))}</span>${SET.en && l[2] ? `<span class="ven">${esc(l[2])}</span>` : ''}</span></div>`).join('');
     list.addEventListener('click', e => { const r = e.target.closest('.vl'); if (r) Vid.seek(+r.dataset.i); });
     st.appendChild(list);
     Vid.show(-1);

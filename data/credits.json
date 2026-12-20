@@ -78,6 +78,24 @@
    ]
   },
   {
+   "title": "Videos",
+   "items": [
+    {
+     "text": "The videos play from YouTube in its own player. They belong to the channels that posted them, such as Gosteleradiofond, the Yeltsin Center, Mosfilm and Soyuzmultfilm."
+    },
+    {
+     "text": "Russian captions: YouTube's automatic ones. Punctuation and capitals added with sbert_punc_case_ru by Kontur.",
+     "url": "https://huggingface.co/kontur-ai/sbert_punc_case_ru",
+     "license": "Apache-2.0"
+    },
+    {
+     "text": "English lines: machine translation with OPUS-MT (Helsinki-NLP).",
+     "url": "https://huggingface.co/Helsinki-NLP/opus-mt-ru-en",
+     "license": "CC BY 4.0"
+    }
+   ]
+  },
+  {
    "title": "Speech recognition",
    "items": [
     {
