@@ -2003,7 +2003,8 @@ Start now with your first line: ${sc.opening.ru}`;
     if (!DATA.reading) { ctx([]); return msg('The graded reading texts are not available yet.'); }
     const I = DATA.reading.items; R.item = Math.min(R.item, I.length - 1);
     P.read = P.read || {};
-    const lv = [...new Set(I.map(x => x.level))];
+    const LV_ORDER = ['A1', 'A2', 'A2+', 'B1', 'B1+', 'B2', 'B2+', 'C1', 'C2'];
+    const lv = [...new Set(I.map(x => x.level))].sort((a, b) => LV_ORDER.indexOf(a) - LV_ORDER.indexOf(b));
     const opts = lv.map(l => ({ label: l, group: I.map((x, i) => [i, x]).filter(([, x]) => x.level === l).map(([i, x]) => { const c = coverage(x); return [i, `${x.title}${P.read[x.id] ? ' ✓' : ''}${c != null ? ` · ${c}% known` : ''}`]; }) }));
     const sugg = (() => { let best = null; I.forEach((x, i) => { if (P.read[x.id]) return; const c = coverage(x); if (c == null) return; const d = Math.abs(c - 95); if (!best || d < best.d) best = { i, d, c }; }); return best; })();
     ctx([select('', opts, R.item, v => { R.item = +v; const u = store.get('ui', {}); u.read = R.item; store.set('ui', u); renderReading(); }),
