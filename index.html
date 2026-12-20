@@ -2017,7 +2017,17 @@ Return JSON: {"corrected": "the text corrected minimally, with stress marks (U+0
 
   /* Free chat with a small language model that runs inside the browser (WebGPU). Nothing leaves the device after the download. */
   const FreeChat = {
-    engine: null, loading: null, model: 'Qwen2.5-1.5B-Instruct-q4f16_1-MLC', msgs: [], busy: false,
+    engine: null, loading: null, model: null, msgs: [], busy: false, f16: null,
+    // Which model to run. Phones get Gemma 3 1B (good multilingual, ~0.7 GB); computers Qwen 2.5 1.5B; 3B for better Russian on strong machines.
+    MODELS: [
+      ['gemma3-1b-it-q4f16_1-MLC', 'Small · Gemma 3 1B · about 0.7 GB · best for phones', true],
+      ['Qwen2.5-1.5B-Instruct-q4f16_1-MLC', 'Medium · Qwen 2.5 1.5B · about 1 GB', true],
+      ['Qwen2.5-3B-Instruct-q4f16_1-MLC', 'Large · Qwen 2.5 3B · about 2 GB · computers', true],
+      ['Qwen2.5-0.5B-Instruct-q4f32_1-MLC', 'Tiny · Qwen 2.5 0.5B · about 0.6 GB · older phones', false],
+    ],
+    phone() { return matchMedia('(pointer: coarse)').matches || /Android|iPhone|iPad/i.test(navigator.userAgent); },
+    async checkF16() { if (this.f16 === null) { try { const a = await navigator.gpu.requestAdapter(); this.f16 = !!(a && a.features.has('shader-f16')); } catch (e) { this.f16 = false; } } return this.f16; },
+    pick() { const u = store.get('ui', {}).fcModel; if (u && this.MODELS.some(m => m[0] === u)) return u; if (this.f16 === false) return 'Qwen2.5-0.5B-Instruct-q4f32_1-MLC'; return this.phone() ? 'gemma3-1b-it-q4f16_1-MLC' : 'Qwen2.5-1.5B-Instruct-q4f16_1-MLC'; },
     supported() { return !!navigator.gpu; },
     system(lvl) {
       return `You are a friendly Russian conversation partner for an English-speaking learner at about CEFR ${lvl}. Speak Russian only, in 1-2 short sentences, using simple words for ${lvl}. Ask one question at a time about everyday topics. If the learner makes a mistake, repeat their idea back correctly in your reply. If they write English, give them the Russian phrase they need in one short line, then continue in Russian.`;
@@ -2026,13 +2036,16 @@ Return JSON: {"corrected": "the text corrected minimally, with stress marks (U+0
       if (this.engine) return this.engine;
       if (!this.loading) this.loading = (async () => {
         const webllm = await import('https://esm.run/@mlc-ai/web-llm');
+        this.model = this.pick();
         this.engine = await webllm.CreateMLCEngine(this.model, { initProgressCallback: p => onProgress && onProgress(p) });
         return this.engine;
       })().catch(e => { this.loading = null; throw e; });
       return this.loading;
     },
     async reply(lvl) {
-      const r = await this.engine.chat.completions.create({ messages: [{ role: 'system', content: this.system(lvl) }].concat(this.msgs.slice(-12)), temperature: 0.6, max_tokens: 120 });
+      const hist = this.msgs.slice(-12); while (hist.length && hist[0].role !== 'assistant') hist.shift();
+      const messages = [{ role: 'user', content: this.system(lvl) + '\n\nStart the conversation now, in Russian.' }].concat(hist);
+      const r = await this.engine.chat.completions.create({ messages, temperature: 0.6, max_tokens: 120 });
       return (r.choices[0].message.content || '').trim();
     },
   };
@@ -2041,16 +2054,20 @@ Return JSON: {"corrected": "the text corrected minimally, with stress marks (U+0
     tools([btn('← Tutor', 'Back to the scripted tutor', () => setMode('practice'))]); ctx([]);
     const lvl = currentLevel(levelStats()), st = $('stage'); st.innerHTML = '';
     const head = document.createElement('div'); head.className = 'notes';
-    head.innerHTML = `<h2>Free chat on this device</h2><div class="meta">A small AI model runs inside this browser: free and unlimited, and nothing you say leaves the device. The first time it downloads about 1 GB. It needs a recent desktop browser with WebGPU (Chrome or Edge); phones may not manage it. Its Russian is simpler and less reliable than the scripted tutor's, so treat corrections with care.</div>`;
+    head.innerHTML = `<h2>Free chat on this device</h2><div class="meta">A small AI model runs inside this browser: free and unlimited, and nothing you say leaves the device. The first time it downloads the model (0.6–2 GB, choose below). It needs WebGPU: Chrome or Edge on a computer or Android, Safari on iOS 26 or later. On phones use the Small model and Wi-Fi. Its Russian is simpler and less reliable than the scripted tutor's, so treat corrections with care.</div>`;
     st.appendChild(head);
-    if (!FreeChat.supported()) { const n = document.createElement('div'); n.className = 'meta'; n.textContent = 'This browser has no WebGPU, so the on-device model cannot run here. Try Chrome or Edge on a computer.'; st.appendChild(n); actions([]); counter(''); return; }
+    if (!FreeChat.supported()) { const n = document.createElement('div'); n.className = 'meta'; n.textContent = 'This browser has no WebGPU, so the on-device model cannot run here. Update to iOS 26+ (Safari) or use Chrome on Android or a computer. The scripted tutor works everywhere.'; st.appendChild(n); actions([]); counter(''); return; }
     const chat = document.createElement('div'); chat.className = 'chat';
     if (!FreeChat.msgs.length) FreeChat.msgs.push({ role: 'assistant', content: 'Привет! Давай поговорим по-русски. Как у тебя дела?' });
     FreeChat.msgs.forEach(m => { const el = line(m.content, '', { force: true }); el.classList.add(m.role === 'assistant' ? 'bot' : 'me'); chat.appendChild(el); });
     st.appendChild(chat);
     if (!FreeChat.engine) {
-      const b = document.createElement('div'); b.className = 'meta'; b.id = 'fcProg'; st.appendChild(b);
-      actions([{ label: FreeChat.loading ? 'Loading…' : 'Download and start (about 1 GB)', on: async () => {
+      const cur = FreeChat.pick();
+      const sel = select('Model', FreeChat.MODELS.filter(m => m[2] || FreeChat.f16 === false).map(m => [m[0], m[1]]), cur, v => { const u = store.get('ui', {}); u.fcModel = v; store.set('ui', u); });
+      st.appendChild(sel);
+      if (FreeChat.f16 === null) FreeChat.checkF16().then(() => { if (state.mode === 'freechat' && !FreeChat.loading) render(); });
+      const b = document.createElement('div'); b.className = 'meta'; b.id = 'fcProg'; b.textContent = 'Downloaded once, then kept by the browser for next time.'; st.appendChild(b);
+      actions([{ label: FreeChat.loading ? 'Loading…' : 'Download and start', on: async () => {
         if (FreeChat.loading) return;
         try { await FreeChat.load(p => { const e = $('fcProg'); if (e) e.textContent = p.text || ''; }); if (state.mode === 'freechat') render(); }
         catch (e) { fb('The model could not start: ' + ((e && e.message) || e), 'bad'); if (state.mode === 'freechat') render(); }
