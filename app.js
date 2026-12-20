@@ -738,22 +738,25 @@
   const LOAD = {};
   function loadDraw() {
     const el = document.getElementById('loadBox'); if (!el) return;
-    const rows = Object.entries(LOAD), bar = (f, w) => '[' + '#'.repeat(Math.round(f * w)) + '.'.repeat(w - Math.round(f * w)) + ']';
+    try {
+    const rows = Object.entries(LOAD), bar = (f, w) => { const k = Math.max(0, Math.min(w, Math.round((+f || 0) * w))); return '[' + '#'.repeat(k) + '.'.repeat(w - k) + ']'; };
     const tot = rows.reduce((a, [, x]) => a + (x.total || 0), 0), got = rows.reduce((a, [, x]) => a + x.got, 0), done = rows.every(([, x]) => x.done);
     const mb = b => (b / 1048576).toFixed(1).padStart(4) + ' MB';
     const spin = g => { const i = Math.floor(g / 65536) % 10; return '[' + '.'.repeat(i) + '<=>' + '.'.repeat(9 - i) + ']'; };   // size unknown (compressed): show movement
     el.textContent = done ? `all lessons loaded  ${mb(got)}  ✓` :
       rows.map(([n, x]) => `${n.padEnd(11)} ${!x.done && !x.total ? spin(x.got) : bar(x.done ? 1 : x.got / x.total, 12)} ${x.done ? (x.cached ? 'saved' : 'done ') : mb(x.got)}`).join('\n') +
       `\n${'total'.padEnd(11)} ${bar(tot ? got / tot : 0, 12)} ${mb(got)}${tot ? ' of ' + mb(tot).trim() : ''}`;
+    } catch (e) {}   // the progress display must never stop the lessons loading
   }
   async function loadJSON(p) {
     const name = p.replace(/^data\//, '').replace(/\.json$/, ''), x = LOAD[name] = { got: 0, total: 0, done: false };
     try {
       const t0 = performance.now(), r = await fetch(p); if (!r.ok) throw 0;
-      x.total = +r.headers.get('content-length') || 0;
+      // content-length is the compressed size when the file is gzipped (or a saved copy kept the old header), so treat it as unknown
+      x.total = r.headers.get('content-encoding') ? 0 : (+r.headers.get('content-length') || 0);
       if (!r.body || !r.body.getReader) { const j = await r.json(); x.done = true; loadDraw(); return j; }
       const rd = r.body.getReader(), parts = [];
-      for (;;) { const { done, value } = await rd.read(); if (done) break; parts.push(value); x.got += value.length; loadDraw(); }
+      for (;;) { const { done, value } = await rd.read(); if (done) break; parts.push(value); x.got += value.length; if (x.total && x.got > x.total) x.total = 0; loadDraw(); }
       x.done = true; x.cached = performance.now() - t0 < 60; loadDraw();
       const buf = new Uint8Array(x.got); let o = 0; parts.forEach(c => { buf.set(c, o); o += c.length; });
       return JSON.parse(new TextDecoder().decode(buf));
@@ -784,7 +787,7 @@
 
   /* ---------- Small UI helpers ---------- */
   // ASCII progress bar, e.g. [#######.............] 35%
-  const asciiBar = (f, w = 20) => '[' + '#'.repeat(Math.round(f * w)) + '.'.repeat(w - Math.round(f * w)) + '] ' + Math.round(f * 100) + '%';
+  const asciiBar = (f, w = 20) => { f = Math.max(0, Math.min(1, +f || 0)); const k = Math.round(f * w); return '[' + '#'.repeat(k) + '.'.repeat(w - k) + '] ' + Math.round(f * 100) + '%'; };
   // Typed-out heading (monospace width per character; motion off if the user prefers less)
   const typed = t => `<span class="type" style="--n:${[...t].length};font-family:ui-monospace,Consolas,monospace" onanimationend="this.classList.add('done')">${esc(t)}</span>`;
   function fb(text, cls) { const f = $('fb'); f.className = cls || ''; f.textContent = text || ''; }
