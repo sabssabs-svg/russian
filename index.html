@@ -192,6 +192,25 @@
   .checks .got { color: var(--good); }
   .wtask { border: 1px solid var(--g5); padding: 8px; margin: 6px 0; }
   .wtask textarea { width: 100%; font: inherit; font-size: 17px; margin-top: 6px; padding: 6px; border: 1px solid var(--g7); background: var(--bg); color: var(--ink); }
+  /* video library */
+  .vhead .meta { margin-bottom: 6px; }
+  .vwrap { position: relative; width: var(--vw, 100%); min-width: 220px; max-width: calc(100vw - 16px); aspect-ratio: 16 / 9; left: 50%; transform: translateX(-50%); background: #000; border-radius: 8px; overflow: hidden; }
+  .vwrap iframe, .vwrap > div:first-child { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .vwrap.drag iframe { pointer-events: none; }
+  .vgrip { position: absolute; right: 0; bottom: 0; width: 26px; height: 26px; cursor: nwse-resize; touch-action: none; z-index: 2;
+    background: linear-gradient(135deg, transparent 50%, rgba(255,255,255,.55) 50%, rgba(255,255,255,.55) 58%, transparent 58%, transparent 70%, rgba(255,255,255,.55) 70%, rgba(255,255,255,.55) 78%, transparent 78%); }
+  .vmsg { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; text-align: center; padding: 16px; color: #ddd; font-size: 14px; }
+  .vmsg a { color: #9cf; }
+  .capbar { margin: 10px 0 6px; padding: 10px 12px; border: 1px solid var(--g3); border-radius: 10px; min-height: 64px; background: var(--bg); }
+  .capbar .cy { font-size: 22px; line-height: 1.4; }
+  .capbar .ph { font-size: 14px; }
+  .capbar .when { float: right; font-size: 12px; color: var(--g6); }
+  .vlist { max-height: 38vh; overflow-y: auto; border-top: 1px solid var(--g3); margin-top: 6px; }
+  .vlist .vl { display: flex; gap: 10px; padding: 5px 4px; cursor: pointer; border-bottom: 1px solid var(--g3); }
+  .vlist .vl .t { flex: 0 0 44px; color: var(--g6); font-size: 12px; padding-top: 3px; font-variant-numeric: tabular-nums; }
+  .vlist .vl .x { flex: 1; }
+  #tools button.on { background: var(--ink); color: var(--bg, #fff); }
+  .vlist .vl.now { background: var(--g2); }
   .reading .line .cy { font-size: 19px; line-height: 1.45; }
   .native { border: 1px solid var(--g6); background: var(--g1); padding: 8px; margin: 8px 0; }
   .native a { color: var(--ink); }
@@ -828,7 +847,7 @@
     });
     body.querySelectorAll('.wlink').forEach(a => a.addEventListener('click', ev => { ev.preventDefault(); ev.stopPropagation(); openWord(a.dataset.w, history.concat([word])); }));
   }
-  function closeWord() { $('wordPop').classList.add('hide'); document.body.classList.remove('wp-on'); }
+  function closeWord() { $('wordPop').classList.add('hide'); document.body.classList.remove('wp-on'); if (Vid.wasPlaying && state.mode === 'video' && Vid.player) { Vid.wasPlaying = false; try { Vid.player.playVideo(); } catch (e) {} } }
   // Wrap each Russian word in a tappable span
   function wordSpans(text) {
     return esc(text).replace(/[А-Яа-яЁё́]+(?:-[А-Яа-яЁё́]+)*/g, m => `<span class="tw">${m}</span>`);
@@ -837,6 +856,7 @@
     const w = e.target.closest && e.target.closest('.tw');
     if (!w || !SET.tapWords) return;
     e.stopPropagation(); e.preventDefault();
+    if (state.mode === 'video') Vid.pauseForWord();
     openWord(w.textContent);
   }, true);
 
@@ -1027,7 +1047,7 @@
   async function loadJSON(p) { try { const r = await fetch(p); if (!r.ok) throw 0; return await r.json(); } catch (e) { return null; } }
 
   /* ---------- State ---------- */
-  const MODES = [['today', 'Today'], ['progress', 'Progress'], ['alphabet', 'Alphabet'], ['words', 'Words'], ['grammar', 'Grammar'], ['reading', 'Reading'], ['listening', 'Listening'], ['speaking', 'Speaking'], ['ear', 'Ear training'], ['roleplay', 'Conversation']];
+  const MODES = [['today', 'Today'], ['progress', 'Progress'], ['alphabet', 'Alphabet'], ['words', 'Words'], ['grammar', 'Grammar'], ['reading', 'Reading'], ['listening', 'Listening'], ['video', 'Video library'], ['speaking', 'Speaking'], ['ear', 'Ear training'], ['roleplay', 'Conversation']];
   const state = Object.assign({ mode: 'today', started: false, input: '', kbWanted: false, rate: 1,
     alpha: { task: 'see', set: 'all', count: 1, letters: [], idx: 0, score: 0, wrong: false, review: false, missed: [] },
     words: { dir: 'ru-en', newPer: 10, queue: [], cur: null, revealed: false, doneToday: 0, typedOk: null },
@@ -1043,9 +1063,9 @@
   if (saved.lis) Object.assign(state.lis, { item: saved.lis.item || 0, how: saved.lis.how || 'read' });
   if (saved.spk) state.spk.src = saved.spk.src || 'words';
   function saveUI() {
-    store.set('ui', { mode: state.mode, rate: state.rate, alpha: { task: state.alpha.task, set: state.alpha.set, count: state.alpha.count },
+    store.set('ui', Object.assign(store.get('ui', {}), { mode: state.mode, rate: state.rate, alpha: { task: state.alpha.task, set: state.alpha.set, count: state.alpha.count },
       words: { dir: state.words.dir, newPer: state.words.newPer, deck: state.words.deck }, gram: { unit: state.gram.unit, part: state.gram.part },
-      lis: { item: state.lis.item, how: state.lis.how }, spk: { src: state.spk.src } });
+      lis: { item: state.lis.item, how: state.lis.how }, spk: { src: state.spk.src } }));
   }
 
   /* ---------- Small UI helpers ---------- */
@@ -2012,6 +2032,120 @@ Answer as JSON: {"ru": "your reply in Russian", "en": "English translation", "fi
     actions([{ label: 'Finished reading ✓', on: () => { P.read[it.id] = today(); save(); const n = sugg && sugg.i !== R.item ? sugg.i : Math.min(I.length - 1, R.item + 1); R.item = n; renderReading(); } }]);
   }
 
+  /* ================= Mode: Video library ================= */
+  // YouTube's own player (IFrame API), with the Russian captions shown in our caption bar under it, synced to the playback time.
+  const Vid = {
+    api: null, player: null, timer: 0, item: null, cur: -1, wasPlaying: false,
+    loadApi() {
+      if (this.api) return this.api;
+      this.api = new Promise(res => {
+        if (window.YT && window.YT.Player) return res(window.YT);
+        const prev = window.onYouTubeIframeAPIReady;
+        window.onYouTubeIframeAPIReady = () => { if (prev) try { prev(); } catch (e) {} res(window.YT); };
+        const s = document.createElement('script'); s.src = 'https://www.youtube.com/iframe_api'; s.onerror = () => res(null);
+        document.head.appendChild(s);
+        setTimeout(() => res(window.YT && window.YT.Player ? window.YT : null), 15000);
+      });
+      return this.api;
+    },
+    stop() { clearInterval(this.timer); this.timer = 0; if (this.player) { try { this.player.destroy(); } catch (e) {} } this.player = null; this.item = null; this.cur = -1; },
+    playing() { try { return this.player && this.player.getPlayerState() === 1; } catch (e) { return false; } },
+    pauseForWord() { if (this.playing()) { this.wasPlaying = true; try { this.player.pauseVideo(); } catch (e) {} } },
+    // index of the caption line showing at time t (seconds): the last line that has started
+    at(t) { const L = this.item.lines; let lo = 0, hi = L.length - 1, r = -1; while (lo <= hi) { const m = (lo + hi) >> 1; if (L[m][0] <= t + 0.05) { r = m; lo = m + 1; } else hi = m - 1; } return r; },
+    seek(i) { const L = this.item.lines; if (!this.player || !L[i]) return; this.player.seekTo(Math.max(0, L[i][0] - 0.2), true); this.player.playVideo(); },
+    tick() {
+      if (!this.player || !this.item || !this.player.getCurrentTime) return;
+      let t; try { t = this.player.getCurrentTime(); } catch (e) { return; }
+      const i = this.at(t);
+      if (i !== this.cur) this.show(i);
+    },
+    show(i) {
+      this.cur = i;
+      const bar = $('capbar'), L = this.item.lines;
+      if (bar) {
+        if (i < 0) bar.innerHTML = '<div class="meta">Captions start when the speaking does.</div>';
+        else {
+          const tx = L[i][1], p = phon(tx);
+          bar.innerHTML = `<span class="when">${fmtT(L[i][0])}</span>` + (SET.cy || !SET.ph ? `<div class="cy" lang="ru">${wordSpans(show(tx))}</div>` : '') + (SET.ph && p ? `<div class="ph">${esc(p)}</div>` : '');
+        }
+      }
+      document.querySelectorAll('#vlist .vl.now').forEach(e => e.classList.remove('now'));
+      const row = document.querySelector(`#vlist .vl[data-i="${i}"]`);
+      if (row) { row.classList.add('now'); const box = $('vlist'); if (box && !box.matches(':hover')) { const top = row.offsetTop - box.offsetTop; if (top < box.scrollTop || top > box.scrollTop + box.clientHeight - 40) box.scrollTop = Math.max(0, top - box.clientHeight / 3); } }
+    },
+  };
+  function fmtT(s) { s = Math.max(0, Math.floor(s)); const h = Math.floor(s / 3600), m = Math.floor(s / 60) % 60, x = String(s % 60).padStart(2, '0'); return h ? `${h}:${String(m).padStart(2, '0')}:${x}` : `${m}:${x}`; }
+  async function renderVideo() {
+    const V = state.vid = state.vid || { i: store.get('ui', {}).vid || 0 };
+    if (!DATA.videos) {
+      msg('Loading the video library…');
+      DATA.videos = await loadJSON('data/videos.json');
+      if (state.mode !== 'video') return;
+      if (!DATA.videos) return msg('The video library could not be loaded. Check your connection and try again.');
+    }
+    const I = DATA.videos.items; V.i = Math.max(0, Math.min(V.i, I.length - 1));
+    P.vid = P.vid || {};
+    const groups = [...new Set(I.map(x => x.era))];
+    const opts = groups.map(g => ({ label: g, group: I.map((x, i) => [i, x]).filter(([, x]) => x.era === g).map(([i, x]) => [i, `${x.date.slice(0, 4)} · ${x.title}${P.vid[x.id] ? ' ✓' : ''}`]) }));
+    ctx([select('', opts, V.i, v => { V.i = +v; const u = store.get('ui', {}); u.vid = V.i; store.set('ui', u); render(); })]);
+    const it = I[V.i]; showKeyboard(false); fb('');
+    Vid.stop(); Vid.item = it;
+    const ui = store.get('ui', {});
+    const st = $('stage'); st.innerHTML = '';
+    const box = document.createElement('div'); box.className = 'notes vhead';
+    box.innerHTML = `<h2>${esc(it.title)}</h2><div class="meta" lang="ru">${esc(it.title_ru)}</div>
+      <div class="meta">${esc(it.date)} · ${esc(it.level)} · ${fmtT(it.len)} · ${esc(it.channel)}</div>
+      <div class="meta">Captions are YouTube's automatic Russian ones, tidied: expect the odd wrong word and no punctuation. Tap a word to look it up (the video pauses); tap a line below to jump there.</div>`;
+    st.appendChild(box);
+    const wrap = document.createElement('div'); wrap.className = 'vwrap'; wrap.id = 'vwrap';
+    if (ui.vidW) wrap.style.setProperty('--vw', ui.vidW + 'px');
+    wrap.innerHTML = '<div id="ytp"><div class="vmsg">Loading the video…</div></div><div class="vgrip" title="Drag to resize the video"></div>';
+    st.appendChild(wrap);
+    const bar = document.createElement('div'); bar.className = 'capbar'; bar.id = 'capbar'; st.appendChild(bar);
+    const list = document.createElement('div'); list.className = 'vlist'; list.id = 'vlist';
+    list.innerHTML = it.lines.map((l, i) => `<div class="vl" data-i="${i}"><span class="t">${fmtT(l[0])}</span><span class="x" lang="ru">${wordSpans(show(l[1]))}</span></div>`).join('');
+    list.addEventListener('click', e => { const r = e.target.closest('.vl'); if (r) Vid.seek(+r.dataset.i); });
+    st.appendChild(list);
+    Vid.show(-1);
+    // resizing: drag the corner (desktop) or use the − / + buttons
+    const setW = w => { const max = Math.min(window.innerWidth - 16, 1400); w = Math.max(220, Math.min(max, Math.round(w))); wrap.style.setProperty('--vw', w + 'px'); const u = store.get('ui', {}); u.vidW = w; store.set('ui', u); };
+    const grip = wrap.querySelector('.vgrip');
+    grip.addEventListener('pointerdown', e => {
+      e.preventDefault(); grip.setPointerCapture(e.pointerId); wrap.classList.add('drag');
+      const x0 = e.clientX, w0 = wrap.getBoundingClientRect().width;
+      const mv = ev => setW(w0 + 2 * (ev.clientX - x0));
+      const up = () => { wrap.classList.remove('drag'); grip.removeEventListener('pointermove', mv); grip.removeEventListener('pointerup', up); grip.removeEventListener('pointercancel', up); };
+      grip.addEventListener('pointermove', mv); grip.addEventListener('pointerup', up); grip.addEventListener('pointercancel', up);
+    });
+    const step = d => setW(wrap.getBoundingClientRect().width * d);
+    let slow = false, cc = false;
+    tools([
+      btn('⟲', 'Play the current line again', () => Vid.seek(Math.max(0, Vid.cur))),
+      btn('⏮', 'Previous line', () => Vid.seek(Math.max(0, Vid.cur - 1))),
+      btn('⏯', 'Play / pause', () => { if (!Vid.player) return; Vid.playing() ? Vid.player.pauseVideo() : Vid.player.playVideo(); }),
+      btn('⏭', 'Next line', () => Vid.seek(Math.min(it.lines.length - 1, Vid.cur + 1))),
+      btn('0.75×', 'Slower playback', () => { slow = !slow; try { Vid.player.setPlaybackRate(slow ? 0.75 : 1); } catch (e) {} document.getElementById('vSlow').classList.toggle('on', slow); }, 'vSlow'),
+      btn('CC', "Show YouTube's own captions inside the video too", () => { cc = !cc; try { if (cc) { Vid.player.loadModule('captions'); Vid.player.setOption('captions', 'track', { languageCode: 'ru' }); } else Vid.player.unloadModule('captions'); } catch (e) {} $('vCC').classList.toggle('on', cc); }, 'vCC'),
+      btn('−', 'Smaller video', () => step(0.85)),
+      btn('+', 'Bigger video', () => step(1.18)),
+    ]);
+    counter(`${Object.keys(P.vid).length} / ${I.length} watched`);
+    actions([{ label: 'Watched ✓', on: () => { P.vid[it.id] = today(); save(); V.i = Math.min(I.length - 1, V.i + 1); const u = store.get('ui', {}); u.vid = V.i; store.set('ui', u); render(); } }]);
+    const YTA = await Vid.loadApi();
+    if (state.mode !== 'video' || Vid.item !== it) return;
+    if (!YTA) { $('ytp').innerHTML = `<div class="vmsg"><div>The video player could not load here.${STANDALONE ? ' Check your connection.' : ' Open the app from its own web address to watch videos.'}<br><a href="https://www.youtube.com/watch?v=${encodeURIComponent(it.id)}" target="_blank" rel="noopener">Open on YouTube</a></div></div>`; return; }
+    Vid.player = new YTA.Player('ytp', {
+      videoId: it.id, host: 'https://www.youtube-nocookie.com',
+      playerVars: { rel: 0, playsinline: 1, modestbranding: 1, cc_load_policy: 0, iv_load_policy: 3, hl: 'en' },
+      events: {
+        onReady: () => { clearInterval(Vid.timer); Vid.timer = setInterval(() => Vid.tick(), 200); },
+        onStateChange: e => { if (e.data === 1) Vid.wasPlaying = false; },
+        onError: e => { $('vwrap').querySelector('iframe') && ($('vwrap').insertAdjacentHTML('beforeend', `<div class="vmsg" style="background:#000">This video can't be played here (YouTube error ${e.data}). <a href="https://www.youtube.com/watch?v=${encodeURIComponent(it.id)}" target="_blank" rel="noopener">Open on YouTube</a></div>`)); },
+      },
+    });
+  }
+
   /* ================= Mode: Listening ================= */
   // Share of a text's running words you already know (from your reviewed words), via the dictionary's form index
   function knownLemmas() {
@@ -2254,7 +2388,7 @@ Answer as JSON: {"ru": "your reply in Russian", "en": "English translation", "fi
     }
   }
   function render() {
-    Voice.stop(); clearTimeout(state.alpha.timer);
+    Voice.stop(); clearTimeout(state.alpha.timer); Vid.stop();
     SayBar.hide();
     if (state.mode === 'check') { $('modeName').textContent = 'Check'; return renderCheck(); }
     if (state.mode === 'tutor') return renderTutor();
@@ -2263,7 +2397,7 @@ Answer as JSON: {"ru": "your reply in Russian", "en": "English translation", "fi
     $('modeName').textContent = MODES.find(m => m[0] === state.mode)[1];
     fb(''); setInput(''); state.inputLocked = false;
     if (state.mode !== 'listening') tools([]);
-    ({ today: renderToday, progress: renderProgressPage, ear: renderEar, reading: renderReading, roleplay: renderRoleplay, alphabet: renderAlphabet, words: renderWords, grammar: renderGrammar, listening: renderListening, speaking: renderSpeaking })[state.mode]();
+    ({ today: renderToday, progress: renderProgressPage, ear: renderEar, reading: renderReading, roleplay: renderRoleplay, alphabet: renderAlphabet, words: renderWords, grammar: renderGrammar, listening: renderListening, speaking: renderSpeaking, video: renderVideo })[state.mode]();
     renderProgress();
     buildMenu();
   }
@@ -2375,7 +2509,7 @@ Answer as JSON: {"ru": "your reply in Russian", "en": "English translation", "fi
     Clips.init(); Voice.init(); Ear.init().then(() => { if (!Ear.dict) return; if (state.mode === 'speaking') spkDraw(); else if (state.mode !== 'alphabet' || state.alpha.score === 0) render(); }); cloudInit();
   }
   boot();
-  window.RU = { state, P, SET, DATA, Voice, Ear, render, setMode, typeChar };
+  window.RU = { state, P, SET, DATA, C, Voice, Ear, Vid, render, setMode, typeChar };
 })();
 </script>
 </body>
