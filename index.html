@@ -1954,6 +1954,21 @@ ${rules}
 - Keep going until I have done all of these: ${sc.success.join('; ')}. Then step out of the role and give me brief feedback: what I did well, my 3 most useful corrections, and 5 phrases to remember.
 Start now with your first line: ${sc.opening.ru}`;
   }
+  const TUTOR_AGENT = 'agent_2401ma9c9kkkewds7c4wdev7fdyy';
+  function startTutor(sc, lvl) {
+    const box = $('tutorBox'); if (!box) return;
+    if (!STANDALONE) { fb('The voice tutor works from the app\'s own web address (sabssabs-svg.github.io/russian).', 'bad'); return; }
+    const plain = t => String(t || '').replace(/\u0301/g, '');
+    const v = sc ? { level: lvl, scenario: sc.title, role: plain(sc.role), goal: sc.goal, success: sc.success.join('; '), opening: plain(sc.opening.ru) }
+      : { level: lvl, scenario: 'A friendly chat about everyday life', role: 'a friendly Russian speaker', goal: 'Chat for a few minutes: answer questions and ask one or two of your own.', success: 'Answer questions; ask a question back; keep talking for a few turns', opening: 'Привет! Давай немного поговорим по-русски. Как у тебя дела?' };
+    box.querySelectorAll('elevenlabs-convai').forEach(e => e.remove());
+    const w = document.createElement('elevenlabs-convai');
+    w.setAttribute('agent-id', TUTOR_AGENT); w.setAttribute('variant', 'expanded');
+    w.setAttribute('dynamic-variables', JSON.stringify(v));
+    box.appendChild(w);
+    if (!document.getElementById('elScript')) { const s = document.createElement('script'); s.id = 'elScript'; s.src = 'https://unpkg.com/@elevenlabs/convai-widget-embed'; s.async = true; s.onerror = () => fb('The tutor could not load. Check your connection.', 'bad'); document.body.appendChild(s); }
+    fb('Tutor ready: press its call button and allow the microphone.', 'good');
+  }
   function renderRoleplay() {
     showKeyboard(false); tools([]); fb('');
     if (!DATA.roleplays) { ctx([]); return msg('The role-play scenarios did not load.'); }
@@ -1963,15 +1978,20 @@ Start now with your first line: ${sc.opening.ru}`;
     ctx([select('', opts, String(R.i), v => { R.i = +v; renderRoleplay(); })]);
     const sc = R.i >= 0 ? I[R.i] : null, st = $('stage'); st.innerHTML = '';
     const box = document.createElement('div'); box.className = 'notes';
-    box.innerHTML = `<h2>Role-play with Claude</h2><div class="meta">Your level here: about ${esc(lvl)}. Copy the prompt, paste it into a new Claude chat and have the conversation there. Type or use voice mode.</div>` +
+    box.innerHTML = `<h2>Role-play</h2><div class="meta">Your level here: about ${esc(lvl)}. Talk to the voice tutor below, or copy the prompt into a Claude chat.</div>` +
       (sc ? `<h2 style="margin-top:12px">${esc(sc.title)}</h2><div class="meta">${esc(sc.level)} · You talk to ${esc(sc.role)}.</div><div class="wpNote"><b>Your task:</b> ${esc(sc.goal)}</div><ul class="checks">${sc.success.map(x => `<li>☐ ${esc(x)}</li>`).join('')}</ul>` : '');
     if (sc && sc.targets && sc.targets.length) { const h = document.createElement('div'); h.className = 'wpLab'; h.textContent = 'Useful phrases (tap to hear)'; box.appendChild(h); const wl = document.createElement('div'); wl.className = 'wlist'; sc.targets.forEach(t => wl.appendChild(line(t.ru, t.en))); box.appendChild(wl); }
     st.appendChild(box);
+    // Voice tutor: an ElevenLabs agent with a Russian voice, given this scenario and level. Only works from the app's own web address.
+    const tutorBox = document.createElement('div'); tutorBox.id = 'tutorBox'; tutorBox.className = 'notes'; tutorBox.style.marginTop = '10px';
+    tutorBox.innerHTML = `<h2>Talk to the tutor</h2><div class="meta">A voice partner plays the scenario in Russian and gives you short feedback at the end. Speak, or type into its box. Free allowance: about 15 minutes a month, so keep conversations short.</div>`;
+    st.appendChild(tutorBox);
     const text = rpPrompt(sc, sc ? sc.level : lvl);
     const pre = document.createElement('textarea'); pre.className = 'xfCode'; pre.readOnly = true; pre.rows = 9; pre.value = text; pre.style.width = '100%'; pre.style.marginTop = '10px';
     st.appendChild(pre);
     counter('');
-    actions([{ label: 'Copy prompt', on: async () => { try { await navigator.clipboard.writeText(text); fb('Copied. Paste it into a new Claude chat.', 'good'); } catch (e) { pre.focus(); pre.select(); fb('Select the text above and copy it.', 'bad'); } } },
+    actions([{ label: '🎙 Start the tutor', on: () => startTutor(sc, sc ? sc.level : lvl) },
+      { label: 'Copy prompt', on: async () => { try { await navigator.clipboard.writeText(text); fb('Copied. Paste it into a new Claude chat.', 'good'); } catch (e) { pre.focus(); pre.select(); fb('Select the text above and copy it.', 'bad'); } } },
       { label: 'Open Claude', on: () => { window.open('https://claude.ai/new', '_blank', 'noopener'); } },
       { label: 'Back to Speaking', on: () => setMode('speaking') }]);
   }
@@ -2275,7 +2295,7 @@ Start now with your first line: ${sc.opening.ru}`;
     const curL = DATA.listening ? DATA.listening.items[state.lis.item] : null, curU = DATA.units ? DATA.units.units[state.gram.unit] : null;
     ctx([select('From', [['words', 'My words'], ['grammar', 'Grammar: ' + (curU ? curU.title : '')], ['listening', 'Listening: ' + (curL ? curL.title : '')], ['alphabet', 'Alphabet words']], s.src,
       v => { s.src = v; saveUI(); renderSpeaking(); })]);
-    tools([btn('Role-play with Claude →', 'Get a role-play prompt at your level to use in a Claude chat', () => setMode('roleplay'))]);
+    tools([btn('Role-play / tutor →', 'Practise a conversation with the voice tutor, or get a prompt for Claude', () => setMode('roleplay'))]);
     showKeyboard(false);
     s.lines = spkLines(); s.idx = 0; s.result = null; s.scores = [];
     spkDraw();
