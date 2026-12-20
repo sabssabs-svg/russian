@@ -8585,7 +8585,7 @@
     {
      "type": "fill",
      "ru": "Купи́ ___ на у́жин.",
-     "hint": "anything",
+     "hint": "something",
      "answer": [
       "что́-нибудь"
      ],
@@ -14717,7 +14717,7 @@
       "у"
      ],
      "answer": "нигде́",
-     "en": "He came in and sat by the window. — Comma before which word? (нигде' = none)"
+     "en": "He came in and sat by the window. — Comma before which word? (нигде = none: no comma)"
     },
     {
      "type": "choose",
