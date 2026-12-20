@@ -56,6 +56,11 @@
      "text": "Stress marks come from OpenRussian and silero-stress, checked by hand.",
      "url": "https://github.com/snakers4/silero-stress",
      "license": "MIT"
+    },
+    {
+     "text": "Russian Wikisource: openings of stories by Chekhov, Turgenev, Tolstoy and Dostoevsky (public domain). English translations written for this app.",
+     "url": "https://ru.wikisource.org",
+     "license": "Public domain"
     }
    ]
   },
@@ -74,6 +79,16 @@
     },
     {
      "text": "If a recording is missing, the app uses your phone's own voice, or Claude's voice inside Claude."
+    }
+   ]
+  },
+  {
+   "title": "Fonts",
+   "items": [
+    {
+     "text": "PT Sans and PT Serif by ParaType.",
+     "url": "https://www.paratype.com/collections/pt/44157",
+     "license": "SIL Open Font License 1.1"
     }
    ]
   },
@@ -100,6 +115,16 @@
    "items": [
     {
      "text": "On a phone or in a browser, Chrome's recogniser (Google). Inside Claude, Claude's dictation."
+    },
+    {
+     "text": "Offline option: Whisper (base) by OpenAI, run in the browser with Transformers.js.",
+     "url": "https://huggingface.co/onnx-community/whisper-base",
+     "license": "Apache 2.0 (model: MIT)"
+    },
+    {
+     "text": "Sound checker: wav2vec2 phoneme recogniser (lv-60, espeak) by Meta.",
+     "url": "https://huggingface.co/onnx-community/wav2vec2-lv-60-espeak-cv-ft-ONNX",
+     "license": "Apache 2.0"
     }
    ]
   },
@@ -390,11 +415,6 @@
      "note": "Ear training carries over to speaking."
     },
     {
-     "text": "Uchihara, T., Karas, M., & Thomson, R. I. (2025). High variability phonetic training (HVPT): A meta-analysis of L2 perceptual training studies. Studies in Second Language Acquisition, 47(3), 794–827.",
-     "url": "https://doi.org/10.1017/S0272263125100879",
-     "note": "Multi-voice identification ear trainer."
-    },
-    {
      "text": "Uchihara, T., Webb, S., & Yanagisawa, A. (2019). The effects of repetition on incidental vocabulary learning: A meta-analysis of correlational studies. Language Learning, 69(3), 559–599.",
      "url": "https://doi.org/10.1111/lang.12343",
      "note": "Count every exposure to a word."
@@ -428,6 +448,24 @@
      "text": "Zhang, C., Sala, G., & Gobet, F. (2025). Effectiveness of L1 and pictures in multimedia conditions on learning second-language vocabulary: A meta-analysis. Educational Research Review, 47, Article 100681.",
      "url": "https://doi.org/10.1016/j.edurev.2025.100681",
      "note": "Pictures plus English for concrete nouns."
+    },
+    {
+     "text": "Nation, I. S. P. (2007). The four strands. Innovation in Language Learning and Teaching, 1(1), 1–12."
+    },
+    {
+     "text": "Wilson, R. C., Shenhav, A., Straccia, M., & Cohen, J. D. (2019). The Eighty Five Percent Rule for optimal learning. Nature Communications, 10, 4646."
+    },
+    {
+     "text": "Dunlosky, J., et al. (2013). Improving students' learning with effective learning techniques. Psychological Science in the Public Interest, 14(1), 4–58."
+    },
+    {
+     "text": "Schmitt, N., Jiang, X., & Grabe, W. (2011). The percentage of words known in a text and reading comprehension. The Modern Language Journal, 95(1), 26–43."
+    },
+    {
+     "text": "Mayer, R. E. (2009). Multimedia Learning (2nd ed.). Cambridge University Press."
+    },
+    {
+     "text": "Dyson, M. C. (2004). How physical text layout affects reading from screen. Behaviour & Information Technology, 23(6), 377–393."
     }
    ]
   }
