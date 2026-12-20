@@ -1047,7 +1047,7 @@
   async function loadJSON(p) { try { const r = await fetch(p); if (!r.ok) throw 0; return await r.json(); } catch (e) { return null; } }
 
   /* ---------- State ---------- */
-  const MODES = [['today', 'Today'], ['progress', 'Progress'], ['alphabet', 'Alphabet'], ['words', 'Words'], ['grammar', 'Grammar'], ['reading', 'Reading'], ['listening', 'Listening'], ['video', 'Video library'], ['speaking', 'Speaking'], ['ear', 'Ear training'], ['roleplay', 'Conversation']];
+  const MODES = [['today', 'Today'], ['progress', 'Progress'], ['alphabet', 'Alphabet'], ['words', 'Words'], ['grammar', 'Grammar'], ['reading', 'Reading'], ['listening', 'Listening'], ['video', 'Video library'], ['speaking', 'Speaking'], ['ear', 'Ear training']];
   const state = Object.assign({ mode: 'today', started: false, input: '', kbWanted: false, rate: 1,
     alpha: { task: 'see', set: 'all', count: 1, letters: [], idx: 0, score: 0, wrong: false, review: false, missed: [] },
     words: { dir: 'ru-en', newPer: 10, queue: [], cur: null, revealed: false, doneToday: 0, typedOk: null },
@@ -1933,57 +1933,45 @@ Return JSON: {"corrected": "the text corrected minimally, with stress marks (U+0
     actions([{ html: ICON.spk + ' Replay', on: earPlay }].concat(E.chosen ? [{ label: 'Next (Enter)', on: () => { E.idx++; E.chosen = null; fb(''); earDraw(); earPlay(); } }] : []));
   }
 
-  /* ================= Mode: Conversation (role-play with Claude) ================= */
-  let SAMPLE = null;
-  async function renderRoleplay() {
-    showKeyboard(false); tools([]); fb('');
-    const R = state.rp = state.rp || { i: 0, msgs: [], done: [] };
-    if (!DATA.roleplays) { ctx([]); return msg('The conversation scenarios did not load.'); }
-    ctx([select('', DATA.roleplays.items.map((x, i) => [i, `${x.level} · ${x.title}`]), R.i, v => { R.i = +v; R.msgs = []; R.done = []; renderRoleplay(); })]);
-    if (SAMPLE === null) { try { SAMPLE = (window.claude && claude.use) ? (await claude.use('sample')) || false : false; } catch (e) { SAMPLE = false; } }
-    const sc = DATA.roleplays.items[R.i], st = $('stage'); st.innerHTML = '';
-    const box = document.createElement('div'); box.className = 'notes';
-    box.innerHTML = `<h2>${esc(sc.title)}</h2><div class="meta">${esc(sc.level)} · You talk to ${esc(sc.role)}.</div><div class="wpNote"><b>Your task:</b> ${esc(sc.goal)}</div>` +
-      `<ul class="checks">${sc.success.map((x, i) => `<li class="${R.done.includes(i) ? 'got' : ''}">${R.done.includes(i) ? '☑' : '☐'} ${esc(x)}</li>`).join('')}</ul>`;
-    if (sc.targets && sc.targets.length) { const h = document.createElement('div'); h.className = 'wpLab'; h.textContent = 'Useful phrases (tap to hear)'; box.appendChild(h); const wl = document.createElement('div'); wl.className = 'wlist'; sc.targets.forEach(t => wl.appendChild(line(t.ru, t.en))); box.appendChild(wl); }
-    st.appendChild(box);
-    if (!SAMPLE) {
-      const n = document.createElement('div'); n.className = 'meta';
-      n.textContent = 'Live conversation needs Claude to play the other person, so it works only when this page is opened inside Claude (claude.ai). Here you can still practise the useful phrases above.';
-      st.appendChild(n); actions([]); counter(''); return;
-    }
-    const chat = document.createElement('div'); chat.className = 'chat';
-    if (!R.msgs.length) R.msgs.push({ who: 'bot', ru: sc.opening.ru, en: sc.opening.en });
-    R.msgs.forEach(m => { const d = line(m.ru, m.en); d.classList.add(m.who === 'bot' ? 'bot' : 'me'); chat.appendChild(d); if (m.fix) { const f = document.createElement('div'); f.className = 'fix'; f.textContent = m.fix; chat.appendChild(f); } });
-    st.appendChild(chat);
-    const form = document.createElement('form'); form.className = 'say';
-    form.innerHTML = '<input id="rpIn" lang="ru" autocomplete="off" placeholder="Type in Russian (or tap the mic)…"><button type="submit">Send</button>';
-    st.appendChild(form);
-    form.addEventListener('submit', e => { e.preventDefault(); const t = $('rpIn').value.trim(); if (t) rpSend(t); });
-    actions((Ear.available() ? [{ html: ICON.mic + ' Speak', cls: 'micb', on: () => Ear.start({ state: () => fb('Listening…'), partial: t => { $('rpIn').value = t; }, final: a => { $('rpIn').value = a[0]; }, end: err => { fb(''); if (!err && $('rpIn').value.trim()) rpSend($('rpIn').value.trim()); else if (err) fb(earMsg(err), 'bad'); } }) }] : [])
-      .concat([{ label: 'Start over', on: () => { R.msgs = []; R.done = []; renderRoleplay(); } }]));
-    counter(`${R.done.length} / ${sc.success.length} goals`);
-    chat.lastChild && chat.lastChild.scrollIntoView({ block: 'nearest' });
-    const last = R.msgs[R.msgs.length - 1]; if (last.who === 'bot' && !last.spoken) { last.spoken = 1; Voice.say(last.ru); }
+  /* ================= Role-play prompt: take a scenario into Claude ================= */
+  let SAMPLE = null;   // Claude sampling, used by the writing check when the page runs inside Claude
+  // Not a core mode: reached from Speaking. Builds a prompt at the learner's level to paste into a Claude chat.
+  function rpPrompt(sc, lvl) {
+    const rules = `Rules:
+- Stay in character and reply only in Russian: 1–3 short sentences, with words and grammar suited to ${lvl}.
+- Put stress marks on the Russian words.
+- Under each reply, in brackets and in English: a short translation, then a gentle correction if I made a mistake.
+- If I write in English, help me say it in Russian, then carry on.`;
+    if (!sc) return `Let's do a Russian role-play for practice. I'm an English speaker learning Russian at about CEFR ${lvl}.
+Make up an everyday scenario that suits my level, tell me in one English sentence who you are and what my task is, then start.
+${rules}
+- After about 10 exchanges, step out of the role and give me brief feedback: what I did well, my 3 most useful corrections, and 5 phrases to remember.`;
+    return `Let's do a Russian role-play for practice. I'm an English speaker learning Russian at about CEFR ${lvl}.
+Scenario: ${sc.title}. You are ${sc.role.replace(/\u0301/g, '')}. My task: ${sc.goal}
+${rules}
+- Keep going until I have done all of these: ${sc.success.join('; ')}. Then step out of the role and give me brief feedback: what I did well, my 3 most useful corrections, and 5 phrases to remember.
+Start now with your first line: ${sc.opening.ru}`;
   }
-  async function rpSend(text) {
-    const R = state.rp, sc = DATA.roleplays.items[R.i];
-    R.msgs.push({ who: 'me', ru: text, en: '' }); renderRoleplay(); fb('…');
-    const hist = R.msgs.map(m => (m.who === 'bot' ? sc.role : 'Learner') + ': ' + m.ru).join('\n');
-    const prompt = `You are role-playing "${sc.role}" in a Russian conversation practice for an English-speaking learner at CEFR ${sc.level}.
-Scenario goal for the learner: ${sc.goal}
-Goals checklist (0-based): ${sc.success.map((x, i) => i + '. ' + x).join(' | ')}
-Rules: reply in natural, simple Russian suited to ${sc.level} (short sentences, common words only), stay in character, keep it to 1–2 sentences, put stress marks (U+0301) on every word of 2+ syllables. If the learner made a grammar or word mistake, give a short friendly correction in English (otherwise null). List which checklist goals the learner has achieved so far in the whole conversation.
-Conversation so far:
-${hist}
-Answer as JSON: {"ru": "your reply in Russian", "en": "English translation", "fix": "correction in English or null", "done": [goal indexes achieved]}`;
-    try {
-      const r = await SAMPLE.json(prompt);
-      R.msgs.push({ who: 'bot', ru: String(r.ru || ''), en: String(r.en || ''), fix: r.fix ? String(r.fix) : null });
-      if (Array.isArray(r.done)) R.done = [...new Set(r.done.filter(x => Number.isInteger(x) && x >= 0 && x < sc.success.length))];
-      fb(R.done.length === sc.success.length ? 'All goals done. Молоде́ц!' : '', 'good');
-    } catch (e) { fb(e && e.code === 'rate_limited' ? 'Claude is busy — wait a moment and try again.' : 'Could not reach Claude: ' + ((e && e.code) || 'error'), 'bad'); }
-    renderRoleplay();
+  function renderRoleplay() {
+    showKeyboard(false); tools([]); fb('');
+    if (!DATA.roleplays) { ctx([]); return msg('The role-play scenarios did not load.'); }
+    const I = DATA.roleplays.items, lvl = currentLevel(levelStats()), base = lvl.replace('+', '');
+    const R = state.rp = state.rp || { i: Math.max(0, I.findIndex(x => x.level === base)) };
+    const opts = [['-1', 'Surprise me: Claude makes one up']].concat(I.map((x, i) => [String(i), `${x.level} · ${x.title}`]));
+    ctx([select('', opts, String(R.i), v => { R.i = +v; renderRoleplay(); })]);
+    const sc = R.i >= 0 ? I[R.i] : null, st = $('stage'); st.innerHTML = '';
+    const box = document.createElement('div'); box.className = 'notes';
+    box.innerHTML = `<h2>Role-play with Claude</h2><div class="meta">Your level here: about ${esc(lvl)}. Copy the prompt, paste it into a new Claude chat and have the conversation there. Type or use voice mode.</div>` +
+      (sc ? `<h2 style="margin-top:12px">${esc(sc.title)}</h2><div class="meta">${esc(sc.level)} · You talk to ${esc(sc.role)}.</div><div class="wpNote"><b>Your task:</b> ${esc(sc.goal)}</div><ul class="checks">${sc.success.map(x => `<li>☐ ${esc(x)}</li>`).join('')}</ul>` : '');
+    if (sc && sc.targets && sc.targets.length) { const h = document.createElement('div'); h.className = 'wpLab'; h.textContent = 'Useful phrases (tap to hear)'; box.appendChild(h); const wl = document.createElement('div'); wl.className = 'wlist'; sc.targets.forEach(t => wl.appendChild(line(t.ru, t.en))); box.appendChild(wl); }
+    st.appendChild(box);
+    const text = rpPrompt(sc, sc ? sc.level : lvl);
+    const pre = document.createElement('textarea'); pre.className = 'xfCode'; pre.readOnly = true; pre.rows = 9; pre.value = text; pre.style.width = '100%'; pre.style.marginTop = '10px';
+    st.appendChild(pre);
+    counter('');
+    actions([{ label: 'Copy prompt', on: async () => { try { await navigator.clipboard.writeText(text); fb('Copied. Paste it into a new Claude chat.', 'good'); } catch (e) { pre.focus(); pre.select(); fb('Select the text above and copy it.', 'bad'); } } },
+      { label: 'Open Claude', on: () => { window.open('https://claude.ai/new', '_blank', 'noopener'); } },
+      { label: 'Back to Speaking', on: () => setMode('speaking') }]);
   }
 
   /* Native human recordings (LibriVox) for a literary text, if any */
@@ -2284,7 +2272,7 @@ Answer as JSON: {"ru": "your reply in Russian", "en": "English translation", "fi
     const curL = DATA.listening ? DATA.listening.items[state.lis.item] : null, curU = DATA.units ? DATA.units.units[state.gram.unit] : null;
     ctx([select('From', [['words', 'My words'], ['grammar', 'Grammar: ' + (curU ? curU.title : '')], ['listening', 'Listening: ' + (curL ? curL.title : '')], ['alphabet', 'Alphabet words']], s.src,
       v => { s.src = v; saveUI(); renderSpeaking(); })]);
-    tools([]);
+    tools([btn('Role-play with Claude →', 'Get a role-play prompt at your level to use in a Claude chat', () => setMode('roleplay'))]);
     showKeyboard(false);
     s.lines = spkLines(); s.idx = 0; s.result = null; s.scores = [];
     spkDraw();
@@ -2394,6 +2382,7 @@ Answer as JSON: {"ru": "your reply in Russian", "en": "English translation", "fi
     if (state.mode === 'tutor') return renderTutor();
     if (state.mode === 'credits') { $('modeName').textContent = 'Credits'; return renderCredits(); }
     if (state.mode === 'transfer') { $('modeName').textContent = 'Move progress'; return renderTransfer(); }
+    if (state.mode === 'roleplay') { $('modeName').textContent = 'Role-play'; return renderRoleplay(); }
     $('modeName').textContent = MODES.find(m => m[0] === state.mode)[1];
     fb(''); setInput(''); state.inputLocked = false;
     if (state.mode !== 'listening') tools([]);

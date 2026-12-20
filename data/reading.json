@@ -11121,6 +11121,2010 @@
      "en": "The first page read in the original is a moment of bliss too. We wish you many such moments."
     }
    ]
+  },
+  {
+   "id": "r081",
+   "title": "Привет! Я Том",
+   "level": "A1",
+   "kind": "story",
+   "source": "Original (written for this app)",
+   "license": "Original text and translation written for this app",
+   "words": 67,
+   "coverage": {
+    "vocab_at_level": 85.1,
+    "with_everyday": 95.5,
+    "at_next_level": 100.0
+   },
+   "lines": [
+    {
+     "ru": "Приве́т! Меня́ зову́т Том.",
+     "en": "Hi! My name is Tom."
+    },
+    {
+     "ru": "Я из Австра́лии, из Си́днея.",
+     "en": "I'm from Australia, from Sydney."
+    },
+    {
+     "ru": "Мне два́дцать во́семь лет.",
+     "en": "I'm twenty-eight."
+    },
+    {
+     "ru": "Я рабо́таю в больни́це. Я не врач, я рабо́таю в о́фисе.",
+     "en": "I work in a hospital. I'm not a doctor; I work in an office."
+    },
+    {
+     "ru": "Сейча́с я учу́ ру́сский язы́к.",
+     "en": "Right now I'm learning Russian."
+    },
+    {
+     "ru": "Ру́сский язы́к тру́дный, но о́чень интере́сный.",
+     "en": "Russian is difficult, but very interesting."
+    },
+    {
+     "ru": "Я чита́ю, слу́шаю и говорю́ по-ру́сски ка́ждый день.",
+     "en": "I read, listen and speak Russian every day."
+    },
+    {
+     "ru": "Мой друг Ива́н — ру́сский. Он живёт в Москве́.",
+     "en": "My friend Ivan is Russian. He lives in Moscow."
+    },
+    {
+     "ru": "Ива́н говори́т по-англи́йски, а я говорю́ по-ру́сски.",
+     "en": "Ivan speaks English, and I speak Russian."
+    },
+    {
+     "ru": "Э́то на́ша игра́.",
+     "en": "That's our game."
+    },
+    {
+     "ru": "А как тебя́ зову́т? Отку́да ты?",
+     "en": "And what's your name? Where are you from?"
+    }
+   ]
+  },
+  {
+   "id": "r082",
+   "title": "Моя семья",
+   "level": "A1",
+   "kind": "story",
+   "source": "Original (written for this app)",
+   "license": "Original text and translation written for this app",
+   "words": 68,
+   "coverage": {
+    "vocab_at_level": 83.9,
+    "with_everyday": 91.9,
+    "at_next_level": 96.8
+   },
+   "lines": [
+    {
+     "ru": "Э́то моя́ семья́.",
+     "en": "This is my family."
+    },
+    {
+     "ru": "Мой па́па — инжене́р. Его́ зову́т Пётр.",
+     "en": "My dad is an engineer. His name is Pyotr."
+    },
+    {
+     "ru": "Моя́ ма́ма — учи́тельница. Её зову́т О́льга.",
+     "en": "My mum is a teacher. Her name is Olga."
+    },
+    {
+     "ru": "У меня́ есть брат и сестра́.",
+     "en": "I have a brother and a sister."
+    },
+    {
+     "ru": "Бра́та зову́т Ми́ша. Ему́ де́сять лет. Он шко́льник.",
+     "en": "My brother's name is Misha. He's ten. He's a schoolboy."
+    },
+    {
+     "ru": "Сестру́ зову́т Ка́тя. Ей два́дцать лет. Она́ студе́нтка.",
+     "en": "My sister's name is Katya. She's twenty. She's a student."
+    },
+    {
+     "ru": "Ещё у нас есть ба́бушка. Она́ живёт с на́ми.",
+     "en": "We also have a grandmother. She lives with us."
+    },
+    {
+     "ru": "Ба́бушка о́чень хорошо́ гото́вит.",
+     "en": "Grandma cooks very well."
+    },
+    {
+     "ru": "И у нас есть кот. Его́ зову́т Ба́рсик.",
+     "en": "And we have a cat. His name is Barsik."
+    },
+    {
+     "ru": "Ба́рсик большо́й, бе́лый и о́чень лени́вый.",
+     "en": "Barsik is big, white and very lazy."
+    },
+    {
+     "ru": "Я люблю́ мою́ семью́.",
+     "en": "I love my family."
+    }
+   ]
+  },
+  {
+   "id": "r083",
+   "title": "Мой день",
+   "level": "A1",
+   "kind": "story",
+   "source": "Original (written for this app)",
+   "license": "Original text and translation written for this app",
+   "words": 65,
+   "coverage": {
+    "vocab_at_level": 83.1,
+    "with_everyday": 90.8,
+    "at_next_level": 96.9
+   },
+   "lines": [
+    {
+     "ru": "У́тром я встаю́ в семь часо́в.",
+     "en": "In the morning I get up at seven o'clock."
+    },
+    {
+     "ru": "Я де́лаю заря́дку и принима́ю душ.",
+     "en": "I do some exercise and have a shower."
+    },
+    {
+     "ru": "Пото́м я за́втракаю. Я ем ка́шу и пью ко́фе.",
+     "en": "Then I have breakfast. I eat porridge and drink coffee."
+    },
+    {
+     "ru": "В во́семь часо́в я иду́ на рабо́ту.",
+     "en": "At eight o'clock I go to work."
+    },
+    {
+     "ru": "Я рабо́таю с девяти́ до пяти́.",
+     "en": "I work from nine to five."
+    },
+    {
+     "ru": "В час я обе́даю в кафе́.",
+     "en": "At one o'clock I have lunch in a café."
+    },
+    {
+     "ru": "Ве́чером я иду́ домо́й.",
+     "en": "In the evening I go home."
+    },
+    {
+     "ru": "До́ма я у́жинаю, чита́ю и́ли смотрю́ фильм.",
+     "en": "At home I have dinner, read or watch a film."
+    },
+    {
+     "ru": "Иногда́ я звоню́ ма́ме.",
+     "en": "Sometimes I call my mum."
+    },
+    {
+     "ru": "В оди́ннадцать часо́в я ложу́сь спать.",
+     "en": "At eleven o'clock I go to bed."
+    },
+    {
+     "ru": "Э́то мой обы́чный день.",
+     "en": "That's my ordinary day."
+    }
+   ]
+  },
+  {
+   "id": "r084",
+   "title": "В кафе",
+   "level": "A1",
+   "kind": "dialogue",
+   "source": "Original (written for this app)",
+   "license": "Original text and translation written for this app",
+   "words": 50,
+   "coverage": {
+    "vocab_at_level": 72.5,
+    "with_everyday": 80.4,
+    "at_next_level": 86.3
+   },
+   "lines": [
+    {
+     "ru": "— Здра́вствуйте! Что вы хоти́те?",
+     "en": "— Hello! What would you like?"
+    },
+    {
+     "ru": "— Здра́вствуйте! Чай, пожа́луйста.",
+     "en": "— Hello! Tea, please."
+    },
+    {
+     "ru": "— Чёрный и́ли зелёный?",
+     "en": "— Black or green?"
+    },
+    {
+     "ru": "— Чёрный, с лимо́ном.",
+     "en": "— Black, with lemon."
+    },
+    {
+     "ru": "— Хорошо́. Что-нибу́дь ещё?",
+     "en": "— Fine. Anything else?"
+    },
+    {
+     "ru": "— Да. Каки́е у вас есть пирожки́?",
+     "en": "— Yes. What pirozhki do you have?"
+    },
+    {
+     "ru": "— С мя́сом, с капу́стой и с я́блоком.",
+     "en": "— With meat, with cabbage and with apple."
+    },
+    {
+     "ru": "— Оди́н пирожо́к с капу́стой, пожа́луйста.",
+     "en": "— One pirozhok with cabbage, please."
+    },
+    {
+     "ru": "— Пожа́луйста. Э́то всё?",
+     "en": "— Here you are. Is that all?"
+    },
+    {
+     "ru": "— Да, всё. Ско́лько э́то сто́ит?",
+     "en": "— Yes, that's all. How much is it?"
+    },
+    {
+     "ru": "— Две́сти рубле́й.",
+     "en": "— Two hundred roubles."
+    },
+    {
+     "ru": "— Вот, пожа́луйста. Спаси́бо!",
+     "en": "— Here you are. Thank you!"
+    },
+    {
+     "ru": "— Спаси́бо! Прия́тного аппети́та!",
+     "en": "— Thank you! Enjoy your meal!"
+    }
+   ]
+  },
+  {
+   "id": "r085",
+   "title": "Моя квартира",
+   "level": "A1",
+   "kind": "story",
+   "source": "Original (written for this app)",
+   "license": "Original text and translation written for this app",
+   "words": 62,
+   "coverage": {
+    "vocab_at_level": 66.1,
+    "with_everyday": 88.7,
+    "at_next_level": 96.8
+   },
+   "lines": [
+    {
+     "ru": "Я живу́ в кварти́ре. Кварти́ра небольша́я, но удо́бная.",
+     "en": "I live in a flat. The flat is not big, but it's comfortable."
+    },
+    {
+     "ru": "Здесь есть ко́мната, ку́хня, ва́нная и балко́н.",
+     "en": "There's a room, a kitchen, a bathroom and a balcony."
+    },
+    {
+     "ru": "В ко́мнате стоя́т дива́н, стол и шкаф.",
+     "en": "In the room there's a sofa, a table and a wardrobe."
+    },
+    {
+     "ru": "На столе́ лежа́т кни́ги и компью́тер.",
+     "en": "On the table there are books and a computer."
+    },
+    {
+     "ru": "На стене́ виси́т ка́рта Росси́и.",
+     "en": "On the wall hangs a map of Russia."
+    },
+    {
+     "ru": "Ку́хня ма́ленькая, но све́тлая.",
+     "en": "The kitchen is small, but bright."
+    },
+    {
+     "ru": "Там я гото́влю и за́втракаю.",
+     "en": "I cook and have breakfast there."
+    },
+    {
+     "ru": "С балко́на ви́дно парк.",
+     "en": "From the balcony you can see the park."
+    },
+    {
+     "ru": "Ле́том я сижу́ на балко́не и пью чай.",
+     "en": "In summer I sit on the balcony and drink tea."
+    },
+    {
+     "ru": "Мои́ сосе́ди ти́хие и до́брые.",
+     "en": "My neighbours are quiet and kind."
+    },
+    {
+     "ru": "Мне здесь нра́вится.",
+     "en": "I like it here."
+    }
+   ]
+  },
+  {
+   "id": "r086",
+   "title": "Погода",
+   "level": "A1",
+   "kind": "story",
+   "source": "Original (written for this app)",
+   "license": "Original text and translation written for this app",
+   "words": 65,
+   "coverage": {
+    "vocab_at_level": 70.3,
+    "with_everyday": 85.9,
+    "at_next_level": 95.3
+   },
+   "lines": [
+    {
+     "ru": "Сего́дня хо́лодно. На у́лице ми́нус де́сять.",
+     "en": "It's cold today. It's minus ten outside."
+    },
+    {
+     "ru": "Идёт снег. Всё бе́лое.",
+     "en": "It's snowing. Everything is white."
+    },
+    {
+     "ru": "Де́ти игра́ют в па́рке. Они́ де́лают снеговика́.",
+     "en": "Children are playing in the park. They're making a snowman."
+    },
+    {
+     "ru": "В Росси́и зима́ дли́нная и холо́дная.",
+     "en": "In Russia winter is long and cold."
+    },
+    {
+     "ru": "А в Австра́лии сейча́с ле́то.",
+     "en": "And in Australia it's summer now."
+    },
+    {
+     "ru": "Там жа́рко, плюс три́дцать.",
+     "en": "It's hot there, plus thirty."
+    },
+    {
+     "ru": "Лю́ди иду́т на пляж и купа́ются в мо́ре.",
+     "en": "People go to the beach and swim in the sea."
+    },
+    {
+     "ru": "Мой друг в Си́днее пи́шет: «У нас со́лнце!»",
+     "en": "My friend in Sydney writes: \"We've got sunshine!\""
+    },
+    {
+     "ru": "А я пишу́: «А у нас снег!»",
+     "en": "And I write: \"And we've got snow!\""
+    },
+    {
+     "ru": "Я люблю́ зи́му. А ты?",
+     "en": "I love winter. And you?"
+    },
+    {
+     "ru": "Кака́я пого́да у тебя́ сего́дня?",
+     "en": "What's the weather like where you are today?"
+    }
+   ]
+  },
+  {
+   "id": "r087",
+   "title": "В магазине",
+   "level": "A1",
+   "kind": "story",
+   "source": "Original (written for this app)",
+   "license": "Original text and translation written for this app",
+   "words": 58,
+   "coverage": {
+    "vocab_at_level": 63.8,
+    "with_everyday": 81.0,
+    "at_next_level": 89.7
+   },
+   "lines": [
+    {
+     "ru": "Сего́дня суббо́та. Я иду́ в магази́н.",
+     "en": "Today is Saturday. I'm going to the shop."
+    },
+    {
+     "ru": "Мне ну́жно купи́ть хлеб, молоко́, сыр и я́блоки.",
+     "en": "I need to buy bread, milk, cheese and apples."
+    },
+    {
+     "ru": "Магази́н недалеко́, ря́дом с до́мом.",
+     "en": "The shop isn't far, next to my building."
+    },
+    {
+     "ru": "Хлеб све́жий и тёплый.",
+     "en": "The bread is fresh and warm."
+    },
+    {
+     "ru": "Молоко́ сто́ит сто рубле́й.",
+     "en": "The milk costs a hundred roubles."
+    },
+    {
+     "ru": "Сыр дорого́й, но о́чень вку́сный.",
+     "en": "The cheese is expensive, but very tasty."
+    },
+    {
+     "ru": "Я́блоки кра́сные и больши́е.",
+     "en": "The apples are red and big."
+    },
+    {
+     "ru": "Я беру́ ещё шокола́д. Э́то для сестры́.",
+     "en": "I take some chocolate too. It's for my sister."
+    },
+    {
+     "ru": "На ка́ссе я плачу́ ка́ртой.",
+     "en": "At the till I pay by card."
+    },
+    {
+     "ru": "Продаве́ц говори́т: «Спаси́бо! До свида́ния!»",
+     "en": "The shop assistant says: \"Thank you! Goodbye!\""
+    },
+    {
+     "ru": "Я иду́ домо́й. Су́мка тяжёлая.",
+     "en": "I walk home. The bag is heavy."
+    }
+   ]
+  },
+  {
+   "id": "r088",
+   "title": "Мой друг Саша",
+   "level": "A1",
+   "kind": "story",
+   "source": "Original (written for this app)",
+   "license": "Original text and translation written for this app",
+   "words": 58,
+   "coverage": {
+    "vocab_at_level": 77.4,
+    "with_everyday": 84.9,
+    "at_next_level": 92.5
+   },
+   "lines": [
+    {
+     "ru": "Э́то мой друг Са́ша.",
+     "en": "This is my friend Sasha."
+    },
+    {
+     "ru": "Са́ша высо́кий, у него́ тёмные во́лосы.",
+     "en": "Sasha is tall; he has dark hair."
+    },
+    {
+     "ru": "Он весёлый и до́брый.",
+     "en": "He's cheerful and kind."
+    },
+    {
+     "ru": "Са́ша — программи́ст. Он рабо́тает до́ма.",
+     "en": "Sasha is a programmer. He works from home."
+    },
+    {
+     "ru": "Он о́чень лю́бит му́зыку.",
+     "en": "He loves music."
+    },
+    {
+     "ru": "Са́ша игра́ет на гита́ре и поёт.",
+     "en": "Sasha plays the guitar and sings."
+    },
+    {
+     "ru": "Ещё он лю́бит футбо́л.",
+     "en": "He also likes football."
+    },
+    {
+     "ru": "В суббо́ту мы игра́ем в футбо́л в па́рке.",
+     "en": "On Saturdays we play football in the park."
+    },
+    {
+     "ru": "Са́ша игра́ет хорошо́, а я пло́хо.",
+     "en": "Sasha plays well, and I play badly."
+    },
+    {
+     "ru": "Но э́то не ва́жно. Нам ве́село.",
+     "en": "But it doesn't matter. We have fun."
+    },
+    {
+     "ru": "Хоро́ший друг — э́то большо́е сча́стье.",
+     "en": "A good friend is a great joy."
+    }
+   ]
+  },
+  {
+   "id": "r089",
+   "title": "Выходные",
+   "level": "A1",
+   "kind": "story",
+   "source": "Original (written for this app)",
+   "license": "Original text and translation written for this app",
+   "words": 61,
+   "coverage": {
+    "vocab_at_level": 78.7,
+    "with_everyday": 93.4,
+    "at_next_level": 100.0
+   },
+   "lines": [
+    {
+     "ru": "Я о́чень люблю́ выходны́е.",
+     "en": "I really love weekends."
+    },
+    {
+     "ru": "В суббо́ту я до́лго сплю.",
+     "en": "On Saturday I sleep in."
+    },
+    {
+     "ru": "Пото́м я за́втракаю и чита́ю.",
+     "en": "Then I have breakfast and read."
+    },
+    {
+     "ru": "Днём я гуля́ю в па́рке и́ли иду́ в музе́й.",
+     "en": "In the afternoon I walk in the park or go to a museum."
+    },
+    {
+     "ru": "Ве́чером я встреча́юсь с друзья́ми.",
+     "en": "In the evening I meet up with friends."
+    },
+    {
+     "ru": "Мы идём в рестора́н и́ли в кино́.",
+     "en": "We go to a restaurant or to the cinema."
+    },
+    {
+     "ru": "В воскресе́нье я отдыха́ю дома́.",
+     "en": "On Sunday I relax at home."
+    },
+    {
+     "ru": "Я гото́влю обе́д и звоню́ роди́телям.",
+     "en": "I make lunch and call my parents."
+    },
+    {
+     "ru": "Иногда́ я учу́ ру́сские слова́.",
+     "en": "Sometimes I learn Russian words."
+    },
+    {
+     "ru": "В понеде́льник сно́ва рабо́та.",
+     "en": "On Monday it's work again."
+    },
+    {
+     "ru": "А что ты де́лаешь в выходны́е?",
+     "en": "And what do you do at the weekend?"
+    }
+   ]
+  },
+  {
+   "id": "r090",
+   "title": "Москва",
+   "level": "A1",
+   "kind": "article",
+   "source": "Original (written for this app)",
+   "license": "Original text and translation written for this app",
+   "words": 59,
+   "coverage": {
+    "vocab_at_level": 75.9,
+    "with_everyday": 91.4,
+    "at_next_level": 98.3
+   },
+   "lines": [
+    {
+     "ru": "Москва́ — столи́ца Росси́и.",
+     "en": "Moscow is the capital of Russia."
+    },
+    {
+     "ru": "Э́то о́чень большо́й го́род. Здесь живу́т двена́дцать миллио́нов челове́к.",
+     "en": "It's a very big city. Twelve million people live here."
+    },
+    {
+     "ru": "В це́нтре Москвы́ нахо́дится Кремль.",
+     "en": "The Kremlin is in the centre of Moscow."
+    },
+    {
+     "ru": "Ря́дом — Кра́сная пло́щадь.",
+     "en": "Next to it is Red Square."
+    },
+    {
+     "ru": "На Кра́сной пло́щади сто́ит краси́вый собо́р.",
+     "en": "A beautiful cathedral stands on Red Square."
+    },
+    {
+     "ru": "В Москве́ есть метро́. Оно́ ста́рое и о́чень краси́вое.",
+     "en": "Moscow has a metro. It's old and very beautiful."
+    },
+    {
+     "ru": "Ста́нции метро́ похо́жи на музе́и.",
+     "en": "The metro stations look like museums."
+    },
+    {
+     "ru": "В Москве́ мно́го теа́тров, музе́ев и па́рков.",
+     "en": "Moscow has many theatres, museums and parks."
+    },
+    {
+     "ru": "Зимо́й в Москве́ хо́лодно, а ле́том тепло́.",
+     "en": "In winter Moscow is cold, and in summer it's warm."
+    },
+    {
+     "ru": "Я хочу́ пое́хать в Москву́.",
+     "en": "I want to go to Moscow."
+    }
+   ]
+  },
+  {
+   "id": "r091",
+   "title": "Что я ем",
+   "level": "A1",
+   "kind": "story",
+   "source": "Original (written for this app)",
+   "license": "Original text and translation written for this app",
+   "words": 64,
+   "coverage": {
+    "vocab_at_level": 62.9,
+    "with_everyday": 93.5,
+    "at_next_level": 98.4
+   },
+   "lines": [
+    {
+     "ru": "Я люблю́ ру́сскую еду́.",
+     "en": "I love Russian food."
+    },
+    {
+     "ru": "На за́втрак я ем блины́ со смета́ной.",
+     "en": "For breakfast I eat bliny with sour cream."
+    },
+    {
+     "ru": "Иногда́ я ем ка́шу.",
+     "en": "Sometimes I eat porridge."
+    },
+    {
+     "ru": "На обе́д я ем суп. Мой люби́мый суп — борщ.",
+     "en": "For lunch I have soup. My favourite soup is borscht."
+    },
+    {
+     "ru": "Борщ кра́сный, потому́ что там есть свёкла.",
+     "en": "Borscht is red because there's beetroot in it."
+    },
+    {
+     "ru": "На второ́е я ем ку́рицу с карто́шкой.",
+     "en": "For the main course I have chicken with potatoes."
+    },
+    {
+     "ru": "На у́жин я ем сала́т и пью чай.",
+     "en": "For dinner I have salad and drink tea."
+    },
+    {
+     "ru": "Я не люблю́ ры́бу.",
+     "en": "I don't like fish."
+    },
+    {
+     "ru": "А моя́ ма́ма о́чень лю́бит ры́бу.",
+     "en": "But my mum loves fish."
+    },
+    {
+     "ru": "Моя́ ба́бушка гото́вит пельме́ни.",
+     "en": "My grandma makes pelmeni."
+    },
+    {
+     "ru": "Пельме́ни ба́бушки — са́мые вку́сные!",
+     "en": "Grandma's pelmeni are the tastiest!"
+    }
+   ]
+  },
+  {
+   "id": "r092",
+   "title": "На работе",
+   "level": "A1",
+   "kind": "story",
+   "source": "Original (written for this app)",
+   "license": "Original text and translation written for this app",
+   "words": 60,
+   "coverage": {
+    "vocab_at_level": 81.4,
+    "with_everyday": 86.4,
+    "at_next_level": 94.9
+   },
+   "lines": [
+    {
+     "ru": "Меня́ зову́т Ле́на. Я медсестра́.",
+     "en": "My name is Lena. I'm a nurse."
+    },
+    {
+     "ru": "Я рабо́таю в большо́й больни́це.",
+     "en": "I work in a big hospital."
+    },
+    {
+     "ru": "Мой рабо́чий день начина́ется в во́семь часо́в.",
+     "en": "My working day starts at eight o'clock."
+    },
+    {
+     "ru": "У́тром я говорю́ с врачо́м.",
+     "en": "In the morning I talk with the doctor."
+    },
+    {
+     "ru": "Пото́м я иду́ к пацие́нтам.",
+     "en": "Then I go to the patients."
+    },
+    {
+     "ru": "Я даю́ им лека́рства и спра́шиваю: «Как вы себя́ чу́вствуете?»",
+     "en": "I give them medicine and ask: \"How are you feeling?\""
+    },
+    {
+     "ru": "Рабо́та тру́дная, но интере́сная.",
+     "en": "The work is hard, but interesting."
+    },
+    {
+     "ru": "Мои́ колле́ги — хоро́шие лю́ди.",
+     "en": "My colleagues are good people."
+    },
+    {
+     "ru": "Иногда́ я рабо́таю но́чью.",
+     "en": "Sometimes I work at night."
+    },
+    {
+     "ru": "Но́чью в больни́це ти́хо.",
+     "en": "At night the hospital is quiet."
+    },
+    {
+     "ru": "Я устаю́, но я люблю́ мою́ рабо́ту.",
+     "en": "I get tired, but I love my job."
+    }
+   ]
+  },
+  {
+   "id": "r093",
+   "title": "В метро",
+   "level": "A1",
+   "kind": "story",
+   "source": "Original (written for this app)",
+   "license": "Original text and translation written for this app",
+   "words": 52,
+   "coverage": {
+    "vocab_at_level": 68.6,
+    "with_everyday": 74.5,
+    "at_next_level": 90.2
+   },
+   "lines": [
+    {
+     "ru": "Я е́ду на рабо́ту на метро́.",
+     "en": "I go to work by metro."
+    },
+    {
+     "ru": "Ста́нция недалеко́ от до́ма.",
+     "en": "The station isn't far from home."
+    },
+    {
+     "ru": "Я покупа́ю биле́т и иду́ вниз.",
+     "en": "I buy a ticket and go down."
+    },
+    {
+     "ru": "Эскала́тор о́чень дли́нный.",
+     "en": "The escalator is very long."
+    },
+    {
+     "ru": "В ваго́не мно́го люде́й.",
+     "en": "There are a lot of people in the carriage."
+    },
+    {
+     "ru": "Лю́ди чита́ют, слу́шают му́зыку и́ли спят.",
+     "en": "People read, listen to music or sleep."
+    },
+    {
+     "ru": "Го́лос говори́т: «Осторо́жно, две́ри закрыва́ются!»",
+     "en": "A voice says: \"Careful, the doors are closing!\""
+    },
+    {
+     "ru": "Пото́м: «Сле́дующая ста́нция — „Театра́льная“».",
+     "en": "Then: \"The next station is Teatralnaya.\""
+    },
+    {
+     "ru": "Э́то моя́ ста́нция. Я выхожу́.",
+     "en": "That's my station. I get off."
+    },
+    {
+     "ru": "Доро́га занима́ет два́дцать мину́т.",
+     "en": "The journey takes twenty minutes."
+    },
+    {
+     "ru": "Метро́ — э́то бы́стро и удо́бно.",
+     "en": "The metro is quick and convenient."
+    }
+   ]
+  },
+  {
+   "id": "r094",
+   "title": "Моё хобби",
+   "level": "A1",
+   "kind": "story",
+   "source": "Original (written for this app)",
+   "license": "Original text and translation written for this app",
+   "words": 61,
+   "coverage": {
+    "vocab_at_level": 70.5,
+    "with_everyday": 72.1,
+    "at_next_level": 78.7
+   },
+   "lines": [
+    {
+     "ru": "У меня́ есть хо́бби. Я шью оде́жду.",
+     "en": "I have a hobby. I sew clothes."
+    },
+    {
+     "ru": "У меня́ есть шве́йная маши́нка.",
+     "en": "I have a sewing machine."
+    },
+    {
+     "ru": "Я покупа́ю ткань в магази́не.",
+     "en": "I buy fabric in a shop."
+    },
+    {
+     "ru": "Сейча́с я шью брю́ки.",
+     "en": "Right now I'm sewing trousers."
+    },
+    {
+     "ru": "Э́то тру́дно, но о́чень интере́сно.",
+     "en": "It's hard, but very interesting."
+    },
+    {
+     "ru": "Мой брат игра́ет в ша́хматы. Э́то его́ хо́бби.",
+     "en": "My brother plays chess. That's his hobby."
+    },
+    {
+     "ru": "Моя́ подру́га рису́ет. Она́ рису́ет цветы́ и ко́шек.",
+     "en": "My friend draws. She draws flowers and cats."
+    },
+    {
+     "ru": "Мой па́па ло́вит ры́бу.",
+     "en": "My dad goes fishing."
+    },
+    {
+     "ru": "А ма́ма чита́ет детекти́вы.",
+     "en": "And mum reads detective novels."
+    },
+    {
+     "ru": "У всех в семье́ есть хо́бби.",
+     "en": "Everyone in the family has a hobby."
+    },
+    {
+     "ru": "А како́е у тебя́ хо́бби?",
+     "en": "And what's your hobby?"
+    }
+   ]
+  },
+  {
+   "id": "r095",
+   "title": "Письмо другу",
+   "level": "A1",
+   "kind": "letter",
+   "source": "Original (written for this app)",
+   "license": "Original text and translation written for this app",
+   "words": 58,
+   "coverage": {
+    "vocab_at_level": 87.9,
+    "with_everyday": 93.1,
+    "at_next_level": 98.3
+   },
+   "lines": [
+    {
+     "ru": "Приве́т, Ива́н!",
+     "en": "Hi, Ivan!"
+    },
+    {
+     "ru": "Как дела́? У меня́ всё хорошо́.",
+     "en": "How are you? Everything's fine with me."
+    },
+    {
+     "ru": "Сейча́с я живу́ в но́вой кварти́ре.",
+     "en": "I'm living in a new flat now."
+    },
+    {
+     "ru": "Кварти́ра ма́ленькая, но краси́вая.",
+     "en": "The flat is small, but nice."
+    },
+    {
+     "ru": "Я мно́го рабо́таю, но в выходны́е отдыха́ю.",
+     "en": "I work a lot, but at weekends I relax."
+    },
+    {
+     "ru": "Я учу́ ру́сский язы́к. Я уже́ чита́ю просты́е те́ксты!",
+     "en": "I'm learning Russian. I can already read simple texts!"
+    },
+    {
+     "ru": "Э́то письмо́ я пишу́ по-ру́сски. Ты понима́ешь?",
+     "en": "I'm writing this letter in Russian. Do you understand?"
+    },
+    {
+     "ru": "Ле́том я хочу́ пое́хать в Росси́ю.",
+     "en": "In summer I want to go to Russia."
+    },
+    {
+     "ru": "Ты бу́дешь в Москве́ в ию́ле?",
+     "en": "Will you be in Moscow in July?"
+    },
+    {
+     "ru": "Пиши́ мне!",
+     "en": "Write to me!"
+    },
+    {
+     "ru": "Твой друг Том",
+     "en": "Your friend Tom"
+    }
+   ]
+  },
+  {
+   "id": "r096",
+   "title": "Как строили метро",
+   "level": "B2",
+   "kind": "article",
+   "source": "Original (written for this app)",
+   "license": "Original text and translation written for this app",
+   "words": 180,
+   "coverage": {
+    "vocab_at_level": 85.9,
+    "with_everyday": 86.4,
+    "at_next_level": 89.3
+   },
+   "lines": [
+    {
+     "ru": "Пе́рвая ли́ния моско́вского метро́ откры́лась в ма́е 1935 го́да. Она́ была́ всего́ оди́ннадцать киломе́тров длино́й и насчи́тывала трина́дцать ста́нций.",
+     "en": "The first line of the Moscow metro opened in May 1935. It was only eleven kilometres long and had thirteen stations."
+    },
+    {
+     "ru": "Строи́тельство шло в невероя́тной спе́шке: метро́ должно́ бы́ло стать витри́ной но́вого социалисти́ческого го́рода.",
+     "en": "Construction went ahead in incredible haste: the metro was meant to be a showcase of the new socialist city."
+    },
+    {
+     "ru": "На стро́йку мобилизова́ли деся́тки ты́сяч люде́й, среди́ кото́рых бы́ло мно́го комсомо́льцев и совсе́м молоды́х де́вушек.",
+     "en": "Tens of thousands of people were mobilised for the building site, many of them Komsomol members and very young women."
+    },
+    {
+     "ru": "О́пыта подо́бных рабо́т в стране́ почти́ не бы́ло, поэ́тому пригласи́ли инжене́ров, рабо́тавших над ло́ндонским метро́.",
+     "en": "The country had almost no experience of such work, so engineers who had worked on the London Underground were invited."
+    },
+    {
+     "ru": "Одна́ко сове́тские архите́кторы с са́мого нача́ла реши́ли, что их метро́ бу́дет не про́сто тра́нспортом.",
+     "en": "But Soviet architects decided from the start that their metro would not be mere transport."
+    },
+    {
+     "ru": "Ста́нции заду́мывались как «подзе́мные дворцы́ для наро́да»: мра́мор, моза́ики, бро́нзовые скульпту́ры и лю́стры.",
+     "en": "The stations were conceived as \"underground palaces for the people\": marble, mosaics, bronze sculptures and chandeliers."
+    },
+    {
+     "ru": "Осо́бенно знамени́та ста́нция «Маяко́вская», на потолке́ кото́рой располо́жены моза́ики по эски́зам худо́жника Дейне́ки.",
+     "en": "The Mayakovskaya station is especially famous, with mosaics on its ceiling based on sketches by the artist Deineka."
+    },
+    {
+     "ru": "Во вре́мя войны́ метро́ служи́ло бомбоубе́жищем, а на ста́нции «Маяко́вская» в ноябре́ 1941 го́да да́же прошло́ торже́ственное собра́ние в честь годовщи́ны револю́ции.",
+     "en": "During the war the metro served as a bomb shelter, and in November 1941 the Mayakovskaya station even hosted a ceremonial meeting for the anniversary of the revolution."
+    },
+    {
+     "ru": "Глубо́кое залега́ние мно́гих ста́нций объясня́ется не то́лько геоло́гией, но и тем, что их проекти́ровали с расчётом на защи́ту населе́ния.",
+     "en": "The great depth of many stations is explained not only by geology but by the fact that they were designed with the protection of the population in mind."
+    },
+    {
+     "ru": "Сего́дня моско́вское метро́ — одно́ из са́мых загру́женных в ми́ре: в обы́чный день им по́льзуются миллио́ны пассажи́ров.",
+     "en": "Today the Moscow metro is one of the busiest in the world: millions of passengers use it on an ordinary day."
+    },
+    {
+     "ru": "Поезда́ хо́дят с интерва́лом о́коло полу́тора мину́т, а в часы́ пик — ещё ча́ще.",
+     "en": "Trains run about every minute and a half, and even more often at rush hour."
+    },
+    {
+     "ru": "Мно́гие тури́сты специа́льно приезжа́ют, что́бы осмотре́ть ста́рые ста́нции, как музе́й.",
+     "en": "Many tourists come specially to see the old stations, as if they were a museum."
+    }
+   ]
+  },
+  {
+   "id": "r097",
+   "title": "Дача",
+   "level": "B2",
+   "kind": "article",
+   "source": "Original (written for this app)",
+   "license": "Original text and translation written for this app",
+   "words": 183,
+   "coverage": {
+    "vocab_at_level": 87.4,
+    "with_everyday": 88.0,
+    "at_next_level": 92.3
+   },
+   "lines": [
+    {
+     "ru": "Для иностра́нца сло́во «да́ча» ча́сто перево́дится как «за́городный дом», но э́то не совсе́м то́чно.",
+     "en": "For a foreigner, the word \"dacha\" is often translated as \"country house\", but that's not quite accurate."
+    },
+    {
+     "ru": "В сове́тское вре́мя миллио́ны горожа́н получи́ли небольши́е уча́стки земли́, обы́чно по шесть со́ток, то есть шестьсо́т квадра́тных ме́тров.",
+     "en": "In Soviet times millions of city dwellers received small plots of land, usually six \"hundredths\", that is six hundred square metres."
+    },
+    {
+     "ru": "На э́тих уча́стках лю́ди свои́ми рука́ми стро́или до́мики, нере́дко из того́, что удава́лось доста́ть.",
+     "en": "On these plots people built little houses with their own hands, often from whatever they could get hold of."
+    },
+    {
+     "ru": "Гла́вным, одна́ко, был огоро́д: карто́шка, огурцы́, помидо́ры, кабачки́, клубни́ка и сморо́дина.",
+     "en": "The main thing, however, was the vegetable garden: potatoes, cucumbers, tomatoes, courgettes, strawberries and currants."
+    },
+    {
+     "ru": "В усло́виях постоя́нного дефици́та да́ча была́ ва́жным подспо́рьем, а в голо́дные девяно́стые для мно́гих семе́й — настоя́щим спасе́нием.",
+     "en": "Amid constant shortages the dacha was an important help, and in the hungry nineties it was a real lifeline for many families."
+    },
+    {
+     "ru": "Ка́ждое ле́то и о́сень на ку́хнях зака́тывали ба́нки с соле́ньями и варе́ньем, кото́рых хвата́ло на всю зи́му.",
+     "en": "Every summer and autumn, jars of pickles and jam were sealed in kitchens, enough to last the whole winter."
+    },
+    {
+     "ru": "Но да́ча — э́то не то́лько труд. Э́то ещё и осо́бый о́браз жи́зни.",
+     "en": "But the dacha isn't just work. It's also a particular way of life."
+    },
+    {
+     "ru": "Э́то ба́ня по суббо́там, шашлыки́ с сосе́дями, до́лгие разгово́ры на вера́нде и де́ти, кото́рые всё ле́то бе́гают без присмо́тра.",
+     "en": "It's the banya on Saturdays, shashlik with the neighbours, long conversations on the veranda and children running around unsupervised all summer."
+    },
+    {
+     "ru": "Пя́тничные про́бки на вы́ездах из больши́х городо́в — неизме́нная часть ле́тнего пейза́жа.",
+     "en": "Friday traffic jams on the roads out of big cities are a constant part of the summer landscape."
+    },
+    {
+     "ru": "Сего́дня отноше́ние к да́че меня́ется: молодёжь всё ча́ще предпочита́ет отдыха́ть, а не рабо́тать на гря́дках.",
+     "en": "Today attitudes to the dacha are changing: young people increasingly prefer to relax rather than work in the vegetable beds."
+    },
+    {
+     "ru": "Вме́сто огоро́да появля́ются газо́ны и цветы́, а ста́рые до́мики перестра́ивают в удо́бные дома́ для круглогоди́чной жи́зни.",
+     "en": "Lawns and flowers are replacing vegetable plots, and the old cottages are being rebuilt into comfortable homes for living in all year round."
+    },
+    {
+     "ru": "И всё же для мно́гих россия́н фра́за «пое́хать на да́чу» по-пре́жнему означа́ет гора́здо бо́льше, чем про́сто пое́здку за го́род.",
+     "en": "And yet for many Russians the phrase \"going to the dacha\" still means much more than a simple trip out of town."
+    }
+   ]
+  },
+  {
+   "id": "r098",
+   "title": "Как переговорить с начальником",
+   "level": "B2",
+   "kind": "dialogue",
+   "source": "Original (written for this app)",
+   "license": "Original text and translation written for this app",
+   "words": 141,
+   "coverage": {
+    "vocab_at_level": 97.1,
+    "with_everyday": 97.1,
+    "at_next_level": 97.1
+   },
+   "lines": [
+    {
+     "ru": "— Ири́на Ви́кторовна, мо́жно вас на мину́тку? Я хоте́л бы обсуди́ть оди́н вопро́с.",
+     "en": "— Irina Viktorovna, may I have a minute? I'd like to discuss something."
+    },
+    {
+     "ru": "— Да, коне́чно, Андре́й. Сади́тесь. Что случи́лось?",
+     "en": "— Yes, of course, Andrei. Sit down. What's happened?"
+    },
+    {
+     "ru": "— Ничего́ не случи́лось. Про́сто я рабо́таю в отде́ле уже́ три го́да и хоте́л бы поговори́ть о своём разви́тии.",
+     "en": "— Nothing's happened. It's just that I've been in the department for three years, and I'd like to talk about my development."
+    },
+    {
+     "ru": "— Поня́тно. Вы име́ете в ви́ду повыше́ние?",
+     "en": "— I see. Do you mean a promotion?"
+    },
+    {
+     "ru": "— В том числе́. Я зна́ю, что освобожда́ется до́лжность руководи́теля гру́ппы, и мне ка́жется, я мог бы с э́тим спра́виться.",
+     "en": "— Among other things. I know the team leader post is becoming free, and I think I could handle it."
+    },
+    {
+     "ru": "— А почему́ вы так счита́ете?",
+     "en": "— And why do you think so?"
+    },
+    {
+     "ru": "— Во-пе́рвых, после́дние полго́да я факти́чески замеща́ю Серге́я, пока́ он в командиро́вках. Во-вторы́х, и́менно я внедри́л но́вую систе́му учёта.",
+     "en": "— First, for the last six months I've effectively been standing in for Sergei while he's away on business. Second, it was me who introduced the new record-keeping system."
+    },
+    {
+     "ru": "— Э́то пра́вда, систе́ма рабо́тает хорошо́, и к вам нет прете́нзий.",
+     "en": "— That's true, the system works well, and there are no complaints about you."
+    },
+    {
+     "ru": "— Спаси́бо. Я та́кже гото́в пройти́ ку́рсы управле́ния, е́сли э́то необходи́мо.",
+     "en": "— Thank you. I'm also ready to take management courses if that's needed."
+    },
+    {
+     "ru": "— Хорошо́. Скажу́ че́стно: реше́ние принима́ю не то́лько я, но я поддержу́ ва́шу кандидату́ру.",
+     "en": "— All right. I'll be honest: I'm not the only one making the decision, but I'll support your candidacy."
+    },
+    {
+     "ru": "— Большо́е спаси́бо. Когда́ приме́рно ста́нет изве́стно?",
+     "en": "— Thank you very much. Roughly when will it be known?"
+    },
+    {
+     "ru": "— Ду́маю, к концу́ ме́сяца. И подгото́вьте, пожа́луйста, коро́ткое описа́ние свои́х достиже́ний за год.",
+     "en": "— I think by the end of the month. And please prepare a short description of your achievements over the year."
+    },
+    {
+     "ru": "— Обяза́тельно. Пришлю́ вам к пя́тнице.",
+     "en": "— Certainly. I'll send it to you by Friday."
+    }
+   ]
+  },
+  {
+   "id": "r099",
+   "title": "Русский рок",
+   "level": "B2",
+   "kind": "article",
+   "source": "Original (written for this app)",
+   "license": "Original text and translation written for this app",
+   "words": 154,
+   "coverage": {
+    "vocab_at_level": 83.1,
+    "with_everyday": 83.1,
+    "at_next_level": 88.7
+   },
+   "lines": [
+    {
+     "ru": "В семидеся́тые го́ды рок-му́зыка в Сове́тском Сою́зе существова́ла почти́ подпо́льно.",
+     "en": "In the seventies rock music in the Soviet Union existed almost underground."
+    },
+    {
+     "ru": "Гру́ппы выступа́ли на «кварти́рниках» — конце́ртах в обы́чных кварти́рах, а за́писи расходи́лись на магнитофо́нных кату́шках.",
+     "en": "Bands played at \"kvartirniks\", concerts in ordinary flats, and recordings circulated on reel-to-reel tapes."
+    },
+    {
+     "ru": "В 1981 году́ в Ленингра́де откры́лся рок-клуб, ста́вший пе́рвой официа́льной площа́дкой для таки́х музыка́нтов.",
+     "en": "In 1981 a rock club opened in Leningrad, the first official venue for such musicians."
+    },
+    {
+     "ru": "Вла́сти рассчи́тывали, что так бу́дет ле́гче держа́ть молодёжную му́зыку под контро́лем, но клуб бы́стро преврати́лся в центр но́вой культу́ры.",
+     "en": "The authorities expected that this would make it easier to keep youth music under control, but the club quickly became a centre of a new culture."
+    },
+    {
+     "ru": "Отличи́тельной черто́й ру́сского ро́ка ста́ло осо́бое внима́ние к слова́м.",
+     "en": "A distinctive feature of Russian rock was its particular attention to lyrics."
+    },
+    {
+     "ru": "Е́сли на За́паде мно́гие слу́шали пре́жде всего́ му́зыку, то в СССР пе́сни воспринима́ли почти́ как поэ́зию.",
+     "en": "While in the West many people listened above all to the music, in the USSR songs were received almost as poetry."
+    },
+    {
+     "ru": "Са́мыми изве́стными гру́ппами эпо́хи ста́ли «Аква́риум» Бори́са Гребенщико́ва, «Кино́» Ви́ктора Цо́я и «ДДТ» Ю́рия Шевчука́.",
+     "en": "The best-known bands of the era were Boris Grebenshchikov's Aquarium, Viktor Tsoi's Kino and Yuri Shevchuk's DDT."
+    },
+    {
+     "ru": "В го́ды перестро́йки рок вы́шел из подпо́лья и зазвуча́л на стадио́нах и по телеви́дению.",
+     "en": "During perestroika rock came out of the underground and was heard in stadiums and on television."
+    },
+    {
+     "ru": "Пе́сни о переме́нах воспринима́лись как го́лос це́лого поколе́ния, уста́вшего от лжи и засто́я.",
+     "en": "Songs about change were heard as the voice of a whole generation tired of lies and stagnation."
+    },
+    {
+     "ru": "Ги́бель Ви́ктора Цо́я в автокатастро́фе в 1990 году́ потрясла́ страну́; мно́гие подро́стки отка́зывались ве́рить, что его́ бо́льше нет.",
+     "en": "Viktor Tsoi's death in a car crash in 1990 shocked the country; many teenagers refused to believe he was gone."
+    },
+    {
+     "ru": "Стена́ на Арба́те, испи́санная слова́ми «Цой жив», до сих пор остаётся ме́стом пало́мничества покло́нников.",
+     "en": "The wall on the Arbat covered with the words \"Tsoi is alive\" is still a place of pilgrimage for fans."
+    }
+   ]
+  },
+  {
+   "id": "r100",
+   "title": "Почта, которой больше нет",
+   "level": "B2",
+   "kind": "story",
+   "source": "Original (written for this app)",
+   "license": "Original text and translation written for this app",
+   "words": 159,
+   "coverage": {
+    "vocab_at_level": 95.6,
+    "with_everyday": 95.6,
+    "at_next_level": 96.9
+   },
+   "lines": [
+    {
+     "ru": "Когда́ моя́ ба́бушка была́ молодо́й, письмо́ из Москвы́ в Хаба́ровск шло почти́ две неде́ли.",
+     "en": "When my grandmother was young, a letter from Moscow to Khabarovsk took almost two weeks."
+    },
+    {
+     "ru": "Поэ́тому ка́ждое письмо́ бы́ло собы́тием. Его́ чита́ли вслух всей семьёй, а пото́м храни́ли в коро́бке из-под конфе́т.",
+     "en": "So every letter was an event. The whole family read it aloud, and then it was kept in a sweet box."
+    },
+    {
+     "ru": "Е́сли ну́жно бы́ло сообщи́ть что-то сро́чное, шли на по́чту и отправля́ли телегра́мму.",
+     "en": "If something urgent had to be communicated, people went to the post office and sent a telegram."
+    },
+    {
+     "ru": "Телегра́ммы опла́чивались за ка́ждое сло́во, поэ́тому писа́ли ко́ротко: «Встреча́йте пя́тницу по́езд семь це́лую».",
+     "en": "Telegrams were paid for by the word, so people wrote briefly: \"Meet Friday train seven kisses.\""
+    },
+    {
+     "ru": "Позвони́ть в друго́й го́род то́же бы́ло непро́сто: ну́жно бы́ло зака́зывать разгово́р и ждать, когда́ соединя́т.",
+     "en": "Calling another city wasn't easy either: you had to book the call and wait to be connected."
+    },
+    {
+     "ru": "Ба́бушка расска́зывала, как ходи́ла на перегово́рный пункт и сиде́ла там часа́ми, ожида́я, когда́ объя́вят её го́род.",
+     "en": "Grandma used to tell how she went to the call office and sat there for hours waiting for her city to be announced."
+    },
+    {
+     "ru": "Когда́ наконе́ц её вызыва́ли в каби́ну, связь была́ така́я плоха́я, что приходи́лось крича́ть.",
+     "en": "When she was finally called into the booth, the line was so bad she had to shout."
+    },
+    {
+     "ru": "Сего́дня я пишу́ ей в ме́ссенджер, и она́ отвеча́ет че́рез мину́ту, иногда́ с голосовы́ми сообще́ниями и смешны́ми карти́нками.",
+     "en": "Today I write to her on a messenger app, and she answers within a minute, sometimes with voice messages and funny pictures."
+    },
+    {
+     "ru": "Но коро́бку со ста́рыми пи́сьмами она́ до сих пор храни́т.",
+     "en": "But she still keeps the box of old letters."
+    },
+    {
+     "ru": "Одна́жды она́ дала́ мне почи́тать пи́сьма де́да, кото́рые он писа́л ей из а́рмии.",
+     "en": "Once she let me read the letters grandfather wrote to her from the army."
+    },
+    {
+     "ru": "Я по́нял, что в них есть то, чего́ нет в на́ших бы́стрых сообще́ниях: вре́мя поду́мать, пре́жде чем написа́ть.",
+     "en": "I realised they had something our quick messages lack: time to think before writing."
+    }
+   ]
+  },
+  {
+   "id": "r101",
+   "title": "Оттепель: короткая весна",
+   "level": "C1",
+   "kind": "article",
+   "source": "Original (written for this app)",
+   "license": "Original text and translation written for this app",
+   "words": 270,
+   "coverage": {
+    "vocab_at_level": 87.4,
+    "with_everyday": 87.4,
+    "at_next_level": 87.4
+   },
+   "lines": [
+    {
+     "ru": "Сло́вом «о́ттепель» при́нято называ́ть пери́од сове́тской исто́рии, нача́вшийся по́сле сме́рти Ста́лина в 1953 году́ и продли́вшийся приме́рно до середи́ны шестидеся́тых.",
+     "en": "The word \"thaw\" is customarily used for the period of Soviet history that began after Stalin's death in 1953 and lasted roughly until the mid-sixties."
+    },
+    {
+     "ru": "Само́ назва́ние взя́то из по́вести Ильи́ Эренбу́рга, вы́шедшей в 1954 году́, и оказа́лось на ре́дкость то́чным: лёд тро́нулся, но весна́ так и не наступи́ла.",
+     "en": "The name itself was taken from a novella by Ilya Ehrenburg published in 1954, and it proved remarkably apt: the ice began to break, but spring never quite arrived."
+    },
+    {
+     "ru": "Поворо́тным моме́нтом стал закры́тый докла́д Хрущёва на XX съе́зде па́ртии в феврале́ 1956 го́да, в кото́ром впервы́е официа́льно говори́лось о ку́льте ли́чности и ма́ссовых репре́ссиях.",
+     "en": "The turning point was Khrushchev's closed speech at the Twentieth Party Congress in February 1956, which spoke officially for the first time about the personality cult and mass repressions."
+    },
+    {
+     "ru": "Докла́д не публикова́лся в сове́тской печа́ти, одна́ко его́ зачи́тывали на парти́йных собра́ниях по всей стране́, и слу́хи о нём распространи́лись с удиви́тельной быстрото́й.",
+     "en": "The speech was not published in the Soviet press, but it was read out at party meetings across the country, and rumours of it spread with astonishing speed."
+    },
+    {
+     "ru": "Из лагере́й на́чали возвраща́ться со́тни ты́сяч люде́й; мно́гие из них бы́ли реабилити́рованы, нере́дко посме́ртно.",
+     "en": "Hundreds of thousands of people began returning from the camps; many of them were rehabilitated, often posthumously."
+    },
+    {
+     "ru": "В культу́ре наступи́ло вре́мя, кото́рое совреме́нники вспомина́ли как глото́к све́жего во́здуха: поэ́ты собира́ли стадио́ны, а журна́л «Но́вый мир» печа́тал то, о чём ещё неда́вно невозмо́жно бы́ло и помы́слить.",
+     "en": "In culture a time began that contemporaries remembered as a breath of fresh air: poets filled stadiums, and the journal Novy Mir printed what only recently had been unthinkable."
+    },
+    {
+     "ru": "Кульмина́цией ста́ла публика́ция «Одного дня Ива́на Дени́совича» Солжени́цына в 1962 году́ — пе́рвого произведе́ния о ла́герной жи́зни, напеча́танного в СССР.",
+     "en": "The high point was the publication of Solzhenitsyn's One Day in the Life of Ivan Denisovich in 1962, the first work about camp life printed in the USSR."
+    },
+    {
+     "ru": "Вме́сте с тем о́ттепель с са́мого нача́ла была́ непосле́довательной и стро́го дози́рованной.",
+     "en": "At the same time, the thaw was inconsistent from the very beginning and strictly rationed."
+    },
+    {
+     "ru": "В том же 1956 году́ сове́тские войска́ подави́ли восста́ние в Ве́нгрии, а два го́да спустя́ Бори́с Пастерна́к под давле́нием был вы́нужден отказа́ться от Но́белевской пре́мии.",
+     "en": "In that same year, 1956, Soviet troops crushed the uprising in Hungary, and two years later Boris Pasternak was pressured into turning down the Nobel Prize."
+    },
+    {
+     "ru": "Сам Хрущёв, разоблачи́вший культ Ста́лина, мог публи́чно обру́шиться на худо́жников-абстракциони́стов, не стесня́ясь в выраже́ниях.",
+     "en": "Khrushchev himself, who had exposed Stalin's cult, could publicly lash out at abstract artists without mincing his words."
+    },
+    {
+     "ru": "Ина́че говоря́, грани́цы дозво́ленного расши́рились, но по-пре́жнему определя́лись све́рху, и в любо́й моме́нт их могли́ сдви́нуть обра́тно.",
+     "en": "In other words, the limits of what was permitted had widened, but they were still set from above and could be moved back at any moment."
+    },
+    {
+     "ru": "По́сле отстране́ния Хрущёва в 1964 году́ э́ти грани́цы действи́тельно на́чали сужа́ться, а проце́сс над писа́телями Синя́вским и Даниэ́лем в 1966 году́ мно́гие счита́ют символи́ческим концо́м эпо́хи.",
+     "en": "After Khrushchev's removal in 1964, those limits did indeed begin to narrow, and many regard the trial of the writers Sinyavsky and Daniel in 1966 as the symbolic end of the era."
+    },
+    {
+     "ru": "Тем не ме́нее о́ттепель оста́вила глубо́кий след.",
+     "en": "Nevertheless, the thaw left a deep mark."
+    },
+    {
+     "ru": "И́менно тогда́ сформирова́лось поколе́ние «шестидеся́тников» — люде́й, пове́ривших в возмо́жность социали́зма «с челове́ческим лицо́м».",
+     "en": "It was then that the generation of the \"men and women of the sixties\" was formed: people who believed in the possibility of socialism \"with a human face\"."
+    },
+    {
+     "ru": "Два́дцать лет спустя́ мно́гие из них ста́нут архите́кторами и сторо́нниками перестро́йки.",
+     "en": "Twenty years later many of them would become the architects and supporters of perestroika."
+    }
+   ]
+  },
+  {
+   "id": "r102",
+   "title": "Самиздат",
+   "level": "C1",
+   "kind": "article",
+   "source": "Original (written for this app)",
+   "license": "Original text and translation written for this app",
+   "words": 227,
+   "coverage": {
+    "vocab_at_level": 82.5,
+    "with_everyday": 82.5,
+    "at_next_level": 82.5
+   },
+   "lines": [
+    {
+     "ru": "«Сам пишу́, сам редакти́рую, сам цензури́рую, сам издаю́, сам распространя́ю и сам отси́живаю за э́то».",
+     "en": "\"I write it myself, edit it myself, censor it myself, publish it myself, distribute it myself and do the prison time for it myself.\""
+    },
+    {
+     "ru": "Э́та го́рькая шу́тка, ходи́вшая по рука́м в шестидеся́тые, лу́чше любо́го определе́ния объясня́ет, что тако́е самизда́т.",
+     "en": "This bitter joke, which went from hand to hand in the sixties, explains better than any definition what samizdat was."
+    },
+    {
+     "ru": "В усло́виях, когда́ все типогра́фии принадлежа́ли госуда́рству, а ка́ждая публика́ция проходи́ла цензу́ру, еди́нственным спо́собом распространи́ть запрещённый текст была́ перепеча́тка на пи́шущей маши́нке.",
+     "en": "When every printing house belonged to the state and every publication passed through the censor, the only way to spread a forbidden text was to retype it on a typewriter."
+    },
+    {
+     "ru": "Машини́стка закла́дывала в маши́нку не́сколько листо́в, проло́женных копирова́льной бума́гой, и получа́ла четы́ре-пять экземпля́ров; после́дний был едва́ чита́ем.",
+     "en": "A typist would load several sheets interleaved with carbon paper and get four or five copies; the last one was barely legible."
+    },
+    {
+     "ru": "Ка́ждый, кто получа́л тако́й экземпля́р, нере́дко на одну́ ночь, мог перепеча́тать его́ сно́ва, и текст расходи́лся, как круги́ по воде́.",
+     "en": "Anyone who received such a copy, often for a single night, could retype it again, and the text spread like ripples on water."
+    },
+    {
+     "ru": "Че́рез самизда́т чита́тели знако́мились с запрещёнными стиха́ми, мемуа́рами, филосо́фскими тракта́тами, а поздне́е — с правозащи́тными бюллете́нями.",
+     "en": "Through samizdat readers got to know forbidden poems, memoirs, philosophical treatises and, later, human rights bulletins."
+    },
+    {
+     "ru": "Наибо́лее изве́стным из них была́ «Хро́ника теку́щих собы́тий», кото́рая с 1968 го́да сухи́м, подчёркнуто беспристра́стным языко́м фикси́ровала аре́сты, о́быски и суде́бные проце́ссы.",
+     "en": "The best known of these was the Chronicle of Current Events, which from 1968 recorded arrests, searches and trials in dry, deliberately impartial language."
+    },
+    {
+     "ru": "Существова́л и «тамизда́т» — кни́ги, и́зданные на За́паде и та́йно ввезённые обра́тно в Сове́тский Сою́з.",
+     "en": "There was also \"tamizdat\": books published in the West and secretly brought back into the Soviet Union."
+    },
+    {
+     "ru": "С появле́нием магнитофо́нов возни́к «магнитизда́т»: так расходи́лись пе́сни Га́лича, Высо́цкого и Оку́джавы, кото́рых не выпуска́ла фи́рма «Мело́дия».",
+     "en": "With the arrival of tape recorders came \"magnitizdat\": that was how the songs of Galich, Vysotsky and Okudzhava spread, which the Melodiya label would not release."
+    },
+    {
+     "ru": "Хране́ние и распростране́ние самизда́та бы́ло сопряжено́ с реа́льным ри́ском: за э́то мо́жно бы́ло лиши́ться рабо́ты, а то и свобо́ды.",
+     "en": "Keeping and distributing samizdat carried real risk: one could lose one's job, or even one's freedom."
+    },
+    {
+     "ru": "Тем не ме́нее круг чита́телей неукло́нно рос, охва́тывая пре́жде всего́ нау́чную и техни́ческую интеллиге́нцию.",
+     "en": "Nevertheless the circle of readers grew steadily, taking in above all the scientific and technical intelligentsia."
+    },
+    {
+     "ru": "Парадокса́льным о́бразом запре́т придава́л те́кстам дополни́тельную це́нность: прочи́танное в слепо́й маши́нописи каза́лось важне́е напеча́танного в журна́ле.",
+     "en": "Paradoxically, the ban gave the texts extra value: something read in faint typescript seemed more important than something printed in a journal."
+    },
+    {
+     "ru": "Когда́ в конце́ восьмидеся́тых мно́гие из э́тих произведе́ний бы́ли наконе́ц опублико́ваны огро́мными тиража́ми, вы́яснилось, что самизда́т во мно́гом подгото́вил о́бщество к гла́сности.",
+     "en": "When at the end of the eighties many of these works were finally published in huge print runs, it turned out that samizdat had in many ways prepared society for glasnost."
+    }
+   ]
+  },
+  {
+   "id": "r103",
+   "title": "Суд над поэтом",
+   "level": "C1",
+   "kind": "article",
+   "source": "Original (written for this app)",
+   "license": "Original text and translation written for this app",
+   "words": 225,
+   "coverage": {
+    "vocab_at_level": 92.9,
+    "with_everyday": 92.9,
+    "at_next_level": 92.9
+   },
+   "lines": [
+    {
+     "ru": "В феврале́ 1964 го́да в Ленингра́де начался́ суд над двадцатитрёхлетним поэ́том Ио́сифом Бро́дским.",
+     "en": "In February 1964 the trial of the twenty-three-year-old poet Joseph Brodsky began in Leningrad."
+    },
+    {
+     "ru": "Обвине́ние звуча́ло стра́нно для челове́ка, кото́рый писа́л стихи́ и занима́лся перево́дами: его́ суди́ли за «тунея́дство».",
+     "en": "The charge sounded strange for a man who wrote poems and did translations: he was tried for \"social parasitism\"."
+    },
+    {
+     "ru": "По сове́тским зако́нам ка́ждый трудоспосо́бный граждани́н был обя́зан рабо́тать, и тот, кто не состоя́л на официа́льной слу́жбе, мог быть привлечён к отве́тственности.",
+     "en": "Under Soviet law every able-bodied citizen was obliged to work, and anyone not in official employment could be prosecuted."
+    },
+    {
+     "ru": "Бро́дский нигде́ подо́лгу не служи́л и в Сою́з писа́телей не входи́л, а зна́чит, с то́чки зре́ния вла́сти, поэ́том не явля́лся.",
+     "en": "Brodsky had never held a job for long and was not a member of the Writers' Union, which meant that, in the eyes of the authorities, he was not a poet."
+    },
+    {
+     "ru": "Ход проце́сса записа́ла журнали́стка Фри́да Вигдоро́ва, и её за́писи вско́ре разошли́сь в самизда́те по всей стране́, а зате́м попа́ли и за грани́цу.",
+     "en": "The journalist Frida Vigdorova took notes of the proceedings, and her notes soon circulated in samizdat across the country and then reached the West."
+    },
+    {
+     "ru": "Са́мым изве́стным стал коро́ткий диало́г ме́жду судьёй и подсуди́мым.",
+     "en": "The most famous part became a short dialogue between the judge and the defendant."
+    },
+    {
+     "ru": "На вопро́с, кто причи́слил его́ к поэ́там, Бро́дский отве́тил: «Никто́. А кто причи́слил меня́ к ро́ду челове́ческому?»",
+     "en": "When asked who had ranked him among the poets, Brodsky answered: \"No one. And who ranked me among the human race?\""
+    },
+    {
+     "ru": "Когда́ судья́ поинтересова́лась, где он э́тому учи́лся, поэ́т сказа́л, что, по его́ мне́нию, э́то «от Бо́га».",
+     "en": "When the judge asked where he had studied this, the poet said that, in his view, it came \"from God\"."
+    },
+    {
+     "ru": "Пригово́р был зара́нее предрешён: пять лет ссы́лки с обяза́тельным привлече́нием к труду́.",
+     "en": "The verdict was decided in advance: five years of internal exile with compulsory labour."
+    },
+    {
+     "ru": "Бро́дского отпра́вили в дере́вню Но́ренская в Арха́нгельской о́бласти, где он рабо́тал в совхо́зе.",
+     "en": "Brodsky was sent to the village of Norenskaya in the Arkhangelsk region, where he worked on a state farm."
+    },
+    {
+     "ru": "Впосле́дствии он вспомина́л э́тот пери́од как едва́ ли не са́мый счастли́вый в свое́й жи́зни: у него́ бы́ло вре́мя чита́ть и писа́ть.",
+     "en": "Later he recalled this period as perhaps the happiest of his life: he had time to read and write."
+    },
+    {
+     "ru": "Благодаря́ засту́пничеству Ахма́товой, Шостако́вича и ря́да за́падных писа́телей его́ освободи́ли досро́чно, че́рез полтора́ го́да.",
+     "en": "Thanks to the intercession of Akhmatova, Shostakovich and a number of Western writers, he was released early, after a year and a half."
+    },
+    {
+     "ru": "В 1972 году́ Бро́дского факти́чески вы́нудили эмигри́ровать, а в 1987 году́ он получи́л Но́белевскую пре́мию по литерату́ре.",
+     "en": "In 1972 Brodsky was effectively forced to emigrate, and in 1987 he received the Nobel Prize in Literature."
+    },
+    {
+     "ru": "Ахма́това, узна́в о пригово́ре, бу́дто бы заме́тила с го́рькой иро́нией, что вла́сти «де́лают биогра́фию» её ры́жему ученику́.",
+     "en": "Akhmatova, on hearing of the verdict, is said to have remarked with bitter irony that the authorities were \"making a biography\" for her red-haired protégé."
+    }
+   ]
+  },
+  {
+   "id": "r104",
+   "title": "Гласность",
+   "level": "C1",
+   "kind": "article",
+   "source": "Original (written for this app)",
+   "license": "Original text and translation written for this app",
+   "words": 221,
+   "coverage": {
+    "vocab_at_level": 91.9,
+    "with_everyday": 91.9,
+    "at_next_level": 91.9
+   },
+   "lines": [
+    {
+     "ru": "Те́рмин «гла́сность» существова́л в ру́сском языке́ задо́лго до Горбачёва: ещё в эпо́ху Вели́ких рефо́рм Алекса́ндра II им обознача́ли откры́тость суда́ и обще́ственное обсужде́ние госуда́рственных дел.",
+     "en": "The term \"glasnost\" existed in Russian long before Gorbachev: as early as the era of Alexander II's Great Reforms it denoted open courts and public discussion of state affairs."
+    },
+    {
+     "ru": "Одна́ко во второ́й полови́не восьмидеся́тых э́то сло́во обрело́ но́вую жизнь и вошло́ во мно́гие языки́ ми́ра без перево́да.",
+     "en": "In the second half of the eighties, however, the word gained a new life and entered many of the world's languages untranslated."
+    },
+    {
+     "ru": "Понача́лу гла́сность заду́мывалась как инструме́нт: руково́дство наде́ялось, что кри́тика «отде́льных недоста́тков» помо́жет оживи́ть засто́йную эконо́мику.",
+     "en": "At first glasnost was conceived as a tool: the leadership hoped that criticism of \"individual shortcomings\" would help revive the stagnant economy."
+    },
+    {
+     "ru": "Перело́мным моме́нтом мно́гие счита́ют Черно́быльскую катастро́фу: запозда́лое и скупо́е официа́льное сообще́ние об ава́рии ста́ло нагля́дным приме́ром того́, к чему́ приво́дит привы́чка зама́лчивать пра́вду.",
+     "en": "Many consider the Chernobyl disaster the turning point: the belated and meagre official report of the accident became a clear example of where the habit of hushing up the truth leads."
+    },
+    {
+     "ru": "Вско́ре проце́сс приобрёл со́бственную ине́рцию и вы́шел далеко́ за ра́мки, кото́рые ему́ отводи́лись.",
+     "en": "Soon the process acquired its own momentum and went far beyond the limits that had been set for it."
+    },
+    {
+     "ru": "Тиражи́ то́лстых журна́лов вы́росли в деся́тки раз: лю́ди выстра́ивались в о́череди за све́жими номера́ми, где публикова́лись Плато́нов, Гро́ссман, Набо́ков и О́руэлл.",
+     "en": "The print runs of the literary journals rose tenfold and more: people queued for new issues carrying Platonov, Grossman, Nabokov and Orwell."
+    },
+    {
+     "ru": "Телеви́дение, ещё неда́вно образе́ц благонадёжной ску́ки, внеза́пно ста́ло са́мым увлека́тельным зре́лищем в стране́.",
+     "en": "Television, until recently a model of loyal tedium, suddenly became the most gripping show in the country."
+    },
+    {
+     "ru": "Прямы́е трансля́ции заседа́ний Съе́зда наро́дных депута́тов в 1989 году́ смотре́ли це́лыми предприя́тиями, а рабо́та в не́которых места́х, по расска́зам очеви́дцев, практи́чески остана́вливалась.",
+     "en": "Whole workplaces watched the live broadcasts of the Congress of People's Deputies in 1989, and according to eyewitnesses work in some places practically came to a halt."
+    },
+    {
+     "ru": "Постепе́нно открыва́лись и са́мые боле́зненные страни́цы исто́рии: от па́кта Мо́лотова — Риббентро́па до Ка́тыни.",
+     "en": "Gradually even the most painful pages of history were opened up, from the Molotov–Ribbentrop Pact to Katyn."
+    },
+    {
+     "ru": "Одна́ко у гла́сности оказа́лась и обра́тная сторона́.",
+     "en": "But glasnost turned out to have a downside as well."
+    },
+    {
+     "ru": "Чем бо́льше лю́ди узнава́ли о про́шлом и настоя́щем, тем ме́ньше остава́лось дове́рия к са́мой систе́ме, кото́рая э́то про́шлое создала́.",
+     "en": "The more people learned about the past and the present, the less trust remained in the very system that had created that past."
+    },
+    {
+     "ru": "Свобо́да сло́ва, пода́ренная све́рху, бы́стро преврати́лась в си́лу, кото́рую уже́ невозмо́жно бы́ло контроли́ровать.",
+     "en": "Freedom of speech, granted from above, quickly turned into a force that could no longer be controlled."
+    },
+    {
+     "ru": "Исто́рики до сих пор спо́рят, была́ ли гла́сность причи́ной распа́да Сове́тского Сою́за и́ли лишь сде́лала ви́димым то, что давно́ уже́ происходи́ло.",
+     "en": "Historians still argue whether glasnost caused the collapse of the Soviet Union or merely made visible what had long been happening."
+    }
+   ]
+  },
+  {
+   "id": "r105",
+   "title": "Первая волна",
+   "level": "C1",
+   "kind": "article",
+   "source": "Original (written for this app)",
+   "license": "Original text and translation written for this app",
+   "words": 214,
+   "coverage": {
+    "vocab_at_level": 91.3,
+    "with_everyday": 91.3,
+    "at_next_level": 91.3
+   },
+   "lines": [
+    {
+     "ru": "По́сле револю́ции и Гражда́нской войны́ Росси́ю поки́нули, по ра́зным оце́нкам, от полу́тора до двух миллио́нов челове́к.",
+     "en": "After the revolution and the Civil War, between one and a half and two million people left Russia, according to various estimates."
+    },
+    {
+     "ru": "Э́ту эмигра́цию при́нято называ́ть «пе́рвой волно́й», в отли́чие от после́дующих — вое́нной и послевое́нной, а зате́м семидеся́тых годо́в.",
+     "en": "This emigration is usually called the \"first wave\", as distinct from the later ones: the wartime and post-war wave, and then that of the seventies."
+    },
+    {
+     "ru": "Среди́ эмигра́нтов бы́ли офице́ры разби́тых бе́лых а́рмий, дворя́не, духове́нство, предпринима́тели, но та́кже и значи́тельная часть интеллиге́нции.",
+     "en": "Among the émigrés were officers of the defeated White armies, nobles, clergy and businessmen, but also a large part of the intelligentsia."
+    },
+    {
+     "ru": "В 1922 году́ большевики́ вы́слали из страны́ гру́ппу ви́дных фило́софов и учёных на так называ́емых «филосо́фских парохо́дах».",
+     "en": "In 1922 the Bolsheviks expelled a group of prominent philosophers and scholars on the so-called \"philosophers' ships\"."
+    },
+    {
+     "ru": "Основны́ми це́нтрами ру́сского зарубе́жья ста́ли Берли́н, Пра́га, Белгра́д, а поздне́е Пари́ж, где сложи́лась це́лая культу́рная вселе́нная со свои́ми газе́тами, изда́тельствами, шко́лами и хра́мами.",
+     "en": "The main centres of Russia Abroad became Berlin, Prague, Belgrade and later Paris, where a whole cultural universe took shape with its own newspapers, publishers, schools and churches."
+    },
+    {
+     "ru": "Мно́гие эмигра́нты до́лгие го́ды жи́ли «на чемода́нах», убеждённые, что сове́тская власть вот-вот ру́хнет и они́ верну́тся домо́й.",
+     "en": "Many émigrés lived for years \"on their suitcases\", convinced that Soviet power was about to collapse and they would return home."
+    },
+    {
+     "ru": "Бы́вшие генера́лы рабо́тали такси́стами, а княги́ни открыва́ли мо́дные ателье́ и ши́ли пла́тья для пари́жской пу́блики.",
+     "en": "Former generals worked as taxi drivers, and princesses opened fashion studios and sewed dresses for Parisian clients."
+    },
+    {
+     "ru": "При э́том эмигра́ция осознава́ла себя́ храни́тельницей по́длинной ру́сской культу́ры, кото́рую на ро́дине, как им каза́лось, уничтожа́ют.",
+     "en": "At the same time the emigration saw itself as the guardian of genuine Russian culture, which, as it seemed to them, was being destroyed at home."
+    },
+    {
+     "ru": "И́менно за грани́цей бы́ли напи́саны мно́гие произведе́ния Бу́нина, кото́рый в 1933 году́ стал пе́рвым ру́сским писа́телем, удосто́енным Но́белевской пре́мии.",
+     "en": "It was abroad that many of Bunin's works were written; in 1933 he became the first Russian writer to receive the Nobel Prize."
+    },
+    {
+     "ru": "Там же начина́л свой путь молодо́й Набо́ков, публикова́вшийся под псевдони́мом Си́рин.",
+     "en": "The young Nabokov also began his career there, publishing under the pseudonym Sirin."
+    },
+    {
+     "ru": "Отноше́ние эмигра́ции к Сове́тскому Сою́зу не бы́ло еди́ным: одни́ остава́лись непримири́мыми проти́вниками, други́е, как Мари́на Цвета́ева, в конце́ концо́в верну́лись — и нере́дко поплати́лись за э́то.",
+     "en": "The emigration's attitude to the Soviet Union was not uniform: some remained irreconcilable opponents, while others, like Marina Tsvetaeva, eventually returned, and often paid dearly for it."
+    },
+    {
+     "ru": "На ро́дине о пе́рвой волне́ до́лгое вре́мя говори́ли ли́бо пло́хо, ли́бо ника́к, и лишь в конце́ восьмидеся́тых её насле́дие на́чало возвраща́ться к ру́сскому чита́телю.",
+     "en": "At home the first wave was for a long time spoken of either badly or not at all, and only in the late eighties did its legacy begin to return to Russian readers."
+    }
+   ]
+  },
+  {
+   "id": "r106",
+   "title": "Блокадный дневник",
+   "level": "C1",
+   "kind": "article",
+   "source": "Original (written for this app)",
+   "license": "Original text and translation written for this app",
+   "words": 189,
+   "coverage": {
+    "vocab_at_level": 91.0,
+    "with_everyday": 91.0,
+    "at_next_level": 91.0
+   },
+   "lines": [
+    {
+     "ru": "Блока́да Ленингра́да продолжа́лась почти́ девятьсо́т дней: с сентября́ 1941 го́да до января́ 1944 го́да.",
+     "en": "The siege of Leningrad lasted almost nine hundred days, from September 1941 to January 1944."
+    },
+    {
+     "ru": "Пе́рвая блока́дная зима́ оказа́лась са́мой стра́шной.",
+     "en": "The first winter of the siege proved the most terrible."
+    },
+    {
+     "ru": "Моро́зы опуска́лись ни́же тридцати́ гра́дусов, отопле́ние и водопрово́д не рабо́тали, электри́чества почти́ не бы́ло.",
+     "en": "Frosts fell below minus thirty, heating and running water did not work, and there was almost no electricity."
+    },
+    {
+     "ru": "В са́мое тяжёлое вре́мя дневна́я но́рма хле́ба для слу́жащих, иждиве́нцев и дете́й составля́ла сто два́дцать пять гра́ммов, причём хлеб наполови́ну состоя́л из при́месей.",
+     "en": "At the worst point the daily bread ration for office workers, dependants and children was a hundred and twenty-five grams, and half of that bread was made of additives."
+    },
+    {
+     "ru": "Лю́ди умира́ли от го́лода пря́мо на у́лицах, и к весне́ счёт поги́бших шёл на со́тни ты́сяч.",
+     "en": "People died of hunger right in the streets, and by spring the dead were counted in hundreds of thousands."
+    },
+    {
+     "ru": "Среди́ многочи́сленных свиде́тельств той эпо́хи осо́бое ме́сто занима́ет дневни́к одиннадцатиле́тней шко́льницы Та́ни Са́вичевой.",
+     "en": "Among the many testimonies of that era, the diary of an eleven-year-old schoolgirl, Tanya Savicheva, holds a special place."
+    },
+    {
+     "ru": "Э́то всего́ не́сколько страни́чек в записно́й кни́жке, на кото́рых де́вочка ко́ротко отмеча́ла да́ты сме́рти свои́х родны́х.",
+     "en": "It is only a few pages in a notebook on which the girl briefly noted the dates on which her relatives died."
+    },
+    {
+     "ru": "За́писи преде́льно лакони́чны и от э́того осо́бенно страшны́: да́та, вре́мя, и́мя.",
+     "en": "The entries are extremely terse, and all the more terrible for it: a date, a time, a name."
+    },
+    {
+     "ru": "После́дние стро́ки дневника́ глася́т: «Са́вичевы у́мерли. У́мерли все. Оста́лась одна́ Та́ня».",
+     "en": "The last lines of the diary read: \"The Savichevs are dead. They all died. Only Tanya is left.\""
+    },
+    {
+     "ru": "Саму́ Та́ню эвакуи́ровали ле́том 1942 го́да, но спасти́ её не удало́сь: она́ умерла́ в 1944 году́ от после́дствий истоще́ния.",
+     "en": "Tanya herself was evacuated in the summer of 1942, but she could not be saved: she died in 1944 from the effects of starvation."
+    },
+    {
+     "ru": "Поздне́е вы́яснилось, что одна́ из её сестёр и брат на са́мом де́ле вы́жили, но де́вочка об э́том так и не узна́ла.",
+     "en": "It later emerged that one of her sisters and her brother had in fact survived, but the girl never learned of it."
+    },
+    {
+     "ru": "Дневни́к Та́ни Са́вичевой фигури́ровал на Ню́рнбергском проце́ссе как одно́ из свиде́тельств преступле́ний наци́зма.",
+     "en": "Tanya Savicheva's diary was cited at the Nuremberg trials as one piece of evidence of Nazi crimes."
+    },
+    {
+     "ru": "Сего́дня его́ ко́пия храни́тся в Музе́е исто́рии Санкт-Петербу́рга, а сам дневни́к стал одни́м из си́мволов блока́ды.",
+     "en": "Today a copy is kept in the Museum of the History of St Petersburg, and the diary itself has become one of the symbols of the siege."
+    }
+   ]
+  },
+  {
+   "id": "r107",
+   "title": "Ваучер",
+   "level": "C1",
+   "kind": "article",
+   "source": "Original (written for this app)",
+   "license": "Original text and translation written for this app",
+   "words": 194,
+   "coverage": {
+    "vocab_at_level": 88.4,
+    "with_everyday": 88.4,
+    "at_next_level": 88.4
+   },
+   "lines": [
+    {
+     "ru": "О́сенью 1992 го́да ка́ждый граждани́н Росси́и, включа́я младе́нцев, получи́л пра́во на приватизацио́нный чек, кото́рый в наро́де сра́зу ста́ли называ́ть ва́учером.",
+     "en": "In autumn 1992 every citizen of Russia, infants included, became entitled to a privatisation cheque, which people at once began calling a voucher."
+    },
+    {
+     "ru": "Номина́льная сто́имость ва́учера составля́ла де́сять ты́сяч рубле́й, и, по за́мыслу а́второв рефо́рмы, он представля́л собо́й до́лю ка́ждого в общенаро́дной со́бственности.",
+     "en": "The voucher's face value was ten thousand roubles, and, as the authors of the reform intended, it represented each person's share in property owned by the whole people."
+    },
+    {
+     "ru": "Ва́учер мо́жно бы́ло обменя́ть на а́кции приватизи́руемых предприя́тий, вложи́ть в специа́льный инвестицио́нный фонд и́ли про́сто прода́ть.",
+     "en": "The voucher could be exchanged for shares in enterprises being privatised, put into a special investment fund or simply sold."
+    },
+    {
+     "ru": "Анато́лий Чуба́йс, возглавля́вший програ́мму, обеща́л, что ва́учер со вре́менем бу́дет сто́ить как две «Во́лги».",
+     "en": "Anatoly Chubais, who ran the programme, promised that in time a voucher would be worth two Volga cars."
+    },
+    {
+     "ru": "Э́тот о́браз запо́мнился надо́лго, одна́ко действи́тельность оказа́лась гора́здо прозаи́чнее.",
+     "en": "That image stuck for a long time, but reality turned out to be far more prosaic."
+    },
+    {
+     "ru": "В усло́виях гиперинфля́ции, когда́ це́ны росли́ в разы́ за год, ма́ло кто понима́л, что де́лать с непоня́тной бума́жкой.",
+     "en": "Amid hyperinflation, when prices were multiplying within a year, few people understood what to do with this baffling piece of paper."
+    },
+    {
+     "ru": "Мно́гие прода́ли свои́ ва́учеры за бесце́нок — иногда́ буква́льно за буты́лку во́дки — и́ли вложи́ли их в фо́нды, кото́рые вско́ре бессле́дно исче́зли.",
+     "en": "Many sold their vouchers for next to nothing, sometimes literally for a bottle of vodka, or invested them in funds that soon vanished without trace."
+    },
+    {
+     "ru": "Тем вре́менем те, у кого́ бы́ли сре́дства и свя́зи, скупа́ли ва́учеры в огро́мных коли́чествах и получа́ли контро́ль над крупне́йшими предприя́тиями.",
+     "en": "Meanwhile those who had money and connections bought up vouchers in huge quantities and gained control of the largest enterprises."
+    },
+    {
+     "ru": "Сторо́нники рефо́рмы утвержда́ют, что у прави́тельства не бы́ло вре́мени на постепе́нные преобразова́ния: ну́жно бы́ло как мо́жно скоре́е созда́ть класс со́бственников и сде́лать возвра́т к пла́новой эконо́мике невозмо́жным.",
+     "en": "Supporters of the reform argue that the government had no time for gradual change: it had to create a class of owners as quickly as possible and make a return to the planned economy impossible."
+    },
+    {
+     "ru": "Кри́тики возража́ют, что и́менно тогда́ бы́ли зало́жены осно́вы олигархи́ческого капитали́зма и глубо́кого недове́рия к са́мому поня́тию ча́стной со́бственности.",
+     "en": "Critics reply that this is precisely when the foundations were laid for oligarchic capitalism and for a deep distrust of the very notion of private property."
+    },
+    {
+     "ru": "Так и́ли ина́че, сло́во «ва́учер» ста́ло для це́лого поколе́ния си́мволом обма́нутых ожида́ний девяно́стых.",
+     "en": "One way or another, the word \"voucher\" became, for a whole generation, a symbol of the dashed hopes of the nineties."
+    }
+   ]
+  },
+  {
+   "id": "r108",
+   "title": "Набоков между языками",
+   "level": "C1",
+   "kind": "article",
+   "source": "Original (written for this app)",
+   "license": "Original text and translation written for this app",
+   "words": 215,
+   "coverage": {
+    "vocab_at_level": 89.4,
+    "with_everyday": 91.3,
+    "at_next_level": 91.3
+   },
+   "lines": [
+    {
+     "ru": "Влади́мир Набо́ков — ре́дкий приме́р писа́теля, ста́вшего кла́ссиком сра́зу двух литерату́р, ру́сской и америка́нской.",
+     "en": "Vladimir Nabokov is a rare example of a writer who became a classic of two literatures at once, Russian and American."
+    },
+    {
+     "ru": "Он вы́рос в состоя́тельной петербу́ргской семье́, где говори́ли на трёх языка́х, и, по его́ со́бственным слова́м, научи́лся чита́ть по-англи́йски ра́ньше, чем по-ру́сски.",
+     "en": "He grew up in a wealthy St Petersburg family where three languages were spoken and, in his own words, learned to read English before Russian."
+    },
+    {
+     "ru": "По́сле револю́ции семья́ эмигри́ровала, и почти́ два́дцать лет Набо́ков писа́л по-ру́сски для кро́шечной аудито́рии ру́сского зарубе́жья.",
+     "en": "After the revolution the family emigrated, and for almost twenty years Nabokov wrote in Russian for the tiny readership of Russia Abroad."
+    },
+    {
+     "ru": "Перее́хав в 1940 году́ в Соединённые Шта́ты, он при́нял мучи́тельное реше́ние перейти́ на англи́йский.",
+     "en": "Having moved to the United States in 1940, he took the agonising decision to switch to English."
+    },
+    {
+     "ru": "Поздне́е он называ́л э́то расстава́ние с родны́м языко́м ли́чной траге́дией, кото́рая, впро́чем, никого́ не должна́ каса́ться.",
+     "en": "He later called this parting with his native tongue a personal tragedy, which, however, should be of concern to no one."
+    },
+    {
+     "ru": "Всеми́рную сла́ву ему́ принесла́ «Лоли́та», рома́н, напи́санный по-англи́йски и вы́звавший грандио́зный сканда́л.",
+     "en": "World fame came with Lolita, a novel written in English that caused a tremendous scandal."
+    },
+    {
+     "ru": "Любопы́тно, что поздне́е Набо́ков сам перевёл «Лоли́ту» на ру́сский, и э́тот перево́д мно́гие счита́ют самостоя́тельным литерату́рным явле́нием.",
+     "en": "Curiously, Nabokov later translated Lolita into Russian himself, and many regard this translation as a literary phenomenon in its own right."
+    },
+    {
+     "ru": "В послесло́вии к нему́ он се́товал, что его́ ру́сский язы́к, до́лгие го́ды лишённый живо́й среды́, «заржаве́л».",
+     "en": "In the afterword he lamented that his Russian, deprived of a living environment for many years, had \"rusted\"."
+    },
+    {
+     "ru": "Не ме́нее изве́стна его́ автобиогра́фия, кото́рая существу́ет в не́скольких ве́рсиях: англи́йской, ру́сской и сно́ва англи́йской, причём ка́ждая не про́сто перево́дит, а перепи́сывает предыду́щую.",
+     "en": "Equally famous is his autobiography, which exists in several versions, English, Russian and English again, each one not merely translating but rewriting the one before."
+    },
+    {
+     "ru": "Набо́ков был убеждён, что перево́д до́лжен быть буква́льным, пусть да́же в уще́рб изя́ществу, и в э́том ду́хе перевёл на англи́йский «Евге́ния Оне́гина», снабди́в его́ огро́мным коммента́рием.",
+     "en": "Nabokov was convinced that translation should be literal, even at the expense of elegance, and in that spirit he translated Eugene Onegin into English, providing it with an enormous commentary."
+    },
+    {
+     "ru": "Для изуча́ющих ру́сский язы́к Набо́ков интере́сен ещё и тем, что он постоя́нно размышля́л о том, как устро́ены о́ба языка́ и чего́ ка́ждому из них недостаёт.",
+     "en": "For learners of Russian, Nabokov is also interesting because he constantly reflected on how both languages work and what each of them lacks."
+    },
+    {
+     "ru": "Так, он сожале́л, что в англи́йском нет то́чного эквивале́нта сло́ву «по́шлость», и посвяти́л ему́ це́лое эссе́.",
+     "en": "For instance, he regretted that English has no exact equivalent of the word \"poshlost\" and devoted a whole essay to it."
+    }
+   ]
+  },
+  {
+   "id": "r109",
+   "title": "Почему «Мастер и Маргарита»?",
+   "level": "C1",
+   "kind": "article",
+   "source": "Original (written for this app)",
+   "license": "Original text and translation written for this app",
+   "words": 199,
+   "coverage": {
+    "vocab_at_level": 90.0,
+    "with_everyday": 90.0,
+    "at_next_level": 90.0
+   },
+   "lines": [
+    {
+     "ru": "Михаи́л Булга́ков рабо́тал над «Ма́стером и Маргари́той» бо́лее десяти́ лет и продолжа́л пра́вить рома́н буква́льно до после́дних дней жи́зни, уже́ почти́ осле́пнув.",
+     "en": "Mikhail Bulgakov worked on The Master and Margarita for more than ten years and went on revising the novel almost to his last days, when he was already nearly blind."
+    },
+    {
+     "ru": "Опубликова́ть его́ при жи́зни а́втора бы́ло немы́слимо: кни́га, в кото́рой дья́вол посеща́ет сове́тскую Москву́ и выставля́ет напока́з поро́ки её обита́телей, не име́ла никаки́х ша́нсов пройти́ цензу́ру.",
+     "en": "Publishing it in the author's lifetime was unthinkable: a book in which the devil visits Soviet Moscow and exposes the vices of its inhabitants had no chance of passing the censor."
+    },
+    {
+     "ru": "Рома́н уви́дел свет лишь в 1966–1967 года́х, бо́лее чем че́рез че́тверть ве́ка по́сле сме́рти Булга́кова, да и то в журна́льном вариа́нте со значи́тельными купю́рами.",
+     "en": "The novel came out only in 1966–1967, more than a quarter of a century after Bulgakov's death, and even then in a magazine version with substantial cuts."
+    },
+    {
+     "ru": "Тем не ме́нее успе́х был мгнове́нным, а вы́резанные фрагме́нты тут же на́чали ходи́ть в самизда́те, перепеча́танные на маши́нке.",
+     "en": "Nevertheless its success was instant, and the cut passages immediately began circulating in samizdat, retyped."
+    },
+    {
+     "ru": "В чём причи́на тако́й популя́рности?",
+     "en": "What explains such popularity?"
+    },
+    {
+     "ru": "Во-пе́рвых, рома́н невероя́тно смешо́н: похожде́ния Вола́нда и его́ сви́ты в Москве́ напи́саны с блестя́щим сатири́ческим да́ром.",
+     "en": "First, the novel is extraordinarily funny: the escapades of Woland and his retinue in Moscow are written with a brilliant satirical gift."
+    },
+    {
+     "ru": "Мно́гие фра́зы из него́ давно́ ста́ли крыла́тыми, и их цити́руют лю́ди, кото́рые рома́н, мо́жет быть, и не чита́ли.",
+     "en": "Many of its phrases have long since become catchphrases, quoted by people who may never even have read the novel."
+    },
+    {
+     "ru": "Во-вторы́х, ря́дом с сати́рой существу́ет соверше́нно друго́й пласт — повествова́ние о По́нтии Пила́те и бродя́чем фило́софе Иешу́а, напи́санное стро́гим, почти́ библе́йским языко́м.",
+     "en": "Second, alongside the satire there is an entirely different layer: the story of Pontius Pilate and the wandering philosopher Yeshua, written in austere, almost biblical language."
+    },
+    {
+     "ru": "И́менно соедине́ние э́тих миро́в — гроте́скной Москвы́ тридца́тых и дре́внего Ершала́има — придаёт рома́ну его́ осо́бую глубину́.",
+     "en": "It is the joining of these worlds, the grotesque Moscow of the thirties and ancient Yershalaim, that gives the novel its particular depth."
+    },
+    {
+     "ru": "Наконе́ц, э́то рома́н о тру́сости, кото́рую Булга́ков называ́ет одни́м из са́мых стра́шных поро́ков, и о худо́жнике, кото́рого затрави́ли за его́ тво́рчество.",
+     "en": "Finally, it is a novel about cowardice, which Bulgakov calls one of the most terrible vices, and about an artist hounded for his work."
+    },
+    {
+     "ru": "Неудиви́тельно, что сове́тский чита́тель узнава́л в судьбе́ Ма́стера судьбу́ самого́ а́втора — и мно́гих други́х.",
+     "en": "It is no surprise that Soviet readers recognised in the Master's fate the fate of the author himself, and of many others."
+    }
+   ]
+  },
+  {
+   "id": "r110",
+   "title": "Академгородок",
+   "level": "C1",
+   "kind": "article",
+   "source": "Original (written for this app)",
+   "license": "Original text and translation written for this app",
+   "words": 189,
+   "coverage": {
+    "vocab_at_level": 88.8,
+    "with_everyday": 88.8,
+    "at_next_level": 88.8
+   },
+   "lines": [
+    {
+     "ru": "В конце́ пятидеся́тых годо́в под Новосиби́рском, в сосно́вом лесу́ на берегу́ водохрани́лища, начало́сь строи́тельство необы́чного го́рода.",
+     "en": "At the end of the fifties, near Novosibirsk, in a pine forest on the shore of a reservoir, construction began on an unusual town."
+    },
+    {
+     "ru": "Иде́я принадлежа́ла матема́тику Михаи́лу Лавре́нтьеву, кото́рый убеди́л руково́дство страны́, что нау́ку ну́жно прибли́зить к приро́дным бога́тствам Сиби́ри.",
+     "en": "The idea belonged to the mathematician Mikhail Lavrentyev, who convinced the country's leadership that science should be brought closer to Siberia's natural resources."
+    },
+    {
+     "ru": "Так возни́к Академгородо́к — нау́чный центр, в кото́ром размести́лись деся́тки институ́тов и но́вый университе́т.",
+     "en": "So Akademgorodok came into being: a scientific centre housing dozens of institutes and a new university."
+    },
+    {
+     "ru": "Сюда́ е́хали в основно́м молоды́е учёные, привлечённые не то́лько рабо́той, но и возмо́жностью бы́стро получи́ть кварти́ру, что в те го́ды бы́ло весьма́ весо́мым аргуме́нтом.",
+     "en": "Mostly young scientists came here, attracted not only by the work but by the chance of getting a flat quickly, which in those years was a weighty argument."
+    },
+    {
+     "ru": "Удалённость от Москвы́ создава́ла атмосфе́ру относи́тельной свобо́ды, немы́слимой в столи́це.",
+     "en": "Distance from Moscow created an atmosphere of relative freedom that was unthinkable in the capital."
+    },
+    {
+     "ru": "В клу́бе «Под интегра́лом» проходи́ли о́стрые диску́ссии, а в 1968 году́ здесь состоя́лся фестива́ль ба́рдовской пе́сни, на кото́ром вы́ступил Алекса́ндр Га́лич.",
+     "en": "The \"Under the Integral\" club held sharp debates, and in 1968 it hosted a festival of bard songs at which Alexander Galich performed."
+    },
+    {
+     "ru": "И́менно э́то выступле́ние ста́ло для Га́лича роковы́м: по́сле него́ начали́сь неприя́тности, кото́рые в ито́ге привели́ к его́ исключе́нию из Сою́за писа́телей и эмигра́ции.",
+     "en": "That very performance proved fateful for Galich: it marked the start of the troubles that eventually led to his expulsion from the Writers' Union and his emigration."
+    },
+    {
+     "ru": "Вско́ре и сам Академгородо́к почу́вствовал, что во́льница зако́нчилась: подписа́нтов пи́сем в защи́ту диссиде́нтов увольня́ли, а клу́бы закрыва́ли.",
+     "en": "Soon Akademgorodok itself felt that the free-for-all was over: those who signed letters in defence of dissidents were dismissed, and the clubs were closed."
+    },
+    {
+     "ru": "Тем не ме́нее нау́чная жизнь продолжа́лась, и здесь бы́ли сде́ланы ва́жные откры́тия в фи́зике, матема́тике, гене́тике и эконо́мике.",
+     "en": "Nevertheless scientific life went on, and important discoveries were made here in physics, mathematics, genetics and economics."
+    },
+    {
+     "ru": "В девяно́стые го́ды, когда́ финанси́рование нау́ки ре́зко сократи́лось, мно́гие учёные уе́хали за грани́цу и́ли ушли́ в би́знес.",
+     "en": "In the nineties, when funding for science fell sharply, many scientists left for abroad or went into business."
+    },
+    {
+     "ru": "Сего́дня Академгородо́к пыта́ется найти́ себе́ но́вое ме́сто, сочета́я тради́ции фундамента́льной нау́ки с технологи́ческими компа́ниями.",
+     "en": "Today Akademgorodok is trying to find a new role, combining the traditions of fundamental science with technology companies."
+    }
+   ]
+  },
+  {
+   "id": "r111",
+   "title": "Язык как улика",
+   "level": "C1",
+   "kind": "essay",
+   "source": "Original (written for this app)",
+   "license": "Original text and translation written for this app",
+   "words": 191,
+   "coverage": {
+    "vocab_at_level": 81.9,
+    "with_everyday": 81.9,
+    "at_next_level": 81.9
+   },
+   "lines": [
+    {
+     "ru": "Ка́ждая эпо́ха оставля́ет следы́ не то́лько в докуме́нтах, но и в само́м языке́.",
+     "en": "Every era leaves traces not only in documents but in language itself."
+    },
+    {
+     "ru": "Сове́тский пери́од подари́л ру́сскому языку́ мно́жество аббревиату́р, мно́гие из кото́рых звуча́ли для непосвящённого как заклина́ния: колхо́з, комсомо́л, ГУЛА́Г, ВДНХ.",
+     "en": "The Soviet period gave Russian a host of abbreviations, many of which sounded like spells to the uninitiated: kolkhoz, Komsomol, Gulag, VDNKh."
+    },
+    {
+     "ru": "Не ме́нее показа́тельны слова́, значе́ние кото́рых измени́лось до неузнава́емости.",
+     "en": "No less telling are words whose meaning changed beyond recognition."
+    },
+    {
+     "ru": "Глаго́л «доста́ть», наприме́р, стал означа́ть не про́сто «вы́нуть», а «добы́ть дефици́тный това́р», что красноречи́во свиде́тельствует о повседне́вной жи́зни эпо́хи.",
+     "en": "The verb \"dostat\", for example, came to mean not just \"take out\" but \"obtain goods in short supply\", which speaks volumes about everyday life of the time."
+    },
+    {
+     "ru": "Существова́л и осо́бый официа́льный язы́к — тяжелове́сный, безли́чный, перегру́женный цепо́чками существи́тельных в роди́тельном падеже́.",
+     "en": "There was also a special official language: ponderous, impersonal and overloaded with chains of nouns in the genitive case."
+    },
+    {
+     "ru": "Писа́тели и лингви́сты окрести́ли его́ «канцеляри́том», а его́ наибо́лее идеологизи́рованную разнови́дность нере́дко сра́внивали с о́руэлловским новоя́зом.",
+     "en": "Writers and linguists dubbed it \"kantselyarit\" (officialese), and its most ideological variety was often compared to Orwell's Newspeak."
+    },
+    {
+     "ru": "Характе́рно, что лю́ди, вы́нужденные по́льзоваться э́тим языко́м на собра́ниях, у себя́ на ку́хне говори́ли совсе́м ина́че.",
+     "en": "Characteristically, people obliged to use this language at meetings spoke quite differently in their own kitchens."
+    },
+    {
+     "ru": "Э́то двоемы́слие породи́ло мо́щную стихи́ю анекдо́та, в кото́ром официа́льные фо́рмулы обы́грывались с беспоща́дной иро́нией.",
+     "en": "This doublethink gave rise to a powerful current of jokes in which official formulas were played with merciless irony."
+    },
+    {
+     "ru": "В девяно́стые язы́к пережи́л очередно́е потрясе́ние: в него́ хлы́нули англици́змы, кримина́льный жарго́н и рекла́мные сло́ганы.",
+     "en": "In the nineties the language underwent another upheaval: anglicisms, criminal slang and advertising slogans poured into it."
+    },
+    {
+     "ru": "Пури́сты заговори́ли о «по́рче» ру́сского языка́, одна́ко лингви́сты в большинстве́ своём относи́лись к происходя́щему споко́йнее.",
+     "en": "Purists began talking of the \"corruption\" of Russian, but linguists for the most part took a calmer view."
+    },
+    {
+     "ru": "Язы́к, утвержда́ли они́, не по́ртится, а меня́ется вме́сте с о́бществом, и пройдёт вре́мя, пре́жде чем ста́нет я́сно, что из но́вого приживётся.",
+     "en": "Language, they argued, does not decay but changes along with society, and time will pass before it becomes clear which of the new things will take root."
+    },
+    {
+     "ru": "Для изуча́ющего ру́сский язы́к э́то означа́ет просту́ю вещь: за ка́ждым сло́вом сто́ит исто́рия, и иногда́, что́бы поня́ть фра́зу, ну́жно поня́ть эпо́ху.",
+     "en": "For a learner of Russian this means something simple: behind every word stands a history, and sometimes to understand a sentence one must understand an era."
+    }
+   ]
+  },
+  {
+   "id": "r112",
+   "title": "Спор о памятнике",
+   "level": "C1",
+   "kind": "essay",
+   "source": "Original (written for this app)",
+   "license": "Original text and translation written for this app",
+   "words": 202,
+   "coverage": {
+    "vocab_at_level": 94.4,
+    "with_everyday": 94.4,
+    "at_next_level": 94.4
+   },
+   "lines": [
+    {
+     "ru": "В а́вгусте 1991 го́да, сра́зу по́сле прова́ла пу́тча, толпа́ на Лубя́нской пло́щади доби́лась того́, что́бы с постаме́нта сня́ли па́мятник Фе́ликсу Дзержи́нскому, основа́телю ЧК.",
+     "en": "In August 1991, straight after the coup failed, a crowd on Lubyanka Square got the statue of Felix Dzerzhinsky, founder of the Cheka, lifted off its pedestal."
+    },
+    {
+     "ru": "Мно́гим тогда́ каза́лось, что вме́сте с бро́нзовой фигу́рой ухо́дит в про́шлое и це́лая эпо́ха.",
+     "en": "To many it seemed then that a whole era was passing into history along with the bronze figure."
+    },
+    {
+     "ru": "Одна́ко исто́рия па́мятника на э́том не зако́нчилась: спо́ры о том, не верну́ть ли его́ на ме́сто, вспы́хивали сно́ва и сно́ва на протяже́нии трёх десятиле́тий.",
+     "en": "But the statue's story did not end there: arguments over whether to put it back flared up again and again for three decades."
+    },
+    {
+     "ru": "Сторо́нники возвраще́ния ука́зывали на худо́жественную це́нность скульпту́ры и на то, что пло́щадь без неё вы́глядит незавершённой.",
+     "en": "Supporters of its return pointed to the sculpture's artistic value and to the fact that the square looked unfinished without it."
+    },
+    {
+     "ru": "Не́которые подчёркивали, что исто́рию нельзя́ перепи́сывать, сноси́ть и за́ново возводи́ть па́мятники в зави́симости от полити́ческой конъюнкту́ры.",
+     "en": "Some stressed that history should not be rewritten, with monuments torn down and put back up depending on the political climate."
+    },
+    {
+     "ru": "Проти́вники возража́ли, что речь идёт не о произведе́нии иску́сства, а о си́мволе, и что па́мятник организа́тору ма́ссового терро́ра в це́нтре столи́цы оскорбля́ет па́мять его́ жертв.",
+     "en": "Opponents replied that this was not a work of art but a symbol, and that a monument to the organiser of mass terror in the centre of the capital insulted the memory of its victims."
+    },
+    {
+     "ru": "Примеча́тельно, что неподалёку, в скве́ре у того́ же зда́ния, ещё в 1990 году́ был устано́влен Солове́цкий ка́мень — па́мятник же́ртвам полити́ческих репре́ссий.",
+     "en": "Notably, nearby, in the garden by the same building, the Solovetsky Stone, a memorial to the victims of political repression, had been placed back in 1990."
+    },
+    {
+     "ru": "Таки́м о́бразом, на одно́й пло́щади оказа́лись лицо́м к лицу́ две ве́рсии па́мяти о сове́тском про́шлом.",
+     "en": "Thus two versions of the memory of the Soviet past ended up face to face on a single square."
+    },
+    {
+     "ru": "Подо́бные спо́ры веду́тся не то́лько в Росси́и: во мно́гих стра́нах о́бщество реша́ет, как поступа́ть с па́мятниками, кото́рые для одни́х — часть исто́рии, а для други́х — напомина́ние о наси́лии.",
+     "en": "Arguments like this are not unique to Russia: in many countries society is deciding what to do with monuments that are part of history for some and a reminder of violence for others."
+    },
+    {
+     "ru": "Просто́го отве́та здесь, по-ви́димому, нет.",
+     "en": "There seems to be no simple answer here."
+    },
+    {
+     "ru": "Одна́ко сама́ острота́ таки́х диску́ссий пока́зывает, что про́шлое в Росси́и по-пре́жнему остаётся живо́й, а отню́дь не музе́йной те́мой.",
+     "en": "But the very sharpness of these debates shows that in Russia the past is still a living topic, and by no means a museum piece."
+    }
+   ]
   }
  ]
 }

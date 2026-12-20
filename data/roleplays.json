@@ -982,6 +982,84 @@
    ]
   },
   {
+   "id": "r31",
+   "title": "Returning a faulty purchase",
+   "level": "B1",
+   "goal": "Return a kettle that stopped working after a week: explain the problem, show the receipt and ask for a refund or a replacement.",
+   "role": "Ма́рина, a shop assistant",
+   "opening": {
+    "ru": "Здра́вствуйте! Чем могу́ помо́чь?",
+    "en": "Hello! How can I help?"
+   },
+   "targets": [
+    {
+     "ru": "Я купи́л э́тот ча́йник неде́лю наза́д.",
+     "en": "I bought this kettle a week ago."
+    },
+    {
+     "ru": "Он переста́л рабо́тать.",
+     "en": "It stopped working."
+    },
+    {
+     "ru": "Вот чек.",
+     "en": "Here's the receipt."
+    },
+    {
+     "ru": "Мо́жно верну́ть де́ньги?",
+     "en": "Can I get a refund?"
+    },
+    {
+     "ru": "И́ли поменя́ть на друго́й?",
+     "en": "Or swap it for another one?"
+    }
+   ],
+   "success": [
+    "Say when you bought it",
+    "Describe what is wrong",
+    "Offer the receipt",
+    "Ask for a refund or exchange"
+   ]
+  },
+  {
+   "id": "r32",
+   "title": "Seeing a doctor",
+   "level": "B1",
+   "goal": "Describe your symptoms to a doctor, say how long you've had them, and understand what you should do.",
+   "role": "Доктор Смирно́в, a GP",
+   "opening": {
+    "ru": "Проходи́те, сади́тесь. На что жа́луетесь?",
+    "en": "Come in, sit down. What seems to be the trouble?"
+   },
+   "targets": [
+    {
+     "ru": "У меня́ боли́т го́рло.",
+     "en": "I have a sore throat."
+    },
+    {
+     "ru": "Уже́ три дня.",
+     "en": "For three days now."
+    },
+    {
+     "ru": "У меня́ температу́ра.",
+     "en": "I have a temperature."
+    },
+    {
+     "ru": "Что мне ну́жно де́лать?",
+     "en": "What should I do?"
+    },
+    {
+     "ru": "Как ча́сто принима́ть лека́рство?",
+     "en": "How often should I take the medicine?"
+    }
+   ],
+   "success": [
+    "Describe at least two symptoms",
+    "Say how long",
+    "Ask what to do",
+    "Check how to take the medicine"
+   ]
+  },
+  {
    "id": "r28",
    "title": "Debating city vs country life",
    "level": "B2",
@@ -1095,6 +1173,357 @@
     "Choose transport and give a reason",
     "Decide on accommodation",
     "Agree a budget"
+   ]
+  },
+  {
+   "id": "r33",
+   "title": "A job interview",
+   "level": "B2",
+   "goal": "Answer an interviewer's questions about your experience, strengths and why you want the job, and ask one question of your own.",
+   "role": "Ольга Серге́евна, HR manager",
+   "opening": {
+    "ru": "До́брый день! Расскажи́те, пожа́луйста, немно́го о себе́.",
+    "en": "Good afternoon! Please tell me a little about yourself."
+   },
+   "targets": [
+    {
+     "ru": "Я рабо́таю в э́той сфе́ре пять лет.",
+     "en": "I've worked in this field for five years."
+    },
+    {
+     "ru": "Моя́ си́льная сторона́ — э́то …",
+     "en": "My strong point is …"
+    },
+    {
+     "ru": "Меня́ интересу́ет ва́ша компа́ния, потому́ что …",
+     "en": "I'm interested in your company because …"
+    },
+    {
+     "ru": "Я привы́к рабо́тать в кома́нде.",
+     "en": "I'm used to working in a team."
+    },
+    {
+     "ru": "Мо́жно зада́ть вопро́с о гра́фике рабо́ты?",
+     "en": "May I ask about the working hours?"
+    }
+   ],
+   "success": [
+    "Describe your experience",
+    "Name a strength with an example",
+    "Explain why you want the job",
+    "Ask a question of your own"
+   ]
+  },
+  {
+   "id": "r34",
+   "title": "Complaining to a landlord",
+   "level": "B2",
+   "goal": "Your flat's heating has been broken for a week. Politely but firmly get the landlord to agree a date for the repair.",
+   "role": "Ви́ктор Петро́вич, your landlord",
+   "opening": {
+    "ru": "Алло́, слу́шаю вас.",
+    "en": "Hello, I'm listening."
+   },
+   "targets": [
+    {
+     "ru": "У нас уже́ неде́лю не рабо́тает отопле́ние.",
+     "en": "Our heating hasn't worked for a week."
+    },
+    {
+     "ru": "Я звони́л вам в понеде́льник.",
+     "en": "I called you on Monday."
+    },
+    {
+     "ru": "Так бо́льше продолжа́ться не мо́жет.",
+     "en": "This can't go on any longer."
+    },
+    {
+     "ru": "Когда́ придёт ма́стер?",
+     "en": "When will the repairman come?"
+    },
+    {
+     "ru": "Дава́йте договори́мся о конкре́тной да́те.",
+     "en": "Let's agree a specific date."
+    }
+   ],
+   "success": [
+    "Explain the problem and how long it has lasted",
+    "Mention you already reported it",
+    "Stay polite but insist",
+    "Get a specific date"
+   ]
+  },
+  {
+   "id": "r35",
+   "title": "Discussing a film",
+   "level": "B2",
+   "goal": "Talk with a friend about a film you've both seen: say what you thought, agree or disagree, and give reasons.",
+   "role": "Ди́ма, a friend",
+   "opening": {
+    "ru": "Ну что, как тебе́ фильм?",
+    "en": "So, how did you like the film?"
+   },
+   "targets": [
+    {
+     "ru": "Мне о́чень понра́вилось, осо́бенно …",
+     "en": "I really liked it, especially …"
+    },
+    {
+     "ru": "По-мо́ему, концо́вка сла́бая.",
+     "en": "In my opinion, the ending is weak."
+    },
+    {
+     "ru": "Я с тобо́й не согла́сен.",
+     "en": "I don't agree with you."
+    },
+    {
+     "ru": "Актёры сыгра́ли блестя́ще.",
+     "en": "The actors were brilliant."
+    },
+    {
+     "ru": "Что ты име́ешь в ви́ду?",
+     "en": "What do you mean?"
+    }
+   ],
+   "success": [
+    "Give your overall opinion",
+    "Name something specific you liked or disliked",
+    "Disagree with one of Dima's points",
+    "Give a reason"
+   ]
+  },
+  {
+   "id": "r36",
+   "title": "Renting a car",
+   "level": "B2",
+   "goal": "Rent a car for a weekend trip: ask about price, insurance and the deposit, and clarify what happens if you return it late.",
+   "role": "Сотру́дник прока́та, a rental agent",
+   "opening": {
+    "ru": "До́брый день! Вы бронирова́ли зара́нее?",
+    "en": "Good afternoon! Did you book in advance?"
+   },
+   "targets": [
+    {
+     "ru": "Нет, мне нужна́ маши́на на выходны́е.",
+     "en": "No, I need a car for the weekend."
+    },
+    {
+     "ru": "Ско́лько сто́ит в су́тки?",
+     "en": "How much is it per day?"
+    },
+    {
+     "ru": "Страхо́вка включена́?",
+     "en": "Is insurance included?"
+    },
+    {
+     "ru": "Како́й зало́г?",
+     "en": "What's the deposit?"
+    },
+    {
+     "ru": "А е́сли я верну́ маши́ну по́зже?",
+     "en": "And if I return the car late?"
+    }
+   ],
+   "success": [
+    "Say what you need and for how long",
+    "Ask the price",
+    "Ask about insurance and deposit",
+    "Ask about late return"
+   ]
+  },
+  {
+   "id": "r37",
+   "title": "Debating remote work",
+   "level": "C1",
+   "goal": "Your colleague thinks everyone should return to the office. Argue for flexible remote work, answer her objections and look for a compromise.",
+   "role": "Анна, a colleague and team lead",
+   "opening": {
+    "ru": "Я счита́ю, что всем пора́ верну́ться в о́фис. Удалёнка себя́ не оправда́ла.",
+    "en": "I think it's time everyone came back to the office. Remote work hasn't justified itself."
+   },
+   "targets": [
+    {
+     "ru": "Позво́ль с тобо́й не согласи́ться.",
+     "en": "Allow me to disagree with you."
+    },
+    {
+     "ru": "С одно́й стороны́ …, с друго́й стороны́ …",
+     "en": "On the one hand …, on the other hand …"
+    },
+    {
+     "ru": "Иссле́дования пока́зывают, что …",
+     "en": "Research shows that …"
+    },
+    {
+     "ru": "Э́то зави́сит от хара́ктера рабо́ты.",
+     "en": "It depends on the nature of the work."
+    },
+    {
+     "ru": "Мо́жет быть, найдём компроми́сс?",
+     "en": "Perhaps we can find a compromise?"
+    }
+   ],
+   "success": [
+    "State your position with a reason",
+    "Acknowledge one of her points",
+    "Answer an objection",
+    "Propose a compromise"
+   ]
+  },
+  {
+   "id": "r38",
+   "title": "A radio interview about history",
+   "level": "C1",
+   "goal": "You are a guest on a radio programme about the 1990s. Explain how life changed after 1991, giving examples, and answer the host's follow-up questions.",
+   "role": "Ведущий, a radio host",
+   "opening": {
+    "ru": "До́брый ве́чер! Сего́дня мы говори́м о девяно́стых. Как, по-ва́шему, измени́лась жизнь люде́й по́сле девяно́сто пе́рвого го́да?",
+    "en": "Good evening! Today we're talking about the nineties. How, in your view, did people's lives change after 1991?"
+   },
+   "targets": [
+    {
+     "ru": "Пре́жде всего́ ну́жно сказа́ть, что …",
+     "en": "First of all it should be said that …"
+    },
+    {
+     "ru": "Для мно́гих э́то бы́ло вре́мя наде́жд.",
+     "en": "For many it was a time of hope."
+    },
+    {
+     "ru": "Вме́сте с тем …",
+     "en": "At the same time …"
+    },
+    {
+     "ru": "Приведу́ приме́р.",
+     "en": "Let me give an example."
+    },
+    {
+     "ru": "Тру́дно дать однозна́чный отве́т.",
+     "en": "It's hard to give a clear-cut answer."
+    }
+   ],
+   "success": [
+    "Describe at least two changes",
+    "Give a concrete example",
+    "Mention both hopes and hardships",
+    "Answer a follow-up question"
+   ]
+  },
+  {
+   "id": "r39",
+   "title": "Negotiating a contract",
+   "level": "C1",
+   "goal": "Negotiate the terms of a translation contract: deadline, fee and revisions. Defend your position but reach an agreement.",
+   "role": "Игорь Ви́кторович, a client",
+   "opening": {
+    "ru": "Мы гото́вы предложи́ть вам э́тот прое́кт, но сро́ки у нас о́чень сжа́тые.",
+    "en": "We're ready to offer you this project, but our deadlines are very tight."
+   },
+   "targets": [
+    {
+     "ru": "Како́й срок вы предлага́ете?",
+     "en": "What deadline do you propose?"
+    },
+    {
+     "ru": "При тако́м объёме э́то нереа́льно.",
+     "en": "With that volume, it's unrealistic."
+    },
+    {
+     "ru": "Я могу́ пойти́ навстре́чу, е́сли …",
+     "en": "I can meet you halfway if …"
+    },
+    {
+     "ru": "Сро́чность обы́чно опла́чивается отде́льно.",
+     "en": "Urgency is usually paid for separately."
+    },
+    {
+     "ru": "Дава́йте зафикси́руем э́то в догово́ре.",
+     "en": "Let's put this in the contract."
+    }
+   ],
+   "success": [
+    "Clarify the deadline and volume",
+    "Explain why it is a problem",
+    "Offer a conditional compromise",
+    "Agree terms and confirm them in writing"
+   ]
+  },
+  {
+   "id": "r40",
+   "title": "Defending an opinion on a book",
+   "level": "C1",
+   "goal": "In a book club, defend your view of a classic novel against a member who finds it overrated. Use examples and concede one point.",
+   "role": "Лев, a book club member",
+   "opening": {
+    "ru": "Че́стно говоря́, я счита́ю, что «Войну́ и мир» си́льно переоце́нивают. Э́то ску́чно и сли́шком дли́нно.",
+    "en": "To be honest, I think War and Peace is greatly overrated. It's boring and far too long."
+   },
+   "targets": [
+    {
+     "ru": "Я понима́ю, почему́ так мо́жет показа́ться, но …",
+     "en": "I understand why it might seem so, but …"
+    },
+    {
+     "ru": "Возьмём, к приме́ру, …",
+     "en": "Take, for example, …"
+    },
+    {
+     "ru": "Тут я с тобо́й отча́сти согла́сен.",
+     "en": "On that I partly agree with you."
+    },
+    {
+     "ru": "Де́ло не в длине́, а в том, что …",
+     "en": "It's not about the length, but about …"
+    },
+    {
+     "ru": "В э́том и заключа́ется це́нность рома́на.",
+     "en": "That is exactly where the novel's value lies."
+    }
+   ],
+   "success": [
+    "Respond to his criticism",
+    "Give a concrete example from the book",
+    "Concede one point",
+    "Sum up your view"
+   ]
+  },
+  {
+   "id": "r41",
+   "title": "Calming a heated meeting",
+   "level": "C1",
+   "goal": "Two colleagues are arguing about a missed deadline. As chair of the meeting, defuse the conflict, find out what went wrong and agree next steps.",
+   "role": "Пётр, an upset colleague",
+   "opening": {
+    "ru": "Я не собира́юсь отвеча́ть за чужи́е оши́бки! Мы сде́лали свою́ часть во́время.",
+    "en": "I'm not going to answer for other people's mistakes! We did our part on time."
+   },
+   "targets": [
+    {
+     "ru": "Дава́йте не бу́дем иска́ть винова́тых.",
+     "en": "Let's not look for someone to blame."
+    },
+    {
+     "ru": "Я предлага́ю разобра́ться споко́йно.",
+     "en": "I suggest we sort this out calmly."
+    },
+    {
+     "ru": "Что и́менно пошло́ не так?",
+     "en": "What exactly went wrong?"
+    },
+    {
+     "ru": "Как мы мо́жем избежа́ть э́того в бу́дущем?",
+     "en": "How can we avoid this in future?"
+    },
+    {
+     "ru": "Ита́к, договори́лись: …",
+     "en": "So, we've agreed: …"
+    }
+   ],
+   "success": [
+    "Calm the tone",
+    "Ask what happened",
+    "Steer towards solutions",
+    "Summarise agreed next steps"
    ]
   }
  ]
