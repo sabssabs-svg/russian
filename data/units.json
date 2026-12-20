@@ -528,6 +528,104 @@
       "Э́то окно́, и э́то стол."
      ],
      "ru": "Э́то окно́, а э́то стол."
+    },
+    {
+     "type": "fill",
+     "ru": "Э́то не кни́га, ___ тетра́дь.",
+     "hint": "but (contrast)",
+     "answer": [
+      "а"
+     ],
+     "en": "This isn't a book, it's an exercise book."
+    },
+    {
+     "type": "choose",
+     "ru": "день — gender?",
+     "options": [
+      "masculine",
+      "feminine",
+      "neuter"
+     ],
+     "answer": "masculine",
+     "en": "day"
+    },
+    {
+     "type": "choose",
+     "ru": "ночь — gender?",
+     "options": [
+      "masculine",
+      "feminine",
+      "neuter"
+     ],
+     "answer": "feminine",
+     "en": "night"
+    },
+    {
+     "type": "choose",
+     "ru": "и́мя — gender?",
+     "options": [
+      "masculine",
+      "feminine",
+      "neuter"
+     ],
+     "answer": "neuter",
+     "en": "name"
+    },
+    {
+     "type": "choose",
+     "ru": "па́па — gender?",
+     "options": [
+      "masculine",
+      "feminine",
+      "neuter"
+     ],
+     "answer": "masculine",
+     "en": "dad"
+    },
+    {
+     "type": "choose",
+     "ru": "___ э́то? — Э́то мой брат.",
+     "options": [
+      "Кто",
+      "Что"
+     ],
+     "answer": "Кто",
+     "en": "Who is this? — It's my brother."
+    },
+    {
+     "type": "choose",
+     "ru": "Э́то шко́ла? — ___, э́то шко́ла.",
+     "options": [
+      "Да",
+      "Нет"
+     ],
+     "answer": "Да",
+     "en": "Is this a school? — Yes, it is."
+    },
+    {
+     "type": "translate",
+     "ru": "Э́то не стол, а стул.",
+     "answer": [
+      "Э́то не стол, а стул."
+     ],
+     "en": "This isn't a table, it's a chair."
+    },
+    {
+     "type": "translate",
+     "ru": "Что э́то? — Э́то слова́рь.",
+     "answer": [
+      "Что э́то? — Э́то слова́рь."
+     ],
+     "en": "What is this? — It's a dictionary."
+    },
+    {
+     "type": "translate",
+     "ru": "Э́то ма́ма, а э́то па́па.",
+     "answer": [
+      "Э́то ма́ма, а э́то па́па.",
+      "Э́то ма́ма, и э́то па́па."
+     ],
+     "en": "This is mum and this is dad."
     }
    ]
   },
@@ -815,6 +913,103 @@
       "Чья э́то ру́чка? — Моя́."
      ],
      "ru": "Чья э́то ру́чка? — Моя́."
+    },
+    {
+     "type": "fill",
+     "ru": "Э́то ___ сестра́.",
+     "hint": "твой",
+     "answer": [
+      "твоя́"
+     ],
+     "en": "This is your sister."
+    },
+    {
+     "type": "fill",
+     "ru": "Э́то ___ окно́.",
+     "hint": "наш",
+     "answer": [
+      "на́ше"
+     ],
+     "en": "This is our window."
+    },
+    {
+     "type": "fill",
+     "ru": "Где ___ де́ти?",
+     "hint": "ваш",
+     "answer": [
+      "ва́ши"
+     ],
+     "en": "Where are your children?"
+    },
+    {
+     "type": "fill",
+     "ru": "Где ма́ма? — Вот ___.",
+     "hint": "she",
+     "answer": [
+      "она́"
+     ],
+     "en": "Where's mum? — Here she is."
+    },
+    {
+     "type": "choose",
+     "ru": "___ э́то письмо́?",
+     "options": [
+      "Чей",
+      "Чья",
+      "Чьё"
+     ],
+     "answer": "Чьё",
+     "en": "Whose letter is this?"
+    },
+    {
+     "type": "choose",
+     "ru": "___ э́то кни́ги?",
+     "options": [
+      "Чей",
+      "Чья",
+      "Чьи"
+     ],
+     "answer": "Чьи",
+     "en": "Whose books are these?"
+    },
+    {
+     "type": "choose",
+     "ru": "Э́то Мари́я и Ива́н. Э́то ___ дом.",
+     "options": [
+      "его́",
+      "её",
+      "их"
+     ],
+     "answer": "их",
+     "en": "This is Maria and Ivan. This is their house."
+    },
+    {
+     "type": "choose",
+     "ru": "Э́то мой брат, а э́то ___ жена́.",
+     "options": [
+      "его́",
+      "её",
+      "их"
+     ],
+     "answer": "его́",
+     "en": "This is my brother, and this is his wife."
+    },
+    {
+     "type": "translate",
+     "ru": "Э́то на́ша кварти́ра.",
+     "answer": [
+      "Э́то на́ша кварти́ра."
+     ],
+     "en": "This is our flat."
+    },
+    {
+     "type": "translate",
+     "ru": "Чей э́то телефо́н? — Мой.",
+     "answer": [
+      "Чей э́то телефо́н? — Мой.",
+      "Чей э́то телефо́н? — Э́то мой."
+     ],
+     "en": "Whose phone is this? — It's mine."
     }
    ]
   },
@@ -1096,6 +1291,100 @@
       "Э́то на́ши друзья́."
      ],
      "ru": "Э́то на́ши друзья́."
+    },
+    {
+     "type": "fill",
+     "ru": "стол → ___",
+     "hint": "plural",
+     "answer": [
+      "столы́"
+     ],
+     "en": "tables"
+    },
+    {
+     "type": "fill",
+     "ru": "маши́на → ___",
+     "hint": "plural",
+     "answer": [
+      "маши́ны"
+     ],
+     "en": "cars"
+    },
+    {
+     "type": "fill",
+     "ru": "окно́ → ___",
+     "hint": "plural",
+     "answer": [
+      "о́кна"
+     ],
+     "en": "windows"
+    },
+    {
+     "type": "fill",
+     "ru": "мо́ре → ___",
+     "hint": "plural",
+     "answer": [
+      "моря́"
+     ],
+     "en": "seas"
+    },
+    {
+     "type": "fill",
+     "ru": "ночь → ___",
+     "hint": "plural",
+     "answer": [
+      "но́чи"
+     ],
+     "en": "nights"
+    },
+    {
+     "type": "choose",
+     "ru": "челове́к → ?",
+     "options": [
+      "челове́ки",
+      "лю́ди",
+      "люде́й"
+     ],
+     "answer": "лю́ди",
+     "en": "people"
+    },
+    {
+     "type": "choose",
+     "ru": "дом → ?",
+     "options": [
+      "до́мы",
+      "до́ма",
+      "до́ми"
+     ],
+     "answer": "до́ма",
+     "en": "houses"
+    },
+    {
+     "type": "choose",
+     "ru": "брат → ?",
+     "options": [
+      "бра́ты",
+      "бра́тья",
+      "бра́ти"
+     ],
+     "answer": "бра́тья",
+     "en": "brothers"
+    },
+    {
+     "type": "translate",
+     "ru": "Где ва́ши де́ти?",
+     "answer": [
+      "Где ва́ши де́ти?"
+     ],
+     "en": "Where are your children? (вы)"
+    },
+    {
+     "type": "translate",
+     "ru": "Э́то но́вые до́ма.",
+     "answer": [
+      "Э́то но́вые до́ма."
+     ],
+     "en": "These are new houses."
     }
    ]
   },
@@ -1347,6 +1636,100 @@
       "Я ча́сто чита́ю."
      ],
      "ru": "Я ча́сто чита́ю."
+    },
+    {
+     "type": "fill",
+     "ru": "Мы ___ по-ру́сски.",
+     "hint": "чита́ть",
+     "answer": [
+      "чита́ем"
+     ],
+     "en": "We read Russian."
+    },
+    {
+     "type": "fill",
+     "ru": "Ты ___ отве́т?",
+     "hint": "знать",
+     "answer": [
+      "зна́ешь"
+     ],
+     "en": "Do you know the answer?"
+    },
+    {
+     "type": "fill",
+     "ru": "Она́ ___ ра́дио.",
+     "hint": "слу́шать",
+     "answer": [
+      "слу́шает"
+     ],
+     "en": "She is listening to the radio."
+    },
+    {
+     "type": "fill",
+     "ru": "Вы ___ в о́фисе?",
+     "hint": "рабо́тать",
+     "answer": [
+      "рабо́таете"
+     ],
+     "en": "Do you work in an office?"
+    },
+    {
+     "type": "fill",
+     "ru": "Я ча́сто ___ ма́му.",
+     "hint": "вспомина́ть",
+     "answer": [
+      "вспомина́ю"
+     ],
+     "en": "I often think of my mum."
+    },
+    {
+     "type": "choose",
+     "ru": "Мы ___ вопро́с.",
+     "options": [
+      "понима́ю",
+      "понима́ем",
+      "понима́ют"
+     ],
+     "answer": "понима́ем",
+     "en": "We understand the question."
+    },
+    {
+     "type": "choose",
+     "ru": "Они́ ___ в футбо́л.",
+     "options": [
+      "игра́ет",
+      "игра́ем",
+      "игра́ют"
+     ],
+     "answer": "игра́ют",
+     "en": "They play football."
+    },
+    {
+     "type": "choose",
+     "ru": "Что ты ___?",
+     "options": [
+      "де́лаю",
+      "де́лаешь",
+      "де́лает"
+     ],
+     "answer": "де́лаешь",
+     "en": "What are you doing?"
+    },
+    {
+     "type": "translate",
+     "ru": "Ты зна́ешь?",
+     "answer": [
+      "Ты зна́ешь?"
+     ],
+     "en": "Do you know? (ты)"
+    },
+    {
+     "type": "translate",
+     "ru": "Она́ чита́ет кни́гу.",
+     "answer": [
+      "Она́ чита́ет кни́гу."
+     ],
+     "en": "She is reading a book."
     }
    ]
   },
@@ -1648,6 +2031,100 @@
       "Мы смо́трим телеви́зор."
      ],
      "ru": "Мы смо́трим телеви́зор."
+    },
+    {
+     "type": "fill",
+     "ru": "Я ___ фильм.",
+     "hint": "смотре́ть",
+     "answer": [
+      "смотрю́"
+     ],
+     "en": "I'm watching a film."
+    },
+    {
+     "type": "fill",
+     "ru": "Ты ___ по-англи́йски?",
+     "hint": "говори́ть",
+     "answer": [
+      "говори́шь"
+     ],
+     "en": "Do you speak English?"
+    },
+    {
+     "type": "fill",
+     "ru": "Мы ___ в Москве́.",
+     "hint": "жить",
+     "answer": [
+      "живём"
+     ],
+     "en": "We live in Moscow."
+    },
+    {
+     "type": "fill",
+     "ru": "Я ___ письмо́.",
+     "hint": "писать",
+     "answer": [
+      "пишу́"
+     ],
+     "en": "I'm writing a letter."
+    },
+    {
+     "type": "fill",
+     "ru": "Она́ ___ шокола́д.",
+     "hint": "люби́ть",
+     "answer": [
+      "лю́бит"
+     ],
+     "en": "She loves chocolate."
+    },
+    {
+     "type": "choose",
+     "ru": "Вы ___ по-ру́сски?",
+     "options": [
+      "говори́шь",
+      "говори́те",
+      "говоря́т"
+     ],
+     "answer": "говори́те",
+     "en": "Do you speak Russian?"
+    },
+    {
+     "type": "choose",
+     "ru": "Он ___ в Ло́ндоне.",
+     "options": [
+      "живу́",
+      "живёт",
+      "живу́т"
+     ],
+     "answer": "живёт",
+     "en": "He lives in London."
+    },
+    {
+     "type": "choose",
+     "ru": "Я ___ тебя́.",
+     "options": [
+      "лю́бит",
+      "люблю́",
+      "лю́бишь"
+     ],
+     "answer": "люблю́",
+     "en": "I love you."
+    },
+    {
+     "type": "translate",
+     "ru": "Где ты живёшь?",
+     "answer": [
+      "Где ты живёшь?"
+     ],
+     "en": "Where do you live? (ты)"
+    },
+    {
+     "type": "translate",
+     "ru": "Я говорю́ по-англи́йски.",
+     "answer": [
+      "Я говорю́ по-англи́йски."
+     ],
+     "en": "I speak English."
     }
    ]
   },
@@ -1919,6 +2396,91 @@
       "Како́й э́то дом? — Большо́й и бе́лый."
      ],
      "ru": "Како́й э́то дом? — Большо́й и бе́лый."
+    },
+    {
+     "type": "fill",
+     "ru": "Э́то ___ маши́на.",
+     "hint": "но́вый",
+     "answer": [
+      "но́вая"
+     ],
+     "en": "This is a new car."
+    },
+    {
+     "type": "fill",
+     "ru": "Э́то ___ лю́ди.",
+     "hint": "хоро́ший",
+     "answer": [
+      "хоро́шие"
+     ],
+     "en": "These are good people."
+    },
+    {
+     "type": "fill",
+     "ru": "У меня́ ___ телефо́н.",
+     "hint": "большо́й",
+     "answer": [
+      "большо́й"
+     ],
+     "en": "I have a big phone."
+    },
+    {
+     "type": "fill",
+     "ru": "Э́то ___ пла́тье.",
+     "hint": "краси́вый",
+     "answer": [
+      "краси́вое"
+     ],
+     "en": "This is a beautiful dress."
+    },
+    {
+     "type": "choose",
+     "ru": "___ э́то го́род?",
+     "options": [
+      "Како́й",
+      "Кака́я",
+      "Како́е"
+     ],
+     "answer": "Како́й",
+     "en": "What kind of city is it?"
+    },
+    {
+     "type": "choose",
+     "ru": "Э́то ___ су́мка.",
+     "options": [
+      "си́ний",
+      "си́няя",
+      "си́нее"
+     ],
+     "answer": "си́няя",
+     "en": "This is a blue bag."
+    },
+    {
+     "type": "choose",
+     "ru": "Она́ ___ поёт.",
+     "options": [
+      "краси́вая",
+      "краси́во",
+      "краси́вый"
+     ],
+     "answer": "краси́во",
+     "en": "She sings beautifully."
+    },
+    {
+     "type": "translate",
+     "ru": "Э́то интере́сный фильм.",
+     "answer": [
+      "Э́то интере́сный фильм."
+     ],
+     "en": "This is an interesting film."
+    },
+    {
+     "type": "translate",
+     "ru": "Моя́ кварти́ра ма́ленькая.",
+     "answer": [
+      "Моя́ кварти́ра ма́ленькая."
+     ],
+     "en": "My flat is small."
     }
    ]
   },
@@ -2196,6 +2758,100 @@
       "Мы чита́ем интере́сную кни́гу."
      ],
      "ru": "Мы чита́ем интере́сную кни́гу."
+    },
+    {
+     "type": "fill",
+     "ru": "Я пью ___.",
+     "hint": "вода",
+     "answer": [
+      "во́ду"
+     ],
+     "en": "I'm drinking water."
+    },
+    {
+     "type": "fill",
+     "ru": "Она́ лю́бит ___.",
+     "hint": "му́зыка",
+     "answer": [
+      "му́зыку"
+     ],
+     "en": "She loves music."
+    },
+    {
+     "type": "fill",
+     "ru": "Мы ждём ___.",
+     "hint": "авто́бус",
+     "answer": [
+      "авто́бус"
+     ],
+     "en": "We're waiting for the bus."
+    },
+    {
+     "type": "fill",
+     "ru": "Я зна́ю ___.",
+     "hint": "э́тот челове́к",
+     "answer": [
+      "э́того челове́ка"
+     ],
+     "en": "I know this man."
+    },
+    {
+     "type": "fill",
+     "ru": "Он чита́ет ___ газе́ту.",
+     "hint": "у́тренний",
+     "answer": [
+      "у́треннюю"
+     ],
+     "en": "He's reading the morning paper."
+    },
+    {
+     "type": "choose",
+     "ru": "Я ___ зна́ю.",
+     "options": [
+      "он",
+      "его́",
+      "ему́"
+     ],
+     "answer": "его́",
+     "en": "I know him."
+    },
+    {
+     "type": "choose",
+     "ru": "Ты ви́дишь ___?",
+     "options": [
+      "я",
+      "меня́",
+      "мне"
+     ],
+     "answer": "меня́",
+     "en": "Can you see me?"
+    },
+    {
+     "type": "choose",
+     "ru": "Мы лю́бим ___.",
+     "options": [
+      "они́",
+      "их",
+      "им"
+     ],
+     "answer": "их",
+     "en": "We love them."
+    },
+    {
+     "type": "translate",
+     "ru": "Я ви́жу дом.",
+     "answer": [
+      "Я ви́жу дом."
+     ],
+     "en": "I can see the house."
+    },
+    {
+     "type": "translate",
+     "ru": "Мы ждём ма́му.",
+     "answer": [
+      "Мы ждём ма́му."
+     ],
+     "en": "We're waiting for mum."
     }
    ]
   },
@@ -2504,6 +3160,100 @@
       "Мы говори́м о фи́льме."
      ],
      "ru": "Мы говори́м о фи́льме."
+    },
+    {
+     "type": "fill",
+     "ru": "Мы живём в ___.",
+     "hint": "Петербург",
+     "answer": [
+      "Петербу́рге"
+     ],
+     "en": "We live in St Petersburg."
+    },
+    {
+     "type": "fill",
+     "ru": "Она́ в ___.",
+     "hint": "магази́н",
+     "answer": [
+      "магази́не"
+     ],
+     "en": "She's at the shop."
+    },
+    {
+     "type": "fill",
+     "ru": "Кни́га в ___.",
+     "hint": "су́мка",
+     "answer": [
+      "су́мке"
+     ],
+     "en": "The book is in the bag."
+    },
+    {
+     "type": "fill",
+     "ru": "Мы говори́м о ___.",
+     "hint": "пого́да",
+     "answer": [
+      "пого́де"
+     ],
+     "en": "We're talking about the weather."
+    },
+    {
+     "type": "fill",
+     "ru": "Я был на ___.",
+     "hint": "по́чта",
+     "answer": [
+      "по́чте"
+     ],
+     "en": "I was at the post office."
+    },
+    {
+     "type": "choose",
+     "ru": "Он сейча́с в ___.",
+     "options": [
+      "лесу́",
+      "ле́се",
+      "лес"
+     ],
+     "answer": "лесу́",
+     "en": "He's in the forest now."
+    },
+    {
+     "type": "choose",
+     "ru": "Мы бы́ли на ___.",
+     "options": [
+      "мо́ре",
+      "мори́",
+      "моря́"
+     ],
+     "answer": "мо́ре",
+     "en": "We were at the seaside."
+    },
+    {
+     "type": "choose",
+     "ru": "О ___ ты ду́маешь?",
+     "options": [
+      "что",
+      "чём",
+      "чего́"
+     ],
+     "answer": "чём",
+     "en": "What are you thinking about?"
+    },
+    {
+     "type": "translate",
+     "ru": "Ма́ма на рабо́те.",
+     "answer": [
+      "Ма́ма на рабо́те."
+     ],
+     "en": "Mum is at work."
+    },
+    {
+     "type": "translate",
+     "ru": "Я живу́ в Австра́лии.",
+     "answer": [
+      "Я живу́ в Австра́лии."
+     ],
+     "en": "I live in Australia."
     }
    ]
   },
@@ -2758,6 +3508,101 @@
       "Вы бы́ли в кино́?"
      ],
      "ru": "Вы бы́ли в кино́?"
+    },
+    {
+     "type": "fill",
+     "ru": "Вчера́ мы ___ до́ма.",
+     "hint": "быть",
+     "answer": [
+      "бы́ли"
+     ],
+     "en": "Yesterday we were at home."
+    },
+    {
+     "type": "fill",
+     "ru": "Она́ ___ письмо́.",
+     "hint": "писать",
+     "answer": [
+      "писа́ла"
+     ],
+     "en": "She was writing a letter."
+    },
+    {
+     "type": "fill",
+     "ru": "Он ___ в Москве́.",
+     "hint": "жить",
+     "answer": [
+      "жил"
+     ],
+     "en": "He lived in Moscow."
+    },
+    {
+     "type": "fill",
+     "ru": "Где вы ___?",
+     "hint": "рабо́тать",
+     "answer": [
+      "рабо́тали"
+     ],
+     "en": "Where did you work?"
+    },
+    {
+     "type": "fill",
+     "ru": "Вчера́ ___ дождь.",
+     "hint": "идти́",
+     "answer": [
+      "шёл"
+     ],
+     "en": "It rained yesterday."
+    },
+    {
+     "type": "choose",
+     "ru": "Ма́ма ___ до́ма.",
+     "options": [
+      "был",
+      "была́",
+      "бы́ло"
+     ],
+     "answer": "была́",
+     "en": "Mum was at home."
+    },
+    {
+     "type": "choose",
+     "ru": "Вчера́ ___ интере́сный фильм.",
+     "options": [
+      "был",
+      "была́",
+      "бы́ло"
+     ],
+     "answer": "был",
+     "en": "There was an interesting film yesterday."
+    },
+    {
+     "type": "choose",
+     "ru": "Они́ ___ в кино́.",
+     "options": [
+      "ходи́л",
+      "ходи́ла",
+      "ходи́ли"
+     ],
+     "answer": "ходи́ли",
+     "en": "They went to the cinema."
+    },
+    {
+     "type": "translate",
+     "ru": "Я был до́ма.",
+     "answer": [
+      "Я был до́ма."
+     ],
+     "en": "I was at home. (man)"
+    },
+    {
+     "type": "translate",
+     "ru": "Что ты де́лал вчера́?",
+     "answer": [
+      "Что ты де́лал вчера́?",
+      "Что ты вчера́ де́лал?"
+     ],
+     "en": "What did you do yesterday? (ты, man)"
     }
    ]
   },
@@ -2989,6 +3834,100 @@
       "У меня́ нет вре́мени."
      ],
      "ru": "У меня́ нет вре́мени."
+    },
+    {
+     "type": "fill",
+     "ru": "У ___ есть вопро́с.",
+     "hint": "я",
+     "answer": [
+      "меня́"
+     ],
+     "en": "I have a question."
+    },
+    {
+     "type": "fill",
+     "ru": "У ___ нет де́нег.",
+     "hint": "он",
+     "answer": [
+      "него́"
+     ],
+     "en": "He doesn't have any money."
+    },
+    {
+     "type": "fill",
+     "ru": "У ___ есть вре́мя?",
+     "hint": "ты",
+     "answer": [
+      "тебя́"
+     ],
+     "en": "Do you have time?"
+    },
+    {
+     "type": "fill",
+     "ru": "У ___ есть да́ча.",
+     "hint": "мы",
+     "answer": [
+      "нас"
+     ],
+     "en": "We have a dacha."
+    },
+    {
+     "type": "fill",
+     "ru": "У меня́ нет ___.",
+     "hint": "брат",
+     "answer": [
+      "бра́та"
+     ],
+     "en": "I don't have a brother."
+    },
+    {
+     "type": "choose",
+     "ru": "У неё ___ сестра́.",
+     "options": [
+      "есть",
+      "нет",
+      "был"
+     ],
+     "answer": "есть",
+     "en": "She has a sister."
+    },
+    {
+     "type": "choose",
+     "ru": "У нас не ___ маши́ны.",
+     "options": [
+      "был",
+      "была́",
+      "бы́ло"
+     ],
+     "answer": "бы́ло",
+     "en": "We didn't have a car."
+    },
+    {
+     "type": "choose",
+     "ru": "У ___ есть де́ти?",
+     "options": [
+      "вы",
+      "вас",
+      "вам"
+     ],
+     "answer": "вас",
+     "en": "Do you have children?"
+    },
+    {
+     "type": "translate",
+     "ru": "У меня́ есть ко́шка.",
+     "answer": [
+      "У меня́ есть ко́шка."
+     ],
+     "en": "I have a cat."
+    },
+    {
+     "type": "translate",
+     "ru": "У тебя́ есть брат?",
+     "answer": [
+      "У тебя́ есть брат?"
+     ],
+     "en": "Do you have a brother? (ты)"
     }
    ]
   },
@@ -3271,6 +4210,101 @@
       "Он до́лжен рабо́тать."
      ],
      "ru": "Он до́лжен рабо́тать."
+    },
+    {
+     "type": "fill",
+     "ru": "Я ___ пить.",
+     "hint": "хоте́ть",
+     "answer": [
+      "хочу́"
+     ],
+     "en": "I'm thirsty."
+    },
+    {
+     "type": "fill",
+     "ru": "Она́ ___ говори́ть по-ру́сски.",
+     "hint": "уме́ть",
+     "answer": [
+      "уме́ет"
+     ],
+     "en": "She can speak Russian."
+    },
+    {
+     "type": "fill",
+     "ru": "Мы не ___ прийти́.",
+     "hint": "мочь",
+     "answer": [
+      "мо́жем"
+     ],
+     "en": "We can't come."
+    },
+    {
+     "type": "fill",
+     "ru": "Ты ___ рабо́тать за́втра?",
+     "hint": "до́лжен",
+     "answer": [
+      "до́лжен",
+      "должна́"
+     ],
+     "en": "Do you have to work tomorrow?"
+    },
+    {
+     "type": "fill",
+     "ru": "Они́ ___ отдыха́ть.",
+     "hint": "хоте́ть",
+     "answer": [
+      "хотя́т"
+     ],
+     "en": "They want to rest."
+    },
+    {
+     "type": "choose",
+     "ru": "Мне ___ купи́ть хлеб.",
+     "options": [
+      "на́до",
+      "хочу́",
+      "могу́"
+     ],
+     "answer": "на́до",
+     "en": "I need to buy bread."
+    },
+    {
+     "type": "choose",
+     "ru": "Здесь ___ фотографи́ровать?",
+     "options": [
+      "мо́жно",
+      "до́лжен",
+      "уме́ю"
+     ],
+     "answer": "мо́жно",
+     "en": "Can I take photos here?"
+    },
+    {
+     "type": "choose",
+     "ru": "Ты ___ мне помо́чь?",
+     "options": [
+      "мо́жет",
+      "мо́жешь",
+      "мо́жете"
+     ],
+     "answer": "мо́жешь",
+     "en": "Can you help me?"
+    },
+    {
+     "type": "translate",
+     "ru": "Я хочу́ спать.",
+     "answer": [
+      "Я хочу́ спать."
+     ],
+     "en": "I want to sleep."
+    },
+    {
+     "type": "translate",
+     "ru": "Здесь нельзя́ кури́ть.",
+     "answer": [
+      "Здесь нельзя́ кури́ть."
+     ],
+     "en": "You can't smoke here."
     }
    ]
   },
@@ -3563,6 +4597,99 @@
       "За́втра я е́ду в Москву́."
      ],
      "ru": "За́втра я е́ду в Москву́."
+    },
+    {
+     "type": "fill",
+     "ru": "Сейча́с мы ___ в парк.",
+     "hint": "идти́",
+     "answer": [
+      "идём"
+     ],
+     "en": "We're walking to the park now."
+    },
+    {
+     "type": "fill",
+     "ru": "Куда́ вы ___?",
+     "hint": "е́хать",
+     "answer": [
+      "е́дете"
+     ],
+     "en": "Where are you going? (by transport)"
+    },
+    {
+     "type": "fill",
+     "ru": "Я ча́сто ___ в кино́.",
+     "hint": "ходи́ть",
+     "answer": [
+      "хожу́"
+     ],
+     "en": "I often go to the cinema."
+    },
+    {
+     "type": "fill",
+     "ru": "Ле́том они́ ___ на да́чу.",
+     "hint": "е́здить",
+     "answer": [
+      "е́здят"
+     ],
+     "en": "In summer they go to the dacha."
+    },
+    {
+     "type": "fill",
+     "ru": "Она́ ___ в шко́лу пешко́м.",
+     "hint": "ходи́ть",
+     "answer": [
+      "хо́дит"
+     ],
+     "en": "She walks to school."
+    },
+    {
+     "type": "choose",
+     "ru": "Мы е́дем в ___.",
+     "options": [
+      "Москве́",
+      "Москву́",
+      "Москва́"
+     ],
+     "answer": "Москву́",
+     "en": "We're going to Moscow."
+    },
+    {
+     "type": "choose",
+     "ru": "___ он рабо́тает?",
+     "options": [
+      "Где",
+      "Куда́"
+     ],
+     "answer": "Где",
+     "en": "Where does he work?"
+    },
+    {
+     "type": "choose",
+     "ru": "Я иду́ ___.",
+     "options": [
+      "до́ма",
+      "домо́й"
+     ],
+     "answer": "домо́й",
+     "en": "I'm going home."
+    },
+    {
+     "type": "translate",
+     "ru": "Куда́ вы е́дете?",
+     "answer": [
+      "Куда́ вы е́дете?"
+     ],
+     "en": "Where are you going? (вы, by transport)"
+    },
+    {
+     "type": "translate",
+     "ru": "Я хожу́ в спортза́л.",
+     "answer": [
+      "Я хожу́ в спортза́л.",
+      "Я хожу́ в зал."
+     ],
+     "en": "I go to the gym."
     }
    ]
   },
