@@ -4978,6 +4978,99 @@
       "Он купи́л хлеб."
      ],
      "ru": "Он купи́л хлеб."
+    },
+    {
+     "type": "fill",
+     "ru": "писа́ть → ___",
+     "hint": "perfective",
+     "answer": [
+      "написа́ть"
+     ],
+     "en": "to write (complete)"
+    },
+    {
+     "type": "fill",
+     "ru": "смотре́ть → ___",
+     "hint": "perfective",
+     "answer": [
+      "посмотре́ть"
+     ],
+     "en": "to watch (complete)"
+    },
+    {
+     "type": "fill",
+     "ru": "дава́ть → ___",
+     "hint": "perfective",
+     "answer": [
+      "дать"
+     ],
+     "en": "to give (complete)"
+    },
+    {
+     "type": "fill",
+     "ru": "брать → ___",
+     "hint": "perfective",
+     "answer": [
+      "взять"
+     ],
+     "en": "to take (complete)"
+    },
+    {
+     "type": "choose",
+     "ru": "Я ка́ждый день ___ газе́ту.",
+     "options": [
+      "чита́ю",
+      "прочита́ю"
+     ],
+     "answer": "чита́ю",
+     "en": "I read the paper every day."
+    },
+    {
+     "type": "choose",
+     "ru": "Мы уже́ ___ у́жин.",
+     "options": [
+      "гото́вили",
+      "пригото́вили"
+     ],
+     "answer": "пригото́вили",
+     "en": "We've already made dinner."
+    },
+    {
+     "type": "choose",
+     "ru": "Весь ве́чер она́ ___ телеви́зор.",
+     "options": [
+      "смотре́ла",
+      "посмотре́ла"
+     ],
+     "answer": "смотре́ла",
+     "en": "She watched TV all evening."
+    },
+    {
+     "type": "choose",
+     "ru": "Он ___ мне кни́гу, и я её прочита́л.",
+     "options": [
+      "дава́л",
+      "дал"
+     ],
+     "answer": "дал",
+     "en": "He gave me a book and I read it."
+    },
+    {
+     "type": "translate",
+     "ru": "Я прочита́л э́ту кни́гу.",
+     "answer": [
+      "Я прочита́л э́ту кни́гу.",
+      "Я прочита́ла э́ту кни́гу."
+     ],
+     "en": "I've read this book."
+    },
+    {
+     "type": "translate",
+     "ru": "Она́ до́лго писа́ла письмо́.",
+     "answer": [
+      "Она́ до́лго писа́ла письмо́."
+     ],
+     "en": "She spent a long time writing the letter."
     }
    ]
   },
@@ -5250,6 +5343,101 @@
       "Уви́димся в понеде́льник."
      ],
      "ru": "До понеде́льника."
+    },
+    {
+     "type": "fill",
+     "ru": "За́втра мы ___ смотре́ть фильм.",
+     "hint": "быть",
+     "answer": [
+      "бу́дем"
+     ],
+     "en": "Tomorrow we'll watch a film."
+    },
+    {
+     "type": "fill",
+     "ru": "Я ___ тебе́ ве́чером.",
+     "hint": "позвони́ть",
+     "answer": [
+      "позвоню́"
+     ],
+     "en": "I'll ring you in the evening."
+    },
+    {
+     "type": "fill",
+     "ru": "___ мне, пожа́луйста! (ты)",
+     "hint": "позвони́ть",
+     "answer": [
+      "Позвони́"
+     ],
+     "en": "Ring me, please!"
+    },
+    {
+     "type": "fill",
+     "ru": "___ сюда́, пожа́луйста. (вы)",
+     "hint": "сесть",
+     "answer": [
+      "Ся́дьте"
+     ],
+     "en": "Sit here, please."
+    },
+    {
+     "type": "fill",
+     "ru": "Мы пое́дем на да́чу в ___.",
+     "hint": "воскресе́нье",
+     "answer": [
+      "воскресе́нье"
+     ],
+     "en": "We'll go to the dacha on Sunday."
+    },
+    {
+     "type": "choose",
+     "ru": "Что ты ___ де́лать за́втра?",
+     "options": [
+      "бу́дешь",
+      "бу́дет",
+      "бу́ду"
+     ],
+     "answer": "бу́дешь",
+     "en": "What will you do tomorrow?"
+    },
+    {
+     "type": "choose",
+     "ru": "Не ___! Э́то опа́сно.",
+     "options": [
+      "тро́гай",
+      "тро́гать",
+      "тро́гает"
+     ],
+     "answer": "тро́гай",
+     "en": "Don't touch! It's dangerous."
+    },
+    {
+     "type": "choose",
+     "ru": "В ___ у меня́ уро́к.",
+     "options": [
+      "среда́",
+      "сре́ду",
+      "среде́"
+     ],
+     "answer": "сре́ду",
+     "en": "I have a lesson on Wednesday."
+    },
+    {
+     "type": "translate",
+     "ru": "Я позвоню́ за́втра.",
+     "answer": [
+      "Я позвоню́ за́втра."
+     ],
+     "en": "I'll ring tomorrow."
+    },
+    {
+     "type": "translate",
+     "ru": "Скажи́те, пожа́луйста, где метро́?",
+     "answer": [
+      "Скажи́те, пожа́луйста, где метро́?",
+      "Скажи́те пожа́луйста, где метро́?"
+     ],
+     "en": "Excuse me, where is the metro? (вы)"
     }
    ]
   },
@@ -5533,6 +5721,99 @@
       "Мне на́до рабо́тать."
      ],
      "ru": "Мне ну́жно рабо́тать."
+    },
+    {
+     "type": "fill",
+     "ru": "Я дал кни́гу ___.",
+     "hint": "друг",
+     "answer": [
+      "дру́гу"
+     ],
+     "en": "I gave the book to a friend."
+    },
+    {
+     "type": "fill",
+     "ru": "Мы идём к ___.",
+     "hint": "ба́бушка",
+     "answer": [
+      "ба́бушке"
+     ],
+     "en": "We're going to grandma's."
+    },
+    {
+     "type": "fill",
+     "ru": "___ ску́чно.",
+     "hint": "мы",
+     "answer": [
+      "Нам"
+     ],
+     "en": "We're bored."
+    },
+    {
+     "type": "fill",
+     "ru": "Ско́лько ___ лет?",
+     "hint": "ты",
+     "answer": [
+      "тебе́"
+     ],
+     "en": "How old are you?"
+    },
+    {
+     "type": "fill",
+     "ru": "Я пишу́ ___.",
+     "hint": "роди́тели",
+     "answer": [
+      "роди́телям"
+     ],
+     "en": "I'm writing to my parents."
+    },
+    {
+     "type": "choose",
+     "ru": "Мне ___ э́тот го́род.",
+     "options": [
+      "нра́вится",
+      "нра́вятся"
+     ],
+     "answer": "нра́вится",
+     "en": "I like this city."
+    },
+    {
+     "type": "choose",
+     "ru": "Помоги́ ___!",
+     "options": [
+      "я",
+      "мне",
+      "меня́"
+     ],
+     "answer": "мне",
+     "en": "Help me!"
+    },
+    {
+     "type": "choose",
+     "ru": "Он хо́дит по ___.",
+     "options": [
+      "парк",
+      "па́рку",
+      "па́рке"
+     ],
+     "answer": "па́рку",
+     "en": "He's walking around the park."
+    },
+    {
+     "type": "translate",
+     "ru": "Мне хо́лодно.",
+     "answer": [
+      "Мне хо́лодно."
+     ],
+     "en": "I'm cold."
+    },
+    {
+     "type": "translate",
+     "ru": "Ей нра́вится э́та пе́сня.",
+     "answer": [
+      "Ей нра́вится э́та пе́сня."
+     ],
+     "en": "She likes this song."
     }
    ]
   },
@@ -5822,6 +6103,100 @@
       "Дом бра́та."
      ],
      "ru": "Дом моего́ бра́та."
+    },
+    {
+     "type": "fill",
+     "ru": "Э́то маши́на ___.",
+     "hint": "па́па",
+     "answer": [
+      "па́пы"
+     ],
+     "en": "This is dad's car."
+    },
+    {
+     "type": "fill",
+     "ru": "У меня́ нет ___.",
+     "hint": "ко́шка",
+     "answer": [
+      "ко́шки"
+     ],
+     "en": "I don't have a cat."
+    },
+    {
+     "type": "fill",
+     "ru": "Мы прие́хали из ___.",
+     "hint": "Москва́",
+     "answer": [
+      "Москвы́"
+     ],
+     "en": "We came from Moscow."
+    },
+    {
+     "type": "fill",
+     "ru": "Я пью чай без ___.",
+     "hint": "са́хар",
+     "answer": [
+      "са́хара"
+     ],
+     "en": "I drink tea without sugar."
+    },
+    {
+     "type": "fill",
+     "ru": "До ___ далеко́?",
+     "hint": "центр",
+     "answer": [
+      "це́нтра"
+     ],
+     "en": "Is it far to the centre?"
+    },
+    {
+     "type": "choose",
+     "ru": "Здесь нет ___.",
+     "options": [
+      "метро́",
+      "ме́тра",
+      "ме́тром"
+     ],
+     "answer": "метро́",
+     "en": "There's no metro here."
+    },
+    {
+     "type": "choose",
+     "ru": "Э́то пода́рок для ___.",
+     "options": [
+      "ты",
+      "тебя́",
+      "тебе́"
+     ],
+     "answer": "тебя́",
+     "en": "This is a present for you."
+    },
+    {
+     "type": "choose",
+     "ru": "Он живёт напро́тив ___.",
+     "options": [
+      "шко́ла",
+      "шко́лы",
+      "шко́ле"
+     ],
+     "answer": "шко́лы",
+     "en": "He lives opposite the school."
+    },
+    {
+     "type": "translate",
+     "ru": "Э́то кни́га мое́й сестры́.",
+     "answer": [
+      "Э́то кни́га мое́й сестры́."
+     ],
+     "en": "This is my sister's book."
+    },
+    {
+     "type": "translate",
+     "ru": "У нас нет хле́ба.",
+     "answer": [
+      "У нас нет хле́ба."
+     ],
+     "en": "We haven't got any bread."
     }
    ]
   },
@@ -6118,6 +6493,99 @@
       "Мне два́дцать лет."
      ],
      "ru": "Мне два́дцать лет."
+    },
+    {
+     "type": "fill",
+     "ru": "Мне два́дцать два ___.",
+     "hint": "год",
+     "answer": [
+      "го́да"
+     ],
+     "en": "I'm twenty-two."
+    },
+    {
+     "type": "fill",
+     "ru": "Сейча́с три ___.",
+     "hint": "час",
+     "answer": [
+      "часа́"
+     ],
+     "en": "It's three o'clock."
+    },
+    {
+     "type": "fill",
+     "ru": "Э́то сто́ит пятьдеся́т ___.",
+     "hint": "рубль",
+     "answer": [
+      "рубле́й"
+     ],
+     "en": "It costs fifty roubles."
+    },
+    {
+     "type": "fill",
+     "ru": "У нас две ___.",
+     "hint": "ко́мната",
+     "answer": [
+      "ко́мнаты"
+     ],
+     "en": "We have two rooms."
+    },
+    {
+     "type": "fill",
+     "ru": "Уро́к идёт со́рок ___.",
+     "hint": "мину́та",
+     "answer": [
+      "мину́т"
+     ],
+     "en": "The lesson lasts forty minutes."
+    },
+    {
+     "type": "choose",
+     "ru": "У меня́ ___ бра́та.",
+     "options": [
+      "два",
+      "две"
+     ],
+     "answer": "два",
+     "en": "I have two brothers."
+    },
+    {
+     "type": "choose",
+     "ru": "Ему́ со́рок пять ___.",
+     "options": [
+      "год",
+      "го́да",
+      "лет"
+     ],
+     "answer": "лет",
+     "en": "He is forty-five."
+    },
+    {
+     "type": "choose",
+     "ru": "Уро́к начина́ется в ___.",
+     "options": [
+      "де́вять часо́в",
+      "де́вять часа́",
+      "де́вять час"
+     ],
+     "answer": "де́вять часо́в",
+     "en": "The lesson starts at nine."
+    },
+    {
+     "type": "translate",
+     "ru": "Ско́лько тебе́ лет?",
+     "answer": [
+      "Ско́лько тебе́ лет?"
+     ],
+     "en": "How old are you? (ты)"
+    },
+    {
+     "type": "translate",
+     "ru": "Э́то сто́ит сто рубле́й.",
+     "answer": [
+      "Э́то сто́ит сто рубле́й."
+     ],
+     "en": "It costs a hundred roubles."
     }
    ]
   },
@@ -6402,6 +6870,100 @@
       "Пять биле́тов, пожа́луйста."
      ],
      "ru": "Пять биле́тов, пожа́луйста."
+    },
+    {
+     "type": "fill",
+     "ru": "мно́го ___",
+     "hint": "маши́на",
+     "answer": [
+      "маши́н"
+     ],
+     "en": "a lot of cars"
+    },
+    {
+     "type": "fill",
+     "ru": "пять ___",
+     "hint": "дом",
+     "answer": [
+      "домо́в"
+     ],
+     "en": "five houses"
+    },
+    {
+     "type": "fill",
+     "ru": "У нас нет ___.",
+     "hint": "де́ти",
+     "answer": [
+      "дете́й"
+     ],
+     "en": "We don't have children."
+    },
+    {
+     "type": "fill",
+     "ru": "Ско́лько ___?",
+     "hint": "окно́",
+     "answer": [
+      "о́кон"
+     ],
+     "en": "How many windows?"
+    },
+    {
+     "type": "fill",
+     "ru": "де́сять ___",
+     "hint": "мину́та",
+     "answer": [
+      "мину́т"
+     ],
+     "en": "ten minutes"
+    },
+    {
+     "type": "choose",
+     "ru": "В кла́ссе два́дцать ___.",
+     "options": [
+      "студе́нта",
+      "студе́нтов",
+      "студе́нты"
+     ],
+     "answer": "студе́нтов",
+     "en": "There are twenty students in the class."
+    },
+    {
+     "type": "choose",
+     "ru": "Я купи́л шесть ___.",
+     "options": [
+      "я́блоки",
+      "я́блок",
+      "я́блоков"
+     ],
+     "answer": "я́блок",
+     "en": "I bought six apples."
+    },
+    {
+     "type": "choose",
+     "ru": "У меня́ мно́го ___.",
+     "options": [
+      "вопро́сы",
+      "вопро́сов",
+      "вопро́с"
+     ],
+     "answer": "вопро́сов",
+     "en": "I have a lot of questions."
+    },
+    {
+     "type": "translate",
+     "ru": "Ско́лько у вас бра́тьев?",
+     "answer": [
+      "Ско́лько у вас бра́тьев?"
+     ],
+     "en": "How many brothers do you have? (вы)"
+    },
+    {
+     "type": "translate",
+     "ru": "Здесь мно́го магази́нов.",
+     "answer": [
+      "Здесь мно́го магази́нов."
+     ],
+     "en": "There are a lot of shops here."
     }
    ]
   },
@@ -6688,6 +7250,101 @@
       "Ко́фе с молоко́м, пожа́луйста."
      ],
      "ru": "Ко́фе с молоко́м, пожа́луйста."
+    },
+    {
+     "type": "fill",
+     "ru": "Я пью чай с ___.",
+     "hint": "са́хар",
+     "answer": [
+      "са́харом"
+     ],
+     "en": "I drink tea with sugar."
+    },
+    {
+     "type": "fill",
+     "ru": "Он стал ___.",
+     "hint": "врач",
+     "answer": [
+      "врачо́м"
+     ],
+     "en": "He became a doctor."
+    },
+    {
+     "type": "fill",
+     "ru": "Мы говори́ли с ___.",
+     "hint": "учи́тельница",
+     "answer": [
+      "учи́тельницей"
+     ],
+     "en": "We spoke with the teacher."
+    },
+    {
+     "type": "fill",
+     "ru": "Я пишу́ ___.",
+     "hint": "каранда́ш",
+     "answer": [
+      "карандашо́м"
+     ],
+     "en": "I'm writing with a pencil."
+    },
+    {
+     "type": "fill",
+     "ru": "Маши́на стои́т пе́ред ___.",
+     "hint": "дом",
+     "answer": [
+      "до́мом"
+     ],
+     "en": "The car is in front of the house."
+    },
+    {
+     "type": "choose",
+     "ru": "Я хочу́ поговори́ть с ___.",
+     "options": [
+      "вы",
+      "ва́ми",
+      "вас"
+     ],
+     "answer": "ва́ми",
+     "en": "I'd like to talk with you."
+    },
+    {
+     "type": "choose",
+     "ru": "Она́ занима́ется ___.",
+     "options": [
+      "му́зыка",
+      "му́зыкой",
+      "му́зыку"
+     ],
+     "answer": "му́зыкой",
+     "en": "She does music."
+    },
+    {
+     "type": "choose",
+     "ru": "Мы жи́ли ря́дом с ___.",
+     "options": [
+      "она́",
+      "ней",
+      "её"
+     ],
+     "answer": "ней",
+     "en": "We lived next to her."
+    },
+    {
+     "type": "translate",
+     "ru": "Я иду́ в кино́ с дру́гом.",
+     "answer": [
+      "Я иду́ в кино́ с дру́гом."
+     ],
+     "en": "I'm going to the cinema with a friend."
+    },
+    {
+     "type": "translate",
+     "ru": "Она́ рабо́тает учи́тельницей.",
+     "answer": [
+      "Она́ рабо́тает учи́тельницей.",
+      "Она́ рабо́тает учи́телем."
+     ],
+     "en": "She works as a teacher."
     }
    ]
   },
@@ -7023,6 +7680,102 @@
       "Вы пра́вы."
      ],
      "ru": "Вы пра́вы."
+    },
+    {
+     "type": "fill",
+     "ru": "По́езд ___, чем авто́бус.",
+     "hint": "бы́стрый",
+     "answer": [
+      "быстре́е"
+     ],
+     "en": "The train is faster than the bus."
+    },
+    {
+     "type": "fill",
+     "ru": "Э́та у́лица ___, чем та.",
+     "hint": "дли́нный",
+     "answer": [
+      "длинне́е"
+     ],
+     "en": "This street is longer than that one."
+    },
+    {
+     "type": "fill",
+     "ru": "Сего́дня ___, чем вчера́.",
+     "hint": "холо́дный",
+     "answer": [
+      "холодне́е"
+     ],
+     "en": "It's colder today than yesterday."
+    },
+    {
+     "type": "fill",
+     "ru": "Мой дом ___, чем твой.",
+     "hint": "ма́ленький",
+     "answer": [
+      "ме́ньше"
+     ],
+     "en": "My house is smaller than yours."
+    },
+    {
+     "type": "fill",
+     "ru": "Твоя́ иде́я ___.",
+     "hint": "хоро́ший",
+     "answer": [
+      "лу́чше"
+     ],
+     "en": "Your idea is better."
+    },
+    {
+     "type": "choose",
+     "ru": "___ до́ма о́чень ста́рые.",
+     "options": [
+      "Э́тот",
+      "Э́та",
+      "Э́ти"
+     ],
+     "answer": "Э́ти",
+     "en": "These houses are very old."
+    },
+    {
+     "type": "choose",
+     "ru": "Ты ___?",
+     "options": [
+      "свобо́ден",
+      "свобо́дна",
+      "свобо́дны"
+     ],
+     "answer": "свобо́ден",
+     "en": "Are you free? (to a man)"
+    },
+    {
+     "type": "choose",
+     "ru": "Окно́ ___.",
+     "options": [
+      "откры́т",
+      "откры́та",
+      "откры́то"
+     ],
+     "answer": "откры́то",
+     "en": "The window is open."
+    },
+    {
+     "type": "translate",
+     "ru": "Она́ вы́ше меня́.",
+     "answer": [
+      "Она́ вы́ше меня́.",
+      "Она́ вы́ше, чем я."
+     ],
+     "en": "She is taller than me."
+    },
+    {
+     "type": "translate",
+     "ru": "Я рад тебя́ ви́деть.",
+     "answer": [
+      "Я рад тебя́ ви́деть.",
+      "Я ра́да тебя́ ви́деть."
+     ],
+     "en": "I am glad to see you. (ты)"
     }
    ]
   },
@@ -7285,6 +8038,100 @@
       "Как называ́ется э́та у́лица?"
      ],
      "ru": "Как называ́ется э́та у́лица?"
+    },
+    {
+     "type": "fill",
+     "ru": "Я ___ в во́семь.",
+     "hint": "встава́ть",
+     "answer": [
+      "встаю́"
+     ],
+     "en": "I get up at eight."
+    },
+    {
+     "type": "fill",
+     "ru": "Он ___ ка́ждое у́тро.",
+     "hint": "бри́ться",
+     "answer": [
+      "бре́ется"
+     ],
+     "en": "He shaves every morning."
+    },
+    {
+     "type": "fill",
+     "ru": "Мы ___ в университе́те.",
+     "hint": "учи́ться",
+     "answer": [
+      "у́чимся"
+     ],
+     "en": "We study at university."
+    },
+    {
+     "type": "fill",
+     "ru": "Как вас ___?",
+     "hint": "звать",
+     "answer": [
+      "зову́т"
+     ],
+     "en": "What's your name?"
+    },
+    {
+     "type": "fill",
+     "ru": "Конце́рт ___ в семь.",
+     "hint": "начина́ться",
+     "answer": [
+      "начина́ется"
+     ],
+     "en": "The concert starts at seven."
+    },
+    {
+     "type": "choose",
+     "ru": "Я ___ исто́рией.",
+     "options": [
+      "интересу́ю",
+      "интересу́юсь",
+      "интересу́ется"
+     ],
+     "answer": "интересу́юсь",
+     "en": "I'm interested in history."
+    },
+    {
+     "type": "choose",
+     "ru": "Они́ ча́сто ___.",
+     "options": [
+      "встреча́ют",
+      "встреча́ются",
+      "встреча́емся"
+     ],
+     "answer": "встреча́ются",
+     "en": "They often meet."
+    },
+    {
+     "type": "choose",
+     "ru": "Ты ___ на рабо́ту?",
+     "options": [
+      "одева́ешь",
+      "одева́ешься",
+      "одева́ется"
+     ],
+     "answer": "одева́ешься",
+     "en": "Are you getting dressed for work?"
+    },
+    {
+     "type": "translate",
+     "ru": "Я ложу́сь спать в оди́ннадцать.",
+     "answer": [
+      "Я ложу́сь спать в оди́ннадцать."
+     ],
+     "en": "I go to bed at eleven."
+    },
+    {
+     "type": "translate",
+     "ru": "Как называ́ется э́тот го́род?",
+     "answer": [
+      "Как называ́ется э́тот го́род?"
+     ],
+     "en": "What is this town called?"
     }
    ]
   },
