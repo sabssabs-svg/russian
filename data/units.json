@@ -12416,6 +12416,65 @@
       "Самолёт взлете́л."
      ],
      "ru": "Самолёт взлете́л."
+    },
+    {
+     "type": "fill",
+     "ru": "Я ___ к тебе́ ве́чером.",
+     "hint": "зайти́ (future)",
+     "answer": [
+      "зайду́"
+     ],
+     "en": "I'll drop in on you in the evening."
+    },
+    {
+     "type": "fill",
+     "ru": "Мы ___ весь го́род за день.",
+     "hint": "обойти́ (past)",
+     "answer": [
+      "обошли́"
+     ],
+     "en": "We walked round the whole town in a day."
+    },
+    {
+     "type": "choose",
+     "ru": "Он ___ из Москвы́ в Петербу́рг.",
+     "options": [
+      "перее́хал",
+      "зае́хал",
+      "подъе́хал"
+     ],
+     "answer": "перее́хал",
+     "en": "He moved from Moscow to St Petersburg."
+    },
+    {
+     "type": "choose",
+     "ru": "Маши́на ___ к до́му.",
+     "options": [
+      "подъе́хала",
+      "отъе́хала",
+      "объе́хала"
+     ],
+     "answer": "подъе́хала",
+     "en": "The car drove up to the house."
+    },
+    {
+     "type": "choose",
+     "ru": "Не ___ от те́мы!",
+     "options": [
+      "отходи́",
+      "подходи́",
+      "доходи́"
+     ],
+     "answer": "отходи́",
+     "en": "Don't wander off the topic!"
+    },
+    {
+     "type": "translate",
+     "ru": "Я зайду́ к тебе́ за́втра.",
+     "answer": [
+      "Я зайду́ к тебе́ за́втра."
+     ],
+     "en": "I'll drop in on you tomorrow. (ты)"
     }
    ]
   },
@@ -12725,6 +12784,65 @@
       "Нам повезло́."
      ],
      "ru": "Нам повезло́."
+    },
+    {
+     "type": "fill",
+     "ru": "Кто ___ э́ту кни́гу на ру́сский?",
+     "hint": "перевести́ (past)",
+     "answer": [
+      "перевёл"
+     ],
+     "en": "Who translated this book into Russian?"
+    },
+    {
+     "type": "fill",
+     "ru": "Что с тобо́й ___?",
+     "hint": "произойти́ (past)",
+     "answer": [
+      "произошло́"
+     ],
+     "en": "What happened to you?"
+    },
+    {
+     "type": "choose",
+     "ru": "Э́тот цвет тебе́ не ___.",
+     "options": [
+      "идёт",
+      "хо́дит",
+      "е́дет"
+     ],
+     "answer": "идёт",
+     "en": "This colour doesn't suit you."
+    },
+    {
+     "type": "choose",
+     "ru": "Вре́мя ___ бы́стро.",
+     "options": [
+      "идёт",
+      "лети́т",
+      "е́дет"
+     ],
+     "answer": "лети́т",
+     "en": "Time flies."
+    },
+    {
+     "type": "choose",
+     "ru": "Он ___ себя́ стра́нно.",
+     "options": [
+      "ведёт",
+      "во́дит",
+      "везёт"
+     ],
+     "answer": "ведёт",
+     "en": "He's behaving strangely."
+    },
+    {
+     "type": "translate",
+     "ru": "Мне не везёт.",
+     "answer": [
+      "Мне не везёт."
+     ],
+     "en": "I'm out of luck."
     }
    ]
   },
@@ -13042,6 +13160,65 @@
       "О́ба бра́та."
      ],
      "ru": "О́ба бра́та."
+    },
+    {
+     "type": "fill",
+     "ru": "Я был в ___ стра́нах.",
+     "hint": "пять",
+     "answer": [
+      "пяти́"
+     ],
+     "en": "I've been to five countries."
+    },
+    {
+     "type": "fill",
+     "ru": "Мы пришли́ с ___ друзья́ми.",
+     "hint": "три",
+     "answer": [
+      "тремя́"
+     ],
+     "en": "We came with three friends."
+    },
+    {
+     "type": "choose",
+     "ru": "В ко́мнату вошли́ ___ ма́льчика.",
+     "options": [
+      "два",
+      "дво́е",
+      "двух"
+     ],
+     "answer": "два",
+     "en": "Two boys came into the room."
+    },
+    {
+     "type": "choose",
+     "ru": "У меня́ ___ но́жниц.",
+     "options": [
+      "дво́е",
+      "два",
+      "две"
+     ],
+     "answer": "дво́е",
+     "en": "I have two pairs of scissors."
+    },
+    {
+     "type": "choose",
+     "ru": "___ стороны́ согласи́лись.",
+     "options": [
+      "О́ба",
+      "О́бе",
+      "Дво́е"
+     ],
+     "answer": "О́бе",
+     "en": "Both sides agreed."
+    },
+    {
+     "type": "translate",
+     "ru": "Нас бы́ло тро́е.",
+     "answer": [
+      "Нас бы́ло тро́е."
+     ],
+     "en": "There were three of us."
     }
    ]
   },
@@ -13334,6 +13511,54 @@
       "Е́сли пойдёт дождь, мы бу́дем до́ма."
      ],
      "ru": "Е́сли бу́дет дождь, мы оста́немся до́ма."
+    },
+    {
+     "type": "fill",
+     "ru": "Е́сли ты ___, я тебе́ помогу́.",
+     "hint": "попроси́ть (future)",
+     "answer": [
+      "попро́сишь"
+     ],
+     "en": "If you ask, I'll help you."
+    },
+    {
+     "type": "fill",
+     "ru": "Е́сли бы я ___ вре́мя, я бы пришёл.",
+     "hint": "име́ть",
+     "answer": [
+      "име́л"
+     ],
+     "en": "If I had time, I would come."
+    },
+    {
+     "type": "choose",
+     "ru": "Я бы ___, но не могу́.",
+     "options": [
+      "пришёл",
+      "приду́",
+      "прийти́"
+     ],
+     "answer": "пришёл",
+     "en": "I'd come, but I can't."
+    },
+    {
+     "type": "choose",
+     "ru": "Кто бы ___ позвони́л, меня́ нет до́ма.",
+     "options": [
+      "ни",
+      "не",
+      "ли"
+     ],
+     "answer": "ни",
+     "en": "Whoever rings, I'm not at home."
+    },
+    {
+     "type": "translate",
+     "ru": "Я бы с удово́льствием.",
+     "answer": [
+      "Я бы с удово́льствием."
+     ],
+     "en": "I'd love to."
     }
    ]
   },
@@ -13597,6 +13822,54 @@
       "Я спроси́л, где он рабо́тает."
      ],
      "ru": "Я спроси́л его́, где он рабо́тает."
+    },
+    {
+     "type": "fill",
+     "ru": "«Я уста́л». → Он сказа́л, что ___.",
+     "hint": "уста́ть (past)",
+     "answer": [
+      "уста́л"
+     ],
+     "en": "He said he was tired."
+    },
+    {
+     "type": "fill",
+     "ru": "«Ты го́лоден?» → Ма́ма спроси́ла, го́лоден ___ я.",
+     "hint": "particle",
+     "answer": [
+      "ли"
+     ],
+     "en": "Mum asked whether I was hungry."
+    },
+    {
+     "type": "choose",
+     "ru": "Он спроси́л, ___ я живу́.",
+     "options": [
+      "где",
+      "ли",
+      "что"
+     ],
+     "answer": "где",
+     "en": "He asked where I lived."
+    },
+    {
+     "type": "choose",
+     "ru": "Она́ сказа́ла, ___ я подожда́л.",
+     "options": [
+      "что́бы",
+      "что",
+      "ли"
+     ],
+     "answer": "что́бы",
+     "en": "She told me to wait."
+    },
+    {
+     "type": "translate",
+     "ru": "Он сказа́л, что позвони́т.",
+     "answer": [
+      "Он сказа́л, что позвони́т."
+     ],
+     "en": "He said he would ring."
     }
    ]
   },
@@ -13913,6 +14186,65 @@
       "Отвеча́йте на вопро́с."
      ],
      "ru": "Отве́тьте на вопро́с."
+    },
+    {
+     "type": "fill",
+     "ru": "Я горжу́сь ___.",
+     "hint": "ты",
+     "answer": [
+      "тобо́й"
+     ],
+     "en": "I'm proud of you."
+    },
+    {
+     "type": "fill",
+     "ru": "Она́ бои́тся ___.",
+     "hint": "соба́ки",
+     "answer": [
+      "соба́к"
+     ],
+     "en": "She's afraid of dogs."
+    },
+    {
+     "type": "choose",
+     "ru": "Я жду ___ отве́та.",
+     "options": [
+      "ва́шего",
+      "ваш",
+      "ва́шим"
+     ],
+     "answer": "ва́шего",
+     "en": "I'm waiting for your answer."
+    },
+    {
+     "type": "choose",
+     "ru": "Мы поздра́вили его́ ___ днём рожде́ния.",
+     "options": [
+      "с",
+      "за",
+      "на"
+     ],
+     "answer": "с",
+     "en": "We wished him a happy birthday."
+    },
+    {
+     "type": "choose",
+     "ru": "Он похо́ж ___ ма́му.",
+     "options": [
+      "на",
+      "с",
+      "к"
+     ],
+     "answer": "на",
+     "en": "He looks like his mum."
+    },
+    {
+     "type": "translate",
+     "ru": "Я интересу́юсь му́зыкой.",
+     "answer": [
+      "Я интересу́юсь му́зыкой."
+     ],
+     "en": "I'm interested in music."
     }
    ]
   },
@@ -14210,6 +14542,65 @@
       "Мы встреча́емся ка́ждый день."
      ],
      "ru": "Мы ви́димся ка́ждый день."
+    },
+    {
+     "type": "fill",
+     "ru": "Как ___ э́то сло́во?",
+     "hint": "писа́ться",
+     "answer": [
+      "пи́шется"
+     ],
+     "en": "How is this word spelt?"
+    },
+    {
+     "type": "fill",
+     "ru": "Музе́й ___ в 1898 году́.",
+     "hint": "откры́ть (passive, m.)",
+     "answer": [
+      "был откры́т"
+     ],
+     "en": "The museum was opened in 1898."
+    },
+    {
+     "type": "choose",
+     "ru": "Здесь ___ по-ру́сски.",
+     "options": [
+      "говоря́т",
+      "говори́тся",
+      "говори́т"
+     ],
+     "answer": "говоря́т",
+     "en": "Russian is spoken here."
+    },
+    {
+     "type": "choose",
+     "ru": "Они́ давно́ зна́ют друг ___.",
+     "options": [
+      "дру́га",
+      "дру́гу",
+      "дру́гом"
+     ],
+     "answer": "дру́га",
+     "en": "They've known each other for a long time."
+    },
+    {
+     "type": "choose",
+     "ru": "Дверь ___ сама́.",
+     "options": [
+      "откры́лась",
+      "откры́ла",
+      "откры́то"
+     ],
+     "answer": "откры́лась",
+     "en": "The door opened by itself."
+    },
+    {
+     "type": "translate",
+     "ru": "Как э́то де́лается?",
+     "answer": [
+      "Как э́то де́лается?"
+     ],
+     "en": "How is this done?"
     }
    ]
   },
@@ -14514,6 +14905,54 @@
       "Пора́ спать."
      ],
      "ru": "Пора́ спать."
+    },
+    {
+     "type": "fill",
+     "ru": "___ бы́ло стра́шно.",
+     "hint": "я",
+     "answer": [
+      "Мне"
+     ],
+     "en": "I was scared."
+    },
+    {
+     "type": "fill",
+     "ru": "Мне не ___ де́нег.",
+     "hint": "хвати́ть (past)",
+     "answer": [
+      "хвати́ло"
+     ],
+     "en": "I didn't have enough money."
+    },
+    {
+     "type": "choose",
+     "ru": "На у́лице ___.",
+     "options": [
+      "света́ет",
+      "света́ю",
+      "свет"
+     ],
+     "answer": "света́ет",
+     "en": "It's getting light outside."
+    },
+    {
+     "type": "choose",
+     "ru": "Мне ___ уйти́.",
+     "options": [
+      "пришло́сь",
+      "пришёл",
+      "пришло́"
+     ],
+     "answer": "пришло́сь",
+     "en": "I had to leave."
+    },
+    {
+     "type": "translate",
+     "ru": "Мне гру́стно.",
+     "answer": [
+      "Мне гру́стно."
+     ],
+     "en": "I'm sad."
     }
    ]
   },
@@ -14814,6 +15253,65 @@
       "рабо́тающая ма́ма"
      ],
      "ru": "рабо́тающая мать"
+    },
+    {
+     "type": "fill",
+     "ru": "Я ви́жу ма́льчика, ___ в мяч.",
+     "hint": "игра́ть (present)",
+     "answer": [
+      "игра́ющего"
+     ],
+     "en": "I can see a boy playing with a ball."
+    },
+    {
+     "type": "fill",
+     "ru": "Учи́тель, ___ нас, был стро́гим.",
+     "hint": "учи́ть (past)",
+     "answer": [
+      "учи́вший"
+     ],
+     "en": "The teacher who taught us was strict."
+    },
+    {
+     "type": "choose",
+     "ru": "Лю́ди, ___ в э́том до́ме, о́чень дру́жные.",
+     "options": [
+      "живу́щие",
+      "живу́щих",
+      "живу́щим"
+     ],
+     "answer": "живу́щие",
+     "en": "The people living in this building are very friendly."
+    },
+    {
+     "type": "choose",
+     "ru": "Я разгова́ривал с челове́ком, ___ в Сиби́ри.",
+     "options": [
+      "жи́вшим",
+      "жи́вший",
+      "жи́вшего"
+     ],
+     "answer": "жи́вшим",
+     "en": "I talked with a man who had lived in Siberia."
+    },
+    {
+     "type": "choose",
+     "ru": "Со́лнце, ___ из-за туч, освети́ло по́ле.",
+     "options": [
+      "вы́шедшее",
+      "вы́шедший",
+      "вы́шедшая"
+     ],
+     "answer": "вы́шедшее",
+     "en": "The sun, coming out from behind the clouds, lit up the field."
+    },
+    {
+     "type": "translate",
+     "ru": "Спя́щий ребёнок.",
+     "answer": [
+      "Спя́щий ребёнок."
+     ],
+     "en": "A sleeping child."
     }
    ]
   },
@@ -15120,6 +15618,65 @@
       "Все кни́ги бы́ли про́даны."
      ],
      "ru": "Все кни́ги про́даны."
+    },
+    {
+     "type": "fill",
+     "ru": "Дверь была́ ___.",
+     "hint": "закры́ть",
+     "answer": [
+      "закры́та"
+     ],
+     "en": "The door was closed."
+    },
+    {
+     "type": "fill",
+     "ru": "Э́то письмо́, ___ вчера́.",
+     "hint": "получи́ть",
+     "answer": [
+      "полу́ченное"
+     ],
+     "en": "This is the letter received yesterday."
+    },
+    {
+     "type": "choose",
+     "ru": "Все места́ ___.",
+     "options": [
+      "за́няты",
+      "за́нятые",
+      "за́нят"
+     ],
+     "answer": "за́няты",
+     "en": "All the seats are taken."
+    },
+    {
+     "type": "choose",
+     "ru": "Э́то ___ все́ми писа́тель.",
+     "options": [
+      "люби́мый",
+      "лю́бящий",
+      "лю́бим"
+     ],
+     "answer": "люби́мый",
+     "en": "He is a writer loved by everyone."
+    },
+    {
+     "type": "choose",
+     "ru": "Рабо́та ___.",
+     "options": [
+      "сде́лана",
+      "сде́ланная",
+      "сде́лал"
+     ],
+     "answer": "сде́лана",
+     "en": "The work is done."
+    },
+    {
+     "type": "translate",
+     "ru": "Магази́н откры́т.",
+     "answer": [
+      "Магази́н откры́т."
+     ],
+     "en": "The shop is open."
     }
    ]
   },
@@ -15428,6 +15985,65 @@
       "Благодаря́ тебе́ всё получи́лось."
      ],
      "ru": "Благодаря́ тебе́ всё получи́лось."
+    },
+    {
+     "type": "fill",
+     "ru": "___ домо́й, я сра́зу лёг спать.",
+     "hint": "прийти́ (pf. gerund)",
+     "answer": [
+      "Придя́"
+     ],
+     "en": "Having got home, I went straight to bed."
+    },
+    {
+     "type": "fill",
+     "ru": "Она́ пе́ла, ___ посу́ду.",
+     "hint": "мыть (impf. gerund)",
+     "answer": [
+      "моя́"
+     ],
+     "en": "She sang while washing the dishes."
+    },
+    {
+     "type": "choose",
+     "ru": "___ в окно́, он ду́мал о до́ме.",
+     "options": [
+      "Гля́дя",
+      "Глядя́щий",
+      "Гляде́л"
+     ],
+     "answer": "Гля́дя",
+     "en": "Looking out of the window, he thought about home."
+    },
+    {
+     "type": "choose",
+     "ru": "___ отве́т, она́ улыбну́лась.",
+     "options": [
+      "Услы́шав",
+      "Услы́шала",
+      "Услы́шавший"
+     ],
+     "answer": "Услы́шав",
+     "en": "Having heard the answer, she smiled."
+    },
+    {
+     "type": "choose",
+     "ru": "Он ушёл, не ___.",
+     "options": [
+      "попроща́вшись",
+      "попроща́лся",
+      "попроща́ться"
+     ],
+     "answer": "попроща́вшись",
+     "en": "He left without saying goodbye."
+    },
+    {
+     "type": "translate",
+     "ru": "Че́стно говоря́, я не зна́ю.",
+     "answer": [
+      "Че́стно говоря́, я не зна́ю."
+     ],
+     "en": "To be honest, I don't know."
     }
    ]
   },

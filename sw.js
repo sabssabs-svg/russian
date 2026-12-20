@@ -1,5 +1,5 @@
 // Offline support: try the network first (so updates arrive), fall back to the saved copy.
-const CACHE = 'ru-f6dadf63a0';
+const CACHE = 'ru-1dc1fda6ad';
 const FILES = ['./', 'index.html', 'app.js', 'core.js', 'phonetic.js', 'learner.js', 'speech.js', 'data/alphabet.json', 'data/vocab.json', 'data/units.json', 'data/listening.json', 'icon-192.png', 'manifest.webmanifest', 'fonts/pt-sans-cyrillic-400-normal.woff2', 'fonts/pt-sans-cyrillic-700-normal.woff2', 'fonts/pt-sans-latin-400-normal.woff2', 'fonts/pt-sans-latin-700-normal.woff2', 'fonts/pt-serif-cyrillic-400-normal.woff2', 'fonts/pt-serif-cyrillic-700-normal.woff2', 'fonts/pt-serif-latin-400-normal.woff2', 'fonts/pt-serif-latin-700-normal.woff2'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting())); });
 const AUDIO = 'ru-audio-1';   // recorded clips: kept across app updates
