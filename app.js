@@ -2488,6 +2488,8 @@ Return JSON: {"corrected": "the text corrected minimally, with stress marks (U+0
     });
     const step = d => setW(wrap.getBoundingClientRect().width * d);
     let slow = false, cc = !!it.words;
+    // Ask for the Russian captions by name each time playing starts: adverts reset them, and automatic ones are never on by default
+    const ccOn = () => { try { Vid.player.loadModule('captions'); Vid.player.setOption('captions', 'track', it.auto || !it.words ? { languageCode: 'ru', kind: 'asr' } : { languageCode: 'ru' }); } catch (e) {} };
     const jump = d => { try { Vid.player.seekTo(Math.max(0, Vid.player.getCurrentTime() + d), true); } catch (e) {} };
     const grp = (...bs) => { const g = document.createElement('span'); g.className = 'grp'; bs.forEach(b => g.appendChild(b)); return g; };   // groups wrap as a whole on narrow screens
     tools([it.words ? grp(
@@ -2499,7 +2501,7 @@ Return JSON: {"corrected": "the text corrected minimally, with stress marks (U+0
       btn('⏯', 'Play / pause', () => { if (!Vid.player) return; Vid.playing() ? Vid.player.pauseVideo() : Vid.player.playVideo(); }),
       btn('⏭', 'Next line', () => Vid.seek(Math.min(it.lines.length - 1, Vid.cur + 1)))), grp(
       btn('0.75×', 'Slower playback', () => { slow = !slow; try { Vid.player.setPlaybackRate(slow ? 0.75 : 1); } catch (e) {} document.getElementById('vSlow').classList.toggle('on', slow); }, 'vSlow'),
-      btn('CC', "Show YouTube's own captions inside the video too", () => { cc = !cc; try { if (cc) { Vid.player.loadModule('captions'); Vid.player.setOption('captions', 'track', { languageCode: 'ru' }); } else Vid.player.unloadModule('captions'); } catch (e) {} $('vCC').classList.toggle('on', cc); }, 'vCC')), grp(
+      btn('CC', "Show YouTube's own captions inside the video too", () => { cc = !cc; try { if (cc) ccOn(); else Vid.player.unloadModule('captions'); } catch (e) {} $('vCC').classList.toggle('on', cc); }, 'vCC')), grp(
       btn('−', 'Smaller video', () => step(0.85)),
       btn('+', 'Bigger video', () => step(1.18)))
     ]);
@@ -2514,7 +2516,7 @@ Return JSON: {"corrected": "the text corrected minimally, with stress marks (U+0
       playerVars: { rel: 0, playsinline: 1, modestbranding: 1, cc_load_policy: it.words ? 1 : 0, cc_lang_pref: 'ru', iv_load_policy: 3, hl: 'en' },
       events: {
         onReady: () => { clearInterval(Vid.timer); Vid.timer = setInterval(() => Vid.tick(), 200); },
-        onStateChange: e => { if (e.data === 1) Vid.wasPlaying = false; },
+        onStateChange: e => { if (e.data !== 1) return; Vid.wasPlaying = false; if (cc) { ccOn(); setTimeout(() => cc && Vid.item === it && ccOn(), 1500); } },
         onError: e => { $('vwrap').querySelector('iframe') && ($('vwrap').insertAdjacentHTML('beforeend', `<div class="vmsg" style="background:#000">This video can't be played here (YouTube error ${e.data}). <a href="https://www.youtube.com/watch?v=${encodeURIComponent(it.id)}" target="_blank" rel="noopener">Open on YouTube</a></div>`)); },
       },
     });
