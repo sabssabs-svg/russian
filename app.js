@@ -508,13 +508,14 @@
     lem: {}, forms: {}, got: {},
     shard(kind, k) {
       const b = /^[а-яё]/.test(k) ? k[0] : '_', id = kind + '-' + b;
-      if (!this.got[id]) this.got[id] = loadJSON('data/dict/' + id + '.json').then(d => { Object.assign(kind === 'c' ? this.lem : this.forms, d || {}); });
+      if (!this.got[id]) this.got[id] = loadJSON('data/dict/' + id + '.json').then(d => { if (!d) { delete this.got[id]; this.failed = true; return; } Object.assign(kind === 'c' ? this.lem : this.forms, d); });   // a failed download is tried again next time
       return this.got[id];
     },
     key: w => C.stripStress(w).toLowerCase().replace(/[^а-яё-]/g, ''),
     async entry(lk) { await this.shard('c', lk); return this.lem[lk]; },
     // returns list of entries {lk, e, via}
     async find(word) {
+      this.failed = false;
       const k = this.key(word), k2 = k.replace(/ё/g, 'е'), out = [], seen = new Set();
       await Promise.all([this.shard('f', k), this.shard('c', k)]);
       const cands = [[k], [k2]];
@@ -544,7 +545,7 @@
     }
     if (history.length) body.appendChild(btn(ICON.prev + ' ' + esc(history[history.length - 1]), 'Back', () => openWord(history[history.length - 1], history.slice(0, -1))));
     if (!hits.length) {
-      body.insertAdjacentHTML('beforeend', `<div class="wpHead"><span class="wpWord" lang="ru">${esc(word)}</span></div><div class="meta">Not in the dictionary yet (it may be a name or a rare form).</div>`);
+      body.insertAdjacentHTML('beforeend', `<div class="wpHead"><span class="wpWord" lang="ru">${esc(word)}</span></div><div class="meta">${Dict.failed ? 'This part of the dictionary has not been saved on this phone yet. Connect to the internet and tap the word again.' : 'Not in the dictionary yet (it may be a name or a rare form).'}</div>`);
       const b = btn(ICON.spk + ' Hear it', 'Hear it', () => Voice.say(word)); body.appendChild(b); return;
     }
     hits.slice(0, 3).forEach(({ lk, e, via }, idx) => {
@@ -2878,7 +2879,13 @@ Return JSON: {"corrected": "the text corrected minimally, with stress marks (U+0
     SayBar.closed = !SET.sayBar;
     if (!MODES.some(m => m[0] === state.mode)) state.mode = 'today';
     buildSettings(); applySettings(); render(); clearTimeout(wd);
-    if (STANDALONE && 'serviceWorker' in navigator) { try { navigator.serviceWorker.register('sw.js'); } catch (e) {} }
+    if (STANDALONE && 'serviceWorker' in navigator) {
+      const sw = navigator.serviceWorker, had = !!sw.controller;
+      // An update that arrives while the start screen is showing: load it now, so new code never runs with old lessons. Never mid-practice.
+      sw.addEventListener('controllerchange', () => { if (had && $('start').style.display !== 'none' && document.activeElement !== $('pkName')) location.reload(); });
+      sw.register('sw.js').catch(() => {});
+      sw.ready.then(r => r.active && r.active.postMessage('save-dictionary')).catch(() => {});
+    }
     Voice.init();
     // no saved text levels yet (first run after an update): fetch the texts quietly so the level rings are complete
     if (!lvIndex().r && (P.days || []).length) setTimeout(() => need('reading', 'listening').then(() => { if (['today', 'progress'].includes(state.mode)) render(); }), 3000); Ear.init().then(() => { if (!Ear.dict) return; if (state.mode === 'speaking') spkDraw(); else if (state.mode !== 'alphabet' || state.alpha.score === 0) render(); }); cloudInit();
