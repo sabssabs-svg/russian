@@ -534,12 +534,12 @@
         <div class="ph">${esc(phon(e.ru))}</div>
         ${via && via !== lk ? `<div class="meta">You tapped <b lang="ru">${esc(via)}</b>, a form of this word.</div>` : ''}
         ${tags ? `<div class="meta">${esc(tags)}</div>` : ''}
-        <div class="wpEn">${esc(e.en || '')}</div>
-        ${e.note ? `<div class="wpNote">${esc(e.note)}</div>` : ''}
+        ${e.doubt ? `<div class="wpNote"><b>Meaning not confirmed.</b> This entry was made automatically and may be wrong${e.en && e.en !== '?' ? '. Computer guess: ' + esc(e.en) : ''}.</div>` : `<div class="wpEn">${esc(e.en || '')}</div>
+        ${e.note ? `<div class="wpNote">${esc(e.note)}</div>` : ''}`}
         ${e.pair ? `<div class="meta">Aspect partner: <a href="#" class="wlink" data-w="${esc(e.pair)}" lang="ru">${esc(show(e.pair))}</a></div>` : ''}
         ${e.forms ? `<div class="wpForms" lang="ru">${esc(show(e.forms))}</div>` : ''}`;
       sec.querySelector('.wpSpk').addEventListener('click', ev => { ev.stopPropagation(); Voice.lastKey = ''; Voice.say(e.ru, null, ev.currentTarget); });
-      if (e.ex && e.ex.length) { const h = document.createElement('div'); h.className = 'wpLab'; h.textContent = 'In use'; sec.appendChild(h); e.ex.slice(0, 3).forEach(x => sec.appendChild(line(x.ru, x.en))); }
+      if (e.ex && e.ex.length) { const h = document.createElement('div'); h.className = 'wpLab'; h.textContent = 'In use'; sec.appendChild(h); e.ex.slice(0, 3).forEach(x => sec.appendChild(line(x.ru, e.doubt ? '' : x.en))); }
       const chips = (lab, arr) => { if (!arr || !arr.length) return; const h = document.createElement('div'); h.className = 'wpLab'; h.textContent = lab; sec.appendChild(h); const c = document.createElement('div'); c.className = 'chips'; c.innerHTML = arr.slice(0, 10).map(w => `<a href="#" class="wlink chip" data-w="${esc(w)}" lang="ru">${esc(show(w))}</a>`).join(''); sec.appendChild(c); };
       chips('Similar words', e.syn); chips('Opposites', e.ant);
       const v = vocabEntry(e.ru);
