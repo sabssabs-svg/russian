@@ -272,12 +272,7 @@
    "title": "Consonants change their neighbours",
    "ear": null,
    "tip": "Before a voiceless consonant, a voiced one becomes voiceless (ло́дка sounds like 'lotka'). Before б, г, д, ж or з, a voiceless one becomes voiced (сде́лать sounds like 'zdelat''). л, м, н, р and в don't cause this.",
-   "pairs": [
-    [
-     "пру́д",
-     "пру́т"
-    ]
-   ],
+   "pairs": [],
    "ex": [
     "ло́дка",
     "сде́лать",

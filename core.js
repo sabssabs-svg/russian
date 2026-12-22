@@ -22,23 +22,24 @@
 
   // Word-level alignment (LCS). Returns target words with ok flags, plus extra heard words.
   function diffWords(target, heard) {
-    const raw = String(target || '').split(/\s+/).filter(Boolean);
-    const t = raw.map(w => norm(w)).map((w, i) => ({ w, raw: raw[i] })).filter(x => x.w);
+    const raw = String(target || '').split(/\s+/).filter(w => norm(w));
+    const t = []; raw.forEach((r, i) => norm(r).split(' ').forEach(w => t.push({ w, i })));   // кто-то -> кто + то: both must be heard
     const h = words(heard);
     const n = t.length, m = h.length;
     const L = Array.from({ length: n + 1 }, () => new Array(m + 1).fill(0));
     for (let i = n - 1; i >= 0; i--) for (let j = m - 1; j >= 0; j--)
       L[i][j] = t[i].w === h[j] ? L[i + 1][j + 1] + 1 : Math.max(L[i + 1][j], L[i][j + 1]);
-    const out = t.map(x => ({ word: x.raw, ok: false })), extra = [];
+    const hit = new Array(n).fill(false), extra = [];
     let i = 0, j = 0;
     while (i < n && j < m) {
-      if (t[i].w === h[j]) { out[i].ok = true; i++; j++; }
+      if (t[i].w === h[j]) { hit[i] = true; i++; j++; }
       else if (L[i + 1][j] >= L[i][j + 1]) i++;
       else { extra.push(h[j]); j++; }
     }
     while (j < m) extra.push(h[j++]);
-    const hit = out.filter(x => x.ok).length;
-    return { words: out, extra, score: n ? Math.round(100 * hit / n) : 0 };
+    const out = raw.map((r, k) => ({ word: r, ok: t.every((x, q) => x.i !== k || hit[q]) }));
+    const ok = out.filter(x => x.ok).length;
+    return { words: out, extra, score: raw.length ? Math.round(100 * ok / raw.length) : 0 };
   }
 
   // ---- Days (local calendar) ----

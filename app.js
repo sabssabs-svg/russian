@@ -485,7 +485,7 @@
     listen() {
       if (!this.ru) return;
       let res = null;
-      Ear.start({
+      Ear.start({ expected: this.ru,
         state: () => { $('sbMic').classList.add('on'); this.heard('', false); $('sbHeard').innerHTML = '<span class="meta">Listening… say it now.</span>'; },
         partial: t => this.heard(t, false),
         final: alts => { res = scoreSpeech(this.ru, alts); },
@@ -714,22 +714,26 @@
       this.on = true; this.lastSamples = null; cb.state(true);
       try {
         if (!RUSpeech.ready()) RUSpeech.load((f, label) => fb(`${label} ${asciiBar(f)} (first time only)`)).catch(() => {});
-        cb.partial('Recording… tap the microphone again to stop');
-        const samples = await RUSpeech.record(7000);
+        const say = t => { if (g === this.gen) fb(t); };
+        if (RUSpeech.ready()) say('Recording… tap the microphone again to stop');
+        const samples = await RUSpeech.record(0, { expected: cb.expected });
+        if (!samples || g !== this.gen) { off(); return; }   // cancelled
         this.lastSamples = samples;
-        cb.partial('Listening back…');
-        const text = await RUSpeech.transcribe(samples);
+        say(RUSpeech.ready() ? 'Listening back…' : 'Got it. Waiting for the speech model to finish downloading…');
+        const r = await RUSpeech.recognize(samples, { expected: cb.expected, rivals: cb.rivals || rivalsFor(cb.expected), mode: cb.mode });
         off();
-        if (text) cb.final([text]); cb.end(text ? null : 'no-speech');
+        if (r.nospeech || !r.text) return cb.end('no-speech');   // silence or noise: nothing is scored
+        if (!/[а-яё0-9]/i.test(r.text)) return cb.end('unclear');   // Whisper guessed English: not a fair try, so not scored
+        cb.final([r.text]); cb.end(null);
       } catch (e) { off(); Diag.log('whisper error: ' + (e && e.message)); if (e && e.name === 'NotAllowedError') this.blocked = true; cb.end(e && e.name === 'NotAllowedError' ? 'not-allowed' : 'unavailable'); }
     },
     gen: 0,
-    cancel() { if (!this.on) return; this.gen++; this.stop(); this.on = false; },
+    cancel() { if (!this.on) return; this.gen++; try { window.RUSpeech && RUSpeech.cancel(); } catch (e) {} this.stop(); this.on = false; },
     // Must be called straight from a click. cb.partial(text), cb.final(alternatives[]), cb.end(err)
     start(cb) {
       if (this.on) return this.stop();
       Voice.stop();
-      const g = ++this.gen, real = cb; cb = {}; ['state', 'partial', 'final', 'end'].forEach(k => { cb[k] = (...a) => { if (g === this.gen && real[k]) return real[k](...a); }; });   // a cancelled recording reports nothing
+      const g = ++this.gen, real = cb; cb = {}; ['state', 'partial', 'final', 'end'].forEach(k => { cb[k] = (...a) => { if (g === this.gen && real[k]) return real[k](...a); }; }); ['expected', 'rivals', 'mode'].forEach(k => { cb[k] = real[k]; });   // a cancelled recording reports nothing
       if (this.useWhisper()) return this.whisper(cb);
       if (this.dict) this.useDict = true;   // the page's frame blocks the browser's own microphone API, so prefer Claude dictation
       if (this.SR && !this.useDict) {
@@ -1159,11 +1163,12 @@
   function soundCard(s) {
     const c = document.createElement('div'); c.className = 'notes';
     const word = w => `<button class="sw" data-say="${esc(w)}" lang="ru">${esc(show(w))}</button>`;
+    const mic = (w, rival) => (s.same || C.norm(w) === C.norm(rival) || !Ear.available() ? '' : `<button class="micb" data-mic="${esc(w)}" data-rival="${esc(rival)}" title="Say it">${ICON.mic}</button>`);
     c.innerHTML = `<h2>${esc(s.title)}</h2><p>${esc(s.tip)}</p>` +
-      (s.pairs.length ? `<div class="meta">${s.same ? 'These pairs sound the same: tap to hear' : 'Pairs: tap each to compare'}</div><div class="row">${s.pairs.map(p => word(p[0]) + ' / ' + word(p[1])).join(' &nbsp; ')}</div>` : '') +
+      (s.pairs.length ? `<div class="meta">${s.same ? 'These pairs sound the same: tap to hear' : 'Pairs: tap each to compare'}</div><div class="row">${s.pairs.map(p => word(p[0]) + mic(p[0], p[1]) + ' / ' + word(p[1]) + mic(p[1], p[0])).join(' &nbsp; ')}</div>` : '') +
       `<div class="meta">Say these: tap to hear, then 🎙 to check yourself</div><div class="row">${s.ex.map(w => word(w) + (Ear.available() ? `<button class="micb" data-mic="${esc(w)}" title="Say it">${ICON.mic}</button>` : '')).join(' ')}</div>`;
     c.querySelectorAll('[data-say]').forEach(b => b.addEventListener('click', () => { Voice.lastKey = ''; Voice.say(b.dataset.say, null, null, { keepStress: true }); }));
-    c.querySelectorAll('[data-mic]').forEach(b => b.addEventListener('click', () => sayCheck(b.dataset.mic)));
+    c.querySelectorAll('[data-mic]').forEach(b => b.addEventListener('click', () => sayCheck(b.dataset.mic, null, b.dataset.rival ? [b.dataset.rival] : null)));
     const i = s.ear && DATA.ear ? DATA.ear.sets.findIndex(x => x.id === s.ear) : -1;
     if (i >= 0) c.appendChild(btn('Ear drill: ' + esc(DATA.ear.sets[i].title), 'Minimal pairs for this sound', () => { state.ear = { set: i }; setMode('ear'); }));
     return c;
@@ -2675,6 +2680,12 @@ Return JSON: {"corrected": "the text corrected minimally, with stress marks (U+0
   }
   function scoreSpeech(ru, alts) {
     let best = null;
+    if (C.norm(ru).split(' ').length === 1) alts = alts.map(t => C.norm(t).split(' ').length >= 3 ? C.norm(t).split(' ')[0] : t);   // one word asked for, a string of guesses heard: only the first counts
+    // An unstressed last vowel sounds the same as its partner (о́зеро / о́зера, отноше́ние / отноше́ния): don't mark that wrong for a single word
+    if (C.norm(ru).split(' ').length === 1 && !/[аоеияэ]\u0301[^А-Яа-яё]*$/i.test(ru.normalize('NFC')) && /\u0301|ё/.test(ru)) {
+      const t = C.norm(ru), same = (a, b) => ['оа', 'еияэ'].some(g => g.includes(a) && g.includes(b));
+      alts = alts.map(h => { const x = C.norm(h); return x !== t && x.length === t.length && x.slice(0, -1) === t.slice(0, -1) && same(x.slice(-1), t.slice(-1)) ? C.stripStress(ru) : h; });
+    }
     alts = alts.map(t => numbersToWords(ru, t));
     alts.forEach(t => {
       // Dictation may return Latin letters; then compare against the transliteration
@@ -2687,10 +2698,20 @@ Return JSON: {"corrected": "the text corrected minimally, with stress marks (U+0
     return best;
   }
   // "Say it" anywhere: listen, score, report in the feedback line. done(result) is optional.
-  function sayCheck(ru, done) {
+  // Words easily mistaken for this one (ear-training sets and sound-card pairs): the recogniser must prefer the target over these
+  function rivalsFor(ru) {
+    if (!ru) return [];
+    if (!rivalsFor.m && DATA.ear && DATA.sounds) {
+      const m = rivalsFor.m = {}, add = l => l.forEach(a => l.forEach(b => { const x = C.norm(a), y = C.norm(b); if (x !== y) (m[x] = m[x] || new Set()).add(b); }));   // norm() ignores stress and ё, which the recogniser cannot tell apart
+      DATA.ear.sets.forEach(q => q.items.forEach(i => add(i.opts || []))); DATA.sounds.sounds.forEach(q => { if (!q.same) q.pairs.forEach(add); });
+    }
+    return [...((rivalsFor.m || {})[C.norm(ru)] || [])];
+  }
+  function sayCheck(ru, done, rivals) {
     if (!ru || !Ear.available()) return;
     let result = null;
     Ear.start({
+      expected: ru, rivals,
       state: () => { fb('Listening… say it aloud.'); document.querySelectorAll('.micb').forEach(b => b.classList.add('on')); },
       partial: t => fb('… ' + t),
       final: alts => { result = scoreSpeech(ru, alts); },
@@ -2704,7 +2725,7 @@ Return JSON: {"corrected": "the text corrected minimally, with stress marks (U+0
       }
     });
   }
-  const EAR_MSG = { 'no-speech': 'Nothing heard.', 'audio-capture': 'No microphone found.', 'not-allowed': 'Microphone permission is blocked for this site.', 'service-not-allowed': 'Speech recognition is turned off on this phone.', network: 'Speech recognition needs an internet connection.', 'language-not-supported': 'Russian speech recognition is not installed on this phone.' };
+  const EAR_MSG = { 'no-speech': 'Nothing heard.', 'unclear': 'That wasn’t clear enough to check. Try again.', 'audio-capture': 'No microphone found.', 'not-allowed': 'Microphone permission is blocked for this site.', 'service-not-allowed': 'Speech recognition is turned off on this phone.', network: 'Speech recognition needs an internet connection.', 'language-not-supported': 'Russian speech recognition is not installed on this phone.' };
   const earMsg = e => (EAR_MSG[e] || ('Speech recognition error: ' + e + '.')) + ' See ⚙ → Sound & microphone check.';
   // Screens hand their current line to the floating bar instead of showing a button
   const sayAction = (ru, en) => { setTimeout(() => SayBar.set(ru, en)); return []; };
@@ -2712,6 +2733,7 @@ Return JSON: {"corrected": "the text corrected minimally, with stress marks (U+0
     const s = state.spk, ln = s.lines[s.idx]; if (!ln) return;
     s.result = null; s.partial = '';
     Ear.start({
+      expected: ln.ru,
       state: () => { fb('Listening… read the line aloud.'); spkDraw(); },
       partial: t => { s.partial = t; const h = document.querySelector('#stage .heard'); if (h) h.textContent = t; else spkDraw(); },
       final: alts => { s.result = scoreSpeech(ln.ru, alts); if (s.result) s.scores.push(s.result.score); },
