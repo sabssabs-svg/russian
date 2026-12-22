@@ -64,7 +64,8 @@
     const H = fg.length + 2, out = [];
     for (let y = 0; y < H; y++) {
       const row = fg[y - 2] || ''; let line = '';
-      for (let x = 0; x < W; x++) { const c = row[x]; line += c && c !== ' ' ? c : BACK[back](t, x, y, H); }
+      const a = row.search(/\S/), z = row.replace(/\s+$/, '').length;   // inside the building's outline stays clear of snow and stars
+      for (let x = 0; x < W; x++) { const c = row[x]; line += c && c !== ' ' ? c : (a >= 0 && x > a && x < z ? ' ' : BACK[back](t, x, y, H)); }
       out.push(line.replace(/\s+$/, ''));
     }
     return out.join('\n');
@@ -85,7 +86,7 @@
       return { name, back };
     },
     stop() { clearInterval(this.timer); this.timer = null; },
-    scenes: Object.keys(SCENES), backs: Object.keys(BACK), frame,
+    scenes: Object.keys(SCENES), backs: Object.keys(BACK), frame, SCENES,
   };
   root.RUArt = RUArt;
 })(typeof window !== 'undefined' ? window : globalThis);

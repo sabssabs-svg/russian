@@ -178,7 +178,7 @@
       const res = { heard: free.text, text: free.text, accept: null, conf: null, mode };
       if (exp) {
         const same = normW(free.text) === normW(exp);
-        if (same) { res.accept = true; res.conf = 1; res.text = exp; }
+        if (same && !cfg.always) { res.accept = true; res.conf = 1; res.text = exp; }
         else if (cfg.check) {
           // How much less likely is the expected line than what Whisper heard by itself?
           const e = await this._best(st, exp);
@@ -186,11 +186,12 @@
           const ft = fr.text.trim().replace(/[.!?…]+$/, '');
           const f = ft ? await this._score(st, this.pipe.tokenizer.encode(' ' + ft, { add_special_tokens: false })) : { lp: -50, n: 1 };
           const per = (e.lp - f.lp) / Math.max(e.n, f.n);
-          let ok = per >= -(mode === 'word' ? cfg.margin : cfg.marginS);
+          let ok = same || per >= -(mode === 'word' ? cfg.margin : cfg.marginS);
+          const dbg = res.dbg = { e: [e.lp, e.n], f: [f.lp, f.n], r: [] };
           for (const r of opts.rivals || []) {
             if (normW(r) === normW(exp)) continue;
-            const rv = await this._best(st, r);
-            if (e.lp - rv.lp < cfg.rivalGap * Math.max(e.n, rv.n)) ok = false;
+            const rv = await this._best(st, r); dbg.r.push([rv.lp, rv.n]);
+            if (normW(free.text) === normW(r) || e.lp - rv.lp < cfg.rivalGap * Math.max(e.n, rv.n)) ok = false;
           }
           res.gap = +per.toFixed(3);
           res.conf = +Math.max(0, Math.min(1, 1 + per / 3)).toFixed(2);
