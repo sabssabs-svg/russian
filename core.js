@@ -264,22 +264,145 @@
   // ---- Scripted tutor: does a learner's reply fit the step? ----
   // turn.keys: groups of stems; every group needs one stem that starts a word (or, if it has a space, appears as a phrase).
   // turn.say: model answers; {name} {place} {any} stand for any words. Returns {ok, best, cov}: best = closest model, cov = share of its words used.
+  //
+  // Tolerances (all deterministic): Latin-letter input in any common scheme (sh/š, ya/ja, ' for ь), missing ь/ъ,
+  // э/е, ы/и, й/и, one typo in a key word (two in long ones), a missing space, any word order, extra words.
+  // Rejected even when a key word is present: the key word negated when no model negates it (or the reverse),
+  // a leading «нет» when every model says yes, words from turn.not (an answer to another question), English, a copy of the tutor's own line, over 600 characters.
+  // Extra fields: why ('english' | 'echo' | 'negation' | 'other' | 'long' | 'keys'), missing (one stem per unmet key group).
+  const LAT2 = [['tsya', 'тся'], ['tsja', 'тся'], ['shch', 'щ'], ['šč', 'щ'], ['sch', 'щ'], ['shh', 'щ'], ['zh', 'ж'], ['kh', 'х'], ['ch', 'ч'], ['sh', 'ш'], ['ts', 'ц'],
+    ['yo', 'ё'], ['jo', 'ё'], ['yu', 'ю'], ['ju', 'ю'], ['ya', 'я'], ['ja', 'я'], ['ye', 'е'], ['je', 'е'], ['yy', 'ый'], ['iy', 'ий'], ['ij', 'ий']];
+  const LAT1 = { a: 'а', b: 'б', v: 'в', g: 'г', d: 'д', e: 'е', z: 'з', i: 'и', j: 'й', k: 'к', l: 'л', m: 'м', n: 'н', o: 'о', p: 'п', r: 'р',
+    s: 'с', t: 'т', u: 'у', f: 'ф', h: 'х', x: 'х', c: 'ц', w: 'в', q: 'к', 'ž': 'ж', 'č': 'ч', 'š': 'ш', 'ë': 'ё', 'è': 'э', 'é': 'э', "'": 'ь', '’': 'ь', '`': 'ь' };
+  function latToCyr(w) {
+    let out = '';
+    for (let i = 0; i < w.length;) {
+      if (i === 0 && w[0] === 'e' && /^e(t|k[sz])/.test(w)) { out += 'э'; i++; continue; }   // eto, ekzamen
+      const two = LAT2.find(([l]) => w.startsWith(l, i));
+      if (two) { out += two[1]; i += two[0].length; continue; }
+      const c = w[i];
+      if (c === 'y') out += /[aeiouyаеёиоуыэюя]/.test(w[i - 1] || '') && !/[aeiou]/.test(w[i + 1] || '') ? 'й' : 'ы';
+      else out += LAT1[c] || c;
+      i++;
+    }
+    return out;
+  }
+  // common English words that are not also a transliterated Russian word (so not my/мы, im/им, no/но, to/то, on/он, ok/ок, is/из)
+  const ENGLISH = new Set(('the you your from please thank thanks would like have has i\'m it\'s its of for with what where when which who yes this that are ' +
+    'was were be will can want need go me hello hi sorry how much many why because it and in at but not don\'t dont know agree name here there very ' +
+    'good well think we they she our one two three ticket size some any just does did get his her surname let\'s lets about before after better ' +
+    'take example see seen talk wanted bother').split(' '));
+  const englishy = w => ENGLISH.has(w) || /th|w|q|'s$/.test(w);
+  const loose = s => s.replace(/ё/g, 'е').replace(/щ/g, 'сч').replace(/['’`ьъ]/g, '').replace(/э/g, 'е').replace(/ы/g, 'и').replace(/й/g, 'и');
+  function lev(a, b) {   // edit distance (with adjacent swaps)
+    const m = a.length, n = b.length, d = [];
+    for (let i = 0; i <= m; i++) { d[i] = [i]; for (let j = 1; j <= n; j++) d[i][j] = i ? 0 : j; }
+    for (let i = 1; i <= m; i++) for (let j = 1; j <= n; j++) {
+      d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) d[i][j] = Math.min(d[i][j], d[i - 2][j - 2] + 1);
+    }
+    return d[m][n];
+  }
+  // does word w (loose) start with stem k (loose)? Allows one typo in stems of 4+ letters (two from 7), and an added aspect prefix
+  const VPREF = /^(пере|про|при|под|по|за|на|вы|у|с)/;
+  function stemHit(w, k) {
+    if (w.startsWith(k)) return true;
+    // a verb with an aspect prefix added (позвонил for звонил): strip one prefix and try again
+    if (k.length >= 3 && VPREF.test(w) && !VPREF.test(k)) { const r = w.replace(VPREF, ''); if (r.startsWith(k)) return true; }
+    if (k.length < 4 || w.length < k.length - 1 || w[0] !== k[0]) return false;
+    if (k.length === 4 && (w[1] !== k[1] || (w.slice(0, 3) === k.slice(0, 3) && w[3] !== k[3] && w.length > 4))) return false;   // short stems: stricter
+    const e = k.length >= 7 ? 2 : 1;
+    for (let L = k.length - e; L <= k.length + e; L++) if (L <= w.length && lev(w.slice(0, L), k) <= e) return true;
+    return false;
+  }
+  // Latin-letter text → Cyrillic (for showing a learner's Latin reply in Russian letters)
+  function latinToCyrillic(text) { return String(text || '').replace(/[a-zšžčëè'’`]+/gi, w => { const c = latToCyr(w.toLowerCase()); return w[0] !== w[0].toLowerCase() ? c[0].toUpperCase() + c.slice(1) : c; }); }
+  const NEG = new Set(['не', 'ни']);
+  const PRED = /(ю|гу|ешь|ет|ем|ете|ут|ют|ит|им|ите|ат|ят|ть|ти|л|ла|ло|ли|лся|лась|лись|ен|на|но|ны|ся|сь|ен|ов|ова|ово|овы)$/;   // verbs and short adjectives
   function tutorMatch(text, turn) {
-    const t = norm(text || '');
-    const ws = t ? t.split(' ') : [];
-    const has = k => k === '{any}' ? ws.length > 0 : (k.includes(' ') ? (' ' + t + ' ').includes(' ' + k + ' ') || t.includes(k) : ws.some(w => w.startsWith(k)));
-    const keysOk = ws.length > 0 && (turn.keys || []).every(g => g.some(has));
+    const raw = String(text || '');
+    const res = (ok, why, extra) => Object.assign({ ok, why, best: 0, cov: 0, missing: [] }, extra || {});
+    if (raw.length > 600) return res(false, 'long');
+    let t = norm(raw);
+    if (!t) return res(false, 'keys');
+    let ws = t.split(' ');
+    const latin = ws.filter(w => /[a-zšžčëè]/.test(w));
+    if (latin.length) {
+      const en = latin.filter(w => englishy(w.replace(/[’`]/g, "'"))).length;
+      if (en && en * 4 >= latin.length) return res(false, 'english');
+    }
+    const lw = ws.map(w => loose(/[a-zšžčëè]/.test(w) ? latToCyr(w) : w));   // working words (Cyrillic, loose)
+    const said = (turn.say || []).map(m => norm(stripStress(m.ru).replace(/\{(name|place|any)\}/g, ' ')).split(' ').filter(Boolean).map(loose));
+    // missing space: «менязовут» → «меня зовут», «яне» → «я не» (a model word followed by a model word or key)
+    const mset = new Set([].concat(...said));
+    const isKey = w => (turn.keys || []).some(g => g.some(k => k.length >= 3 && !k.includes(' ') && stemHit(w, loose(norm(k)))));
+    const known = w => mset.has(w) || isKey(w) || [...mset].some(m => m.length >= 3 && w.startsWith(m));
+    for (let i = 0; i < lw.length; i++) {
+      const w = lw[i];
+      if (mset.has(w)) continue;
+      for (let j = Math.min(w.length - 2, 12); j >= 1; j--) {
+        const a = w.slice(0, j), b = w.slice(j);
+        if (a !== 'не' && mset.has(a) && known(b)) { lw.splice(i, 1, a, b); ws.splice(i, 1, a, b); break; }
+      }
+    }
+    const negAt = i => i > 0 && NEG.has(lw[i - 1]);
+    const modelsNeg = (turn.keys || []).some(g => g.some(k => /^(не|ни|нет|никогда)( |$)/.test(k)));   // the keys ask for a «не»
+    const lt = ' ' + lw.join(' ') + ' ';
+    // polarity of a stem in the model answers: a set of true (negated) / false
+    const pol = k => { const s = new Set(); said.forEach(m => m.forEach((x, j) => { if (x.startsWith(k)) s.add(j > 0 && NEG.has(m[j - 1])); })); return s; };
+    const has = k0 => {
+      if (k0 === '{any}') return true;
+      const k = loose(norm(k0));
+      if (!k) return false;
+      if (k.includes(' ')) return lt.includes(' ' + k) || lw.some(w => w.includes(k.replace(/ /g, '')));   // or written as one word
+      if (/^[a-z0-9+]+$/.test(k)) return ws.some(w => /^[0-9+]/.test(k) ? w.startsWith(k) : w === k || (k.length > 1 && w.startsWith(k) && /\d/.test(w)));   // sizes (whole word), flight codes, numbers
+      const P = pol(k);
+      for (let i = 0; i < lw.length; i++) {
+        if (!stemHit(lw[i], k)) continue;
+        if (P.size ? P.has(negAt(i)) : (!negAt(i) || modelsNeg)) return true;
+      }
+      return false;
+    };
+    const groups = turn.keys || [];
+    const miss = groups.filter(g => !g.some(has)).map(g => g[0]);
     let best = 0, cov = 0;
-    (turn.say || []).forEach((m, i) => {
-      const mw = norm(m.ru.replace(/\{(name|place|any)\}/g, ' ')).split(' ').filter(Boolean);
+    said.forEach((mw, i) => {
       if (!mw.length) return;
-      const hit = mw.filter(x => ws.some(w => w.slice(0, 4) === x.slice(0, 4))).length / mw.length;
+      const hit = mw.filter(x => lw.some(w => w.slice(0, 4) === x.slice(0, 4))).length / mw.length;
       if (hit > cov) { cov = hit; best = i; }
     });
-    return { ok: keysOk, best, cov: Math.round(cov * 100) / 100 };
+    const out = { best, cov: Math.round(cov * 100) / 100, missing: miss };
+    if (miss.length) return res(false, groups.some(g => g.some(k => k.includes(' ') ? false : !has(k) && lw.some(w => stemHit(w, loose(norm(k)))))) ? 'negation' : 'keys', out);
+    // negation flipped against the model answers: «не X» where the models only have X (a key word, or any word
+    // of 4+ letters the models use), or X where the models only have «не X». Phrase keys such as «не работа» opt out.
+    const p5 = w => w.slice(0, 5);
+    const negPhrase = groups.some(g => g.some(k => /^не /.test(k) && has(k)));
+    const keyHit = w => groups.some(g => g.some(k => k.length >= 3 && !k.includes(' ') && k !== '{any}' && stemHit(w, loose(norm(k)))));
+    for (let i = 0; i < lw.length && !negPhrase; i++) {
+      const w = lw[i], kh = w.length >= 3 && keyHit(w);
+      if (ws[i].length < 4 && !kh) continue;
+      const P = new Set();
+      said.forEach(m => m.forEach((x, j) => { if (x.length >= 3 && p5(x) === p5(w)) P.add(j > 0 && NEG.has(m[j - 1])); }));
+      const n = negAt(i);
+      if (P.size ? !P.has(n) && (n || PRED.test(w)) : (n && kh && !modelsNeg)) return res(false, 'negation', out);
+    }
+    // an answer to a different question (turn.not), unless a key of 3+ letters is there too
+    if (turn.not && turn.not.some(k => lw.some((w, i) => !negAt(i) && stemHit(w, loose(norm(k)))))) {
+      const strong = groups.some(g => g.some(k => k.length >= 3 && k !== '{any}' && !k.includes(' ') && lw.some(w => w.startsWith(loose(norm(k))) && !turn.not.some(n => stemHit(w, loose(norm(n)))))));
+      if (!strong) return res(false, 'other', out);
+    }
+    // «Нет, …» when every model answer is a yes
+    if (lw[0] === 'нет' && !said.some(m => m.includes('нет') || m.includes('не')) && said.some(m => m[0] === 'да')) return res(false, 'negation', out);
+    // a copy of the tutor's own line (more of it than of any model answer)
+    if (turn.bot && turn.bot.ru) {
+      const bw = norm(stripStress(turn.bot.ru)).split(' ').map(loose), p4 = w => w.slice(0, 4), share = (a, b) => a.filter(w => b.some(x => p4(x) === p4(w))).length / a.length;
+      const inBot = share(lw, bw), ofBot = share(bw, lw), inModel = Math.max(0, ...said.map(m => share(lw, m)));
+      if (lw.length >= Math.min(2, bw.length) && inBot >= 0.8 && ofBot >= 0.6 && inModel < inBot) return res(false, 'echo', out);
+    }
+    return res(true, '', out);
   }
 
-  root.RUCore = { tutorMatch, stripStress, norm, words, isCorrect, diffWords, dayNumber, newCard, review, preview, buildQueue,
+  root.RUCore = { tutorMatch, latinToCyrillic, stripStress, norm, words, isCorrect, diffWords, dayNumber, newCard, review, preview, buildQueue,
                   fsrsNewCard, fsrsMigrate, fsrsReview, fsrsPreview, fsrsInterval, retrievability, buildMixedReview, itemGroup,
                   FSRS_W, FSRS_RETENTION, FSRS_MAX_IVL,
                   JCUKEN, PHONETIC_KEYS, codeLabel, letterForCode, codeForLetter, planFor };

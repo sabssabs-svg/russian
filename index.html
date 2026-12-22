@@ -267,8 +267,8 @@
   #sayBar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 25; background: var(--bg); border-top: 2px solid var(--ink); padding: 6px 10px calc(6px + env(safe-area-inset-bottom)); box-shadow: 0 -2px 8px var(--shadow); }
   body.sb-on { padding-bottom: 170px; }
   /* Text art: monospace, grey, used sparingly */
-  #start pre.art { color: var(--ink); opacity: .55; }
-  #start #loadBox { font-size: 11px; opacity: .7; min-height: 1em; margin-bottom: 10px; }
+  #start pre.art { color: var(--g8); background: var(--bg); padding: 6px 10px; border: 1px solid var(--ink); }
+  #start #loadBox { font-size: 11px; background: var(--bg); padding: 2px 8px; min-height: 1em; margin-bottom: 10px; }
   pre.art { font-family: ui-monospace, "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; color: var(--g8); font-size: 12px; line-height: 1.15; margin: 0 auto 14px; width: max-content; max-width: 100%; overflow: hidden; text-align: left; user-select: none; }
   .type { display: inline-block; overflow: hidden; white-space: nowrap; border-right: 2px solid currentColor; animation: type 1.2s steps(var(--n, 20)) both, caret .8s step-end 3 1.2s; }
   @keyframes type { from { width: 0; } to { width: calc(var(--n, 20) * 1ch); } }
@@ -349,6 +349,15 @@
   }
 
   /* ---- UI polish pass: centring, alignment, spacing ---- */
+  /* touch targets: at least 40 px for every secondary button and the video controls */
+  .row button, #tools button, .notes button, .habit button, .backupNote button, table.plan button, #actions button, .bar button, .bar select, .wpCard button { min-height: 40px; }
+  #tools button { min-width: 40px; }
+  #tools .grp { display: inline-flex; flex-wrap: nowrap; gap: inherit; }
+  #diagLog { max-width: 100%; box-sizing: border-box; overflow-wrap: anywhere; }
+  .notes table.t td { overflow-wrap: anywhere; }
+  .savebox pre { font: 13px/1.35 ui-monospace, Consolas, "DejaVu Sans Mono", monospace; margin: 2px 0 4px; white-space: pre-wrap; overflow-wrap: anywhere; }
+  .savebox .pack { border-top: 1px solid var(--g4); padding: 8px 0; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
+  .savebox .pack .pk { flex: 1 1 220px; min-width: 0; }
   button { text-align: center; line-height: 1.25; }
   button small { line-height: 1.2; }
   .notes > button, .notes > .row + button { margin: 0 6px 6px 0; vertical-align: middle; }
@@ -430,22 +439,17 @@
     <div class="sbBtns"><button id="sbListen" title="Hear it"></button><button id="sbMic" class="micb" title="Say it and check"></button><button id="sbClose" title="Hide">✕</button></div>
   </div>
 </div>
-<div id="start"><pre class="art" aria-hidden="true">     +         +         +
-    / \       / \       / \
-   (   )     (   )     (   )
-    \_/   +   \_/   +   \_/
-    |#|  / \  |#|  / \  |#|
-    |#| (___) |#| (___) |#|
- ___|#|__|#|__|#|__|#|__|#|___</pre><pre id="loadBox" class="art" aria-live="polite"></pre><div id="pick"></div></div>
+<div id="start"><pre id="artBox" class="art" aria-hidden="true"></pre><pre id="loadBox" class="art" aria-live="polite"></pre><div id="pick"></div></div>
 
 <script src="core.js"></script>
 <script src="phonetic.js"></script>
 <script>/* start-up safety net: show any early error instead of a blank page */
-window.__early = function (m) { if (window.__crashShown) return; window.__crashShown = 1; var d = document.createElement('div'); d.style.cssText = 'position:fixed;left:8px;right:8px;bottom:8px;z-index:9999;background:#fff;color:#111;border:2px solid #111;padding:10px;font:13px/1.4 monospace'; d.innerHTML = '<b>The app could not start.</b> Please send a screenshot.<br>' + String(m).replace(/</g, '&lt;').slice(0, 500) + '<br><button onclick="location.reload()">Reload</button> <button id=\'rst\'>Reset app files (keeps progress)</button>'; document.body.appendChild(d); document.getElementById('rst').onclick = function () { Promise.resolve(window.caches ? caches.keys().then(function (ks) { return Promise.all(ks.filter(function (k) { return k !== 'ru-audio-1'; }).map(function (k) { return caches.delete(k); })); }) : 0).then(function () { return navigator.serviceWorker ? navigator.serviceWorker.getRegistrations().then(function (rs) { return Promise.all(rs.map(function (r) { return r.unregister(); })); }) : 0; }).then(function () { location.reload(); }); }; };
+window.__early = function (m) { if (window.__crashShown) return; window.__crashShown = 1; var d = document.createElement('div'); d.style.cssText = 'position:fixed;left:8px;right:8px;bottom:8px;z-index:9999;background:#fff;color:#111;border:2px solid #111;padding:10px;font:13px/1.4 monospace'; d.innerHTML = '<b>The app could not start.</b> Please send a screenshot.<br>' + String(m).replace(/</g, '&lt;').slice(0, 500) + '<br><button onclick="location.reload()">Reload</button> <button id=\'rst\'>Reset app files (keeps progress)</button>'; document.body.appendChild(d); document.getElementById('rst').onclick = function () { Promise.resolve(window.caches ? caches.keys().then(function (ks) { return Promise.all(ks.filter(function (k) { return k !== 'ru-audio-1' && k !== 'ru-models-1'; }).map(function (k) { return caches.delete(k); })); }) : 0).then(function () { return navigator.serviceWorker ? navigator.serviceWorker.getRegistrations().then(function (rs) { return Promise.all(rs.map(function (r) { return r.unregister(); })); }) : 0; }).then(function () { location.reload(); }); }; };
 window.addEventListener('error', function (e) { if (!window.__appReady) window.__early((e.error && e.error.stack) || e.message + ' (' + (e.filename || '').split('/').pop() + ':' + e.lineno + ')'); });
 </script>
 <script src="learner.js"></script>
 <script src="speech.js"></script>
+<script src="art.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

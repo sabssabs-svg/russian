@@ -67,9 +67,8 @@
     ['#', 'Sound'],
     ['auto', 'Speak automatically', true],
     ['slow', 'Slower speech', false],
-    ['claudeVoice', 'Claude voice (clearer, but slower to start)', false],
-    ['offline', 'Offline speech recognition on this device (Whisper, ~80 MB once)', false],
-    ['phon', 'Sound checker after you speak (best on a computer, ~240 MB once)', false],
+    ...(STANDALONE ? [] : [['claudeVoice', 'Claude voice (clearer, but slower to start)', false]]),
+    ['webSpeech', 'Use the phone’s own speech recogniser instead (needs internet)', false],
     ['#', 'Keyboard'],
     ['kb', 'On-screen keyboard', true],
     ['labels', 'Computer key letters on keys', !TOUCH],
@@ -176,18 +175,51 @@
   }
   const cloud = { db: null, id: null, ok: false };
   const CLOUD_DOC = PROFILE === 'Albert' ? 'progress' : 'progress-' + (PROFILE.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-|-$/g, '') || 'x');
+  // Older or hand-edited progress can hold odd values (null, strings): treat them as empty rather than fail
+  const obj = x => (x && typeof x === 'object' && !Array.isArray(x) ? x : {});
+  const num = x => (Number.isFinite(+x) ? +x : 0);
   function mergeProgress(r) {
-    if (!r) return;
-    for (const id in r.cards || {}) { const a = P.cards[id], b = r.cards[id]; if (!a || (b.last > a.last) || (b.last === a.last && b.reps > a.reps)) P.cards[id] = b; }
-    for (const d in r.time || {}) { P.time[d] = P.time[d] || {}; for (const m in r.time[d]) P.time[d][m] = Math.max(P.time[d][m] || 0, r.time[d][m]); }
-    for (const u in r.units || {}) { const a = P.units[u] || {}, b = r.units[u]; P.units[u] = { best: Math.max(a.best || 0, b.best || 0), passed: !!(a.passed || b.passed) }; }
-    for (const l in r.alpha || {}) { const a = P.alpha[l] || { ok: 0, miss: 0 }, b = r.alpha[l]; P.alpha[l] = { ok: Math.max(a.ok, b.ok), miss: Math.max(a.miss, b.miss) }; if (a.run != null || b.run != null) P.alpha[l].run = Math.max(a.run || 0, b.run || 0); }
-    for (const k of ['speak', 'listen']) Object.assign(P[k], r[k] || {}, P[k]);
-    P.xp = Math.max(P.xp || 0, r.xp || 0);
-    if (r.newDone && r.newDone.day === P.newDone.day) P.newDone.n = Math.max(P.newDone.n, r.newDone.n);
-    else if (r.newDone && r.newDone.day > P.newDone.day) P.newDone = r.newDone;
-    P.log = Object.assign({}, r.log || {}, P.log || {});
-    P.days = [...new Set([...(P.days || []), ...(r.days || [])])].sort((a, b) => a - b).slice(-400);
+    r = obj(r); if (!Object.keys(r).length) return;
+    ['cards', 'time', 'units', 'alpha', 'speak', 'listen'].forEach(k => { P[k] = obj(P[k]); });
+    P.newDone = obj(P.newDone); P.days = Array.isArray(P.days) ? P.days : [];
+    const later = (a, b) => !a || (num(b.last) > num(a.last)) || (num(b.last) === num(a.last) && num(b.reps) > num(a.reps));
+    for (const [id, b] of Object.entries(obj(r.cards))) { if (b && typeof b === 'object' && later(P.cards[id] && typeof P.cards[id] === 'object' ? P.cards[id] : null, b)) P.cards[id] = b; }
+    for (const [id, b] of Object.entries(obj(r.gcards))) { P.gcards = obj(P.gcards); if (b && typeof b === 'object' && later(P.gcards[id] || null, b)) P.gcards[id] = b; }
+    for (const [d, t] of Object.entries(obj(r.time))) { const T = P.time[d] = obj(P.time[d]); for (const [m, s] of Object.entries(obj(t))) T[m] = Math.max(num(T[m]), num(s)); }
+    for (const [u, b0] of Object.entries(obj(r.units))) { const a = obj(P.units[u]), b = obj(b0); P.units[u] = { best: Math.max(num(a.best), num(b.best)), passed: !!(a.passed || b.passed) }; }
+    for (const [l, b0] of Object.entries(obj(r.alpha))) { const a = obj(P.alpha[l]), b = obj(b0); P.alpha[l] = { ok: Math.max(num(a.ok), num(b.ok)), miss: Math.max(num(a.miss), num(b.miss)) }; if (a.run != null || b.run != null) P.alpha[l].run = Math.max(num(a.run), num(b.run)); }
+    for (const k of ['speak', 'listen', 'read', 'vid', 'tutorDone', 'pre', 'sum', 'wr']) if (r[k] != null) P[k] = Object.assign({}, obj(r[k]), obj(P[k]));
+    const nd = obj(r.newDone);
+    if (nd.day != null && nd.day === P.newDone.day) P.newDone.n = Math.max(num(P.newDone.n), num(nd.n));
+    else if (nd.day != null && num(nd.day) > num(P.newDone.day)) P.newDone = { day: num(nd.day), n: num(nd.n) };
+    P.log = Object.assign({}, obj(r.log), obj(P.log));
+    P.days = [...new Set([...P.days, ...(Array.isArray(r.days) ? r.days : [])].filter(x => Number.isFinite(x)))].sort((a, b) => a - b).slice(-400);
+    P.wordsRead = Math.max(num(P.wordsRead), num(r.wordsRead));
+    const ls = obj(r.levelSet); if (ls.level && (!P.levelSet || num(ls.day) > num(P.levelSet.day))) P.levelSet = { level: ls.level, day: num(ls.day) };
+    if (r.lr) mergeLR(r.lr);
+  }
+  // The learner record: combine both devices' answers, then rebuild the per-item stats by replaying them in day order
+  function mergeLR(o) {
+    o = obj(o); const A = LR.rec(P);
+    const evs = x => (Array.isArray(x) ? x : []).filter(e => Array.isArray(e) && e.length >= 3 && Number.isFinite(+e[0]) && typeof e[1] === 'string');
+    // the same answer can appear on both sides: keep the larger count of each [day, key, ok]
+    const count = list => { const m = new Map(); list.forEach(e => { const k = +e[0] + '|' + e[1] + '|' + (e[2] ? 1 : 0); m.set(k, (m.get(k) || 0) + 1); }); return m; };
+    const ea = evs(A.ev), eb = evs(o.ev), ca = count(ea), cb = count(eb), used = new Map(), out = [];
+    ea.concat(eb).forEach(e => { const k = +e[0] + '|' + e[1] + '|' + (e[2] ? 1 : 0), n = used.get(k) || 0; if (n < Math.max(ca.get(k) || 0, cb.get(k) || 0)) { used.set(k, n + 1); out.push([+e[0], e[1], e[2] ? 1 : 0]); } });
+    out.sort((a, b) => a[0] - b[0]);
+    const T = { lr: { v: 1, ev: [], st: {}, tests: [] } };
+    out.forEach(([d, k, ok]) => LR.log(T, k, ok, d, k.startsWith('gi:') ? ['g:' + k.split(':')[1]] : []));
+    // stats the events can't explain (seeded from older progress, or events trimmed long ago): keep the fuller side
+    const sa = obj(A.st), sb = obj(o.st);
+    new Set(Object.keys(sa).concat(Object.keys(sb))).forEach(k => {
+      const best = [sa[k], sb[k]].filter(s => s && typeof s === 'object').sort((x, y) => num(y.n) - num(x.n))[0];
+      if (best && num(best.n) > num((T.lr.st[k] || {}).n)) T.lr.st[k] = best;
+    });
+    const tests = [], seen = new Set();
+    (Array.isArray(A.tests) ? A.tests : []).concat(Array.isArray(o.tests) ? o.tests : []).forEach(t => { if (!t || typeof t !== 'object') return; const k = t.day + '|' + t.kind; if (!seen.has(k)) { seen.add(k); tests.push(t); } });
+    T.lr.tests = tests.sort((a, b) => num(a.day) - num(b.day));
+    T.lr.migrated = A.migrated || o.migrated || today();
+    P.lr = T.lr;
   }
   async function cloudInit() {
     try {
@@ -216,8 +248,11 @@
   /* ---------- Time tracking for the daily plan ---------- */
   let lastAct = Date.now();
   ['pointerdown', 'keydown'].forEach(ev => document.addEventListener(ev, () => { lastAct = Date.now(); }, true));
+  // Pages that aren't practice (planning, settings, credits…) don't count as study time or mark the day
+  const NOT_STUDY = new Set(['today', 'progress', 'credits', 'transfer', 'check', 'tutor']);
   setInterval(() => {
-    if (!state.started || document.hidden || Date.now() - lastAct > 90000 || state.mode === 'today') return;
+    if (Voice.speaking || Vid.playing() || Ear.on) lastAct = Date.now();   // listening to audio or a video counts, not only taps
+    if (!state.started || document.hidden || Date.now() - lastAct > 90000 || NOT_STUDY.has(state.mode)) return;
     const d = today(); P.time[d] = P.time[d] || {};
     const tk = state.mode === 'reading' && state.read && state.read.free ? 'free' : state.mode;   // free reading counts as fluency practice
     P.time[d][tk] = (P.time[d][tk] || 0) + 5;
@@ -225,7 +260,6 @@
     store.set('progress', P);
     if (Math.random() < 0.08) { clearTimeout(saveT); saveT = setTimeout(cloudSave, 1000); }
   }, 5000);
-  function xp(n) { P.xp = (P.xp || 0) + n; }
   function LOG() { const d = today(); P.log = P.log || {}; for (const k in P.log) if (+k < d - 30) delete P.log[k]; return (P.log[d] = P.log[d] || { rev: 0, newW: 0, hard: [], dOk: 0, dN: 0, let: [], sN: 0, sSum: 0 }); }
   // Plan slots group several modes
   const SLOT = { speaking: ['speaking', 'roleplay', 'practice', 'freechat'], grammar: ['grammar'], reading: ['reading', 'listening', 'video'], coach: ['coach', 'ear'], review: ['review', 'words', 'grammar', 'coach', 'ear'], test: ['test'] };
@@ -241,7 +275,9 @@
       return h1.toString(16).padStart(8, '0') + h2.toString(16).padStart(8, '0');
     },
     voices: null, primary: null, second: null,
-    async init() {
+    done: false, p: null,
+    init() { return this.p || (this.p = this.load().then(() => { this.done = true; })); },
+    async load() {
       try {
         const r = await fetch('data/audio/index.json');
         if (r.ok) {
@@ -288,7 +324,7 @@
     },
     rate() { return SET.slow ? 0.75 : (state.rate || 1); },
     useClaude() { return !!this.t && (SET.claudeVoice || !this.ruVoice); },
-    stop() { this.seq++; this.busy(null); Clips.stop(); try { this.t && this.mode === 'claude' && this.t.stop(); } catch (e) {} try { window.speechSynthesis && speechSynthesis.cancel(); } catch (e) {} this.mode = ''; },
+    stop() { this.seq++; this.busy(null); this.speaking = false; Clips.stop(); try { this.t && this.mode === 'claude' && this.t.stop(); } catch (e) {} try { window.speechSynthesis && speechSynthesis.cancel(); } catch (e) {} this.mode = ''; },
     // Mark the element being spoken so a slow start is visible
     busy(el) { if (this.el) this.el.classList.remove('speaking'); this.el = el || null; if (el) el.classList.add('speaking'); },
     // lines: array of strings. onLine(i) fires as each starts. el: element to mark. Resolves when finished.
@@ -300,8 +336,9 @@
       const key = [].concat(raw).join('|'), now = performance.now();
       if (key === this.lastKey && now - this.lastAt < 700) return;
       this.lastKey = key; this.lastAt = now;
-      const my = ++this.seq; this.cb = onLine || null; this.busy(el);
-      const done = () => { if (my === this.seq) this.busy(null); };
+      const my = ++this.seq; this.cb = onLine || null; this.busy(el); this.speaking = true;
+      const done = () => { if (my === this.seq) { this.busy(null); this.speaking = false; } };
+      if (!Clips.done) { await Clips.init(); if (my !== this.seq) return; }   // the list of recorded clips loads on the first line spoken
       const marked = opts && opts.keepStress ? [].concat(raw) : null;
       if (!SET.claudeVoice && Clips.has(marked || lines, opts && opts.voices, !!marked)) {
         try { window.speechSynthesis && speechSynthesis.cancel(); } catch (e) {} Clips.stop();
@@ -366,6 +403,7 @@
   function renderCheck() {
     showKeyboard(false); tools([]); ctx([]); counter(''); fb('');
     const st = $('stage'); st.innerHTML = '';
+    if (!Clips.done) Clips.init().then(() => { if (state.mode === 'check') renderCheck(); });
     let vs = []; try { vs = speechSynthesis.getVoices(); } catch (e) {}
     const ru = vs.filter(v => /^ru/i.test(v.lang));
     const info = [
@@ -478,8 +516,7 @@
     body.innerHTML = '';
     const gv = SET.guess && !history.length && hits.length && DATA.vocab ? vocabEntry(hits[0].e.ru) : null;
     if (gv && !openWord.shown) {   // guess first: pick the meaning from three, then the full card
-      const pool = DATA.vocab.words.filter(w => w.level === gv.level && w.en !== gv.en), r = () => pool[Math.floor(Math.random() * pool.length)];
-      const opts = shuffle([gv.en, r().en, r().en]);
+      const opts = shuffle([gv.en].concat(distractors(gv, 2)));
       body.innerHTML = `<div class="wpHead"><span class="wpWord" lang="ru">${esc(show(gv.ru))}</span></div><div class="meta">Guess first: which meaning?</div>`;
       const row = document.createElement('div'); row.className = 'row opts';
       opts.forEach(o => row.appendChild(btn(esc(o), 'Your guess', () => { const ok = o === gv.en; LR.log(P, 'w:' + gv.id, ok, today()); fb(ok ? 'Right.' : 'It means: ' + gv.en, ok ? 'good' : 'bad'); openWord.shown = true; openWord(word, history).then(() => { openWord.shown = false; }); })));
@@ -487,7 +524,7 @@
     }
     if (history.length) body.appendChild(btn(ICON.prev + ' ' + esc(history[history.length - 1]), 'Back', () => openWord(history[history.length - 1], history.slice(0, -1))));
     if (!hits.length) {
-      body.insertAdjacentHTML('beforeend', `<div class="wpHead"><span class="wpWord" lang="ru">${esc(word)}</span></div><div class="meta">Not in the offline dictionary yet (it may be a name or a rare form).</div>`);
+      body.insertAdjacentHTML('beforeend', `<div class="wpHead"><span class="wpWord" lang="ru">${esc(word)}</span></div><div class="meta">Not in the dictionary yet (it may be a name or a rare form).</div>`);
       const b = btn(ICON.spk + ' Hear it', 'Hear it', () => Voice.say(word)); body.appendChild(b); return;
     }
     hits.slice(0, 3).forEach(({ lk, e, via }, idx) => {
@@ -511,7 +548,7 @@
         const row = document.createElement('div'); row.className = 'row'; row.style.justifyContent = 'flex-start';
         row.innerHTML = `<span class="meta">${esc(v.level)} word · ${c ? (c.ivl >= 21 ? 'known' : 'learning, next review ' + (c.due <= today() ? 'today' : 'in ' + (c.due - today()) + ' d')) : 'not in your reviews yet'}</span>`;
         // the action sits in the header line beside the speaker; the status stays at the foot
-        if (!c && idx === 0 && ['reading', 'listening', 'video'].includes(state.mode) && !history.length) { P.cards[v.id] = Object.assign(C.newCard(), { due: today() }); LR.log(P, 'w:' + v.id, false, today()); save(); row.querySelector('.meta').textContent = v.level + ' word · added to your words'; }
+        if (!c && idx === 0 && ['reading', 'listening', 'video'].includes(state.mode) && !history.length) { P.cards[v.id] = Object.assign(C.newCard(), { due: today() }); if (!openWord.shown) LR.log(P, 'w:' + v.id, false, today()); save(); row.querySelector('.meta').textContent = v.level + ' word · added to your words'; }
         else if (!c) sec.querySelector('.wpHead').appendChild(btn('+ Add to my words', 'Start reviewing this word', () => { P.cards[v.id] = Object.assign(C.newCard(), { due: today() }); save(); fb('Added to your words: ' + C.stripStress(v.ru), 'good'); openWord(word, history); }));
         sec.appendChild(row);
       }
@@ -557,14 +594,14 @@
       return j;
     },
     summary(p) {
-      const cards = Object.values(p.cards || {}), known = cards.filter(c => c.ivl >= 21).length;
-      const secs = Object.values(p.time || {}).reduce((a, d) => a + Object.values(d).reduce((x, y) => x + y, 0), 0);
+      const cards = Object.values(obj(p.cards)).filter(c => c && typeof c === 'object'), known = cards.filter(c => c.ivl >= 21).length;
+      const secs = Object.values(obj(p.time)).reduce((a, d) => a + Object.values(obj(d)).reduce((x, y) => x + num(y), 0), 0);
       const total = DATA.vocab ? DATA.vocab.words.length : 0, units = DATA.units ? DATA.units.units.length : 0;
       return [
-        `Words: ${cards.length - known} learning, ${known} known${total ? ' (of ' + total.toLocaleString() + ')' : ''}`,
-        `Grammar units passed: ${Object.values(p.units || {}).filter(u => u.passed).length}${units ? ' of ' + units : ''}`,
-        `Alphabet letters practised: ${Object.keys(p.alpha || {}).length}`,
-        `Days practised: ${(p.days || []).length}`,
+        `Words: ${cards.length - known} learning, ${known} known${total ? ' (of ' + total.toLocaleString('en-AU') + ')' : ''}`,
+        `Grammar units passed: ${Object.values(obj(p.units)).filter(u => u && u.passed).length}${units ? ' of ' + units : ''}`,
+        `Alphabet letters practised: ${Object.keys(obj(p.alpha)).length}`,
+        `Days practised: ${Array.isArray(p.days) ? p.days.length : 0}`,
         `Time practised: ${Math.floor(secs / 3600)} h ${Math.floor(secs % 3600 / 60)} min`
       ];
     }
@@ -593,7 +630,7 @@
         catch (e) { const t = $('xfCode'); t.focus(); t.select(); try { document.execCommand('copy'); msg('Copied.', true); } catch (x) { msg('Select the code in the box and copy it by hand.'); } }
       }),
       btn('Save as text file', 'Download a readable file holding the code', async () => {
-        const txt = [`Russian Practice — progress for ${PROFILE}`, `Saved ${when.toLocaleString()}`, '', ...XF.summary(P), '',
+        const txt = [`Russian Practice — progress for ${PROFILE}`, `Saved ${when.toLocaleString('en-AU')}`, '', ...XF.summary(P), '',
           'To load it: open the app on the other device, choose this profile, then ⚙ → Move progress to another device → Open a saved file (or paste the code below).', '',
           '-----BEGIN PROGRESS CODE-----', ...(code.match(/.{1,76}/g) || []), '-----END PROGRESS CODE-----', ''].join('\n');
         const name = `Russian progress ${PROFILE} ${stamp}.txt`;
@@ -609,9 +646,9 @@
       try {
         const j = await XF.decode(text), before = Object.keys(P.cards).length;
         mergeProgress(j.progress);
-        for (const k in j.progress) if (!(k in P)) P[k] = j.progress[k];       // anything the merge doesn't cover (plans, notes…)
+        for (const k in obj(j.progress)) if (!(k in P) && j.progress[k] != null) P[k] = j.progress[k];       // anything the merge doesn't cover (plans, notes…)
         save(); try { cloudSave(); } catch (e) {}
-        msg(`Loaded ${j.profile}’s progress from ${new Date(j.at).toLocaleDateString()}: ${Object.keys(P.cards).length - before} new words added, the rest combined.`, true);
+        msg(`Loaded ${j.profile}’s progress from ${new Date(j.at).toLocaleDateString('en-AU')}: ${Object.keys(P.cards).length - before} new words added, the rest combined.`, true);
         setTimeout(() => { state.mode = 'today'; render(); }, 2500);
       } catch (e) { msg(e && e.message && !/JSON|atob|decod/i.test(e.message) ? e.message : 'That code is incomplete or damaged. Copy it again.'); }
     };
@@ -623,7 +660,8 @@
   async function renderCredits() {
     showKeyboard(false); tools([]); ctx([]); counter(''); fb(''); SayBar.hide();
     const st = $('stage'); st.innerHTML = '<div class="notes"><h2>Credits</h2><div class="meta">Loading…</div></div>';
-    const c = await loadJSON('data/credits.json');
+    const [c] = await Promise.all([loadJSON('data/credits.json'), need('reading', 'listening')]);
+    if (state.mode !== 'credits') return;
     const l = DATA.listening, r = DATA.reading;
     const rows = ((c && c.sections) || []).slice();
     // The literary texts in the app, one line each (public domain; the rest were written for the app)
@@ -648,7 +686,7 @@
     blocked: false,
     available() { return !this.blocked && !!(this.SR || this.dict || this.whisperOk()); },
     whisperOk() { return !!(window.RUSpeech && RUSpeech.supported()); },
-    useWhisper() { return this.whisperOk() && (SET.offline || !(this.SR || this.dict)); },
+    useWhisper() { return this.whisperOk() && !(SET.webSpeech && (this.SR || this.dict)); },
     // Offline: record, then Whisper on this device (downloads once)
     async whisper(cb) {
       this.on = true; this.lastSamples = null; cb.state(true);
@@ -736,31 +774,50 @@
   const DATA = { sounds: null, alphabet: null, vocab: null, units: null, listening: null, ear: null, meaning: null, pretest: null, roleplays: null };
   // Start-up downloads, shown as ASCII bars on the start screen; files already saved on the device load at once
   const LOAD = {};
-  function loadDraw() {
+  function loadDraw() { try { loadDraw0(); } catch (e) {} }   // the progress display must never stop the lessons loading
+  function loadDraw0() {
     const el = document.getElementById('loadBox'); if (!el) return;
-    try {
-    const rows = Object.entries(LOAD), bar = (f, w) => { const k = Math.max(0, Math.min(w, Math.round((+f || 0) * w))); return '[' + '#'.repeat(k) + '.'.repeat(w - k) + ']'; };
+    const rows = Object.entries(LOAD), bar = (f, w) => { const k = Math.max(0, Math.min(w, Math.round((+f || 0) * w))); return '[' + '#'.repeat(k) + '.'.repeat(w - k) + ']'; };   // gzipped files can report a smaller size than what arrives
     const tot = rows.reduce((a, [, x]) => a + (x.total || 0), 0), got = rows.reduce((a, [, x]) => a + x.got, 0), done = rows.every(([, x]) => x.done);
     const mb = b => (b / 1048576).toFixed(1).padStart(4) + ' MB';
     const spin = g => { const i = Math.floor(g / 65536) % 10; return '[' + '.'.repeat(i) + '<=>' + '.'.repeat(9 - i) + ']'; };   // size unknown (compressed): show movement
     el.textContent = done ? `all lessons loaded  ${mb(got)}  ✓` :
       rows.map(([n, x]) => `${n.padEnd(11)} ${!x.done && !x.total ? spin(x.got) : bar(x.done ? 1 : x.got / x.total, 12)} ${x.done ? (x.cached ? 'saved' : 'done ') : mb(x.got)}`).join('\n') +
       `\n${'total'.padEnd(11)} ${bar(tot ? got / tot : 0, 12)} ${mb(got)}${tot ? ' of ' + mb(tot).trim() : ''}`;
-    } catch (e) {}   // the progress display must never stop the lessons loading
   }
   async function loadJSON(p) {
     const name = p.replace(/^data\//, '').replace(/\.json$/, ''), x = LOAD[name] = { got: 0, total: 0, done: false };
     try {
       const t0 = performance.now(), r = await fetch(p); if (!r.ok) throw 0;
-      // content-length is the compressed size when the file is gzipped (or a saved copy kept the old header), so treat it as unknown
-      x.total = r.headers.get('content-encoding') ? 0 : (+r.headers.get('content-length') || 0);
+      x.total = +r.headers.get('content-length') || 0;
       if (!r.body || !r.body.getReader) { const j = await r.json(); x.done = true; loadDraw(); return j; }
       const rd = r.body.getReader(), parts = [];
-      for (;;) { const { done, value } = await rd.read(); if (done) break; parts.push(value); x.got += value.length; if (x.total && x.got > x.total) x.total = 0; loadDraw(); }
+      for (;;) { const { done, value } = await rd.read(); if (done) break; parts.push(value); x.got += value.length; loadDraw(); }
       x.done = true; x.cached = performance.now() - t0 < 60; loadDraw();
       const buf = new Uint8Array(x.got); let o = 0; parts.forEach(c => { buf.set(c, o); o += c.length; });
       return JSON.parse(new TextDecoder().decode(buf));
     } catch (e) { x.done = true; loadDraw(); return null; }
+  }
+
+  // Larger files load the first time they are needed, not at start-up
+  const LAZY = { reading: 'data/reading.json', listening: 'data/listening.json' }, lazyP = {};
+  function need(...names) {
+    return Promise.all(names.map(n => DATA[n] || (lazyP[n] = lazyP[n] || loadJSON(LAZY[n]).then(j => { delete lazyP[n]; if (j) { DATA[n] = j; lvIndexSave(); } return j; }))));
+  }
+  function lazyGate(name, mode, again, label) {
+    if (DATA[name]) return false;
+    ctx([]); tools([]); msg('Loading ' + label + '…');
+    need(name).then(([j]) => { if (state.mode !== mode) return; if (j) again(); else msg('The ' + label + ' could not be loaded. Check your connection and try again.'); });
+    return true;
+  }
+  // Each text's level, kept so the level rings stay right before the texts themselves have loaded
+  const LVIDX_KEY = 'ru.lvidx';
+  function lvIndex() { try { return JSON.parse(localStorage.getItem(LVIDX_KEY) || 'null') || {}; } catch (e) { return {}; } }
+  function lvIndexSave() {
+    const o = lvIndex();
+    if (DATA.reading) o.r = Object.fromEntries(DATA.reading.items.map(x => [x.id, String(x.level).replace('+', '')]));
+    if (DATA.listening) o.l = Object.fromEntries(DATA.listening.items.map(x => [x.id, x.level]));
+    try { localStorage.setItem(LVIDX_KEY, JSON.stringify(o)); } catch (e) {}
   }
 
   /* ---------- State ---------- */
@@ -969,25 +1026,22 @@
     const due = DATA.vocab ? C.buildQueue(DATA.vocab.words.map(w => w.id), P.cards, d, state.words.newPer, P.newDone.day === d ? P.newDone.n : 0) : { due: [], fresh: [] };
     const learned = Object.keys(P.cards).length;
     const passed = Object.values(P.units).filter(u => u.passed).length;
-    const week = Array.from({ length: 7 }, (_, i) => d - 6 + i).filter(x => P.days.includes(x)).length;
-    const missedYesterday = !P.days.includes(d - 1) && P.days.some(x => x < d - 1) && !P.days.includes(d);
     const kv = document.createElement('div'); kv.className = 'kv';
     kv.innerHTML = `<span>Time today: <b>${doneMin}</b> / ${total} min</span><span>Words due: <b>${due.due.length}</b> · new: <b>${due.fresh.length}</b></span>` +
-      `<span>Grammar due for review: <b>${gd}</b></span><span>Words started: <b>${learned}</b></span><span>Grammar units passed: <b>${passed}</b>${DATA.units ? ' / ' + DATA.units.units.length : ''}</span><span>Days studied this week: <b>${week}</b> / 7</span>`;
+      `<span>Grammar due for review: <b>${gd}</b></span><span>Words started: <b>${learned}</b></span><span>Grammar units passed: <b>${passed}</b>${DATA.units ? ' / ' + DATA.units.units.length : ''}</span>`;
     box.appendChild(kv);
     { const ls = levelStats(), cl = currentLevel(ls); const pr = document.createElement('div'); pr.className = 'kv'; pr.innerHTML = `<span class="inl">${ring(ls[cl].pct, 44, '', '')}</span><span>Working at <b>${cl}</b>: ${ls[cl].pct}% of this level's words, grammar and listening</span>`; const b = btn('See progress', 'All levels', () => setMode('progress')); pr.appendChild(b); box.appendChild(pr); }
-    // Habit: an if-then plan, a minimum day, and "never miss twice"
+    // Habit: an if-then plan and a minimum day
     P.plan = P.plan || { cue: '', time: '' };
     const hb = document.createElement('div'); hb.className = 'habit';
-    hb.innerHTML = (missedYesterday ? '<div class="nudge">You missed yesterday. One missed day doesn’t undo a habit — just don’t miss two in a row. Even 5 minutes today keeps it going.</div>' : '') +
-      `<div class="planrow"><span>My plan: after</span><input id="hbCue" placeholder="e.g. dinner" maxlength="40"><span>at</span><input id="hbTime" type="time"><span>I’ll study Russian.</span></div>`;
+    hb.innerHTML = `<div class="planrow"><span>My plan: after</span><input id="hbCue" placeholder="e.g. dinner" maxlength="40"><span>at</span><input id="hbTime" type="time"><span>I’ll study Russian.</span></div>`;
     const sh = btn(P.short[d] ? 'Back to the full plan' : 'Short day: just 5 minutes', 'On busy days a minimum session still counts', () => { if (P.short[d]) delete P.short[d]; else P.short[d] = 1; save(); renderToday(); });
     hb.appendChild(sh);
     box.appendChild(hb);
     hb.querySelector('#hbCue').value = P.plan.cue || ''; hb.querySelector('#hbTime').value = P.plan.time || '';
     hb.querySelectorAll('input').forEach(i => i.addEventListener('change', () => { P.plan.cue = $('hbCue').value.trim(); P.plan.time = $('hbTime').value; save(); }));
     hb.appendChild(btn('Review a day or lesson', 'Go back over any day or lesson', () => setMode('review')));
-    hb.appendChild(btn('Tutor notes (this week)', 'What you found hard this week, to take to a tutor', renderTutor));
+    hb.appendChild(btn('Tutor notes (this week)', 'What you found hard this week, to take to a tutor', () => setMode('tutor')));
     if (gd) { const g = btn(`Review ${gd} grammar item${gd > 1 ? 's' : ''}`, 'Spaced, mixed grammar review', () => { state.gram.part = 'mixed'; setMode('grammar'); }); hb.appendChild(g); }
     const ph = document.createElement('div'); ph.className = 'meta';
     ph.innerHTML = 'Minutes count automatically while you practise in each mode. ' +
@@ -995,11 +1049,31 @@
     box.appendChild(ph);
     st.appendChild(box);
     box.appendChild(recapBox());
-    st.querySelectorAll('[data-go]').forEach(b => b.addEventListener('click', () => { let m = b.dataset.go; if (m === 'freeread') { state.read = Object.assign(state.read || { item: -1 }, { free: true, id: null }); m = 'reading'; } if (m === 'test') state.testKind = LR.levelCheckDue(P, d, wd) ? 'level' : 'week'; if (m === 'review') state.rev = { range: 'week' }; setMode(m); }));
+    st.querySelectorAll('[data-go]').forEach(b => b.addEventListener('click', () => {
+      let m = b.dataset.go;
+      // each row opens what it says: reading picks the suggested text (95–98% known; easy reading: 98%+), grammar the weak unit or the next one
+      if (m === 'freeread' || m === 'reading') { state.read = Object.assign(state.read || { item: -1 }, { free: m === 'freeread', id: null, suggest: true }); m = 'reading'; }
+      if (m === 'grammar') gramStep();
+      if (m === 'test') state.testKind = LR.levelCheckDue(P, d, wd) ? 'level' : 'week';
+      if (m === 'review') state.rev = { range: 'week' };
+      if (m === 'video') state.vid = { i: -1 };
+      setMode(m);
+    }));
     fb(''); actions([]);
     counter(`${doneMin} / ${total} min`);
   }
 
+  // Today's grammar step: a weak unit first; otherwise the first unit not yet passed (its notes, or the drill once the notes have been read)
+  function gramStep() {
+    const U = DATA.units ? DATA.units.units : []; if (!U.length) return;
+    const g = state.gram, w = coachList().find(x => x.kind === 'g'), wi = w ? U.findIndex(u => u.id === w.id) : -1;
+    if (wi >= 0) { g.unit = wi; g.part = 'drill'; }
+    else {
+      let i = U.findIndex(u => !(P.units[u.id] || {}).passed); if (i < 0) i = Math.min(g.unit, U.length - 1);
+      const u = U[i]; g.unit = i; g.part = (P.units[u.id] || {}).best != null ? 'drill' : 'notes';
+    }
+    g.custom = null; saveUI();
+  }
   /* ---------- Optional half hour: ranked by what you've done least this week ---------- */
   function optionalHTML(d) {
     const week = {}; for (let x = d - 6; x <= d; x++) Object.entries(P.time[x] || {}).forEach(([m, s]) => week[m] = (week[m] || 0) + s / 60);
@@ -1007,9 +1081,14 @@
     if (LR.weak(P, 'snd:').length) boosts.ear = 'A weak sound to work on';
     if (!LR.touched(P, d - 6, d, 'tut:').length) boosts.practice = 'No tutor conversation this week yet';
     if (!(week.video > 0)) boosts.video = 'No video this week yet';
-    const pool = [['reading', 'More reading', 'input'], ['freeread', 'Free reading: easy texts, no questions', 'fluency'], ['listening', 'Listening', 'input'], ['video', 'A video', 'input'], ['practice', 'Full tutor conversation', 'output'], ['ear', 'Ear training', 'study'], ['freechat', 'Free chat on this device', 'output']];
+    const pool = [['reading', 'More reading', 'input'], ['freeread', 'Easy reading: no questions, just read', 'fluency'], ['listening', 'Listening', 'input'], ['video', 'A video', 'input'], ['practice', 'Full tutor conversation', 'output'], ['ear', 'Ear training', 'study'], ['freechat', 'Chat on this device', 'output']];
     week.freeread = week.free || 0;
-    const opt = LR.planOptional(pool, week, boosts).slice(0, 4);
+    // Most videos are B1–B2: below B1 they go to the end of the list
+    const low = LV_RANK[currentLevel(levelStats()).replace('+', '')] < 2;
+    if (low) delete boosts.video;
+    let opt = LR.planOptional(pool, week, boosts);
+    if (low) opt = opt.filter(o => o.mode !== 'video').concat(opt.filter(o => o.mode === 'video'));
+    opt = opt.slice(0, 4);
     return `<h3 style="font-size:15px;margin:14px 0 4px">Optional 30 minutes</h3><table class="plan">` + opt.map(o =>
       `<tr><td>${esc(o.title)}${o.why ? `<div class="meta">${esc(o.why)}</div>` : ''}</td><td>${Math.round(week[o.mode] || 0)} min this week</td><td></td><td><button data-go="${o.mode}">Open</button></td></tr>`).join('') + '</table>';
   }
@@ -1024,14 +1103,33 @@
       else if (kind === 'let') label = 'Letter ' + id;
       else if (kind === 'w') { const w = wordById(id); label = w ? 'Word: ' + C.stripStress(w.ru) : null; }
       else if (kind === 'g') { const u = DATA.units && DATA.units.units.find(u => u.id === id); label = u ? 'Grammar: ' + u.title : null; }
+      else if (kind === 'tut') { const [did, step] = id.split(':'), I = DATA.dialogues ? DATA.dialogues.items : null, dl = I && (I.find(d => d.id === did) || I[+did]); label = 'Tutor: ' + (dl ? dl.title : 'conversation ' + did) + (step != null ? ', step ' + (+step + 1) : ''); }
+      else if (kind === 'rd' || kind === 'read' || kind === 'shadow') { const t = DATA.reading && DATA.reading.items.find(t => t.id === id); label = 'Text: ' + (t ? t.title : id); }
+      else if (kind === 'lis') { const t = DATA.listening && DATA.listening.items.find(t => t.id === id); label = 'Listening: ' + (t ? t.title : id); }
+      else if (kind === 'say') { const w = id.split(' '); label = 'Saying: ' + w.slice(0, 5).join(' ') + (w.length > 5 ? ' …' : ''); }
+      else if (kind === 'mean') { const m = DATA.meaning && DATA.meaning.sets.find(m => m.id === id); label = m ? 'Meaning first: ' + m.title : null; }
       return label ? Object.assign(x, { kind, id, label }) : null;
     }).filter(Boolean);
+  }
+  // Titles for the coach's list live in files that load on first use
+  function coachNeeds() {
+    if (coachNeeds.tried) return null; coachNeeds.tried = true;   // once per visit: if a file can't load, the list shows plain labels
+    const ks = LR.weak(P).map(x => x.key.split(':')[0]), want = [];
+    if (ks.includes('tut') && !DATA.dialogues) want.push(loadJSON('data/dialogues.json').then(j => { if (j) DATA.dialogues = j; }));
+    if (ks.some(k => ['rd', 'read', 'shadow'].includes(k)) && !DATA.reading) want.push(need('reading'));
+    if (ks.includes('lis') && !DATA.listening) want.push(need('listening'));
+    return want.length ? Promise.all(want) : null;
   }
   function coachGo(x) {
     if (x.kind === 'snd') { state.coach = { sound: x.id }; return renderCoach(); }
     if (x.kind === 'let') return setMode('alphabet');
     if (x.kind === 'w') { state.words.custom = coachList().filter(y => y.kind === 'w').map(y => y.id); state.words.cur = null; return setMode('words'); }
     if (x.kind === 'g') { const i = DATA.units.units.findIndex(u => u.id === x.id); state.gram.unit = Math.max(0, i); state.gram.part = 'drill'; saveUI(); return setMode('grammar'); }
+    if (x.kind === 'mean') { const i = DATA.meaning.sets.findIndex(m => m.id === x.id); state.gram.part = 'meaning'; state.gram.mset = Math.max(0, i); saveUI(); return setMode('grammar'); }
+    if (x.kind === 'tut') { const [did, step] = x.id.split(':'), I = DATA.dialogues ? DATA.dialogues.items : []; let i = I.findIndex(d => d.id === did); if (i < 0 && I[+did]) i = +did; if (i >= 0) state.tut = { i, step: 0, log: [], tries: 0, first: 0, help: false }; return setMode('practice'); }
+    if (['rd', 'read', 'shadow'].includes(x.kind)) { const i = DATA.reading ? DATA.reading.items.findIndex(t => t.id === x.id) : -1; state.read = Object.assign(state.read || {}, { item: i, free: false, id: null, suggest: false }); return setMode('reading'); }
+    if (x.kind === 'lis') { const i = DATA.listening ? DATA.listening.items.findIndex(t => t.id === x.id) : -1; if (i >= 0) { state.lis.item = i; state.lis.how = 'dict'; } return setMode('listening'); }
+    if (x.kind === 'say') { SayBar.closed = false; SayBar.set(x.id, ''); Voice.lastKey = ''; Voice.say(x.id); fb('Listen, then tap Say on the bar below and read it aloud.'); }
   }
   function soundCard(s) {
     const c = document.createElement('div'); c.className = 'notes';
@@ -1051,9 +1149,10 @@
     const sounds = DATA.sounds ? DATA.sounds.sounds : [];
     ctx([sounds.length ? select('', [['', 'All sound tips…']].concat(sounds.map(s => [s.id, s.title])), K.sound || '', v => { K.sound = v || null; renderCoach(); }) : null]);
     if (K.sound && soundById(K.sound)) { st.appendChild(soundCard(soundById(K.sound))); actions([{ label: 'Back to weak spots', on: () => { K.sound = null; renderCoach(); } }]); counter('Coach'); return; }
+    const wait = coachNeeds(); if (wait) { st.innerHTML = '<div class="meta">Loading…</div>'; wait.then(() => { if (state.mode === 'coach') renderCoach(); }); return; }
     const list = coachList().slice(0, 5), box = document.createElement('div'); box.className = 'notes';
     box.innerHTML = `<h2>Your weak spots</h2>` + (list.length ? '<div class="meta">Anything you get right less than 70% of the time over your last tries. It leaves this list once you reach 85% over 20 more.</div>' :
-      '<pre class="art" aria-hidden="true">  .  *  .\n *  ( ^_^ )  *\n  .  *  .</pre><div class="meta">None yet. Something shows up here once you have tried it 5 times and got under 70% of it. The ear drills below are a quick way to find out which sounds are hard for you.</div>');
+      '<pre id="coachArt" class="art" aria-hidden="true"></pre><div class="meta">None yet. Something shows up here once you have tried it 5 times and got under 70% of it. The ear drills below are a quick way to find out which sounds are hard for you.</div>');
     const tb = document.createElement('table'); tb.className = 'plan';
     list.forEach(x => { const tr = document.createElement('tr'); tr.innerHTML = `<td>${esc(x.label)}</td><td>${Math.round(x.acc * 100)}% of last ${Math.min(20, x.n)}</td>`; const td = document.createElement('td'); td.appendChild(btn('Drill', 'Practise this', () => coachGo(x))); tr.appendChild(td); tb.appendChild(tr); });
     box.appendChild(tb);
@@ -1062,6 +1161,7 @@
       if (untried.length) { const h = document.createElement('div'); h.className = 'meta'; h.textContent = 'Sounds not checked yet:'; box.appendChild(h); untried.forEach(([x, i]) => box.appendChild(btn(esc(x.title), 'Ear drill', () => { state.ear = { set: i }; setMode('ear'); }))); }
     }
     st.appendChild(box);
+    if (window.RUArt && $('coachArt')) RUArt.mount($('coachArt'));
     counter(list.length ? list.length + ' weak spot' + (list.length > 1 ? 's' : '') : 'Coach');
   }
 
@@ -1143,11 +1243,13 @@
   }
   function testEnd() {
     const T = state.test, st = $('stage');
-    if (!T.saved && !LR.rec(P).tests.some(t => t.day === T.day && t.kind === T.kind)) { T.saved = 1; LR.saveTest(P, T.kind === 'level' ? { day: T.day, kind: 'level', result: T.lv.result || T.lv.level, seen: T.lv.seen } : { day: T.day, kind: 'week', score: T.ok, n: T.items.length, parts: T.parts }); save(); }
+    const answered = Object.values(T.parts).reduce((a, p) => a + p[1], 0);   // skipped items don't count
+    if (T.kind === 'level' && T.lv.result && !T.saved) P.levelSet = { level: T.lv.result, day: T.day };
+    if (!T.saved && !LR.rec(P).tests.some(t => t.day === T.day && t.kind === T.kind)) { LR.saveTest(P, T.kind === 'level' ? { day: T.day, kind: 'level', result: T.lv.result || T.lv.level, seen: T.lv.seen } : { day: T.day, kind: 'week', score: T.ok, n: answered, parts: T.parts }); }
+    if (!T.saved) { T.saved = 1; save(); }
     const name = { w: 'Words', g: 'Grammar', e: 'Hearing sounds', s: 'Speaking' };
-    st.innerHTML = T.kind === 'level' ? `<div class="notes"><h2>${typed('Level check: ' + (T.lv.result || T.lv.level))}</h2><div class="meta">${Object.entries(T.lv.seen).map(([l, n]) => `${l}: ${n}/5`).join(' · ')}. Your daily plan and suggested texts now aim here.</div></div>`
-      : `<div class="notes"><h2>${typed(`Weekly test: ${T.ok} / ${T.items.length}`)}</h2><table class="plan">${Object.entries(T.parts).map(([k, [a, b]]) => `<tr><td>${name[k]}</td><td>${a} / ${b}</td></tr>`).join('')}</table><div class="meta">Anything you missed comes back in your reviews and the coach.</div></div>`;
-    if (T.kind === 'level' && T.lv.result) P.levelSet = { level: T.lv.result, day: T.day };
+    st.innerHTML = T.kind === 'level' ? `<div class="notes"><h2>${typed('Level check: ' + (T.lv.result || T.lv.level))}</h2><div class="meta">${Object.entries(T.lv.seen).map(([l, n]) => `${l}: ${n}/5`).join(' · ')}. The tutor, chat and Reading now start at this level.</div></div>`
+      : `<div class="notes"><h2>${typed(`Weekly test: ${T.ok} / ${answered}`)}</h2><table class="plan">${Object.entries(T.parts).map(([k, [a, b]]) => `<tr><td>${name[k]}</td><td>${a} / ${b}</td></tr>`).join('')}</table><div class="meta">Anything you missed comes back in your reviews and the coach.</div></div>`;
     counter('Done'); actions([{ label: 'Back to Today', on: () => setMode('today') }, { label: 'Coach', on: () => setMode('coach') }]);
   }
 
@@ -1168,12 +1270,20 @@
     out.A1.a = [DATA.alphabet ? learnedCount() : 0, DATA.alphabet ? 33 : 0];
     (DATA.vocab ? DATA.vocab.words : []).forEach(w => { const o = out[w.level]; if (o) { o.w[1]++; o.w[0] += wordScore(w.id); } });
     (DATA.units ? DATA.units.units : []).forEach(u => { const o = out[u.level]; if (o) { o.g[1]++; if ((P.units[u.id] || {}).passed) o.g[0]++; } });
-    (DATA.listening ? DATA.listening.items : []).forEach(it => { const o = out[it.level]; if (o) { o.l[1]++; if (P.listen[it.id]) o.l[0]++; } });
-    (DATA.reading ? DATA.reading.items : []).forEach(it => { const o = out[String(it.level).replace('+', '')]; if (o) { o.r = o.r || [0, 0]; o.r[1]++; if ((P.read || {})[it.id]) o.r[0]++; } });
+    const ix = (DATA.listening && DATA.reading) ? {} : lvIndex();
+    const lis = DATA.listening ? DATA.listening.items.map(it => [it.id, it.level]) : Object.entries(ix.l || {});
+    const rd = DATA.reading ? DATA.reading.items.map(it => [it.id, String(it.level).replace('+', '')]) : Object.entries(ix.r || {});
+    lis.forEach(([id, lv]) => { const o = out[lv]; if (o) { o.l[1]++; if (P.listen[id]) o.l[0]++; } });
+    rd.forEach(([id, lv]) => { const o = out[lv]; if (o) { o.r = o.r || [0, 0]; o.r[1]++; if ((P.read || {})[id]) o.r[0]++; } });
     LEVELS.forEach(([lv]) => { const o = out[lv], parts = [o.a, o.w, o.g, o.l, o.r].filter(x => x && x[1]); o.pct = parts.length ? Math.round(100 * parts.reduce((a, x) => a + x[0] / x[1], 0) / parts.length) : 0; o.has = parts.length > 0; });
     return out;
   }
-  function currentLevel(st) { let cur = 'A1'; for (const [lv] of LEVELS) { if (!st[lv].has) break; cur = lv; if (st[lv].pct < 80) break; } return cur; }
+  // The level you work at: how full each level is, or the last level check if that placed you higher
+  function currentLevel(st) {
+    let cur = 'A1'; for (const [lv] of LEVELS) { if (!st[lv].has) break; cur = lv; if (st[lv].pct < 80) break; }
+    const set = P.levelSet && P.levelSet.level, ix = lv => LEVELS.findIndex(x => x[0] === lv);
+    return set && ix(set) > ix(cur) ? set : cur;
+  }
   // A ring that fills like a pie chart
   const ring = (pct, size, label, sub) => `<div class="ring" style="--p:${pct};--s:${size}px"><div class="rc"><b>${pct}%</b>${sub ? `<small>${sub}</small>` : ''}</div></div>${label ? `<div class="rl">${label}</div>` : ''}`;
   function renderProgressPage() {
@@ -1193,9 +1303,74 @@
     box.insertAdjacentHTML('beforeend', `<h3 style="font-size:15px;margin:14px 0 4px">Weak spots</h3>` + (wk.length ? '<table class="plan">' + wk.map(x => `<tr><td>${esc(x.label)}</td><td>${Math.round(x.acc * 100)}%</td></tr>`).join('') + '</table>' : '<div class="meta">None found yet.</div>') +
       `<h3 style="font-size:15px;margin:14px 0 4px">Tests</h3>` + (tests.length ? '<table class="plan">' + tests.map(t => `<tr><td>${esc(dayName(t.day))}</td><td>${t.kind === 'level' ? 'Level check' : 'Weekly test'}</td><td>${t.kind === 'level' ? esc(t.result) : t.score + ' / ' + t.n}</td></tr>`).join('') + '</table>' : '<div class="meta">Your first weekly test is on Sunday.</div>'));
     box.appendChild(btn('Open the coach', 'Advice and drills for your weak spots', () => setMode('coach')));
+    if (STANDALONE && window.caches) box.appendChild(saveBox());
     const st0 = $('stage'); st0.innerHTML = ''; st0.appendChild(box);
     counter(`Level ${cur}`);
     actions([]);
+  }
+
+  /* ---------- Save on this phone: recordings per level and the speech model, into the caches the service worker reads ---------- */
+  const Save = {
+    packs: null, job: null, have: {},
+    CACHE: { audio: 'ru-audio-1', speech: 'ru-models-1' },
+    abs: p => new URL(p, location.href).href,
+    list(pk) {   // [[url, bytes or 0]]
+      if (pk.kind === 'speech') return pk.files.map(([p, b]) => [this.abs(p), b]);
+      const out = []; for (const [v, ks] of Object.entries(pk.voices)) for (let i = 0; i < ks.length; i += 16) out.push([this.abs('data/audio/' + v + '/' + ks.slice(i, i + 16) + '.mp3'), 0]);
+      return out;
+    },
+    async load() {
+      if (!this.packs) {
+        try { const r = await fetch('data/audio/packs.json'); if (!r.ok) throw 0; const j = await r.json(); this.packs = j.audio.map(x => Object.assign(x, { kind: 'audio' })).concat([Object.assign(j.speech, { id: 'speech', kind: 'speech', n: j.speech.files.length })]); }
+        catch (e) { this.packs = []; }
+      }
+      for (const kind of ['audio', 'speech']) { if (this.job && this.job.pk.kind === kind) continue; try { const c = await caches.open(this.CACHE[kind]); this.have[kind] = new Set((await c.keys()).map(r => r.url)); } catch (e) { this.have[kind] = new Set(); } }
+      return this.packs;
+    },
+    saved(pk) { const h = this.have[pk.kind] || new Set(), L = this.list(pk); return L.filter(([u]) => h.has(u)).length / (L.length || 1); },
+    // Downloads what is missing, six at a time; stopping keeps what has arrived, so it carries on where it left off
+    async run(pk) {
+      if (this.job) return;
+      const draw = note => this.draw && this.draw(note);   // whichever Progress page is open now
+      try { navigator.storage && navigator.storage.persist && await navigator.storage.persist(); } catch (e) {}
+      const c = await caches.open(this.CACHE[pk.kind]), h = this.have[pk.kind], L = this.list(pk);
+      const todo = L.filter(([u]) => !h.has(u)), job = this.job = { pk, stop: false, err: 0 };
+      draw();
+      let i = 0, last = 0;
+      const worker = async () => {
+        while (!job.stop && i < todo.length) {
+          const [u] = todo[i++];
+          try { const r = await fetch(u, { cache: 'no-store' }); if (!r.ok) throw 0; await c.put(u, r); h.add(u); } catch (e) { job.err++; if (job.err > 20) job.stop = true; }
+          if (Date.now() - last > 300) { last = Date.now(); draw(); }
+        }
+      };
+      await Promise.all(Array.from({ length: 6 }, worker));
+      this.job = null; draw(job.err ? `${job.err} file${job.err > 1 ? 's' : ''} didn’t arrive. Tap Save again to carry on.` : '');
+    }
+  };
+  function saveBox() {
+    const box = document.createElement('div'); box.className = 'savebox';
+    box.innerHTML = '<h3 style="font-size:15px;margin:14px 0 4px">Save on this phone</h3><div class="meta">Optional. Recordings and speech recognition normally download as you use them. Saving a set now means it works later without a connection. You can stop at any time and carry on later.</div><div class="packs meta">Checking what is saved…</div>';
+    const mb = b => (b / 1048576 < 10 ? (b / 1048576).toFixed(1) : Math.round(b / 1048576)) + ' MB';
+    const bar = f => asciiBar(f);
+    const draw = note => {
+      const el = box.querySelector('.packs'); if (!el || !box.isConnected) return;
+      if (!Save.packs.length) { el.textContent = 'There is nothing to save in this copy of the app.'; return; }
+      el.className = 'packs'; el.innerHTML = '';
+      Save.packs.forEach(pk => {
+        const f = Save.saved(pk), running = Save.job && Save.job.pk === pk, row = document.createElement('div'); row.className = 'pack';
+        const name = pk.kind === 'speech' ? 'Speech recognition (checks what you say)' : pk.label + ` <span class="meta">· ${pk.n.toLocaleString('en-AU')} clips</span>`;
+        row.innerHTML = `<div class="pk"><div>${name}</div><pre aria-label="${Math.floor(f * 100)} percent saved">${bar(f)}  ${mb(pk.bytes * f)} of ${mb(pk.bytes)}</pre></div>`;
+        if (running) row.appendChild(btn('Stop', 'Stop; what has arrived stays saved', () => { Save.job.stop = true; }));
+        else if (f < 1) { const b = btn(f > 0 ? 'Carry on' : 'Save', 'Download and keep on this phone', () => Save.run(pk)); if (Save.job) b.disabled = true; row.appendChild(b); }
+        else row.insertAdjacentHTML('beforeend', '<span class="meta">Saved ✓</span>');
+        el.appendChild(row);
+      });
+      if (note) el.insertAdjacentHTML('beforeend', `<div class="note err">${esc(note)}</div>`);
+      if (navigator.storage && navigator.storage.estimate) navigator.storage.estimate().then(e => { if (!box.isConnected || !e.usage) return; let u = box.querySelector('.use'); if (!u) { u = document.createElement('div'); u.className = 'meta use'; el.appendChild(u); } u.textContent = `This app is using ${mb(e.usage)} on this phone.`; }).catch(() => {});
+    };
+    Save.draw = draw; Save.load().then(() => draw());
+    return box;
   }
 
   /* ---------- Tutor notes: this week's difficulties ---------- */
@@ -1291,7 +1466,7 @@
       select('Task', [['see', 'See → type'], ['hear', 'Hear → type'], ['sound', 'See → pick sound']].concat(Ear.available() ? [['say', 'See → say']] : []).concat([['chart', 'Chart']]), a.task, v => { a.task = v; saveUI(); renderAlphabet(); }),
       a.task === 'chart' ? null : select('Letters', [['all', 'All 33'], ['same', 'Like English'], ['false', 'False friends'], ['new', 'New shapes'], ['sign', 'Signs']], a.set, v => { a.set = v; a.review = false; saveUI(); alphaNew(); }),
       a.task === 'chart' || a.task === 'sound' || a.task === 'say' ? null : select('Count', [[1, '1'], [2, '2'], [3, '3'], [4, '4']], a.count, v => { a.count = +v; saveUI(); alphaNew(); }),
-      a.task === 'chart' ? null : (() => { const b = btn(`Review mistakes (${a.missed.length})`, 'Practise only the letters you missed', () => { a.review = !a.review && a.missed.length > 0; renderAlphabet(); }); b.setAttribute('aria-pressed', a.review); return b; })()
+      a.task === 'chart' ? null : (() => { const b = btn(`Review mistakes (${a.missed.length})`, 'Practise only the letters you missed', () => { a.review = !a.review && a.missed.length > 0; renderAlphabet(); }); b.setAttribute('aria-pressed', a.review); if (!a.missed.length && !a.review) b.disabled = true; return b; })()
     ]);
     tools([]);
     if (a.task === 'chart') return renderChart();
@@ -1378,7 +1553,7 @@
   }
   function alphaMark(l, ok) {
     const s = P.alpha[l] || { ok: 0, miss: 0 };
-    s.run = ok ? Math.min(3, letterRun(l) + 1) : 0; if (ok) xp(1);
+    s.run = ok ? Math.min(3, letterRun(l) + 1) : 0;
     if (!ok) { state.alpha.missN = (state.alpha.missN || 0) + 1; const lg = LOG(); if (!lg.let.includes(l)) lg.let.push(l); }
     if (ok) s.ok++; else s.miss++;
     P.alpha[l] = s; LR.log(P, 'let:' + l, ok, today());
@@ -1538,7 +1713,6 @@
     const res = C.fsrsReview(P.cards[id], r, d);
     P.cards[id] = res.card; LR.log(P, 'w:' + id, r > 1, d);
     if (wasNew) { if (P.newDone.day !== d) P.newDone = { day: d, n: 0 }; P.newDone.n++; }
-    xp(wasNew ? 3 : (r === 1 ? 1 : 2));
     { const g = LOG(); g.rev++; if (wasNew) g.newW++; if (r === 1 && !g.hard.includes(id)) g.hard.push(id); }
     w.again = (w.again || []).filter(x => x !== id);
     if (res.again) { w.again.push(id); if (w.queue.length > 3) { w.queue.splice(3, 0, id); w.again.pop(); } }
@@ -1629,7 +1803,7 @@
     it.options.forEach((o, i) => {
       const b = document.createElement('button'); b.innerHTML = `<small>${i + 1}</small>&nbsp;${esc(stressAware(o))}`; b.style.fontSize = '15px';
       if (m.chosen) b.className = o === it.answer ? 'ok' : (o === m.chosen ? 'bad' : '');
-      b.addEventListener('click', () => { if (m.chosen) return; m.chosen = o; if (o === it.answer) m.ok++; fb(o === it.answer ? 'Correct.' : 'Not this time.' + (it.why ? ' ' + it.why : ''), o === it.answer ? 'good' : 'bad'); Voice.say(it.ru); meaningDraw(); });
+      b.addEventListener('click', () => { if (m.chosen) return; m.chosen = o; if (o === it.answer) m.ok++; LR.log(P, 'mean:' + (m.set.id || state.gram.mset || 0), o === it.answer, today()); save(); fb(o === it.answer ? 'Correct.' : 'Not this time.' + (it.why ? ' ' + it.why : ''), o === it.answer ? 'good' : 'bad'); Voice.say(it.ru); meaningDraw(); });
       box.appendChild(b);
     });
     st.appendChild(box);
@@ -1645,7 +1819,7 @@
       d.innerHTML = `<div><b>${esc(t.task)}</b>${t.focus ? ` <span class="meta">— ${esc(t.focus)}</span>` : ''}</div><textarea lang="ru" rows="3" placeholder="Write in Russian (switch your keyboard to Russian)…"></textarea><div class="row" style="justify-content:flex-start"></div><div class="wout"></div>`;
       const ta = d.querySelector('textarea'), row = d.querySelector('.row'), out = d.querySelector('.wout');
       ta.value = (P.wr[id] && P.wr[id].text) || '';
-      ta.addEventListener('change', () => { P.wr[id] = Object.assign(P.wr[id] || {}, { text: ta.value, day: today() }); save(); });
+      ta.addEventListener('change', () => { const had = (P.wr[id] || {}).text || ''; P.wr[id] = Object.assign(P.wr[id] || {}, { text: ta.value, day: today() }); if (ta.value.trim() && ta.value.trim() !== had.trim()) LR.log(P, 'wr:' + id, true, today()); save(); });
       row.appendChild(btn('Show model answer', 'Compare yours with a model', () => { out.innerHTML = ''; out.appendChild(line(t.model, t.model_en)); }));
       if (SAMPLE !== false && window.claude) row.appendChild(btn('Check with Claude', 'Claude corrects your text (inside Claude only)', async () => {
         if (!ta.value.trim()) return fb('Write something first.', 'bad');
@@ -1752,14 +1926,14 @@ Return JSON: {"corrected": "the text corrected minimally, with stress marks (U+0
     g.chosen = o; g.checked = true; g.n++;
     gramRecord(it, ok ? (g.tried ? 2 : 3) : 1);
     if (ok && !g.tried) g.ok++;
-    { const lg = LOG(); lg.dN++; if (ok) lg.dOk++; } xp(ok ? 3 : 1);
+    { const lg = LOG(); lg.dN++; if (ok) lg.dOk++; }
     fb(ok ? (g.tried ? 'Correct on the second try.' : 'Correct.') : 'Answer: ' + stressAware(it.answer), ok ? 'good' : 'bad');
     gramDraw();
     Voice.say(it.ru.replace(/_{2,}/, it.answer));
   }
   function gramCheck(giveUp) {
     const g = state.gram, it = gramItem(); if (g.checked) return;
-    if (!giveUp && !state.input.trim()) return;
+    if (!giveUp && !state.input.trim()) { fb('Type an answer first, or tap Show answer.', 'bad'); return; }
     const ok = !giveUp && C.isCorrect(state.input, it.answer);
     if (!ok && !giveUp && !g.tried) {   // first miss: give a hint, keep the typing
       g.tried = true; fb('Not quite. ' + hintFor(state.input, it.answer) + ' Try again.', 'bad'); drawInput('wrong'); return;
@@ -1767,7 +1941,7 @@ Return JSON: {"corrected": "the text corrected minimally, with stress marks (U+0
     g.checked = true; g.n++;
     gramRecord(it, ok ? (g.tried ? 2 : 3) : 1);
     if (ok && !g.tried) g.ok++;
-    { const lg = LOG(); lg.dN++; if (ok) lg.dOk++; } xp(ok ? 3 : 1);
+    { const lg = LOG(); lg.dN++; if (ok) lg.dOk++; }
     fb(ok ? (g.tried ? 'Correct on the second try.' : 'Correct.') : 'Answer: ' + stressAware([].concat(it.answer)[0]), ok ? 'good' : 'bad');
     drawInput(ok ? 'right' : (giveUp ? '' : 'wrong'));
     gramDraw();
@@ -1779,7 +1953,6 @@ Return JSON: {"corrected": "the text corrected minimally, with stress marks (U+0
     if (g.mode === 'mixed') { save(); showKeyboard(false); $('stage').innerHTML = `<div id="msg">Mixed review done: ${g.ok} of ${g.n} right first time.</div>`; fb(''); actions([{ label: 'More', on: gramMixed }]); return; }
     const pct = g.n ? Math.round(100 * g.ok / g.n) : 0;
     const rec = P.units[u.id] || { best: 0, passed: false };
-    if (pct >= 80 && !rec.passed) xp(100);
     rec.best = Math.max(rec.best, pct); rec.passed = rec.passed || pct >= 80;
     P.units[u.id] = rec; save();
     showKeyboard(false);
@@ -1800,7 +1973,7 @@ Return JSON: {"corrected": "the text corrected minimally, with stress marks (U+0
     earDraw(); if (state.started) earPlay();
   }
   // A different voice each time (high-variability training)
-  function earPlay() { const E = state.ear, it = E.items[E.idx]; if (!it) return; const vs = Clips.extraVoices().filter(v => Clips.pick(it.ru, v, true) === v); Voice.lastKey = ''; Voice.say(it.ru, null, null, { keepStress: true, voices: [vs.length ? vs[Math.floor(Math.random() * vs.length)] : null] }); }
+  async function earPlay() { const E = state.ear, it = E.items[E.idx]; if (!it) return; if (!Clips.done) { await Clips.init(); if (state.ear !== E || E.items[E.idx] !== it) return; } const vs = Clips.extraVoices().filter(v => Clips.pick(it.ru, v, true) === v); Voice.lastKey = ''; Voice.say(it.ru, null, null, { keepStress: true, voices: [vs.length ? vs[Math.floor(Math.random() * vs.length)] : null] }); }
   function earDraw() {
     const E = state.ear, set = DATA.ear.sets[E.set], it = E.items[E.idx], st = $('stage'); st.innerHTML = '';
     counter(`Right: ${E.ok} / ${E.idx + (E.chosen ? 1 : 0)}`);
@@ -1840,7 +2013,7 @@ Return JSON: {"corrected": "the text corrected minimally, with stress marks (U+0
     const T = state.tut = state.tut || { i: Math.max(0, I.findIndex(x => x.level === lvl && !P.tutorDone[x.id])), step: 0, log: [], tries: 0, first: 0, help: false };
     const opts = ['A1', 'A2', 'B1', 'B2', 'C1'].map(l => ({ label: l, group: I.map((x, i) => [i, x]).filter(([, x]) => x.level === l).map(([i, x]) => [i, `${x.title}${P.tutorDone[x.id] ? ' ✓' : ''}`]) })).filter(g => g.group.length);
     ctx([select('', opts, T.i, v => { state.tut = { i: +v, step: 0, log: [], tries: 0, first: 0, help: false }; render(); })]);
-    tools([btn('More ways to practise →', 'Free chat on this device, the voice tutor, or a prompt for Claude', () => setMode('roleplay'))]);
+    tools([btn('Chat on this device →', 'Open conversation with the chat model on this device', () => { FreeChat.sc = null; setMode('freechat'); }), btn('Role-play →', 'Act out a situation with the chat model on this device', () => setMode('roleplay'))]);
     const d = I[T.i], turns = d.turns, st = $('stage'); st.innerHTML = '';
     if (!T.log.length) T.log.push({ who: 'bot', ru: turns[0].bot.ru, en: turns[0].bot.en, speak: true });
     const head = document.createElement('div'); head.className = 'notes';
@@ -1849,7 +2022,7 @@ Return JSON: {"corrected": "the text corrected minimally, with stress marks (U+0
     const chat = document.createElement('div'); chat.className = 'chat'; chat.id = 'tutChat';
     T.log.forEach(m => {
       if (m.note) { const f = document.createElement('div'); f.className = 'fix'; f.innerHTML = m.note; chat.appendChild(f); return; }
-      const el = line(m.ru, m.en, { force: m.who === 'me' }); el.classList.add(m.who === 'bot' ? 'bot' : 'me'); chat.appendChild(el);
+      const el = line(m.ru, m.en); el.classList.add(m.who === 'bot' ? 'bot' : 'me'); chat.appendChild(el);
     });
     st.appendChild(chat);
     const cur = turns[T.step];
@@ -1893,14 +2066,10 @@ Return JSON: {"corrected": "the text corrected minimally, with stress marks (U+0
   }
   function tutorAnswer(text) {
     const T = state.tut, d = DATA.dialogues.items[T.i], turns = d.turns, cur = turns[T.step];
-    let r = C.tutorMatch(text, cur);
-    if (/[a-z]/i.test(text) && !r.ok) {   // typed in Latin letters: compare against transliterated answers
-      const tr = x => PH.translit(x).toLowerCase().replace(/['ʹ]/g, '');
-      const lt = { keys: (cur.keys || []).map(g => g.map(k => k === '{any}' ? k : tr(k))), say: cur.say.map(a => ({ ru: tr(C.stripStress(a.ru).replace(/\{(name|place|any)\}/g, ' ')) })) };
-      const r2 = C.tutorMatch(text.toLowerCase().replace(/['ʹ]/g, ''), lt); if (r2.ok) r = Object.assign(r2, { cov: 0 });
-    }
-    const model = cur.say[r.best];
-    T.log.push({ who: 'me', ru: text, en: '' });
+    const r = C.tutorMatch(text, cur);   // Latin letters, typos and word order are handled in core
+    const model = cur.say[r.best] || cur.say[0];
+    const shown = /[a-z]/i.test(text) && r.why !== 'english' && C.latinToCyrillic ? C.latinToCyrillic(text) : text;   // a Latin-letter reply appears once, in Cyrillic
+    T.log.push({ who: 'me', ru: shown, en: '' });
     LR.log(P, 'tut:' + (d.id || T.i) + ':' + T.step, r.ok, today()); save();
     if (r.ok) {
       if (!T.tries) T.first++;
@@ -1909,7 +2078,15 @@ Return JSON: {"corrected": "the text corrected minimally, with stress marks (U+0
       tutorNext(T, turns); return;
     }
     T.tries++;
-    T.log.push({ note: T.tries >= 2 ? 'Not quite. Here are some answers that work: pick one and say it.' : 'Not quite. Try again: ' + esc(cur.hint) });
+    const hint = esc(cur.hint);
+    const why = { english: 'Answer in Russian (Latin letters are fine).', echo: 'That’s their line — reply to it.', negation: 'Check the meaning: ' + hint, other: 'That answers a different question: ' + hint }[r.why] || 'Not quite. Try again: ' + hint;
+    let note = why;
+    if (T.tries === 1) {   // for the second try: name one word the answer needs
+      const stem = (r.missing || [])[0], ws = C.stripStress(model.ru).replace(/\{(name|place|any)\}/g, ' ').split(/\s+/).filter(Boolean);
+      const w = stem ? ws.find(x => C.norm(x).startsWith(C.norm(stem))) : null;
+      if (w) note += ' Try using <b lang="ru">' + esc(w.replace(/[.,!?;:«»"]/g, '')) + '</b>.';
+    } else if (T.tries >= 2) note = why + ' Here are some answers that work: pick one and say it.';
+    T.log.push({ note });
     render();
   }
 
@@ -1927,13 +2104,17 @@ Return JSON: {"corrected": "the text corrected minimally, with stress marks (U+0
     async checkF16() { if (this.f16 === null) { try { const a = await navigator.gpu.requestAdapter(); this.f16 = !!(a && a.features.has('shader-f16')); } catch (e) { this.f16 = false; } } return this.f16; },
     pick() { const u = store.get('ui', {}).fcModel; if (u && this.MODELS.some(m => m[0] === u)) return u; if (this.f16 === false) return 'Qwen2.5-0.5B-Instruct-q4f32_1-MLC'; return this.phone() ? 'gemma3-1b-it-q4f16_1-MLC' : 'Qwen2.5-1.5B-Instruct-q4f16_1-MLC'; },
     supported() { return !!navigator.gpu; },
+    sc: null,   // a role-play scenario, when one is chosen
     system(lvl) {
+      const sc = this.sc;
+      if (sc) return `Role-play in Russian with an English-speaking learner at about CEFR ${lvl}. You are ${sc.role}. The learner's task: ${sc.goal}. Stay in role and speak Russian only, 1-2 short sentences at a time, with words simple enough for ${lvl}. If the learner makes a mistake, repeat their idea back correctly in your reply. If they write English, give them the Russian phrase they need in one short line. When the task is done, say so and give two short tips in English.`;
       return `You are a friendly Russian conversation partner for an English-speaking learner at about CEFR ${lvl}. Speak Russian only, in 1-2 short sentences, using simple words for ${lvl}. Ask one question at a time about everyday topics. If the learner makes a mistake, repeat their idea back correctly in your reply. If they write English, give them the Russian phrase they need in one short line, then continue in Russian.`;
     },
     async load(onProgress) {
       if (this.engine) return this.engine;
       if (!this.loading) this.loading = (async () => {
-        const webllm = await import('https://esm.run/@mlc-ai/web-llm');
+        // the chat program is part of this site (lib/web-llm.js); only the model itself downloads from the model host
+        const webllm = await import(STANDALONE ? new URL('lib/web-llm.js', location.href).href : 'https://esm.run/@mlc-ai/web-llm');
         this.model = this.pick();
         this.engine = await webllm.CreateMLCEngine(this.model, { initProgressCallback: p => onProgress && onProgress(p) });
         return this.engine;
@@ -1952,12 +2133,12 @@ Return JSON: {"corrected": "the text corrected minimally, with stress marks (U+0
     tools([btn('← Tutor', 'Back to the scripted tutor', () => setMode('practice'))]); ctx([]);
     const lvl = currentLevel(levelStats()), st = $('stage'); st.innerHTML = '';
     const head = document.createElement('div'); head.className = 'notes';
-    head.innerHTML = `<h2>Free chat on this device</h2><div class="meta">A small AI model runs inside this browser: free and unlimited, and nothing you say leaves the device. The first time it downloads the model (0.6–2 GB, choose below). It needs WebGPU: Chrome or Edge on a computer or Android, Safari on iOS 26 or later. On phones use the Small model and Wi-Fi. Its Russian is simpler and less reliable than the scripted tutor's, so treat corrections with care.</div>`;
+    head.innerHTML = `<h2>${FreeChat.sc ? 'Role-play: ' + esc(FreeChat.sc.title) : 'Chat on this device'}</h2><div class="meta">A small AI model runs inside this browser: unlimited, and nothing you say leaves the device. The first time it downloads the model (0.6–2 GB, choose below). It needs WebGPU: Chrome or Edge on a computer or Android, Safari on iOS 26 or later. On phones use the Small model and Wi-Fi. Its Russian is simpler and less reliable than the scripted tutor's, so treat corrections with care.</div>`;
     st.appendChild(head);
     if (!FreeChat.supported()) { const n = document.createElement('div'); n.className = 'meta'; n.textContent = 'This browser has no WebGPU, so the on-device model cannot run here. Update to iOS 26+ (Safari) or use Chrome on Android or a computer. The scripted tutor works everywhere.'; st.appendChild(n); actions([]); counter(''); return; }
     const chat = document.createElement('div'); chat.className = 'chat';
     if (!FreeChat.msgs.length) FreeChat.msgs.push({ role: 'assistant', content: 'Привет! Давай поговорим по-русски. Как у тебя дела?' });
-    FreeChat.msgs.forEach(m => { const el = line(m.content, '', { force: true }); el.classList.add(m.role === 'assistant' ? 'bot' : 'me'); chat.appendChild(el); });
+    FreeChat.msgs.forEach(m => { const el = line(m.content, ''); el.classList.add(m.role === 'assistant' ? 'bot' : 'me'); chat.appendChild(el); });
     st.appendChild(chat);
     if (!FreeChat.engine) {
       const cur = FreeChat.pick();
@@ -1975,7 +2156,7 @@ Return JSON: {"corrected": "the text corrected minimally, with stress marks (U+0
     const form = document.createElement('form'); form.className = 'say';
     form.innerHTML = '<input id="fcIn" lang="ru" autocomplete="off" placeholder="Write in Russian (or tap the mic)…"><button type="submit">Send</button>';
     const send = async t => {
-      if (FreeChat.busy) return; FreeChat.busy = true; FreeChat.msgs.push({ role: 'user', content: t }); render(); fb('…');
+      if (FreeChat.busy) return; FreeChat.busy = true; FreeChat.msgs.push({ role: 'user', content: t }); LR.log(P, 'chat:' + today(), true, today()); save(); render(); fb('…');
       try { const a = await FreeChat.reply(lvl); FreeChat.msgs.push({ role: 'assistant', content: a }); fb(''); }
       catch (e) { fb('The model stopped: ' + ((e && e.message) || e), 'bad'); }
       FreeChat.busy = false; if (state.mode === 'freechat') { render(); const last = FreeChat.msgs[FreeChat.msgs.length - 1]; if (last.role === 'assistant') Voice.say(last.content); }
@@ -1990,61 +2171,23 @@ Return JSON: {"corrected": "the text corrected minimally, with stress marks (U+0
   /* ================= Role-play prompt: take a scenario into Claude ================= */
   let SAMPLE = null;   // Claude sampling, used by the writing check when the page runs inside Claude
   // Not a core mode: reached from Speaking. Builds a prompt at the learner's level to paste into a Claude chat.
-  function rpPrompt(sc, lvl) {
-    const rules = `Rules:
-- Stay in character and reply only in Russian: 1–3 short sentences, with words and grammar suited to ${lvl}.
-- Put stress marks on the Russian words.
-- Under each reply, in brackets and in English: a short translation, then a gentle correction if I made a mistake.
-- If I write in English, help me say it in Russian, then carry on.`;
-    if (!sc) return `Let's do a Russian role-play for practice. I'm an English speaker learning Russian at about CEFR ${lvl}.
-Make up an everyday scenario that suits my level, tell me in one English sentence who you are and what my task is, then start.
-${rules}
-- After about 10 exchanges, step out of the role and give me brief feedback: what I did well, my 3 most useful corrections, and 5 phrases to remember.`;
-    return `Let's do a Russian role-play for practice. I'm an English speaker learning Russian at about CEFR ${lvl}.
-Scenario: ${sc.title}. You are ${sc.role.replace(/\u0301/g, '')}. My task: ${sc.goal}
-${rules}
-- Keep going until I have done all of these: ${sc.success.join('; ')}. Then step out of the role and give me brief feedback: what I did well, my 3 most useful corrections, and 5 phrases to remember.
-Start now with your first line: ${sc.opening.ru}`;
-  }
+
   const TUTOR_AGENT = 'agent_2401ma9c9kkkewds7c4wdev7fdyy';
-  function startTutor(sc, lvl) {
-    const box = $('tutorBox'); if (!box) return;
-    if (!STANDALONE) { fb('The voice tutor works from the app\'s own web address (sabssabs-svg.github.io/russian).', 'bad'); return; }
-    const plain = t => String(t || '').replace(/\u0301/g, '');
-    const v = sc ? { level: lvl, scenario: sc.title, role: plain(sc.role), goal: sc.goal, success: sc.success.join('; '), opening: plain(sc.opening.ru) }
-      : { level: lvl, scenario: 'A friendly chat about everyday life', role: 'a friendly Russian speaker', goal: 'Chat for a few minutes: answer questions and ask one or two of your own.', success: 'Answer questions; ask a question back; keep talking for a few turns', opening: 'Привет! Давай немного поговорим по-русски. Как у тебя дела?' };
-    box.querySelectorAll('elevenlabs-convai').forEach(e => e.remove());
-    const w = document.createElement('elevenlabs-convai');
-    w.setAttribute('agent-id', TUTOR_AGENT); w.setAttribute('variant', 'expanded');
-    w.setAttribute('dynamic-variables', JSON.stringify(v));
-    box.appendChild(w);
-    if (!document.getElementById('elScript')) { const s = document.createElement('script'); s.id = 'elScript'; s.src = 'https://unpkg.com/@elevenlabs/convai-widget-embed'; s.async = true; s.onerror = () => fb('The tutor could not load. Check your connection.', 'bad'); document.body.appendChild(s); }
-    fb('Tutor ready: press its call button and allow the microphone.', 'good');
-  }
   function renderRoleplay() {
     showKeyboard(false); tools([]); fb('');
     if (!DATA.roleplays) { ctx([]); return msg('The role-play scenarios did not load.'); }
     const I = DATA.roleplays.items, lvl = currentLevel(levelStats()), base = lvl.replace('+', '');
     const R = state.rp = state.rp || { i: Math.max(0, I.findIndex(x => x.level === base)) };
-    const opts = [['-1', 'Surprise me: Claude makes one up']].concat(I.map((x, i) => [String(i), `${x.level} · ${x.title}`]));
+    const opts = I.map((x, i) => [String(i), `${x.level} · ${x.title}`]); if (R.i < 0) R.i = 0;
     ctx([select('', opts, String(R.i), v => { R.i = +v; renderRoleplay(); })]);
     const sc = R.i >= 0 ? I[R.i] : null, st = $('stage'); st.innerHTML = '';
     const box = document.createElement('div'); box.className = 'notes';
-    box.innerHTML = `<h2>Role-play</h2><div class="meta">Your level here: about ${esc(lvl)}. Talk to the voice tutor below, or copy the prompt into a Claude chat.</div>` +
+    box.innerHTML = `<h2>Role-play</h2><div class="meta">Your level here: about ${esc(lvl)}. The chat model on this device plays the other person; nothing leaves the phone.</div>` +
       (sc ? `<h2 style="margin-top:12px">${esc(sc.title)}</h2><div class="meta">${esc(sc.level)} · You talk to ${esc(sc.role)}.</div><div class="wpNote"><b>Your task:</b> ${esc(sc.goal)}</div><ul class="checks">${sc.success.map(x => `<li>☐ ${esc(x)}</li>`).join('')}</ul>` : '');
     if (sc && sc.targets && sc.targets.length) { const h = document.createElement('div'); h.className = 'wpLab'; h.textContent = 'Useful phrases (tap to hear)'; box.appendChild(h); const wl = document.createElement('div'); wl.className = 'wlist'; sc.targets.forEach(t => wl.appendChild(line(t.ru, t.en))); box.appendChild(wl); }
     st.appendChild(box);
-    // Voice tutor: an ElevenLabs agent with a Russian voice, given this scenario and level. Only works from the app's own web address.
-    const tutorBox = document.createElement('div'); tutorBox.id = 'tutorBox'; tutorBox.className = 'notes'; tutorBox.style.marginTop = '10px';
-    tutorBox.innerHTML = `<h2>Talk to the tutor</h2><div class="meta">A voice partner plays the scenario in Russian and gives you short feedback at the end. Speak, or type into its box. Free allowance: about 15 minutes a month, so keep conversations short.</div>`;
-    st.appendChild(tutorBox);
-    const text = rpPrompt(sc, sc ? sc.level : lvl);
-    const pre = document.createElement('textarea'); pre.className = 'xfCode'; pre.readOnly = true; pre.rows = 9; pre.value = text; pre.style.width = '100%'; pre.style.marginTop = '10px';
-    st.appendChild(pre);
     counter('');
-    actions([{ label: 'Free chat on this device', on: () => setMode('freechat') }, { label: '🎙 Voice tutor (ElevenLabs)', on: () => startTutor(sc, sc ? sc.level : lvl) },
-      { label: 'Copy prompt', on: async () => { try { await navigator.clipboard.writeText(text); fb('Copied. Paste it into a new Claude chat.', 'good'); } catch (e) { pre.focus(); pre.select(); fb('Select the text above and copy it.', 'bad'); } } },
-      { label: 'Open Claude', on: () => { window.open('https://claude.ai/new', '_blank', 'noopener'); } },
+    actions([{ label: 'Start the role-play', on: () => { FreeChat.sc = sc; FreeChat.msgs = []; setMode('freechat'); } },
       { label: 'Back to Tutor', on: () => setMode('practice') }]);
   }
 
@@ -2072,8 +2215,9 @@ Start now with your first line: ${sc.opening.ru}`;
   /* ================= Mode: Graded reading ================= */
   function renderReading() {
     const R = state.read = state.read || { item: (store.get('ui', {}).read ?? -1) };
-    if (!DATA.reading) { ctx([]); return msg('The graded reading texts are not available yet.'); }
+    if (lazyGate('reading', 'reading', renderReading, 'the reading texts')) return;
     const I = DATA.reading.items;
+    if (R.suggest) { R.suggest = false; const sg = readingSuggest(R.free); if (sg != null) R.item = sg; }
     if (R.item < 0) { const lv0 = currentLevel(levelStats()).replace('+', ''); R.item = Math.max(0, I.findIndex(x => x.level === lv0 && !(P.read || {})[x.id])); }
     R.item = Math.min(R.item, I.length - 1);
     P.read = P.read || {};
@@ -2083,7 +2227,7 @@ Start now with your first line: ${sc.opening.ru}`;
     const sugg = (() => { let best = null; I.forEach((x, i) => { if (P.read[x.id]) return; const c = coverage(x); if (c == null) return; const d = Math.abs(c - 96); if (!best || d < best.d) best = { i, d, c }; }); return best; })();
     ctx([select('', opts, R.item, v => { R.item = +v; const u = store.get('ui', {}); u.read = R.item; store.set('ui', u); renderReading(); }),
       sugg ? btn('Suggest next', `Unread text where you know about ${sugg.c}% of the words (aim: 95–98%)`, () => { R.item = sugg.i; renderReading(); }) : null,
-      btn(R.free ? 'Free reading: on' : 'Free reading', 'Easy texts with no questions, just reading (' + (P.wordsRead || 0) + ' words read so far)', () => { R.free = !R.free; R.id = null; if (R.free) { const f = readingSuggest(true); if (f != null) R.item = f; } renderReading(); })]);
+      btn(R.free ? 'Easy reading: on' : 'Easy reading', 'Easy texts with no questions, just reading (' + (P.wordsRead || 0) + ' words read so far)', () => { R.free = !R.free; R.id = null; if (R.free) { const f = readingSuggest(true); if (f != null) R.item = f; } renderReading(); })]);
     const it = I[R.item]; showKeyboard(false); fb('');
     if (R.id !== it.id) Object.assign(R, { id: it.id, phase: (P.read[it.id] || R.free) ? 'read' : 'pre', page: 0, pre: null, cz: null });
     const easy = /^A/.test(it.level), PER = 4, pages = easy ? Math.ceil(it.lines.length / PER) : 1;
@@ -2133,7 +2277,7 @@ Start now with your first line: ${sc.opening.ru}`;
       actions([{ label: 'Done ✓', on: () => finishText(it, I, R) }, { label: 'Read it again', on: () => { R.phase = 'read'; R.page = 0; renderReading(); } }]);
       return;
     }
-    box.insertAdjacentHTML('beforeend', `<div class="meta">${R.free ? 'Free reading: just read; no questions.' : 'Read for meaning first. Tap a word for its card; tap a line to hear it and see its translation.'}${pages > 1 ? ` Page ${R.page + 1} of ${pages}.` : ''}</div>`);
+    box.insertAdjacentHTML('beforeend', `<div class="meta">${R.free ? 'Easy reading: just read; no questions.' : 'Read for meaning first. Tap a word for its card; tap a line to hear it and see its translation.'}${pages > 1 ? ` Page ${R.page + 1} of ${pages}.` : ''}</div>`);
     if (R.page === 0) { const nb = nativeBox(it); if (nb) box.appendChild(nb); }
     const rd = document.createElement('div'); rd.className = 'reader';
     shown.forEach(l => { const el = line(l.ru, l.en); el.addEventListener('click', () => SayBar.set(l.ru, l.en)); rd.appendChild(el); });
@@ -2159,7 +2303,15 @@ Start now with your first line: ${sc.opening.ru}`;
     const VK = keyWords.m || (keyWords.m = Object.fromEntries(DATA.vocab.words.map(w => [Dict.key(w.ru), w])));
     return Object.keys(L.l).map(k => VK[k]).filter(w => w && !P.cards[w.id] && !COMMON.has(Dict.key(w.ru))).sort((a, b) => (a.rank || 1e9) - (b.rank || 1e9)).slice(0, n);
   }
-  function glossOpts(w) { const pool = DATA.vocab.words.filter(x => x.level === w.level && x.pos === w.pos && x.en !== w.en); const r = () => pool[Math.floor(Math.random() * pool.length)].en; return shuffle([...new Set([w.en, r(), r()])]); }
+  function glossOpts(w) { return shuffle([w.en].concat(distractors(w, 2))); }
+  // Wrong meanings for a word: the same part of speech (nouns with nouns), same level where possible, all different
+  function distractors(w, n) {
+    const W = DATA.vocab.words, ok = x => x.en && x.en !== w.en && x.id !== w.id;
+    const tiers = [W.filter(x => ok(x) && x.pos === w.pos && x.level === w.level), W.filter(x => ok(x) && x.pos === w.pos), W.filter(x => ok(x) && x.level === w.level)];
+    const out = new Set();
+    for (const pool of tiers) { for (const x of shuffle(pool).slice(0, 40)) { if (out.size >= n) break; out.add(x.en); } if (out.size >= n) break; }
+    return [...out];
+  }
   // Gaps from the text itself: a longer word blanked, two other words from the same text as choices
   function clozeItems(it, n) {
     const words = s => (s.match(/[А-ЯЁа-яё\u0301-]{4,}/g) || []);
@@ -2172,7 +2324,9 @@ Start now with your first line: ${sc.opening.ru}`;
   }
   // Listen, pause, repeat: each line, then a gap about as long as the line to say it yourself
   function shadowRun(lines, i) {
-    const R = state.read; if (i === 0) R.shadow = true; if (!R.shadow || i >= lines.length || state.mode !== 'reading') { R.shadow = false; return; }
+    const R = state.read; if (i === 0) R.shadow = true;
+    if (R.shadow && i >= lines.length && state.mode === 'reading' && R.id) { LR.log(P, 'shadow:' + R.id, true, today()); save(); }
+    if (!R.shadow || i >= lines.length || state.mode !== 'reading') { R.shadow = false; return; }
     document.querySelectorAll('#stage .reader .line').forEach((el, j) => el.classList.toggle('now', j === i));
     const t0 = Date.now(), est = C.stripStress(lines[i].ru).length * 65;   // speech length estimate, in case the voice returns early
     Voice.lastKey = '';
@@ -2232,7 +2386,13 @@ Start now with your first line: ${sc.opening.ru}`;
       if (!DATA.videos) return msg('The video library could not be loaded. Check your connection and try again.');
     }
     const I = DATA.videos.items;
-    if (V.i < 0) { const rk = l => ['A1', 'A1+', 'A2', 'A2+', 'B1', 'B1+', 'B2', 'C1'].indexOf(l); V.i = I.reduce((b, x, i) => rk(x.level) < rk(I[b].level) ? i : b, 0); }
+    // First choice: an unwatched video nearest your level, the easier one on a tie (A-level videos first for beginners)
+    if (V.i < 0) {
+      P.vid = P.vid || {};
+      const rk = l => ['A1', 'A1+', 'A2', 'A2+', 'B1', 'B1+', 'B2', 'B2+', 'C1'].indexOf(l), me = rk(currentLevel(levelStats()));
+      const score = x => (P.vid[x.id] ? 100 : 0) + Math.abs(rk(x.level) - me) * 2 + (rk(x.level) > me ? 1 : 0);
+      V.i = I.reduce((b, x, i) => score(x) < score(I[b]) ? i : b, 0);
+    }
     V.i = Math.max(0, Math.min(V.i, I.length - 1));
     P.vid = P.vid || {};
     const groups = [...new Set(I.map(x => x.era))];
@@ -2269,18 +2429,19 @@ Start now with your first line: ${sc.opening.ru}`;
     });
     const step = d => setW(wrap.getBoundingClientRect().width * d);
     let slow = false, cc = false;
-    tools([
+    const grp = (...bs) => { const g = document.createElement('span'); g.className = 'grp'; bs.forEach(b => g.appendChild(b)); return g; };   // groups wrap as a whole on narrow screens
+    tools([grp(
       btn('⟲', 'Play the current line again', () => Vid.seek(Math.max(0, Vid.cur))),
       btn('⏮', 'Previous line', () => Vid.seek(Math.max(0, Vid.cur - 1))),
       btn('⏯', 'Play / pause', () => { if (!Vid.player) return; Vid.playing() ? Vid.player.pauseVideo() : Vid.player.playVideo(); }),
-      btn('⏭', 'Next line', () => Vid.seek(Math.min(it.lines.length - 1, Vid.cur + 1))),
+      btn('⏭', 'Next line', () => Vid.seek(Math.min(it.lines.length - 1, Vid.cur + 1)))), grp(
       btn('0.75×', 'Slower playback', () => { slow = !slow; try { Vid.player.setPlaybackRate(slow ? 0.75 : 1); } catch (e) {} document.getElementById('vSlow').classList.toggle('on', slow); }, 'vSlow'),
-      btn('CC', "Show YouTube's own captions inside the video too", () => { cc = !cc; try { if (cc) { Vid.player.loadModule('captions'); Vid.player.setOption('captions', 'track', { languageCode: 'ru' }); } else Vid.player.unloadModule('captions'); } catch (e) {} $('vCC').classList.toggle('on', cc); }, 'vCC'),
+      btn('CC', "Show YouTube's own captions inside the video too", () => { cc = !cc; try { if (cc) { Vid.player.loadModule('captions'); Vid.player.setOption('captions', 'track', { languageCode: 'ru' }); } else Vid.player.unloadModule('captions'); } catch (e) {} $('vCC').classList.toggle('on', cc); }, 'vCC')), grp(
       btn('−', 'Smaller video', () => step(0.85)),
-      btn('+', 'Bigger video', () => step(1.18)),
+      btn('+', 'Bigger video', () => step(1.18)))
     ]);
     counter(`${Object.keys(P.vid).length} / ${I.length} watched`);
-    actions([{ label: 'Watched ✓', on: () => { P.vid[it.id] = today(); save(); V.i = Math.min(I.length - 1, V.i + 1); const u = store.get('ui', {}); u.vid = V.i; store.set('ui', u); render(); } }]);
+    actions([{ label: 'Watched ✓', on: () => { P.vid[it.id] = today(); LR.log(P, 'vid:' + it.id, true, today()); save(); V.i = Math.min(I.length - 1, V.i + 1); const u = store.get('ui', {}); u.vid = V.i; store.set('ui', u); render(); } }]);
     const YTA = await Vid.loadApi();
     if (state.mode !== 'video' || Vid.item !== it) return;
     if (!YTA) { $('ytp').innerHTML = `<div class="vmsg"><div>The video player could not load here.${STANDALONE ? ' Check your connection.' : ' Open the app from its own web address to watch videos.'}<br><a href="https://www.youtube.com/watch?v=${encodeURIComponent(it.id)}" target="_blank" rel="noopener">Open on YouTube</a></div></div>`; return; }
@@ -2322,7 +2483,7 @@ Start now with your first line: ${sc.opening.ru}`;
   function renderListening() {
     const L = state.lis;
     coverage.k = null;
-    if (!DATA.listening) { ctx([]); return msg('The listening texts did not load.'); }
+    if (lazyGate('listening', 'listening', renderListening, 'the listening texts')) return;
     L.item = Math.min(L.item, DATA.listening.items.length - 1);
     ctx([
       select('', lisOpts(), L.item, v => { L.item = +v; L.idx = 0; saveUI(); renderListening(); }),
@@ -2353,7 +2514,7 @@ Start now with your first line: ${sc.opening.ru}`;
     });
     st.appendChild(box);
     counter(`${it.lines.length} lines`);
-    actions([{ label: 'Mark as listened ✓', on: () => { if (!P.listen[it.id]) xp(10 + it.lines.length * 2); P.listen[it.id] = today(); save(); renderListening(); } }]);
+    actions([{ label: 'Mark as listened ✓', on: () => { P.listen[it.id] = today(); LR.log(P, 'lis:' + it.id, true, today()); save(); renderListening(); } }]);
   }
   // Shadowing: hear the line, repeat it straight away, then move on
   async function lisShadow(it) {
@@ -2376,7 +2537,6 @@ Start now with your first line: ${sc.opening.ru}`;
     if (!ln) {
       showKeyboard(false);
       st.innerHTML = `<div id="msg">Dictation finished: ${L.ok} of ${L.n} lines exactly right.</div>`;
-      if (!P.listen[it.id]) xp(10 + it.lines.length * 2);
       P.listen[it.id] = today(); save();
       actions([{ label: 'Again', on: renderListening }]); return;
     }
@@ -2402,7 +2562,8 @@ Start now with your first line: ${sc.opening.ru}`;
   }
   function lisCheck(giveUp) {
     const L = state.lis, ln = DATA.listening.items[L.item].lines[L.idx];
-    if (L.checked || (!giveUp && !state.input.trim())) return;
+    if (L.checked) return;
+    if (!giveUp && !state.input.trim()) { fb('Type what you heard first, or tap Show to see the line.', 'bad'); return; }
     L.checked = true; L.n++;
     const r = C.diffWords(ln.ru, giveUp ? '' : state.input);
     if (r.score === 100) L.ok++;
@@ -2431,8 +2592,9 @@ Start now with your first line: ${sc.opening.ru}`;
   }
   function renderSpeaking() {
     const s = state.spk;
+    if (s.src === 'listening' && lazyGate('listening', 'speaking', renderSpeaking, 'the listening texts')) return;
     const curL = DATA.listening ? DATA.listening.items[state.lis.item] : null, curU = DATA.units ? DATA.units.units[state.gram.unit] : null;
-    ctx([select('From', [['words', 'My words'], ['grammar', 'Grammar: ' + (curU ? curU.title : '')], ['listening', 'Listening: ' + (curL ? curL.title : '')], ['alphabet', 'Alphabet words']], s.src,
+    ctx([select('From', [['words', 'My words'], ['grammar', 'Grammar: ' + (curU ? curU.title : '')], ['listening', 'Listening: ' + (curL ? curL.title : 'current text')], ['alphabet', 'Alphabet words']], s.src,
       v => { s.src = v; saveUI(); renderSpeaking(); })]);
     tools([btn('Tutor →', 'Practise conversations with the tutor', () => setMode('practice'))]);
     showKeyboard(false);
@@ -2472,8 +2634,18 @@ Start now with your first line: ${sc.opening.ru}`;
     if (!avail) fb('Voice recognition is not available here (it works in Chrome and the Claude desktop app). Listen, repeat aloud, and mark yourself.');
   }
   // Score what was heard against a Russian line (best of the recogniser's alternatives)
+  // Speech recognisers write numbers as digits ("70-е", "9.3"): swap each run of digits for the number words of the target line, in order
+  const NUM_RX = /^(ноль|нул|од[ин]|одн|дв[аеуо]|дву|тр[иеё]|четыр|пят|шест|сем|восем|девят|десят|одиннадцат|двенадцат|тринадцат|четырнадцат|пятнадцат|шестнадцат|семнадцат|восемнадцат|девятнадцат|двадцат|тридцат|сорок|пятьдесят|шестьдесят|семьдесят|восемьдесят|девяност|сто|сот|двест|трист|четырест|пятьсот|тысяч|миллион|миллиард|половин|запят)/;
+  function numbersToWords(ru, heard) {
+    if (!/\d/.test(heard)) return heard;
+    const tw = C.stripStress(ru).toLowerCase().replace(/[^а-яё\s-]/g, ' ').split(/\s+/).filter(Boolean), runs = [];
+    for (let i = 0; i < tw.length; i++) if (NUM_RX.test(tw[i])) { const r = [tw[i]]; while (i + 1 < tw.length && NUM_RX.test(tw[i + 1])) r.push(tw[++i]); runs.push(r.join(' ')); }
+    let k = 0;
+    return heard.replace(/\d+(?:[.,]\d+)?(?:-[а-яё]+)?/gi, m => (k < runs.length ? runs[k++] : m));
+  }
   function scoreSpeech(ru, alts) {
     let best = null;
+    alts = alts.map(t => numbersToWords(ru, t));
     alts.forEach(t => {
       // Dictation may return Latin letters; then compare against the transliteration
       const latin = !/[а-яё]/i.test(t) && /[a-z]/i.test(t) && PH;
@@ -2481,7 +2653,7 @@ Start now with your first line: ${sc.opening.ru}`;
       if (latin) r.words = C.diffWords(ru, '').words.map((w, i) => ({ word: w.word, ok: !!(r.words[i] && r.words[i].ok) }));
       if (!best || r.score > best.score) best = Object.assign(r, { heard: t });
     });
-    if (best) { xp(best.score >= 70 ? 3 : 1); if (best.score < 70) { const lg = LOG(); lg.smiss = lg.smiss || []; if (!lg.smiss.includes(ru) && lg.smiss.length < 40) lg.smiss.push(ru); } const k = C.norm(ru); P.speak[k] = Math.max(P.speak[k] || 0, best.score); LR.logWords(P, best.words, today(), 'say:' + k.slice(0, 40)); const lg = LOG(); lg.sN++; lg.sSum += best.score; save(); }
+    if (best) { if (best.score < 70) { const lg = LOG(); lg.smiss = lg.smiss || []; if (!lg.smiss.includes(ru) && lg.smiss.length < 40) lg.smiss.push(ru); } const k = C.norm(ru); P.speak[k] = Math.max(P.speak[k] || 0, best.score); LR.logWords(P, best.words, today(), 'say:' + k.slice(0, 40)); const lg = LOG(); lg.sN++; lg.sSum += best.score; save(); }
     return best;
   }
   // "Say it" anywhere: listen, score, report in the feedback line. done(result) is optional.
@@ -2499,26 +2671,8 @@ Start now with your first line: ${sc.opening.ru}`;
         else if (Ear.blocked) { fb('The microphone is not available here.', 'bad'); render(); return; }
         else fb(earMsg(err || 'no-speech'), 'bad');
         done && done(result);
-        if (result && SET.phon && Ear.lastSamples) soundCheck(ru, Ear.lastSamples);
       }
     });
-  }
-  // Compare the sounds you made with the app's recording of the same text, and name the sound to work on
-  const PHREF = {};
-  async function soundCheck(ru, samples) {
-    try {
-      const url = Clips.url(C.stripStress(ru).replace(/\s+/g, ' ').trim()); if (!url) return;
-      const ph = RUSpeech.phon;
-      if (!ph.ready()) fb('Loading the sound checker (first time only)…');
-      await ph.load((f, label) => fb(`${label} ${asciiBar(f)}`));
-      if (!PHREF[url]) PHREF[url] = await ph.phonemes(await RUSpeech.decode(await (await fetch(url)).blob()));
-      const r = ph.compare(PHREF[url], await ph.phonemes(samples));
-      const bad = r.score >= 90 ? [] : [...new Set(r.diffs.map(x => x.sound).filter(Boolean))];   // 90%+ counts as right: the checker itself isn't perfect
-      const ok = [...new Set(PHREF[url].map(RUSpeech.soundOf).filter(x => x && !bad.includes(x)))];
-      bad.forEach(id => LR.log(P, 'snd:' + id, false, today())); ok.forEach(id => LR.log(P, 'snd:' + id, true, today())); save();
-      const names = bad.map(id => soundById(id)).filter(Boolean).map(x => x.title);
-      fb(`Sound check: ${r.score}%` + (names.length ? '. Work on: ' + names.slice(0, 2).join('; ') + ' (see Coach)' : '. Sounds right.'), r.score >= 80 ? 'good' : 'bad');
-    } catch (e) { Diag.log('sound check error: ' + (e && e.message)); }
   }
   const EAR_MSG = { 'no-speech': 'Nothing heard.', 'audio-capture': 'No microphone found.', 'not-allowed': 'Microphone permission is blocked for this site.', 'service-not-allowed': 'Speech recognition is turned off on this phone.', network: 'Speech recognition needs an internet connection.', 'language-not-supported': 'Russian speech recognition is not installed on this phone.' };
   const earMsg = e => (EAR_MSG[e] || ('Speech recognition error: ' + e + '.')) + ' See ⚙ → Sound & microphone check.';
@@ -2564,7 +2718,7 @@ Start now with your first line: ${sc.opening.ru}`;
     if (!box) { box = document.createElement('div'); box.id = 'crash'; box.style.cssText = 'position:fixed;left:8px;right:8px;bottom:8px;z-index:9999;background:#fff;color:#111;border:2px solid #111;padding:10px;font:13px/1.4 ui-monospace,Consolas,monospace;max-height:45vh;overflow:auto'; document.body.appendChild(box); }
     box.innerHTML = '<b>Something went wrong.</b> Please send a screenshot of this.<br>' + String(msg).replace(/[<&]/g, c => c === '<' ? '&lt;' : '&amp;').slice(0, 600) + '<br>';
     const b1 = document.createElement('button'); b1.textContent = 'Reload'; b1.onclick = () => location.reload();
-    const b2 = document.createElement('button'); b2.textContent = 'Reset app files (keeps progress)'; b2.onclick = async () => { try { for (const k of await caches.keys()) if (k !== 'ru-audio-1') await caches.delete(k); for (const r of await navigator.serviceWorker.getRegistrations()) await r.unregister(); } catch (x) {} location.reload(); };
+    const b2 = document.createElement('button'); b2.textContent = 'Reset app files (keeps progress)'; b2.onclick = async () => { try { for (const k of await caches.keys()) if (k !== 'ru-audio-1' && k !== 'ru-models-1') await caches.delete(k); for (const r of await navigator.serviceWorker.getRegistrations()) await r.unregister(); } catch (x) {} location.reload(); };
     const b3 = document.createElement('button'); b3.textContent = 'Close'; b3.onclick = () => box.remove();
     [b1, b2, b3].forEach(b => { b.style.margin = '6px 6px 0 0'; box.appendChild(b); });
   }
@@ -2580,7 +2734,7 @@ Start now with your first line: ${sc.opening.ru}`;
     if (state.mode === 'credits') { $('modeName').textContent = 'Credits'; return renderCredits(); }
     if (state.mode === 'transfer') { $('modeName').textContent = 'Move progress'; return renderTransfer(); }
     if (state.mode === 'roleplay') { $('modeName').textContent = 'Role-play'; return renderRoleplay(); }
-    if (state.mode === 'freechat') { $('modeName').textContent = 'Free chat'; return renderFreeChat(); }
+    if (state.mode === 'freechat') { $('modeName').textContent = FreeChat.sc ? 'Role-play' : 'Chat'; return renderFreeChat(); }
     if (state.mode === 'test') { $('modeName').textContent = state.testKind === 'level' ? 'Level check' : 'Weekly test'; return renderTest(); }
     $('modeName').textContent = MODES.find(m => m[0] === state.mode)[1];
     fb(''); setInput(''); state.inputLocked = false;
@@ -2589,7 +2743,7 @@ Start now with your first line: ${sc.opening.ru}`;
     try { renderProgress(); } catch (e) { showCrash(e, 'progress'); }
     buildMenu();
   }
-  function setMode(m) { state.mode = m; saveUI(); closeMenu(); render(); }
+  function setMode(m) { if (m === 'coach') coachNeeds.tried = false; state.mode = m; saveUI(); closeMenu(); render(); }
   function buildMenu() {
     $('modeMenu').innerHTML = MODES.map(([k, n], i) => (i === 1 ? '<hr>' : '') + `<div class="item${k === state.mode ? ' sel' : ''}" data-m="${k}">${n}</div>`).join('');
     $('modeMenu').querySelectorAll('[data-m]').forEach(it => it.addEventListener('click', e => { e.stopPropagation(); setMode(it.dataset.m); }));
@@ -2613,6 +2767,7 @@ Start now with your first line: ${sc.opening.ru}`;
   }
   // Start screen: choose who is practising (each profile keeps its own progress), then start
   function buildPicker() {
+    if (window.RUArt) RUArt.mount($('artBox'));   // a different scene each time
     const pk = $('pick'); let justPicked = false;
     try { justPicked = sessionStorage.getItem('ru.picked') === '1'; sessionStorage.removeItem('ru.picked'); } catch (e) {}
     if (!PROFILE) {
@@ -2685,8 +2840,8 @@ Start now with your first line: ${sc.opening.ru}`;
   /* ---------- Boot ---------- */
   async function boot() {
     const wd = setTimeout(() => { const pend = Object.entries(LOAD).filter(([, x]) => !x.done).map(([n]) => n); showCrash('Start-up is taking too long. Still waiting for: ' + (pend.join(', ') || 'nothing (stuck after loading)'), 'watchdog'); }, 25000);
-    const [a, v, u, l, ear, mean, pre, rp, sl, lem, rd, wr, nat, snd] = await Promise.all(['data/alphabet.json', 'data/vocab.json', 'data/units.json', 'data/listening.json', 'data/ear.json', 'data/meaning.json', 'data/pretest.json', 'data/roleplays.json', 'data/slang.json', 'data/lemmas.json', 'data/reading.json', 'data/writing.json', 'data/native.json', 'data/sounds.json'].map(loadJSON));
-    Object.assign(DATA, { alphabet: a, vocab: v, units: u, listening: l, ear, meaning: mean, pretest: pre, roleplays: rp, slang: sl, lemmas: lem, reading: rd, writing: wr, native: nat, sounds: snd });
+    const [a, v, u, ear, mean, pre, rp, sl, lem, wr, nat, snd] = await Promise.all(['data/alphabet.json', 'data/vocab.json', 'data/units.json', 'data/ear.json', 'data/meaning.json', 'data/pretest.json', 'data/roleplays.json', 'data/slang.json', 'data/lemmas.json', 'data/writing.json', 'data/native.json', 'data/sounds.json'].map(loadJSON));
+    Object.assign(DATA, { alphabet: a, vocab: v, units: u, ear, meaning: mean, pretest: pre, roleplays: rp, slang: sl, lemmas: lem, writing: wr, native: nat, sounds: snd });
     $('profTag').textContent = PROFILE;
     $('wpClose').addEventListener('click', closeWord);
     $('wordPop').addEventListener('click', e => { if (e.target.id === 'wordPop') closeWord(); });
@@ -2695,8 +2850,10 @@ Start now with your first line: ${sc.opening.ru}`;
     if (!MODES.some(m => m[0] === state.mode)) state.mode = 'today';
     buildSettings(); applySettings(); render(); clearTimeout(wd);
     if (STANDALONE && 'serviceWorker' in navigator) { try { navigator.serviceWorker.register('sw.js'); } catch (e) {} }
-    Clips.init(); Voice.init(); Ear.init().then(() => { if (!Ear.dict) return; if (state.mode === 'speaking') spkDraw(); else if (state.mode !== 'alphabet' || state.alpha.score === 0) render(); }); cloudInit();
+    Voice.init();
+    // no saved text levels yet (first run after an update): fetch the texts quietly so the level rings are complete
+    if (!lvIndex().r && (P.days || []).length) setTimeout(() => need('reading', 'listening').then(() => { if (['today', 'progress'].includes(state.mode)) render(); }), 3000); Ear.init().then(() => { if (!Ear.dict) return; if (state.mode === 'speaking') spkDraw(); else if (state.mode !== 'alphabet' || state.alpha.score === 0) render(); }); cloudInit();
   }
   boot().catch(e => { showCrash(e, 'start-up'); try { buildSettings(); buildMenu(); } catch (x) {} });
-  window.RU = { state, P, SET, DATA, C, LR, Voice, Ear, Vid, FreeChat, render, setMode, typeChar, coachList, sayCheck };
+  window.RU = { state, P, SET, DATA, C, LR, Voice, Ear, Vid, FreeChat, render, setMode, typeChar, coachList, sayCheck, need, Save, mergeProgress };
 })();

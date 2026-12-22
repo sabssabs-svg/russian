@@ -78,7 +78,7 @@
      "license": "Elena GPL-3, Dasha CC BY-SA"
     },
     {
-     "text": "If a recording is missing, the app uses your phone's own voice, or Claude's voice inside Claude."
+     "text": "If a recording is missing, the app uses your phone's own voice."
     }
    ]
   },
@@ -114,17 +114,12 @@
    "title": "Speech recognition",
    "items": [
     {
-     "text": "On a phone or in a browser, Chrome's recogniser (Google). Inside Claude, Claude's dictation."
-    },
-    {
-     "text": "Offline option: Whisper (base) by OpenAI, run in the browser with Transformers.js.",
+     "text": "Whisper (base) by OpenAI, run in the browser with Transformers.js (Hugging Face) and ONNX Runtime (Microsoft). The model and runtime are served from this site and kept on the device.",
      "url": "https://huggingface.co/onnx-community/whisper-base",
-     "license": "Apache 2.0 (model: MIT)"
+     "license": "MIT (model), Apache 2.0 (libraries)"
     },
     {
-     "text": "Sound checker: wav2vec2 phoneme recogniser (lv-60, espeak) by Meta.",
-     "url": "https://huggingface.co/onnx-community/wav2vec2-lv-60-espeak-cv-ft-ONNX",
-     "license": "Apache 2.0"
+     "text": "Optional: the phone's own recogniser (Google, needs internet)."
     }
    ]
   },
