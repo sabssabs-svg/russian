@@ -66,7 +66,7 @@
       const row = fg[y - 2] || ''; let line = '';
       const a = row.search(/\S/), z = row.replace(/\s+$/, '').length;   // inside the building's outline stays clear of snow and stars
       for (let x = 0; x < W; x++) { const c = row[x]; line += c && c !== ' ' ? c : (a >= 0 && x > a && x < z ? ' ' : BACK[back](t, x, y, H)); }
-      out.push(line.replace(/\s+$/, ''));
+      out.push(line);   // every row the full width, so the picture never shifts as the background moves
     }
     return out.join('\n');
   }
