@@ -7,13 +7,15 @@
   function rec(P) { const R = P.lr = P.lr || { v: 1, ev: [], st: {}, tests: [] }; R.ev = R.ev || []; R.st = R.st || {}; R.tests = R.tests || []; return R; }
 
   // One attempt at one thing. key: 'w:<word id>', 'g:<unit id>', 'gi:<drill id>', 'snd:<sound id>', 'let:<letter>', 'tut:<dialogue>', 'test:<kind>'
+  // One word, letter or line is a single small thing: 5 tries with at most 1 slip clears it. Sounds and grammar units are broad, so they keep the longer rule.
+  const SMALL = /^(w|let|say|tut):/;
   function bump(R, key, ok, day) {
     const s = R.st[key] = R.st[key] || { n: 0, ok: 0, h: '' };
     s.n++; if (ok) s.ok++; s.d = day;
     s.h = (s.h + (ok ? '1' : '0')).slice(-H);
     if (s.w) {   // weak: fixed after 85% over the next 20 tries
       s.r = ((s.r || '') + (ok ? '1' : '0')).slice(-H);
-      if (s.r.length >= H && ratio(s.r) >= FIXED) { s.w = 0; s.fx = day; delete s.r; }
+      if (SMALL.test(key) ? s.r.length >= MIN && ratio(s.r.slice(-MIN)) >= 0.8 : s.r.length >= H && ratio(s.r) >= FIXED) { s.w = 0; s.fx = day; s.h = s.h.slice(-MIN); delete s.r; }
     } else if (s.h.length >= MIN && ratio(s.h) < WEAK) { s.w = 1; s.since = day; s.r = ''; }
     return s;
   }

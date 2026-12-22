@@ -432,7 +432,7 @@
       ['Russian voices', ru.length ? ru.map(v => v.name + ' (' + v.lang + (v.localService ? ', on device' : ', online') + ')').join('; ') : 'NONE'],
       ['Recorded clips', Clips.set ? Clips.set.size + ' (used first)' : 'none'],
       ['Voice used', Voice.useClaude() ? 'Claude voice' : (Voice.ruVoice ? Voice.ruVoice.name : 'none')],
-      ['Speech recognition', Ear.dict ? 'Claude dictation' : (Ear.SR ? 'Chrome recogniser' : 'not available')],
+      ['Speech recognition', Ear.dict ? 'Claude dictation' : window.RUSpeech ? 'in the app (downloads once, about 120 MB)' : (Ear.SR ? 'browser' : 'not available')],
       ['Browser', navigator.userAgent.replace(/^Mozilla\/5\.0 /, '')]
     ];
     const box = document.createElement('div'); box.className = 'notes';
@@ -440,7 +440,7 @@
       '<ul>' +
       (STANDALONE && !ru.length ? '<li><b>No Russian voice.</b> Phone Settings → General management → Text-to-speech → Preferred engine: <b>Speech Services by Google</b> → ⚙ → Install voice data → <b>Russian</b>. Then close and reopen this app.</li>' : '') +
       '<li>Silent? Turn up the <b>media</b> volume (press a volume key, then the ⋯ or ▾ on the volume bar). Silent mode does not mute media, but media volume at zero does.</li>' +
-      '<li>“Nothing heard”? Phone Settings → Apps → <b>Google</b> → Permissions → allow <b>Microphone</b>. Chrome’s recogniser runs through the Google app.</li>' +
+      '<li>“Nothing heard”? Phone Settings → Apps → <b>Chrome</b> (or your browser) → Permissions → allow <b>Microphone</b>, then allow it for this site too.</li>' +
       '</ul><div class="row" id="chkBtns"></div><div class="meta">Event log (screenshot this if something fails):</div><pre id="diagLog" style="font-size:12px;white-space:pre-wrap;border:1px solid var(--ink);padding:6px;min-height:120px;text-align:left"></pre>';
     st.appendChild(box);
     const b = $('chkBtns');
@@ -608,9 +608,10 @@
       text = text.replace(/\s+/g, '');
       const h = text.slice(0, 4), body = text.slice(4);
       if (h !== 'RU1:' && h !== 'RU0:') throw new Error('That doesn’t look like a Russian Practice progress code.');
-      let u8 = this.unb64(body);
-      if (h === 'RU1:') { if (!window.DecompressionStream) throw new Error('This browser can’t open compressed codes. Try Chrome.'); u8 = await this.pipe(u8, DecompressionStream); }
-      const j = JSON.parse(new TextDecoder().decode(u8));
+      const bad = () => new Error('That code is incomplete or damaged. Copy the whole code again, from RU1: to the very end.');
+      let u8; try { u8 = this.unb64(body); } catch (e) { throw bad(); }
+      if (h === 'RU1:') { if (!window.DecompressionStream) throw new Error('This browser can’t open compressed codes. Try Chrome.'); try { u8 = await this.pipe(u8, DecompressionStream); } catch (e) { throw bad(); } }
+      let j; try { j = JSON.parse(new TextDecoder().decode(u8)); } catch (e) { throw bad(); }
       if (!j || j.app !== 'ru' || !j.progress) throw new Error('That code is for a different app.');
       return j;
     },
@@ -1124,8 +1125,10 @@
 
   /* ---------- Coach: weak spots, with advice and a drill for each ---------- */
   const soundById = id => (DATA.sounds ? DATA.sounds.sounds.find(x => x.id === id) : null);
+  const WEAKMAX = { w: 10, let: 6, say: 5, tut: 3, gi: 5 };   // the worst few of each kind, so the list stays short enough to clear
   function coachList() {
-    return LR.weak(P).map(x => {
+    const seen = {};
+    return LR.weak(P, '', 9999).map(x => {
       const [kind, id] = [x.key.split(':')[0], x.key.slice(x.key.indexOf(':') + 1)];
       let label = null;
       if (kind === 'snd') { const s = soundById(id); label = s ? 'Sound: ' + s.title : null; }
@@ -1137,7 +1140,8 @@
       else if (kind === 'lis') { const t = DATA.listening && DATA.listening.items.find(t => t.id === id); label = 'Listening: ' + (t ? t.title : id); }
       else if (kind === 'say') { const w = id.split(' '); label = 'Saying: ' + w.slice(0, 5).join(' ') + (w.length > 5 ? ' …' : ''); }
       else if (kind === 'mean') { const m = DATA.meaning && DATA.meaning.sets.find(m => m.id === id); label = m ? 'Meaning first: ' + m.title : null; }
-      return label ? Object.assign(x, { kind, id, label }) : null;
+      if (!label || (seen[kind] = (seen[kind] || 0) + 1) > (WEAKMAX[kind] || 5)) return null;
+      return Object.assign(x, { kind, id, label });
     }).filter(Boolean);
   }
   // Titles for the coach's list live in files that load on first use
@@ -1196,7 +1200,7 @@
   }
 
   /* ---------- Review: any day, the week, or one lesson ---------- */
-  const dayName = n => new Date(Date.now() - (today() - n) * 864e5).toLocaleDateString('en-AU', { weekday: 'short', day: 'numeric', month: 'short' });
+  const dayName = n => new Date(n * 864e5).toLocaleDateString('en-AU', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' });   // day numbers are UTC dates, so clock changes don't matter
   function renderReview() {
     showKeyboard(false); tools([]); fb('');
     const R = state.rev = state.rev || { range: 'week' }, d = today(), st = $('stage'); st.innerHTML = '';
@@ -1229,7 +1233,9 @@
   function renderTest() {
     showKeyboard(false); tools([]); ctx([]); fb(''); SayBar.hide();
     if (!DATA.vocab || !DATA.units) return msg('The test data did not load.');
-    const d = today(), kind = state.testKind || 'week';
+    const d = today(), saved = store.get('test', null);
+    if (!state.test && saved && saved.day === d && !saved.saved) { state.test = saved; state.testKind = saved.kind; }   // a reload or closed app picks up where it stopped
+    const kind = state.testKind || 'week';
     let T = state.test;
     if (!T || T.kind !== kind || T.day !== d) {
       T = state.test = { kind, day: d, i: 0, ok: 0, parts: {}, answered: false, chosen: null };
@@ -1239,11 +1245,11 @@
     testDraw();
   }
   function testDraw() {
-    const T = state.test, it = T.items[T.i], st = $('stage'); st.innerHTML = '';
+    const T = state.test, it = T.items[T.i], st = $('stage'); st.innerHTML = ''; store.set('test', T);
     if (!it) return testEnd();
     counter(T.kind === 'level' ? `Level ${T.lv.level} · ${T.i + 1} of 5` : `${T.i + 1} of ${T.items.length}`);
     const card = document.createElement('div'); card.className = 'card';
-    const mark = (ok, chosen) => { if (T.answered) return; T.answered = true; T.chosen = chosen; if (ok) { T.ok++; T.bOk = (T.bOk || 0) + 1; } const p = T.parts[it.part] = T.parts[it.part] || [0, 0]; p[1]++; if (ok) p[0]++; LR.log(P, it.key, ok, today()); save(); testDraw(); };
+    const mark = (ok, chosen) => { if (T.answered) return; T.answered = true; T.chosen = chosen; if (ok) { T.ok++; T.bOk = (T.bOk || 0) + 1; } const p = T.parts[it.part] = T.parts[it.part] || [0, 0]; p[1]++; if (ok) p[0]++; LR.log(P, it.key, ok, today()); store.set('test', T); save(); testDraw(); };
     if (it.type === 'say') {
       card.innerHTML = `<div class="sub" style="margin-top:0">Say it aloud</div><div class="cy" lang="ru" style="font-size:26px">${esc(show(it.ru))}</div><div class="meta">${esc(it.en)}</div>`;
       st.appendChild(card);
@@ -1276,7 +1282,7 @@
     const answered = Object.values(T.parts).reduce((a, p) => a + p[1], 0);   // skipped items don't count
     if (T.kind === 'level' && T.lv.result && !T.saved) P.levelSet = { level: T.lv.result, day: T.day };
     if (!T.saved && !LR.rec(P).tests.some(t => t.day === T.day && t.kind === T.kind)) { LR.saveTest(P, T.kind === 'level' ? { day: T.day, kind: 'level', result: T.lv.result || T.lv.level, seen: T.lv.seen } : { day: T.day, kind: 'week', score: T.ok, n: answered, parts: T.parts }); }
-    if (!T.saved) { T.saved = 1; save(); }
+    if (!T.saved) { T.saved = 1; store.set('test', null); save(); }
     const name = { w: 'Words', g: 'Grammar', e: 'Hearing sounds', s: 'Speaking' };
     st.innerHTML = T.kind === 'level' ? `<div class="notes"><h2>${typed('Level check: ' + (T.lv.result || T.lv.level))}</h2><div class="meta">${Object.entries(T.lv.seen).map(([l, n]) => `${l}: ${n}/5`).join(' · ')}. The tutor, chat and Reading now start at this level.</div></div>`
       : `<div class="notes"><h2>${typed(`Weekly test: ${T.ok} / ${answered}`)}</h2><table class="plan">${Object.entries(T.parts).map(([k, [a, b]]) => `<tr><td>${name[k]}</td><td>${a} / ${b}</td></tr>`).join('')}</table><div class="meta">Anything you missed comes back in your reviews and the coach.</div></div>`;
@@ -1635,7 +1641,7 @@
     const w = state.words;
     ctx([
       select('', [['ru-en', 'Russian → English'], ['en-ru', 'English → Russian (type)']], w.dir, v => { w.dir = v; saveUI(); w.cur = null; renderWords(); }),
-      DATA.slang ? select('', [['main', 'All words (10,000)'], ['slang', 'Slang & modern phrases']], w.deck || 'main', v => { w.deck = v; w.cur = null; saveUI(); renderWords(); }) : null,
+      DATA.slang ? select('', [['main', `All words${DATA.vocab ? ' (' + DATA.vocab.words.length.toLocaleString('en-AU') + ')' : ''}`], ['slang', 'Slang & modern phrases']], w.deck || 'main', v => { w.deck = v; w.cur = null; saveUI(); renderWords(); }) : null,
       select('New/day', [5, 10, 15, 20, 30].concat([5, 10, 15, 20, 30].includes(w.newPer) ? [] : [w.newPer]).sort((a, b) => a - b).map(n => [n, String(n)]), w.newPer, v => { w.newPer = +v; saveUI(); wordsQueue(); wordsNext(); })
     ]);
     tools([]);
@@ -2207,7 +2213,6 @@ Return JSON: {"corrected": "the text corrected minimally, with stress marks (U+0
   let SAMPLE = null;   // Claude sampling, used by the writing check when the page runs inside Claude
   // Not a core mode: reached from Speaking. Builds a prompt at the learner's level to paste into a Claude chat.
 
-  const TUTOR_AGENT = 'agent_2401ma9c9kkkewds7c4wdev7fdyy';
   function renderRoleplay() {
     showKeyboard(false); tools([]); fb('');
     if (!DATA.roleplays) { ctx([]); return msg('The role-play scenarios did not load.'); }
@@ -2780,7 +2785,7 @@ Return JSON: {"corrected": "the text corrected minimally, with stress marks (U+0
   function render() {
     document.body.dataset.mode = state.mode;
     Voice.stop(); clearTimeout(state.alpha.timer); Vid.stop();
-    SayBar.hide();
+    SayBar.hide(); if (state.mode !== 'alphabet' && $('aprog')) $('aprog').remove();
     if (state.mode === 'check') { $('modeName').textContent = 'Check'; return renderCheck(); }
     if (state.mode === 'tutor') return renderTutor();
     if (state.mode === 'credits') { $('modeName').textContent = 'Credits'; return renderCredits(); }
@@ -2795,7 +2800,21 @@ Return JSON: {"corrected": "the text corrected minimally, with stress marks (U+0
     try { renderProgress(); } catch (e) { showCrash(e, 'progress'); }
     buildMenu();
   }
-  function setMode(m) { Ear.cancel(); if (m === 'coach') coachNeeds.tried = false; state.mode = m; saveUI(); closeMenu(); render(); }
+  // The phone's Back button returns to the previous page instead of closing the app; an open word card closes first
+  const NAV = STANDALONE && !!window.history.pushState;
+  function setMode(m) { if (NAV && m !== state.mode) window.history.pushState({ ru: m }, ''); goMode(m); }
+  if (NAV) {
+    window.history.replaceState({ ru: state.mode }, '');
+    window.addEventListener('popstate', e => {
+      if (!$('wordPop').classList.contains('hide')) { closeWord(); window.history.pushState({ ru: state.mode }, ''); return; }
+      const m = e.state && e.state.ru; if (m && m !== state.mode) goMode(m);
+    });
+  }
+  // Left open past midnight: Today and its plan move to the new day
+  let shownDay = today();
+  const newDay = () => { if (document.hidden || today() === shownDay) return; shownDay = today(); if (state.started && ['today', 'review', 'progress'].includes(state.mode)) render(); };
+  document.addEventListener('visibilitychange', newDay); setInterval(newDay, 60000);
+  function goMode(m) { Ear.cancel(); if (m === 'coach') coachNeeds.tried = false; state.mode = m; saveUI(); closeMenu(); render(); }
   function buildMenu() {
     $('modeMenu').innerHTML = MODES.map(([k, n], i) => (i === 1 ? '<hr>' : '') + `<div class="item${k === state.mode ? ' sel' : ''}" data-m="${k}">${n}</div>`).join('');
     $('modeMenu').querySelectorAll('[data-m]').forEach(it => it.addEventListener('click', e => { e.stopPropagation(); setMode(it.dataset.m); }));

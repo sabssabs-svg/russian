@@ -264,6 +264,8 @@
 
   // ---- Scripted tutor: does a learner's reply fit the step? ----
   // turn.keys: groups of stems; every group needs one stem that starts a word (or, if it has a space, appears as a phrase).
+  //   In a group: «=да» whole word, «@yes» a word class (CLASSES), {name} {loc} {num} a name, a place, a number.
+  // turn.no: words that contradict the step («не соглас» when the learner must agree). turn.free: open answer, so «не» before a key does not matter.
   // turn.say: model answers; {name} {place} {any} stand for any words. Returns {ok, best, cov}: best = closest model, cov = share of its words used.
   //
   // Tolerances (all deterministic): Latin-letter input in any common scheme (sh/š, ya/ja, ' for ь), missing ь/ъ,
@@ -311,7 +313,8 @@
     // a verb with an aspect prefix added (позвонил for звонил): strip one prefix and try again
     if (k.length >= 3 && VPREF.test(w) && !VPREF.test(k)) { const r = w.replace(VPREF, ''); if (r.startsWith(k)) return true; }
     if (k.length < 4 || w.length < k.length - 1 || w[0] !== k[0]) return false;
-    if (k.length === 4 && (w[1] !== k[1] || (w.slice(0, 3) === k.slice(0, 3) && w[3] !== k[3] && w.length > 4))) return false;   // short stems: stricter
+    if (k.length === 4 && (w.slice(0, 2) + w[3] === k.slice(0, 2) + k[3] || w[1] !== k[1] || (w.slice(0, 3) === k.slice(0, 3) && w[3] !== k[3] && w.length > 4))) return false;   // short stems: stricter
+    if (k.length > 4 && w.startsWith(k.slice(0, -1))) return false;   // only the last letter of the stem differs: another word (рабочий / работаю), not a typo
     const e = k.length >= 7 ? 2 : 1;
     for (let L = k.length - e; L <= k.length + e; L++) if (L <= w.length && lev(w.slice(0, L), k) <= e) return true;
     return false;
@@ -320,66 +323,178 @@
   function latinToCyrillic(text) { return String(text || '').replace(/[a-zšžčëè'’`]+/gi, w => { const c = latToCyr(w.toLowerCase()); return w[0] !== w[0].toLowerCase() ? c[0].toUpperCase() + c.slice(1) : c; }); }
   const NEG = new Set(['не', 'ни']);
   const PRED = /(ю|гу|ешь|ет|ем|ете|ут|ют|ит|им|ите|ат|ят|ть|ти|л|ла|ло|ли|лся|лась|лись|ен|на|но|ны|ся|сь|ен|ов|ова|ово|овы)$/;   // verbs and short adjectives
+  // Word classes that a key group can name (@yes, @day, …). «=x» in a key list is the whole word x, not a stem.
+  const CLASSES = {
+    yes: '=да|конечно|разумеется|=ага|=угу|давай|хорошо|ладно|удовольств|с радост|=ок|окей|отлично|соглас|договорил|не против|пойдем|пошли|естественно|точно|безусловно|верно|правильно|именно|супер|идет|обязательно|замечательно|прекрасно|здорово',
+    thanks: 'спасиб|благодар|признател',
+    bye: 'до свидан|до встреч|до завтр|до скор|=пока|всего добр|всего хорош|увидимся|до суббот|до четверг|до понедельн|счастливо|хорошего|целую|до вечера',
+    day: 'сегодня|завтра|послезавтра|понедельн|вторник|=среда|=среду|=среды|=среде|четверг|пятниц|суббот|воскресен|выходн',
+    month: 'январ|феврал|=март|=марта|апрел|=май|=мая|=мае|июн|июл|август|сентябр|октябр|ноябр|декабр',
+    unit: '=день|=дня|=дней|=дни|недел|месяц|=год|=года|=лет|=час|=часа|=часов|сутк|=суток',
+    hour: '=час|=часа|=часов|=часу|=утра|утром|вечер|=дня|=днем|полдень|полночь|половин|обед|после работы|=ночи',
+    prof: 'врач|доктор|учител|преподават|инженер|программист|разработчик|медсестр|медбрат|юрист|адвокат|бухгалтер|журналист|писател|художни|музыкант|актер|актрис|певец|певиц|повар|официант|продав|водител|менеджер|директор|администратор|студент|школьни|пенсионер|домохоз|архитектор|дизайнер|строител|электрик|полицейск|пожарн|военн|ученый|ученая|биолог|химик|физик|психолог|переводчи|фотограф|парикмахер|фермер|предпринимат|бизнесмен|экономист|аналитик|консультант|секретар|библиотекар|стоматолог|хирург|механик|пилот|фармацевт|ветеринар|тренер|безработн|аспирант|маркетолог|айтишни|рабочий|госслужащ|чиновник|редактор|профессор|логопед|терапевт|кассир|плотник|сантехник|медик|няня',
+    nation: 'англи|британ|великобритан|австрали|америк|сша|канад|немец|немк|герман|франц|итал|испан|кита|япон|коре|росси|русск|украин|польш|поляк|польк|ирланд|шотланд|инди|турц|турок|бразил|мексик|голланд|нидерланд|швец|швед|норве|датчан|финлянд|финн|греци|грек|гречан|израил|новозеланд|европе|вьетнам|серб|болгар|чехи|румын|казах|грузи|армен|португал|таиланд|египет|кипр|узбек|швейцар|австри|хорват|черногор',
+  };
+  for (const c in CLASSES) CLASSES[c] = CLASSES[c].split('|');
+  const NUMRX = /^(\d|нол|один|одн[аоу]$|одного$|одной$|дв[аеу]$|двух|двое|двоих|дво[ий]м|вдвоем|три$|тре[хм]|трое|троих|трет|четир|четверо$|четверих|вчетвером|пят(?!ниц)|шест|сем$|седм|семн|семдес|восем|восм|девят|девян|десят|двен|двадц|тридц|сорок|сто$|двест|трист|тисяч|полтор|полов|пол(перв|втор|трет|четв|пят|шест|седм|восм|девят|десят|один|двен)|перв|втор(?!ник))/;
+  // words that are never a name or a place: function words, politeness, everyday verbs and nouns
+  const NOTNAME = new Set(('я ты он она оно мы вы они мне меня тебе тебя вам вас нам нас его ее их ей ему им мой моя мое мои твой твоя ваш ваша это этот эта эти то тот та что кто как где куда откуда когда почему зачем сколько какой какая какое какие чей ' +
+    'не ни нет да и а но или ну вот так же бы ли уже еще очень просто тоже только если потому чтобы из в на с со у к по от до за для о об без при про под над ' +
+    'спасибо пожалуйста здравствуйте здравствуй привет добрый добрая доброе доброго день дня вечер вечера утро утра извините извини простите прости пока свидания встречи хорошо ладно отлично прекрасно приятно конечно давай давайте ага угу ок окей благодарю большое огромное ' +
+    'есть был была были будет буду быть хочу хочет хотел хотела могу можно нужно нужен нужна надо знаю знает скажу говорю говорит люблю любит живу живет живут работаю работает работают учусь учится иду еду едет дайте дай сказать понял поняла понимаю помню занят занята устал устала ' +
+    'имя имени фамилия фамилии отчество зовут зовется звать назовите человек люди год года лет час часа часов минут рублей мама папа брат сестра муж жена друг подруга сын дочь собака кошка кот стол столик номер окно окна ночь ночи суббота субботу завтрак город дом дома ' +
+    'красивый красивая красивое хороший хорошая хорошее большой большая молодой молодая старый старая новый новая русский русская все всё ничего никак потом сейчас сегодня завтра вчера там тут здесь студент студентка').split(' ').map(loose));
+  const inClass = (w, c) => CLASSES[c].some(k => k[0] === '=' ? w === loose(k.slice(1)) : !k.includes(' ') && w.startsWith(loose(k)));
+  // {name}: a word that can be a name, after «меня зовут / моя фамилия / это …» or on its own (up to four words)
+  const NAMEINTRO = /^(зовут|зовите|звать|имя|имени|фамилия|фамилию|фамилии|это|я|запишите|запиши|на|пишите|записан|записана|будет|отчество)$/;
+  const nameish = w => w.length > 1 && !/^(одномест|двухмест|карт|налич|билет|кофе|хлеб)/.test(w) && !NOTNAME.has(w) && !NUMRX.test(w) && !['prof', 'nation', 'day', 'month', 'unit', 'hour', 'thanks'].some(c => inClass(w, c)) &&
+    !(w.length > 4 && /(ю|еш|иш|ют|ут|ат|ят|ет|ит|тся|тс|лся|лас|лис|ал|ял|ала|или|али|ого|ому|ние|ост)$/.test(w) && !/(берт|бет|рит|дит|шмидт|смит|нет|кат|нат|ахмат|рут|прут|дал|нал|вал|халил|камю|ренат|марат|булат|росс|аренд|арат)$/.test(w));
+  function hasName(lw, ws) {
+    if (ws.some(w => /^[ыьъ]/i.test(w))) return false;   // no name starts so: keyboard mashing
+    const c = lw.filter(w => !/^(мен|меня|мое|моя|его|ее|их|нее|него|можно|просто|полное|по|от|на|для|госпож|госпожа|господин|мистер|миссис|рожден|родилс|родилас|родился|родилась|дат|дата|числ|числа|год|года|лет)$/.test(w) && !NAMEINTRO.test(w) && !NUMRX.test(w) && !inClass(w, 'month') && !inClass(w, 'thanks') && !/^(да|нет|ну|хорошо|привет|здравствуите|здравствуи|очен|приятно|пожалуиста|добрии|ден|вечер|конечно|вот|извините|простите|а|и|до|свидания|болшое)$/.test(w));
+    if (c.length && c.length <= 4 && c.every(nameish)) return true;
+    return lw.some((w, i) => /^(зовут|зват|имя|фамилия|фамилию|фамилии|имени)$/.test(w) && ((lw[i + 1] && nameish(lw[i + 1])) || (i > 1 && nameish(lw[i - 2])) || (i === 1 && nameish(lw[0]))));
+  }
+  // {loc}: a place, i.e. a preposition + a word that is not a time, a number or a pronoun
+  const LOCPREP = /^(в|во|на|из|у|около|возле|рядом|перед|за|под|напротив|недалеко|к|ко|по|до|через|между|внутри)$/;
+  const NOTPLACE = /^(стоимост|цен[аеуы]|срок|порядк|поряд|документ|договор|письм|врач|карт[уые]?$|перспектив|рол|удоволств|самом|общем|принципе|пример|самое|счет|картои|радост|прошл|следуюс|этот|этои|всеи|все|всю|обед|завтрак|помос|сожален|спешк|связи|курс|чашк|втором|первом|врем|недел|раз|пар[уы]$|поезд|машин|такси|самолет|друз|семе|жено|муж|один)/;
+  function hasLoc(lw) {
+    return lw.some((w, i) => { if (!LOCPREP.test(w) || (i && NEG.has(lw[i - 1]))) return false;
+      const x = lw[i + 1]; if (!x || x.length < 3 || NUMRX.test(x) || NOTPLACE.test(x) || LOCPREP.test(x)) return false;
+      if (/^(центр|берег|улиц|город|дом|окн)/.test(x)) return true;
+      return !NOTNAME.has(x) && !['day', 'month', 'unit', 'hour'].some(c => inClass(x, c)); });
+  }
+  // digits → number words, so «3», «8:00» and «18.30» meet the same stems as «три», «восемь», «восемнадцать тридцать»
+  const ONES = ['ноль', 'один', 'два', 'три', 'четыре', 'пять', 'шесть', 'семь', 'восемь', 'девять', 'десять', 'одиннадцать', 'двенадцать', 'тринадцать', 'четырнадцать', 'пятнадцать', 'шестнадцать', 'семнадцать', 'восемнадцать', 'девятнадцать'];
+  const TENS = ['', '', 'двадцать', 'тридцать', 'сорок', 'пятьдесят', 'шестьдесят', 'семьдесят', 'восемьдесят', 'девяносто'];
+  const HUNS = ['', 'сто', 'двести', 'триста', 'четыреста', 'пятьсот', 'шестьсот', 'семьсот', 'восемьсот', 'девятьсот'];
+  function numWords(n) {
+    if (n === 0) return [ONES[0]];
+    const o = []; if (n >= 1000) { const k = Math.floor(n / 1000); if (k > 1) o.push(...numWords(k)); o.push('тысяча'); n %= 1000; }
+    if (n >= 100) { o.push(HUNS[Math.floor(n / 100)]); n %= 100; }
+    if (n >= 20) { o.push(TENS[Math.floor(n / 10)]); n %= 10; }
+    if (n) o.push(ONES[n]); return o;
+  }
+  // how a word sounds: unstressed о/а and е/и/я, voicing, doubled letters. Speech recognition mixes these up («малако», «дверь» for «Тверь»)
+  const VOICE = { б: 'п', в: 'ф', г: 'к', д: 'т', ж: 'ш', з: 'с' };
+  const phon = s => s.replace(/тся|тса/g, 'ца').replace(/[бвгджз]/g, c => VOICE[c]).replace(/о/g, 'а').replace(/[еяи]/g, 'и').replace(/(.)\1+/g, '$1');
+  const POLITE = new Set('спасибо пожалуйста здравствуйте здравствуй привет извините извини простите прости большое огромное благодарю добрый день вечер утро доброе до свидания пока приятно очень девушка'.split(' ').map(loose));
+  // common words one letter away from a key stem of another meaning (голос / голова, тост / торт, хотел / ходил): never read as a typo of it
+  const REAL = new Set(('несколько некоторые немедленно никогда некогда кофе конец колесо итак кит анализ канал чей казаться казалось кажется груди грудь груз грузовик враг враги врал дурак бросил бросила бросили родина родится школы ' +
+    'официально воина войны войне войну физический пилот плотный плотно плот комнаты комнате команда команде команду коллега коллеги коллег интервью интернет интернете дедушка дедушки дедушку девушки девушка девушек тетушка планы места место месте метро мужик фирма фирме килограмм ' +
+    'какой какая какое каком воздух воздухе водитель водителем пирог компьютер компьютером море моря москве москва москву молодец молодой молодежь золото золотой тот тотчас курит карточка пальто партия партию партнер преступник преступление толстый плавать плавал план плана ' +
+    'пакет барон буква черт чертей тема теме техника кино катя катастрофа каталась катался метод далее блеск неделе недели неделя только договор долги долг песок иди идиот минуло брось хотел хотела хотели ходил ходила ходили ходить ходим хотите остаток искусство второй вторых четверо четверг ' +
+    'недолго недалеко информация информацию однако одного двойной твоих две дверь двери двести двенадцать певец певица первый первое первого первую первые любит любовь любви любимая любимый любимое нечего плен дом доме дома музыка музыку музыкант вечером вчера вечера ветер ветра паук пара пары пар ' +
+    'камень качество боится боятся болото болтать болтает более боже голова голову голове голос голоса голодный голоден горы каша кашу простой простые точно точный тонкий готов готова готовы готовит готовить живет живут живот живой читать читал читала читаю часто чисто частный группа группу группы крепкий ' +
+    'вера верю верит вернулся неважно невиновность купил купила купить этот это этой неправда шутит шуми включил включить включен включается держит разумно знамя знаменитый вечно весна весной возраст возраста весело дергал читатель грозит грязный шум дневник деревня деревне деревню богатый богат тетрадь ' +
+    'дорожка доброго халат жалко масло майор маленький люди людям триста важно важный опять отец труд труба труп должен должна должно дождь дождя руководство одеяло камера карета органы внимание честь часть английский англии литература лекарство логика хожу разговаривал репетиция рот луч рыжий работать тело ' +
+    'телефон телевизор звание питался писатель жалость жалобу жалоба больше большой большинство теперь температура тепло терпеть ждет должны быстро ранее раненый хорошо договорились восток превратился разобраться глаза глазами плаката платок паспорт одинаково прав права право правильно правило правая праздник ' +
+    'несправедливо неприятность неприятно план душа душе дура душ драка гром глава главу период превосходный мясо модно встретиться кусок кусочек куст инструмент имени имя премьер ночи ночь носит нос резко редко река реклама картина картину предел беда риск магазин магазине палата вперед впереди балкон баня ' +
+    'испортить вместо место хозяин ванна ванну адрес борода бродит вон военный волноваться него небо невозможно необходимо платный март марш вообще дело делу декабря деталь давит ладонь идея правило целует брак фильм короткий гордость дерево деревья древний творить творог двор дворец всем всеми все возьму возможно возможность ' +
+    'рано равно разница разный одни час чай чайник часть цена цели цель целый кот который контракт разберешься больной больных мертвый меняться менять цвет цветы цветок безумие бегут домик рисковать план след совет свет свежий сок сосед соседи стук сыр сын суд суп').split(' ').map(loose));
+  const FRAME = new Set('например потому что скажем ну я думаю считаю мне кажется по моему это и а но так как ведь дело в том честно говоря вот может быть наверное меня зовут моя фамилия мое имя'.split(' ').map(loose));
+  // a clause that only refuses or shrugs: «не знаю», «нет, не хочу», «не надо, спасибо», «мне всё равно»
+  const SHRUG = /^((я|мне|нет|ну|да|пока|больше|совсем|даже|ничего|никак|это|уже|и|а|вам) )*(не (знаю|хочу|надо|нужно|буду|скажу|могу|помню|понимаю|хочется|интересно|важно)|все равно|без разницы|нет|ничего|никак|никогда)( (спасибо|пожалуйста|это|этого|не|хочу|буду|надо|нужно|знаю|ничего|сказать|говорить|отвечать))*$/;
+  const CONTRAST = new Set(['но', 'однако', 'зато', 'хотя', 'правда']);
   function tutorMatch(text, turn) {
     const raw = String(text || '');
     const res = (ok, why, extra) => Object.assign({ ok, why, best: 0, cov: 0, missing: [] }, extra || {});
     if (raw.length > 600) return res(false, 'long');
-    let t = norm(raw);
-    if (!t) return res(false, 'keys');
-    let ws = t.split(' ');
+    const idiom = x => x.replace(/(^| )не (мог(?:ли|ла)? бы)(?= |$)/g, '$1$2').replace(/(^| )(почему бы и? ?нет|почему нет|нет проблем|без проблем)(?= |$)/g, '$1конечно').replace(/(^| )(не могу не|нельзя не) (?=\S)/g, '$1').replace(/(^| )да нет(?= |$)/g, '$1нет');
+    const clauses = raw.replace(/(\d)[.,:](\d)/g, '$1 $2').split(/[.,!?;:—–…]+/).map(c => idiom(norm(c))).filter(Boolean);
+    if (!clauses.length) return res(false, 'keys');
+    let ws = [], start = [];   // words, and whether each one opens a clause
+    clauses.forEach(c => c.split(' ').forEach((w, i) => {
+      const m = /^(\d{1,4})(?:го|й|я|е|ой|ый|ая|м|ти|ми|х|ро|мя)?$/.exec(w);
+      (m && !/^0\d/.test(w) ? numWords(+m[1]) : [w]).forEach((x, j) => { ws.push(x); start.push(!i && !j); });
+    }));
+    const orig = clauses.join(' ').split(' ');   // digits as typed
+    const nm = (turn.keys || []).some(g => g.includes('{name}'));   // a foreign name may come out in Latin letters: «Wilson»
     const latin = ws.filter(w => /[a-zšžčëè]/.test(w));
     if (latin.length) {
-      const en = latin.filter(w => englishy(w.replace(/[’`]/g, "'"))).length;
+      const en = latin.filter(w => (nm ? ENGLISH.has(w) : englishy(w.replace(/[’`]/g, "'")))).length;
       if (en && en * 4 >= latin.length) return res(false, 'english');
     }
     const lw = ws.map(w => loose(/[a-zšžčëè]/.test(w) ? latToCyr(w) : w));   // working words (Cyrillic, loose)
-    const said = (turn.say || []).map(m => norm(stripStress(m.ru).replace(/\{(name|place|any)\}/g, ' ')).split(' ').filter(Boolean).map(loose));
+    const said = (turn.say || []).map(m => idiom(norm(stripStress(m.ru).replace(/\{(name|place|any)\}/g, ' '))).split(' ').filter(Boolean).map(loose));
+    const groups = (turn.keys || []).map(g => [].concat(...g.map(k => k[0] === '@' ? CLASSES[k.slice(1)] || [] : [k])));   // key classes spelled out
     // missing space: «менязовут» → «меня зовут», «яне» → «я не» (a model word followed by a model word or key)
     const mset = new Set([].concat(...said));
-    const isKey = w => (turn.keys || []).some(g => g.some(k => k.length >= 3 && !k.includes(' ') && stemHit(w, loose(norm(k)))));
+    const isKey = w => groups.some(g => g.some(k => k.length >= 3 && !/[ @={]/.test(k) && stemHit(w, loose(norm(k)))));
     const known = w => mset.has(w) || isKey(w) || [...mset].some(m => m.length >= 3 && w.startsWith(m));
+    const place = groups.some(g => g.includes('{loc}'));
     for (let i = 0; i < lw.length; i++) {
       const w = lw[i];
       if (mset.has(w)) continue;
       for (let j = Math.min(w.length - 2, 12); j >= 1; j--) {
         const a = w.slice(0, j), b = w.slice(j);
-        if (a !== 'не' && mset.has(a) && known(b)) { lw.splice(i, 1, a, b); ws.splice(i, 1, a, b); break; }
+        if ((a !== 'не' && mset.has(a) && known(b)) || (/^(из|на)$/.test(a) && place && b.length >= 4 && !NOTNAME.has(b) && !REAL.has(w) && inClass(b, 'nation'))) { lw.splice(i, 1, a, b); ws.splice(i, 1, a, b); start.splice(i, 1, start[i], false); break; }
       }
     }
-    const negAt = i => i > 0 && NEG.has(lw[i - 1]);
-    const modelsNeg = (turn.keys || []).some(g => g.some(k => /^(не|ни|нет|никогда)( |$)/.test(k)));   // the keys ask for a «не»
-    const lt = ' ' + lw.join(' ') + ' ';
+    const flat = [].concat(...groups), free = !!turn.free, wantsThanks = flat.some(k => /^(спасиб|благодар)/.test(k));
+    // politeness is not an answer, unless the step asks for thanks: «большое спасибо» must not meet the stem «больш»
+    if (!wantsThanks) for (let i = lw.length - 1; i >= 0; i--) if (/^(болшое|огромное)$/.test(lw[i]) && (/^спасибо/.test(lw[i + 1] || '') || /^спасибо/.test(lw[i - 1] || ''))) { lw.splice(i, 1); ws.splice(i, 1); if (start.splice(i, 1)[0] && i < start.length) start[i] = true; }
+    // «добрый вечер», «хорошего дня»: a greeting names no time
+    if (!flat.some(k => /^(здравств|привет)/.test(k))) for (let i = lw.length - 2; i >= 0; i--) if (/^(добр(ии|ое|ого)|хорошего)$/.test(lw[i]) && /^(ден|дня|вечера?|утр[оа])$/.test(lw[i + 1])) { lw.splice(i, 2); ws.splice(i, 2); if (start.splice(i, 2)[0] && i < start.length) start[i] = true; }
+    // «не X», «без X», and «нет X» inside one clause («нет чека», but not «нет, картой»)
+    const negAt = i => i > 0 && (NEG.has(lw[i - 1]) || ((lw[i - 1] === 'нет' || lw[i - 1] === 'без') && !start[i] && !POLITE.has(lw[i]) && !/^(это|все|я|мы|он|она|они|у|не)$/.test(lw[i]) && !said.some(m => m[0] === 'нет' && m[1] === lw[i])));
+    const modelsNeg = groups.some(g => g.some(k => /^(не|ни|нет|никогда)( |$)/.test(k)));   // the keys ask for a «не»
+    let lt = ' ' + lw.join(' ') + ' ';
     // polarity of a stem in the model answers: a set of true (negated) / false
     const pol = k => { const s = new Set(); said.forEach(m => m.forEach((x, j) => { if (x.startsWith(k)) s.add(j > 0 && NEG.has(m[j - 1])); })); return s; };
+    const hit = (w, k) => w.startsWith(k) || (!POLITE.has(w) && !REAL.has(w) && (stemHit(w, k) || (k.length >= 5 && w.length >= 5 && phon(w).startsWith(phon(k)))));   // «пожалуйста» is no typo of «пожалуй»
     const has = k0 => {
       if (k0 === '{any}') return true;
-      const k = loose(norm(k0));
+      if (k0 === '{name}') return hasName(lw, ws);
+      if (k0 === '{loc}') return hasLoc(lw);
+      if (k0 === '{num}') return lw.some((w, i) => NUMRX.test(w) && !negAt(i));
+      const whole = k0[0] === '=', k = loose(norm(k0.replace('=', '')));
       if (!k) return false;
       if (k.includes(' ')) return lt.includes(' ' + k) || lw.some(w => w.includes(k.replace(/ /g, '')));   // or written as one word
-      if (/^[a-z0-9+]+$/.test(k)) return ws.some(w => /^[0-9+]/.test(k) ? w.startsWith(k) : w === k || (k.length > 1 && w.startsWith(k) && /\d/.test(w)));   // sizes (whole word), flight codes, numbers
+      if (/^[a-z0-9+]+$/.test(k)) return orig.some(w => /^[0-9+]/.test(k) ? w.startsWith(k) : w === k || (!whole && k.length > 1 && w.startsWith(k) && /\d/.test(w)));   // sizes (whole word), flight codes, numbers
       const P = pol(k);
       for (let i = 0; i < lw.length; i++) {
-        if (!stemHit(lw[i], k)) continue;
-        if (P.size ? P.has(negAt(i)) : (!negAt(i) || modelsNeg)) return true;
+        const w = lw[i];
+        // also a word that speech recognition split in two: «одно местный»
+        if (whole ? w !== k : !hit(w, k) && !(k.length >= 6 && lw[i + 1] && !start[i + 1] && w.length > 1 && lw[i + 1].length > 1 && (w + lw[i + 1]).startsWith(k))) continue;
+        if (free || (P.size ? P.has(negAt(i)) : (!negAt(i) || modelsNeg))) return true;
       }
       return false;
     };
-    const groups = turn.keys || [];
-    const miss = groups.filter(g => !g.some(has)).map(g => g[0]);
+    // a refusal or a shrug is only an answer when the step's own keys or models say so; what is left must still answer
+    const shrugs = clauses.filter(c => SHRUG.test(c)).map(c => loose(c));
+    if (shrugs.length && !shrugs.some(c => flat.some(k => { const x = loose(norm(k.replace('=', ''))); return x && (' ' + c + ' ').includes(' ' + x) && !/^(спасиб|благодар|пожалуист|все$)/.test(x); }))) {
+      const rest = clauses.filter(c => !SHRUG.test(c)), last = clauses.filter(c => !c.split(' ').every(w => POLITE.has(loose(w)))).pop();
+      const content = [].concat(...rest.map(c => c.split(' '))).map(loose).filter(w => !POLITE.has(w) && !FRAME.has(w));
+      if (!content.length || (last && /(не знаю|все равно|не скажу)/.test(last) && SHRUG.test(last))) return res(false, 'negation', { missing: groups.filter(g => !g.some(has)).map(g => g[0]) });
+    }
+    // only «например», «потому что», «меня зовут» …: a frame with nothing in it
+    if (!nm && lw.every(w => FRAME.has(w) || POLITE.has(w)) && !lw.every(w => POLITE.has(w)) && !said.some(m => m.length <= lw.length && m.every(x => lw.includes(x))) && !flat.some(k => lw.some(w => w === loose(k.replace('=', ''))))) return res(false, 'keys', { missing: groups.map(g => g[0]) });
+    // turn.no: words that contradict what the step asks for, whatever else is said (unless negated, or taken back with «но …»)
+    const noHit = (turn.no || []).some(k0 => {
+      const whole = k0[0] === '=', k = loose(norm(k0.replace('=', ''))).split(' ');
+      return lw.some((w, i) => {
+        if (!k.every((x, j) => j === k.length - 1 && !whole ? (lw[i + j] || '').startsWith(x) : lw[i + j] === x)) return false;
+        if (k[0] !== 'не' && k[0] !== 'нет' && i > 0 && NEG.has(lw[i - 1])) return false;
+        return !lw.slice(i + k.length).some(x => CONTRAST.has(x));
+      });
+    });
+    if (noHit) return res(false, 'negation');
+    const miss = groups.filter(g => !g.some(has)).map(g => g.find(k => said.some(m => m.some(x => x.startsWith(loose(norm(k.replace('=', ''))) || '-')))) || g[0]).map(k => k.replace('=', ''));
     let best = 0, cov = 0;
     said.forEach((mw, i) => {
       if (!mw.length) return;
-      const hit = mw.filter(x => lw.some(w => w.slice(0, 4) === x.slice(0, 4))).length / mw.length;
-      if (hit > cov) { cov = hit; best = i; }
+      const part = mw.filter(x => lw.some(w => w.slice(0, 4) === x.slice(0, 4))).length / mw.length;
+      if (part > cov) { cov = part; best = i; }
     });
     const out = { best, cov: Math.round(cov * 100) / 100, missing: miss };
-    if (miss.length) return res(false, groups.some(g => g.some(k => k.includes(' ') ? false : !has(k) && lw.some(w => stemHit(w, loose(norm(k)))))) ? 'negation' : 'keys', out);
+    if (miss.length) return res(false, groups.some(g => g.some(k => /[ @={]/.test(k) ? false : !has(k) && lw.some(w => stemHit(w, loose(norm(k)))))) ? 'negation' : 'keys', out);
     // negation flipped against the model answers: «не X» where the models only have X (a key word, or any word
     // of 4+ letters the models use), or X where the models only have «не X». Phrase keys such as «не работа» opt out.
     const p5 = w => w.slice(0, 5);
     const negPhrase = groups.some(g => g.some(k => /^не /.test(k) && has(k)));
-    const keyHit = w => groups.some(g => g.some(k => k.length >= 3 && !k.includes(' ') && k !== '{any}' && stemHit(w, loose(norm(k)))));
-    for (let i = 0; i < lw.length && !negPhrase; i++) {
+    const keyHit = w => groups.some(g => g.some(k => k.length >= 3 && !/[ ={]/.test(k) && stemHit(w, loose(norm(k)))));
+    for (let i = 0; i < lw.length && !negPhrase && (!free || cov >= 0.6); i++) {
       const w = lw[i], kh = w.length >= 3 && keyHit(w);
       if (ws[i].length < 4 && !kh) continue;
       const P = new Set();
@@ -389,11 +504,11 @@
     }
     // an answer to a different question (turn.not), unless a key of 3+ letters is there too
     if (turn.not && turn.not.some(k => lw.some((w, i) => !negAt(i) && stemHit(w, loose(norm(k)))))) {
-      const strong = groups.some(g => g.some(k => k.length >= 3 && k !== '{any}' && !k.includes(' ') && lw.some(w => w.startsWith(loose(norm(k))) && !turn.not.some(n => stemHit(w, loose(norm(n)))))));
+      const strong = groups.some(g => g.some(k => k === '{name}' && has(k) || k.length >= 3 && !/[ ={]/.test(k) && lw.some(w => w.startsWith(loose(norm(k))) && !turn.not.some(n => stemHit(w, loose(norm(n)))))));
       if (!strong) return res(false, 'other', out);
     }
     // «Нет, …» when every model answer is a yes
-    if (lw[0] === 'нет' && !said.some(m => m.includes('нет') || m.includes('не')) && said.some(m => m[0] === 'да')) return res(false, 'negation', out);
+    if (lw[0] === 'нет' && !flat.includes('=нет') && !said.some(m => m.includes('нет') || m.includes('не')) && said.some(m => m[0] === 'да')) return res(false, 'negation', out);
     // a copy of the tutor's own line (more of it than of any model answer)
     if (turn.bot && turn.bot.ru) {
       const bw = norm(stripStress(turn.bot.ru)).split(' ').map(loose), p4 = w => w.slice(0, 4), share = (a, b) => a.filter(w => b.some(x => p4(x) === p4(w))).length / a.length;
