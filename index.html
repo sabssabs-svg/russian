@@ -146,7 +146,8 @@
   table.t caption { text-align: left; font-size: 13px; color: var(--g8); padding-bottom: 3px; }
   table.t th, table.t td { border: 1px solid var(--ink); padding: 3px 8px; text-align: left; }
   table.t th { background: var(--g2); font-weight: 600; }
-  .tscroll { overflow-x: auto; }
+  .tscroll { overflow-x: auto; scrollbar-width: thin; }
+  @media (max-width: 480px) { table.t { font-size: 14px; } table.t th, table.t td { padding: 3px 5px; } }
   .wlist { columns: 2 220px; column-gap: 20px; }
   .wlist .line { break-inside: avoid; }
   .wlist .cy { font-size: 17px; }
@@ -354,7 +355,10 @@
   #tools button { min-width: 40px; }
   #tools .grp { display: inline-flex; flex-wrap: nowrap; gap: inherit; }
   #diagLog { max-width: 100%; box-sizing: border-box; overflow-wrap: anywhere; }
-  .notes table.t td { overflow-wrap: anywhere; }
+  .notes table.t td, .notes table.t th { overflow-wrap: normal; word-break: normal; }   /* never break inside a word: wide tables scroll sideways, first column stays put */
+  .notes, .tscroll { min-width: 0; max-width: 100%; }
+  .tscroll table.t th:first-child, .tscroll table.t td:first-child { position: sticky; left: 0; background: var(--bg); box-shadow: 1px 0 0 var(--ink); z-index: 1; }
+  .tscroll table.t th:first-child { background: var(--g2); }
   .savebox pre { font: 13px/1.35 ui-monospace, Consolas, "DejaVu Sans Mono", monospace; margin: 2px 0 4px; white-space: pre-wrap; overflow-wrap: anywhere; }
   .savebox .pack { border-top: 1px solid var(--g4); padding: 8px 0; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
   .savebox .pack .pk { flex: 1 1 220px; min-width: 0; }
