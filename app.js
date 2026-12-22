@@ -2417,8 +2417,25 @@ Return JSON: {"corrected": "the text corrected minimally, with stress marks (U+0
     },
   };
   function fmtT(s) { s = Math.max(0, Math.floor(s)); const h = Math.floor(s / 3600), m = Math.floor(s / 60) % 60, x = String(s % 60).padStart(2, '0'); return h ? `${h}:${String(m).padStart(2, '0')}:${x}` : `${m}:${x}`; }
+  // Key words and questions for a video whose captions stay inside YouTube's player
+  function vidStudy(it) {
+    const d = document.createElement('div'); d.className = 'notes vstudy';
+    d.innerHTML = `<h3>Key words</h3><div class="meta">Tap a word for its card.</div><table class="t vwords">${it.words.map(([ru, en]) => `<tr><td lang="ru">${wordSpans(show(ru))}</td><td>${esc(en)}</td></tr>`).join('')}</table><h3>After watching</h3>`;
+    let right = 0, done = 0;
+    it.q.forEach(([q, ...o]) => {
+      const box = document.createElement('div'); box.className = 'vq'; box.innerHTML = `<div class="cy" lang="ru">${wordSpans(show(q))}</div>`;
+      const row = document.createElement('div'); row.className = 'row opts';
+      shuffle(o).forEach(x => { const b = btn(esc(show(x)), '', () => {
+        if (row.dataset.done) return; row.dataset.done = 1; done++;
+        [...row.children].forEach(y => { if (y.dataset.a === o[0]) y.classList.add('ok'); }); if (x !== o[0]) b.classList.add('bad'); else right++;
+        if (done === it.q.length) { it.score = [right, done]; fb(`${right} of ${done} right.` + (right < done ? ' Watch again and listen for the ones you missed.' : ''), right === done ? 'good' : ''); }
+      }); b.lang = 'ru'; b.dataset.a = x; row.appendChild(b); });
+      box.appendChild(row); d.appendChild(box);
+    });
+    return d;
+  }
   async function renderVideo() {
-    const V = state.vid = state.vid || { i: store.get('ui', {}).vid ?? -1 };
+    const V = state.vid = state.vid || { i: -1, id: store.get('ui', {}).vidId };
     if (!DATA.videos) {
       msg('Loading the video library…');
       DATA.videos = await loadJSON('data/videos.json');
@@ -2427,6 +2444,7 @@ Return JSON: {"corrected": "the text corrected minimally, with stress marks (U+0
     }
     const I = DATA.videos.items;
     // First choice: an unwatched video nearest your level, the easier one on a tie (A-level videos first for beginners)
+    if (V.id) { V.i = I.findIndex(x => x.id === V.id); V.id = null; }   // remembered by id, so adding videos never moves the place
     if (V.i < 0) {
       P.vid = P.vid || {};
       const rk = l => ['A1', 'A1+', 'A2', 'A2+', 'B1', 'B1+', 'B2', 'B2+', 'C1'].indexOf(l), me = rk(currentLevel(levelStats()));
@@ -2437,7 +2455,7 @@ Return JSON: {"corrected": "the text corrected minimally, with stress marks (U+0
     P.vid = P.vid || {};
     const groups = [...new Set(I.map(x => x.era))];
     const opts = groups.map(g => ({ label: g, group: I.map((x, i) => [i, x]).filter(([, x]) => x.era === g).map(([i, x]) => [i, `${x.date.slice(0, 4)} · ${x.title}${P.vid[x.id] ? ' ✓' : ''}`]) }));
-    ctx([select('', opts, V.i, v => { V.i = +v; const u = store.get('ui', {}); u.vid = V.i; store.set('ui', u); render(); })]);
+    ctx([select('', opts, V.i, v => { V.i = +v; const u = store.get('ui', {}); u.vidId = I[V.i].id; delete u.vid; store.set('ui', u); render(); })]);
     const it = I[V.i]; showKeyboard(false); fb('');
     Vid.stop(); Vid.item = it;
     const ui = store.get('ui', {});
@@ -2445,17 +2463,18 @@ Return JSON: {"corrected": "the text corrected minimally, with stress marks (U+0
     const box = document.createElement('div'); box.className = 'notes vhead';
     box.innerHTML = `<h2>${esc(it.title)}</h2><div class="meta" lang="ru">${esc(it.title_ru)}</div>
       <div class="meta">${esc(it.date)} · ${esc(it.level)} · ${fmtT(it.len)} · ${esc(it.channel)}</div>
-      <div class="meta">Captions are YouTube's automatic Russian ones with punctuation added by machine, and a machine English line: expect the odd wrong word. Tap a word to look it up (the video pauses); tap a line below to jump there.</div>`;
+      <div class="meta">${it.words ? "The player shows YouTube's own Russian captions; turn them off with CC. Look at the key words first, then watch and answer the questions." : `Captions are YouTube's automatic Russian ones with punctuation added by machine, and a machine English line: expect the odd wrong word. Tap a word to look it up (the video pauses); tap a line below to jump there.`}</div>`;
     st.appendChild(box);
     const wrap = document.createElement('div'); wrap.className = 'vwrap'; wrap.id = 'vwrap';
     if (ui.vidW) wrap.style.setProperty('--vw', ui.vidW + 'px');
     wrap.innerHTML = '<div id="ytp"><div class="vmsg">Loading the video…</div></div><div class="vgrip" title="Drag to resize the video"></div>';
     st.appendChild(wrap);
-    const bar = document.createElement('div'); bar.className = 'capbar'; bar.id = 'capbar'; st.appendChild(bar);
+    if (it.words) st.appendChild(vidStudy(it));
+    const bar = document.createElement('div'); bar.className = 'capbar'; bar.id = 'capbar'; if (it.lines.length) st.appendChild(bar);
     const list = document.createElement('div'); list.className = 'vlist'; list.id = 'vlist';
     list.innerHTML = it.lines.map((l, i) => `<div class="vl" data-i="${i}"><span class="t">${fmtT(l[0])}</span><span class="x"><span lang="ru">${wordSpans(show(l[1]))}</span>${SET.en && l[2] ? `<span class="ven">${esc(l[2])}</span>` : ''}</span></div>`).join('');
     list.addEventListener('click', e => { const r = e.target.closest('.vl'); if (r) Vid.seek(+r.dataset.i); });
-    st.appendChild(list);
+    if (it.lines.length) st.appendChild(list);
     Vid.show(-1);
     // resizing: drag the corner (desktop) or use the − / + buttons
     const setW = w => { const max = Math.min(window.innerWidth - 16, 1400); w = Math.max(220, Math.min(max, Math.round(w))); wrap.style.setProperty('--vw', w + 'px'); const u = store.get('ui', {}); u.vidW = w; store.set('ui', u); };
@@ -2468,9 +2487,13 @@ Return JSON: {"corrected": "the text corrected minimally, with stress marks (U+0
       grip.addEventListener('pointermove', mv); grip.addEventListener('pointerup', up); grip.addEventListener('pointercancel', up);
     });
     const step = d => setW(wrap.getBoundingClientRect().width * d);
-    let slow = false, cc = false;
+    let slow = false, cc = !!it.words;
+    const jump = d => { try { Vid.player.seekTo(Math.max(0, Vid.player.getCurrentTime() + d), true); } catch (e) {} };
     const grp = (...bs) => { const g = document.createElement('span'); g.className = 'grp'; bs.forEach(b => g.appendChild(b)); return g; };   // groups wrap as a whole on narrow screens
-    tools([grp(
+    tools([it.words ? grp(
+      btn('−10 s', 'Back ten seconds', () => jump(-10)),
+      btn('⏯', 'Play / pause', () => { if (!Vid.player) return; Vid.playing() ? Vid.player.pauseVideo() : Vid.player.playVideo(); }),
+      btn('+10 s', 'On ten seconds', () => jump(10))) : grp(
       btn('⟲', 'Play the current line again', () => Vid.seek(Math.max(0, Vid.cur))),
       btn('⏮', 'Previous line', () => Vid.seek(Math.max(0, Vid.cur - 1))),
       btn('⏯', 'Play / pause', () => { if (!Vid.player) return; Vid.playing() ? Vid.player.pauseVideo() : Vid.player.playVideo(); }),
@@ -2480,14 +2503,15 @@ Return JSON: {"corrected": "the text corrected minimally, with stress marks (U+0
       btn('−', 'Smaller video', () => step(0.85)),
       btn('+', 'Bigger video', () => step(1.18)))
     ]);
+    if (cc) $('vCC').classList.add('on');
     counter(`${Object.keys(P.vid).length} / ${I.length} watched`);
-    actions([{ label: 'Watched ✓', on: () => { P.vid[it.id] = today(); LR.log(P, 'vid:' + it.id, true, today()); save(); V.i = Math.min(I.length - 1, V.i + 1); const u = store.get('ui', {}); u.vid = V.i; store.set('ui', u); render(); } }]);
+    actions([{ label: 'Watched ✓', on: () => { P.vid[it.id] = today(); LR.log(P, 'vid:' + it.id, true, today()); save(); V.i = Math.min(I.length - 1, V.i + 1); const u = store.get('ui', {}); u.vidId = I[V.i].id; delete u.vid; store.set('ui', u); render(); } }]);
     const YTA = await Vid.loadApi();
     if (state.mode !== 'video' || Vid.item !== it) return;
     if (!YTA) { $('ytp').innerHTML = `<div class="vmsg"><div>The video player could not load here.${STANDALONE ? ' Check your connection.' : ' Open the app from its own web address to watch videos.'}<br><a href="https://www.youtube.com/watch?v=${encodeURIComponent(it.id)}" target="_blank" rel="noopener">Open on YouTube</a></div></div>`; return; }
     Vid.player = new YTA.Player('ytp', {
       videoId: it.id, host: 'https://www.youtube-nocookie.com',
-      playerVars: { rel: 0, playsinline: 1, modestbranding: 1, cc_load_policy: 0, iv_load_policy: 3, hl: 'en' },
+      playerVars: { rel: 0, playsinline: 1, modestbranding: 1, cc_load_policy: it.words ? 1 : 0, cc_lang_pref: 'ru', iv_load_policy: 3, hl: 'en' },
       events: {
         onReady: () => { clearInterval(Vid.timer); Vid.timer = setInterval(() => Vid.tick(), 200); },
         onStateChange: e => { if (e.data === 1) Vid.wasPlaying = false; },
