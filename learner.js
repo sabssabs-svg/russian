@@ -101,11 +101,12 @@
   // New words per day, nudged to keep word recall near 85-90% (Wilson et al. 2019; FSRS default 90% retention):
   // recall under 80% over the last week -> 5 fewer; over 92% with a small backlog -> 5 more; within the user's range 5-20.
   function adaptNew(P, day, base, due) {
+    if ((due || 0) > 60) return { n: Math.max(3, Math.floor(base / 2)), why: '' };   // a backlog: halve the new words until it clears
     const ev = rec(P).ev.filter(([d, k]) => d > day - 7 && k.startsWith('w:'));
     if (ev.length < 40) return { n: base, why: '' };
     const acc = ev.reduce((a, e) => a + e[2], 0) / ev.length;
     if (acc < 0.8) return { n: Math.max(5, base - 5), why: 'recall ' + Math.round(acc * 100) + '% this week' };
-    if (acc > 0.92 && (due || 0) < 40) return { n: Math.min(20, base + 5), why: 'recall ' + Math.round(acc * 100) + '% this week' };
+    if (acc > 0.92 && (due || 0) < 40) return { n: Math.max(base, Math.min(20, base + 5)), why: 'recall ' + Math.round(acc * 100) + '% this week' };
     return { n: base, why: '' };
   }
   // Nation's four strands: roughly equal time for meaning-focused input, output, language-focused study and fluency
@@ -147,7 +148,7 @@
     if (wids.length < 10) wids = wids.concat(Object.keys(P.cards || {}).filter(id => wmap[id] && !wids.includes(id)));
     if (wids.length < 10) wids = wids.concat(data.words.slice(0, 40).map(w => w.id).filter(id => !wids.includes(id)).slice(0, 10 - wids.length));   // a new learner: the first words
     const items = pick(wids, 10, r).map(id => wordItem(wmap[id], byLevel, r));
-    let units = [...new Set(touched(P, day - 7, day, 'g:').map(k => k.split(':')[1]))].filter(u => data.pretest[u]);
+    let units = [...new Set(touched(P, day - 7, day, 'gi:').concat(touched(P, day - 7, day, 'g:')).map(k => k.split(':')[1]))].filter(u => data.pretest[u]);
     if (!units.length) units = Object.keys(P.units || {}).filter(u => data.pretest[u]);
     if (!units.length) units = Object.keys(data.pretest).slice(0, 2);
     const g = []; pick(units, 6, r).forEach(u => g.push(...gramItems(u, data.pretest, Math.max(1, Math.ceil(6 / Math.min(6, units.length))), r)));

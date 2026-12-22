@@ -28,7 +28,7 @@
   const ownKeys = () => lsKeys().filter(k => PFX === 'ru.' ? isAlbertKey(k) : k.startsWith(PFX));
   const store = {
     get(k, d) { try { const v = localStorage.getItem(PFX + k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } },
-    set(k, v) { if (store.frozen) return; try { localStorage.setItem(PFX + k, JSON.stringify(v)); } catch (e) {} },
+    set(k, v) { if (store.frozen) return true; try { localStorage.setItem(PFX + k, JSON.stringify(v)); return true; } catch (e) { return false; } },
     frozen: !PROFILE                // nothing is saved until a profile exists
   };
   const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
@@ -168,9 +168,29 @@
   const LR = window.RULearner;
   try { LR.migrate(P, C.dayNumber()); } catch (e) { showCrash(e, 'migrate'); }
   let saveT = null;
+  // Write progress. If another tab or window saved since we last looked, take in its answers first, so neither overwrites the other.
+  const TAB = Math.random().toString(36).slice(2);
+  let seenRev = store.get('rev', null), revN = 0;
+  function keep() {
+    const rev = store.get('rev', null);
+    if (rev && rev !== seenRev) { try { mergeProgress(store.get('progress', {})); } catch (e) { Diag.log('merge: ' + (e && e.message)); } }
+    const ok = store.set('progress', P);
+    if (ok) { seenRev = TAB + '.' + (++revN); store.set('rev', seenRev); }
+    saveWarn(!ok);
+  }
+  function saveWarn(bad) {
+    let el = document.getElementById('saveWarn');
+    if (!bad) { if (el) el.remove(); return; }
+    if (el) return;
+    el = document.createElement('div'); el.id = 'saveWarn'; el.setAttribute('role', 'alert');
+    el.style.cssText = 'position:sticky;top:0;z-index:50;background:var(--bg);color:var(--ink);border:2px solid var(--ink);padding:10px;margin-bottom:8px';
+    el.innerHTML = '<b>Your progress is not being saved.</b> This browser has no storage space left. Make a copy now, then free some space on the phone. ';
+    const b = document.createElement('button'); b.textContent = 'Make a copy'; b.onclick = () => { state.mode = 'transfer'; render(); };
+    el.appendChild(b); document.body.prepend(el);
+  }
   function save() {
     P.updated = Date.now();
-    store.set('progress', P);
+    keep();
     clearTimeout(saveT); saveT = setTimeout(cloudSave, 4000);
   }
   const cloud = { db: null, id: null, ok: false };
@@ -229,7 +249,7 @@
       const id = await user.id(); if (!id) return;
       cloud.db = db; cloud.id = id;
       const snap = await db.doc('data/users/' + id + '/' + CLOUD_DOC).get();
-      if (snap.exists) { mergeProgress(snap.data()); store.set('progress', P); render(); }
+      if (snap.exists) { mergeProgress(snap.data()); keep(); render(); }
       cloud.ok = true;
       cloudSave();
     } catch (e) { /* stays on this device only */ }
@@ -257,7 +277,7 @@
     const tk = state.mode === 'reading' && state.read && state.read.free ? 'free' : state.mode;   // free reading counts as fluency practice
     P.time[d][tk] = (P.time[d][tk] || 0) + 5;
     if (!P.days.includes(d)) P.days.push(d);
-    store.set('progress', P);
+    keep();
     if (Math.random() < 0.08) { clearTimeout(saveT); saveT = setTimeout(cloudSave, 1000); }
   }, 5000);
   function LOG() { const d = today(); P.log = P.log || {}; for (const k in P.log) if (+k < d - 30) delete P.log[k]; return (P.log[d] = P.log[d] || { rev: 0, newW: 0, hard: [], dOk: 0, dN: 0, let: [], sN: 0, sSum: 0 }); }
@@ -534,7 +554,7 @@
         <div class="ph">${esc(phon(e.ru))}</div>
         ${via && via !== lk ? `<div class="meta">You tapped <b lang="ru">${esc(via)}</b>, a form of this word.</div>` : ''}
         ${tags ? `<div class="meta">${esc(tags)}</div>` : ''}
-        ${e.doubt ? `<div class="wpNote"><b>Meaning not confirmed.</b> This entry was made automatically and may be wrong${e.en && e.en !== '?' ? '. Computer guess: ' + esc(e.en) : ''}.</div>` : `<div class="wpEn">${esc(e.en || '')}</div>
+        ${e.doubt ? `<div class="wpNote"><b>Meaning not confirmed.</b> This entry was made automatically and may be wrong${e.en && e.en !== '?' ? '. Computer guess: ' + esc(e.en) : ''}.</div>` : `<div class="wpEn">${esc(e.en || '')}</div>${/mt|name/.test(e.how || '') ? '<div class="meta">Automatic translation, not checked.</div>' : ''}
         ${e.note ? `<div class="wpNote">${esc(e.note)}</div>` : ''}`}
         ${e.pair ? `<div class="meta">Aspect partner: <a href="#" class="wlink" data-w="${esc(e.pair)}" lang="ru">${esc(show(e.pair))}</a></div>` : ''}
         ${e.forms ? `<div class="wpForms" lang="ru">${esc(show(e.forms))}</div>` : ''}`;
@@ -548,7 +568,7 @@
         const row = document.createElement('div'); row.className = 'row'; row.style.justifyContent = 'flex-start';
         row.innerHTML = `<span class="meta">${esc(v.level)} word · ${c ? (c.ivl >= 21 ? 'known' : 'learning, next review ' + (c.due <= today() ? 'today' : 'in ' + (c.due - today()) + ' d')) : 'not in your reviews yet'}</span>`;
         // the action sits in the header line beside the speaker; the status stays at the foot
-        if (!c && idx === 0 && ['reading', 'listening', 'video'].includes(state.mode) && !history.length) { P.cards[v.id] = Object.assign(C.newCard(), { due: today() }); if (!openWord.shown) LR.log(P, 'w:' + v.id, false, today()); save(); row.querySelector('.meta').textContent = v.level + ' word · added to your words'; }
+        if (!c && idx === 0 && ['reading', 'listening', 'video'].includes(state.mode) && !history.length) { P.cards[v.id] = Object.assign(C.newCard(), { due: today() }); save(); row.querySelector('.meta').textContent = v.level + ' word · added to your words'; }
         else if (!c) sec.querySelector('.wpHead').appendChild(btn('+ Add to my words', 'Start reviewing this word', () => { P.cards[v.id] = Object.assign(C.newCard(), { due: today() }); save(); fb('Added to your words: ' + C.stripStress(v.ru), 'good'); openWord(word, history); }));
         sec.appendChild(row);
       }
@@ -689,6 +709,7 @@
     useWhisper() { return this.whisperOk() && !(SET.webSpeech && (this.SR || this.dict)); },
     // Offline: record, then Whisper on this device (downloads once)
     async whisper(cb) {
+      const g = this.gen, off = () => { if (g === this.gen) this.on = false; };
       this.on = true; this.lastSamples = null; cb.state(true);
       try {
         if (!RUSpeech.ready()) RUSpeech.load((f, label) => fb(`${label} ${asciiBar(f)} (first time only)`)).catch(() => {});
@@ -697,14 +718,17 @@
         this.lastSamples = samples;
         cb.partial('Listening back…');
         const text = await RUSpeech.transcribe(samples);
-        this.on = false;
+        off();
         if (text) cb.final([text]); cb.end(text ? null : 'no-speech');
-      } catch (e) { this.on = false; Diag.log('whisper error: ' + (e && e.message)); if (e && e.name === 'NotAllowedError') this.blocked = true; cb.end(e && e.name === 'NotAllowedError' ? 'not-allowed' : 'unavailable'); }
+      } catch (e) { off(); Diag.log('whisper error: ' + (e && e.message)); if (e && e.name === 'NotAllowedError') this.blocked = true; cb.end(e && e.name === 'NotAllowedError' ? 'not-allowed' : 'unavailable'); }
     },
+    gen: 0,
+    cancel() { if (!this.on) return; this.gen++; this.stop(); this.on = false; },
     // Must be called straight from a click. cb.partial(text), cb.final(alternatives[]), cb.end(err)
     start(cb) {
       if (this.on) return this.stop();
       Voice.stop();
+      const g = ++this.gen, real = cb; cb = {}; ['state', 'partial', 'final', 'end'].forEach(k => { cb[k] = (...a) => { if (g === this.gen && real[k]) return real[k](...a); }; });   // a cancelled recording reports nothing
       if (this.useWhisper()) return this.whisper(cb);
       if (this.dict) this.useDict = true;   // the page's frame blocks the browser's own microphone API, so prefer Claude dictation
       if (this.SR && !this.useDict) {
@@ -993,7 +1017,7 @@
     P.short = P.short || {};
     const gd = gramDue().length;
     const due0 = DATA.vocab ? C.buildQueue(DATA.vocab.words.map(w => w.id), P.cards, d, state.words.newPer, P.newDone.day === d ? P.newDone.n : 0) : { due: [] };
-    const ad = LR.adaptNew(P, d, state.words.newPer, due0.due.length);
+    const ad = newToday(due0.due.length);
     const plan = LR.planCore({ newPer: ad.n, newWhy: ad.why, alphaDone: alphabetDone(), weekday: wd, dueWords: due0.due.length, gramDue: gd, weak: coachList(), short: P.short[d], levelCheckDue: LR.levelCheckDue(P, d, wd) });
     const st = $('stage'); st.innerHTML = '';
     // A weekly nudge to keep a copy: progress lives only in this browser
@@ -1613,12 +1637,17 @@
     wordsQueue();
     if (!w.cur) wordsNext(); else drawWord();
   }
+  // How many new words today: the setting, adapted to recall and backlog, plus any asked for with "Learn 10 more"
+  function newToday(due) {
+    const w = state.words, d = today(), a = w.deck === 'slang' ? { n: w.newPer, why: '' } : LR.adaptNew(P, d, w.newPer, due);
+    return P.extraNew && P.extraNew.day === d ? { n: a.n + P.extraNew.n, why: a.why } : a;
+  }
   function wordsQueue() {
     const w = state.words, d = today();
     if (P.newDone.day !== d) P.newDone = { day: d, n: 0 };
     if (w.custom && w.custom.length) { w.queue = w.custom.splice(0); w.dueN = w.queue.length; w.newN = 0; return; }
-    const np = w.deck === 'slang' ? w.newPer : LR.adaptNew(P, d, w.newPer, 0).n;
-    const q = C.buildQueue(deckIds(), P.cards, d, np, P.newDone.n);
+    const ids = deckIds(), nDue = ids.filter(id => P.cards[id] && P.cards[id].due <= d).length;
+    const q = C.buildQueue(ids, P.cards, d, newToday(nDue).n, P.newDone.n);
     if (w.deck !== 'slang' && q.fresh.length) q.fresh = themedFresh(q.fresh.length, d);   // new words in one theme a day (blocking helps vocabulary)
     w.queue = [...q.due, ...q.fresh].filter(id => id !== (w.cur && w.cur.id));
     w.dueN = q.due.length; w.newN = q.fresh.length;
@@ -1645,7 +1674,7 @@
   function wordsCount() {
     const w = state.words, d = today();
     const ids = deckIds(), due = ids.filter(id => P.cards[id] && P.cards[id].due <= d).length + (w.again ? w.again.length : 0);   // this deck only
-    const nw = Math.max(0, w.newPer - (P.newDone.day === d ? P.newDone.n : 0));
+    const nw = Math.max(0, newToday(0).n - (P.newDone.day === d ? P.newDone.n : 0));
     counter(`Due ${due} · New ${Math.min(nw, ids.filter(id => !P.cards[id]).length)} · Done ${w.doneToday}`);
   }
   function drawWord() {
@@ -1655,7 +1684,7 @@
     if (!w.cur) {
       showKeyboard(false); fb('');
       st.innerHTML = '<div id="msg">All done for today.</div>';
-      actions([{ label: 'Learn 10 more new words', on: () => { w.newPer += 10; wordsQueue(); wordsNext(); } }]);
+      actions([{ label: 'Learn 10 more new words', on: () => { const d = today(), lim = newToday(0).n; P.extraNew = { day: d, n: (P.extraNew && P.extraNew.day === d ? P.extraNew.n : 0) + 10 + Math.max(0, P.newDone.n - lim) }; save(); wordsQueue(); wordsNext(); } }]);
       return;
     }
     const x = wordById(w.cur.id), c = P.cards[x.id];
@@ -2743,7 +2772,7 @@ Return JSON: {"corrected": "the text corrected minimally, with stress marks (U+0
     try { renderProgress(); } catch (e) { showCrash(e, 'progress'); }
     buildMenu();
   }
-  function setMode(m) { if (m === 'coach') coachNeeds.tried = false; state.mode = m; saveUI(); closeMenu(); render(); }
+  function setMode(m) { Ear.cancel(); if (m === 'coach') coachNeeds.tried = false; state.mode = m; saveUI(); closeMenu(); render(); }
   function buildMenu() {
     $('modeMenu').innerHTML = MODES.map(([k, n], i) => (i === 1 ? '<hr>' : '') + `<div class="item${k === state.mode ? ' sel' : ''}" data-m="${k}">${n}</div>`).join('');
     $('modeMenu').querySelectorAll('[data-m]').forEach(it => it.addEventListener('click', e => { e.stopPropagation(); setMode(it.dataset.m); }));
