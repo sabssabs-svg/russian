@@ -485,7 +485,7 @@
     listen() {
       if (!this.ru) return;
       let res = null;
-      Ear.start({ expected: this.ru,
+      Ear.start({ expected: this.ru, meter: 'sbMeter',
         state: () => { $('sbMic').classList.add('on'); this.heard('', false); $('sbHeard').innerHTML = '<span class="meta">Listening… say it now.</span>'; },
         partial: t => this.heard(t, false),
         final: alts => { res = scoreSpeech(this.ru, alts); },
@@ -701,6 +701,38 @@
   }
 
   /* ---------- Speech in (voice recognition) ---------- */
+  /* ---------- Sound bars while the microphone is open: a small text-art spectrum, so you can see that you are being heard ---------- */
+  const Meter = {
+    N: 18, H: 5, host: null, iv: null, an: null, peak: [],
+    rows(v) { const o = []; for (let y = this.H; y > 0; y--) o.push(v.map(x => x >= y ? '#' : ' ').join(' ')); o.push(v.map(x => x > 0 ? '#' : '_').join(' ')); return o.join('\n'); },
+    open(id) { this.close(); this.host = $(id || 'meter'); if (!this.host) return; this.heard = false; this.t0 = Date.now(); this.peak = Array(this.N).fill(0); this.host.innerHTML = '<pre aria-hidden="true"></pre><div class="mtxt" role="status"></div>'; this.host.classList.add('on'); this.draw(Array(this.N).fill(0), 'opening the microphone…'); },
+    draw(v, t) { if (!this.host) return; this.host.firstChild.textContent = this.rows(v); if (t != null && this.host.lastChild.textContent !== t) this.host.lastChild.textContent = t; },
+    // an: an AnalyserNode on the microphone. Columns are pitch bands, low on the left; their height follows the loudness above the room's own noise
+    listen(an) {
+      if (!this.host) return; this.an = an; an.smoothingTimeConstant = 0.5; this.t0 = Date.now();
+      const f = new Float32Array(an.frequencyBinCount), hz = an.context.sampleRate / an.fftSize, lo = 110, hi = 5000, N = this.N;
+      const edge = i => Math.max(1, Math.round(lo * Math.pow(hi / lo, i / N) / hz)), floor = Array(N).fill(null);
+      const tick = () => {
+        an.getFloatFrequencyData(f);
+        const v = []; for (let i = 0; i < N; i++) {
+          const a = edge(i), b = Math.max(a + 1, edge(i + 1)); let m = -120; for (let k = a; k < b && k < f.length; k++) if (f[k] > m) m = f[k];
+          floor[i] = floor[i] == null ? Math.min(m, -70) : m < floor[i] ? m : floor[i] + 0.05;
+          const h = Math.max(0, Math.min(this.H, Math.round((m - Math.max(floor[i] + 10, -85)) / 9)));
+          this.peak[i] = Math.max(h, this.peak[i] - 1); v.push(this.peak[i]);
+        }
+        this.draw(v);
+      };
+      clearInterval(this.iv); this.iv = setInterval(tick, 80); tick(); this.draw(this.peak, 'not hearing you yet');
+    },
+    // From the recorder, ten times a second: is this loud enough to count as speech?
+    level(loud, spoke) {
+      if (!this.host || !this.an) return; if (loud) this.last = Date.now(); if (spoke >= 200) this.heard = true;
+      const t = Date.now(); this.host.lastChild.textContent = loud || (this.heard && t - this.last < 500) ? 'hearing you' : this.heard ? 'pause: checking starts soon' : t - this.t0 > 2500 ? 'can’t hear you: speak up or hold the phone closer' : 'not hearing you yet';
+      this.host.classList.toggle('hot', !!loud);
+    },
+    wait(t) { clearInterval(this.iv); this.iv = null; this.an = null; if (!this.host) return; this.host.classList.remove('hot'); this.draw(Array(this.N).fill(0), t); },
+    close() { clearInterval(this.iv); this.iv = null; this.an = null; if (this.host) { this.host.classList.remove('on', 'hot'); this.host.innerHTML = ''; } this.host = null; }
+  };
   const Ear = {
     dict: null, rec: null, on: false, useDict: false,
     SR: window.SpeechRecognition || window.webkitSpeechRecognition || null,
@@ -712,29 +744,29 @@
     // Offline: record, then Whisper on this device (downloads once)
     async whisper(cb) {
       const g = this.gen, off = () => { if (g === this.gen) this.on = false; };
-      this.on = true; this.lastSamples = null; cb.state(true);
+      this.on = true; this.lastSamples = null; cb.state(true); Meter.open(cb.meter);
       try {
-        if (!RUSpeech.ready()) RUSpeech.load((f, label) => fb(`${label} ${asciiBar(f)} (first time only)`)).catch(() => {});
+        if (!RUSpeech.ready()) RUSpeech.load((f, label) => fb(`${label} ${asciiBar(f)}`)).catch(() => {});
         const say = t => { if (g === this.gen) fb(t); };
-        if (RUSpeech.ready()) say('Recording… tap the microphone again to stop');
-        const samples = await RUSpeech.record(0, { expected: cb.expected });
+        if (RUSpeech.ready()) say('Tap the microphone again to stop early.');
+        const samples = await RUSpeech.record(0, { expected: cb.expected, meter: an => g === this.gen && Meter.listen(an), level: (x, loud, spoke) => g === this.gen && Meter.level(loud, spoke) });
         if (!samples || g !== this.gen) { off(); return; }   // cancelled
-        this.lastSamples = samples;
+        this.lastSamples = samples; Meter.wait(RUSpeech.ready() ? (Meter.heard ? 'got it: checking what you said…' : 'very quiet: checking anyway…') : 'got it: getting speech recognition ready…');
         say(RUSpeech.ready() ? 'Listening back…' : 'Got it. Waiting for the speech model to finish downloading…');
         const r = await RUSpeech.recognize(samples, { expected: cb.expected, rivals: cb.rivals || rivalsFor(cb.expected), mode: cb.mode });
-        off();
+        off(); if (g === this.gen) Meter.close();
         if (r.nospeech || !r.text) return cb.end('no-speech');   // silence or noise: nothing is scored
         if (!/[а-яё0-9]/i.test(r.text)) return cb.end('unclear');   // Whisper guessed English: not a fair try, so not scored
         cb.final([r.text]); cb.end(null);
-      } catch (e) { off(); Diag.log('whisper error: ' + (e && e.message)); if (e && e.name === 'NotAllowedError') this.blocked = true; cb.end(e && e.name === 'NotAllowedError' ? 'not-allowed' : 'unavailable'); }
+      } catch (e) { off(); if (g === this.gen) Meter.close(); Diag.log('whisper error: ' + (e && e.message)); if (e && e.name === 'NotAllowedError') this.blocked = true; cb.end(e && e.name === 'NotAllowedError' ? 'not-allowed' : 'unavailable'); }
     },
     gen: 0,
-    cancel() { if (!this.on) return; this.gen++; try { window.RUSpeech && RUSpeech.cancel(); } catch (e) {} this.stop(); this.on = false; },
+    cancel() { Meter.close(); if (!this.on) return; this.gen++; try { window.RUSpeech && RUSpeech.cancel(); } catch (e) {} this.stop(); this.on = false; },
     // Must be called straight from a click. cb.partial(text), cb.final(alternatives[]), cb.end(err)
     start(cb) {
       if (this.on) return this.stop();
       Voice.stop();
-      const g = ++this.gen, real = cb; cb = {}; ['state', 'partial', 'final', 'end'].forEach(k => { cb[k] = (...a) => { if (g === this.gen && real[k]) return real[k](...a); }; }); ['expected', 'rivals', 'mode'].forEach(k => { cb[k] = real[k]; });   // a cancelled recording reports nothing
+      const g = ++this.gen, real = cb; cb = {}; ['state', 'partial', 'final', 'end'].forEach(k => { cb[k] = (...a) => { if (g === this.gen && real[k]) return real[k](...a); }; }); ['expected', 'rivals', 'mode', 'meter'].forEach(k => { cb[k] = real[k]; });   // a cancelled recording reports nothing
       if (this.useWhisper()) return this.whisper(cb);
       if (this.dict) this.useDict = true;   // the page's frame blocks the browser's own microphone API, so prefer Claude dictation
       if (this.SR && !this.useDict) {
@@ -786,10 +818,11 @@
       let stream;
       try { stream = await navigator.mediaDevices.getUserMedia({ audio: true }); }
       catch (e) { fb('Microphone permission was refused. Allow it in the browser’s site settings.', 'bad'); return; }
-      const chunks = [], mr = new MediaRecorder(stream); this.mr = mr;
+      const chunks = [], mr = new MediaRecorder(stream); this.mr = mr; let ac = null;
+      try { ac = new (window.AudioContext || window.webkitAudioContext)(); const an = ac.createAnalyser(); an.fftSize = 1024; ac.createMediaStreamSource(stream).connect(an); Meter.open(); Meter.listen(an); Meter.host.lastChild.textContent = 'recording'; } catch (e) {}
       mr.ondataavailable = e => { if (e.data && e.data.size) chunks.push(e.data); };
       mr.onstop = () => {
-        clearTimeout(this.timer); stream.getTracks().forEach(t => t.stop());
+        clearTimeout(this.timer); stream.getTracks().forEach(t => t.stop()); Meter.close(); try { ac && ac.close(); } catch (e) {}
         this.clear(); this.url = URL.createObjectURL(new Blob(chunks, { type: mr.mimeType || 'audio/webm' }));
         this.on = false; done();
       };
@@ -811,7 +844,7 @@
     const tot = rows.reduce((a, [, x]) => a + (x.total || 0), 0), got = rows.reduce((a, [, x]) => a + x.got, 0), done = rows.every(([, x]) => x.done);
     const mb = b => (b / 1048576).toFixed(1).padStart(4) + ' MB';
     const spin = g => { const i = Math.floor(g / 65536) % 10; return '[' + '.'.repeat(i) + '<=>' + '.'.repeat(9 - i) + ']'; };   // size unknown (compressed): show movement
-    el.textContent = done ? `all lessons loaded  ${mb(got)}  ✓` :
+    el.textContent = done ? '' :
       rows.map(([n, x]) => `${n.padEnd(11)} ${!x.done && !x.total ? spin(x.got) : bar(x.done ? 1 : x.got / x.total, 12)} ${x.done ? (x.cached ? 'saved' : 'done ') : mb(x.got)}`).join('\n') +
       `\n${'total'.padEnd(11)} ${bar(tot ? got / tot : 0, 12)} ${mb(got)}${tot ? ' of ' + mb(tot).trim() : ''}`;
   }
@@ -1348,10 +1381,11 @@
   /* ---------- Save on this phone: recordings per level and the speech model, into the caches the service worker reads ---------- */
   const Save = {
     packs: null, job: null, have: {},
-    CACHE: { audio: 'ru-audio-1', speech: 'ru-models-1' },
+    CACHE: { audio: 'ru-audio-1', speech: 'ru-models-1', native: 'ru-audio-1', data: 'ru-data-1' },
     abs: p => new URL(p, location.href).href,
     list(pk) {   // [[url, bytes or 0]]
-      if (pk.kind === 'speech') return pk.files.map(([p, b]) => [this.abs(p), b]);
+      if (pk.kind === 'data') return pk.files.map(([p, b, v]) => [this.abs(p + '?v=' + v), b]);
+      if (pk.kind === 'speech' || pk.kind === 'native') return pk.files.map(([p, b]) => [this.abs(p), b]);
       const out = []; for (const [v, ks] of Object.entries(pk.voices)) for (let i = 0; i < ks.length; i += 16) out.push([this.abs('data/audio/' + v + '/' + ks.slice(i, i + 16) + '.mp3'), 0]);
       return out;
     },
@@ -1359,8 +1393,13 @@
       if (!this.packs) {
         try { const r = await fetch('data/audio/packs.json'); if (!r.ok) throw 0; const j = await r.json(); this.packs = j.audio.map(x => Object.assign(x, { kind: 'audio' })).concat([Object.assign(j.speech, { id: 'speech', kind: 'speech', n: j.speech.files.length })]); }
         catch (e) { this.packs = []; }
+        try {
+          const r = await fetch('data/saved.json'); if (!r.ok) throw 0; const j = await r.json(), sum = l => l.reduce((a, x) => a + x[1], 0); this.built = j.built;
+          this.base = [{ id: 'lessons', kind: 'data', auto: 1, label: 'Lessons and texts', files: j.lessons }, { id: 'dict', kind: 'data', auto: 1, label: 'Dictionary', files: j.dict }].map(x => Object.assign(x, { bytes: sum(x.files), n: x.files.length }));
+          if (j.native.length) this.packs.push({ id: 'native', kind: 'native', label: 'White Nights, read aloud', files: j.native, bytes: sum(j.native), n: j.native.length });
+        } catch (e) { this.base = this.base || []; }
       }
-      for (const kind of ['audio', 'speech']) { if (this.job && this.job.pk.kind === kind) continue; try { const c = await caches.open(this.CACHE[kind]); this.have[kind] = new Set((await c.keys()).map(r => r.url)); } catch (e) { this.have[kind] = new Set(); } }
+      for (const kind of ['audio', 'speech', 'native', 'data']) { if (this.job && this.job.pk.kind === kind) continue; try { const c = await caches.open(this.CACHE[kind]); this.have[kind] = new Set((await c.keys()).map(r => r.url)); } catch (e) { this.have[kind] = new Set(); } }
       return this.packs;
     },
     saved(pk) { const h = this.have[pk.kind] || new Set(), L = this.list(pk); return L.filter(([u]) => h.has(u)).length / (L.length || 1); },
@@ -1384,6 +1423,40 @@
       this.job = null; draw(job.err ? `${job.err} file${job.err > 1 ? 's' : ''} didn’t arrive. Tap Save again to carry on.` : '');
     }
   };
+  /* The checklist on the start screen: what is on this phone, what is still to come */
+  async function startList() {
+    const el = $('dlBox'); if (!el || !STANDALONE || !window.caches) return;
+    const mb = b => (b < 10485760 ? (b / 1048576).toFixed(1) : String(Math.round(b / 1048576))) + ' MB', shut = () => { try { return localStorage.getItem('ru.dl.shut') === '1'; } catch (e) { return false; } };
+    let info = null, chat = false, more = false;
+    const look = async () => {
+      await Save.load();
+      try { const r = await (await caches.open('ru-data-1')).match(Save.abs('update-info')); info = r ? await r.json() : null; } catch (e) {}
+      try { for (const n of await caches.keys()) if (/^webllm\/model/.test(n) && (await (await caches.open(n)).keys()).length > 3) chat = true; } catch (e) {}
+    };
+    const draw = err => {
+      if (state.started || !el.isConnected) return;
+      const all = (Save.base || []).concat(Save.packs.filter(p => p.kind === 'speech'), Save.packs.filter(p => p.kind === 'audio'), Save.packs.filter(p => p.kind === 'native')); if (!all.length) return;
+      const st = all.map(pk => [pk, Save.saved(pk)]), done = st.filter(([, f]) => f >= 1).length + chat;
+      el.innerHTML = `<button class="dlHead" aria-expanded="${!shut()}"><span>On this phone</span><span class="meta">${done} of ${all.length + 1} saved ${shut() ? '[+]' : '[–]'}</span></button>`;
+      el.firstChild.addEventListener('click', () => { try { localStorage.setItem('ru.dl.shut', shut() ? '0' : '1'); } catch (e) {} draw(); });
+      if (shut()) return;
+      const list = document.createElement('div'); list.className = 'dlList'; el.appendChild(list); more = false;
+      const row = (mark, name, size, right) => { const r = document.createElement('div'); r.className = 'dlRow'; r.innerHTML = `<span class="mk" aria-hidden="true">${mark}</span><span class="nm">${name}</span><span class="sz">${size}</span>`; const c = document.createElement('span'); c.className = 'go'; if (typeof right === 'string') c.textContent = right; else c.appendChild(right); r.appendChild(c); list.appendChild(r); };
+      st.forEach(([pk, f]) => {
+        const run = Save.job && Save.job.pk === pk, part = f > 0 && f < 1; if (pk.auto && f < 1) more = true;
+        const size = part || run ? `${Math.floor(f * 100)}% of ${mb(pk.bytes)}` : mb(pk.bytes);
+        let right = f >= 1 ? 'saved' : pk.auto ? 'arriving' : null;
+        if (!right) { right = btn(run ? 'Stop' : part ? 'Rest' : 'Get', run ? 'Stop; what has arrived stays saved' : 'Download and keep on this phone', () => { if (run) { Save.job.stop = true; return; } Save.draw = n => draw(n); Save.run(pk); }); if (Save.job && !run) right.disabled = true; }
+        row(f >= 1 ? '[x]' : part || run ? '[-]' : '[ ]', esc(pk.label), size, right);
+      });
+      row(chat ? '[x]' : '[ ]', 'Chat model', 'about 0.7 GB', chat ? 'saved' : 'in Chat');
+      const day = t => new Date(t).toLocaleString('en-AU', { day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' });
+      list.insertAdjacentHTML('beforeend', `<div class="meta dlNote">Anything not saved downloads by itself the first time you use it.${info ? `<br>${info.first ? 'First download' : 'Last update'} ${day(info.at)}: ${info.first ? mb(info.bytes) : info.files ? `${info.files} changed file${info.files > 1 ? 's' : ''}, ${info.bytes < 104858 ? 'under 0.1 MB' : mb(info.bytes)}` : 'only the app itself, nothing large'}.` : ''}</div>${err ? `<div class="note err">${esc(err)}</div>` : ''}`);
+    };
+    for (const ev of ['pointerdown', 'click']) el.addEventListener(ev, e => { if (e.target.closest('button')) e.stopPropagation(); });   // elsewhere on the list, a tap still means 'start'
+    await look(); draw();
+    for (let i = 0; i < 90 && !state.started; i++) { await new Promise(r => setTimeout(r, 2000)); if (state.started || (!more && !Save.job && i > 3)) break; if (!Save.job) { await look(); draw(); } }   // until everything automatic has arrived
+  }
   function saveBox() {
     const box = document.createElement('div'); box.className = 'savebox';
     box.innerHTML = '<h3 style="font-size:15px;margin:14px 0 4px">Save on this phone</h3><div class="meta">Optional. Recordings and speech recognition normally download as you use them. Saving a set now means it works later without a connection. You can stop at any time and carry on later.</div><div class="packs meta">Checking what is saved…</div>';
@@ -1395,7 +1468,7 @@
       el.className = 'packs'; el.innerHTML = '';
       Save.packs.forEach(pk => {
         const f = Save.saved(pk), running = Save.job && Save.job.pk === pk, row = document.createElement('div'); row.className = 'pack';
-        const name = pk.kind === 'speech' ? 'Speech recognition (checks what you say)' : pk.label + ` <span class="meta">· ${pk.n.toLocaleString('en-AU')} clips</span>`;
+        const name = pk.kind === 'speech' ? 'Speech recognition (checks what you say)' : pk.label + ` <span class="meta">· ${pk.n.toLocaleString('en-AU')} ${pk.kind === 'native' ? 'chapters' : 'clips'}</span>`;
         row.innerHTML = `<div class="pk"><div>${name}</div><pre aria-label="${Math.floor(f * 100)} percent saved">${bar(f)}  ${mb(pk.bytes * f)} of ${mb(pk.bytes)}</pre></div>`;
         if (running) row.appendChild(btn('Stop', 'Stop; what has arrived stays saved', () => { Save.job.stop = true; }));
         else if (f < 1) { const b = btn(f > 0 ? 'Carry on' : 'Save', 'Download and keep on this phone', () => Save.run(pk)); if (Save.job) b.disabled = true; row.appendChild(b); }
@@ -2801,7 +2874,7 @@ Return JSON: {"corrected": "the text corrected minimally, with stress marks (U+0
     if (!box) { box = document.createElement('div'); box.id = 'crash'; box.style.cssText = 'position:fixed;left:8px;right:8px;bottom:8px;z-index:9999;background:#fff;color:#111;border:2px solid #111;padding:10px;font:13px/1.4 ui-monospace,Consolas,monospace;max-height:45vh;overflow:auto'; document.body.appendChild(box); }
     box.innerHTML = '<b>Something went wrong.</b> Please send a screenshot of this.<br>' + String(msg).replace(/[<&]/g, c => c === '<' ? '&lt;' : '&amp;').slice(0, 600) + '<br>';
     const b1 = document.createElement('button'); b1.textContent = 'Reload'; b1.onclick = () => location.reload();
-    const b2 = document.createElement('button'); b2.textContent = 'Reset app files (keeps progress)'; b2.onclick = async () => { try { for (const k of await caches.keys()) if (k !== 'ru-audio-1' && k !== 'ru-models-1') await caches.delete(k); for (const r of await navigator.serviceWorker.getRegistrations()) await r.unregister(); } catch (x) {} location.reload(); };
+    const b2 = document.createElement('button'); b2.textContent = 'Reset app files (keeps progress)'; b2.onclick = async () => { try { for (const k of await caches.keys()) if (k.startsWith('ru-') && k !== 'ru-audio-1' && k !== 'ru-models-1') await caches.delete(k); for (const r of await navigator.serviceWorker.getRegistrations()) await r.unregister(); } catch (x) {} location.reload(); };
     const b3 = document.createElement('button'); b3.textContent = 'Close'; b3.onclick = () => box.remove();
     [b1, b2, b3].forEach(b => { b.style.margin = '6px 6px 0 0'; box.appendChild(b); });
   }
@@ -2951,6 +3024,7 @@ Return JSON: {"corrected": "the text corrected minimally, with stress marks (U+0
       // An update that arrives while the start screen is showing: load it now, so new code never runs with old lessons. Never mid-practice.
       sw.addEventListener('controllerchange', () => { if (had && $('start').style.display !== 'none' && document.activeElement !== $('pkName')) location.reload(); });
       sw.register('sw.js').catch(() => {});
+      startList().catch(() => {}); sw.addEventListener('controllerchange', () => startList().catch(() => {}), { once: true });
       sw.ready.then(r => r.active && r.active.postMessage('save-dictionary')).catch(() => {});
     }
     Voice.init();

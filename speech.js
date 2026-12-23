@@ -114,9 +114,12 @@
         else {
           T.env.allowLocalModels = false; T.env.allowRemoteModels = true; T.env.remoteHost = HERE + 'models/'; T.env.remotePathTemplate = '{model}/';   // 'remote' here means this site's own models/ folder
           T.env.backends.onnx.wasm.wasmPaths = root.RU_ORT_WASM || HERE + 'lib/ort/';
+          if (root.navigator && navigator.serviceWorker && navigator.serviceWorker.controller) T.env.useBrowserCache = false;   // the service worker already keeps the files: no second copy
         }
-        const files = {};
-        const prog = p => { if (p.status === 'progress' && p.file) { files[p.file] = [p.loaded || 0, p.total || 0]; const v = Object.values(files), t = v.reduce((a, x) => a + x[1], 0); onProgress && onProgress(t ? v.reduce((a, x) => a + x[0], 0) / t : 0, 'Downloading the speech model'); } };
+        const files = {}; let have = false;
+        try { have = !!(await (await caches.open('ru-models-1')).match(HERE + 'models/' + MODEL + '/onnx/decoder_model_merged_quantized.onnx')) && !!(await (await caches.open('ru-models-1')).match(HERE + 'models/' + MODEL + '/onnx/encoder_model_quantized.onnx')); } catch (e) {}
+        this.saved = have;
+        const prog = p => { if (p.status === 'progress' && p.file) { files[p.file] = [p.loaded || 0, p.total || 0]; const v = Object.values(files), t = v.reduce((a, x) => a + x[1], 0); onProgress && onProgress(t ? v.reduce((a, x) => a + x[0], 0) / t : 0, have ? 'Opening speech recognition (already on this phone)' : 'Downloading speech recognition (once only)'); } };
         this.T = T;
         const pipe = await T.pipeline('automatic-speech-recognition', MODEL, { device: root.RU_DEVICE || 'wasm', dtype: DTYPE, progress_callback: prog });
         const tk = pipe.tokenizer, id = s => tk.convert_tokens_to_ids(s);
@@ -146,12 +149,13 @@
         const AC = root.AudioContext || root.webkitAudioContext; ac2 = new AC(); const an = ac2.createAnalyser(); an.fftSize = 1024;
         ac2.createMediaStreamSource(this.stream).connect(an); const buf = new Float32Array(an.fftSize);
         let spoke = 0, quiet = 0, floor = null, waited = 0;
+        opts.meter && opts.meter(an);
         const need = plain(opts.expected || '').replace(/[^а-яёa-z]/gi, '').length * 45;   // roughly the voiced time the line takes: until most of it has been said, a pause between sentences gets longer
         iv = setInterval(() => {
           an.getFloatTimeDomainData(buf); let e = 0; for (const x of buf) e += x * x; const r = Math.sqrt(e / buf.length);
           floor = floor == null ? r : Math.min(Math.max(floor, 0.002), r * 0.2 + floor * 0.8);
           const loud = r > Math.max(0.012, floor * 3.5);
-          waited += 100; opts.level && opts.level(r);
+          waited += 100; opts.level && opts.level(r, loud, spoke);
           if (loud) { spoke += 100; quiet = 0; } else if (spoke >= 200 && (quiet += 100) >= (spoke < need ? Math.max(pause, 3000) : pause)) this.stop();
           if (!spoke && waited >= (opts.waitMs || 6000)) this.stop();   // nobody spoke
         }, 100);
