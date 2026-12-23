@@ -85,6 +85,13 @@
       if (!still) this.timer = setInterval(() => { if (!document.body.contains(el)) return this.stop(); draw(); }, 140);
       return { name, back };
     },
+    // Dark mode's start screen: the letters РУС between two strips of dots
+    banner(el) {
+      this.stop(); if (!el) return;
+      const L = { Р: ['#### ', '#   #', '#### ', '#    ', '#    '], У: ['#   #', ' # # ', '  #  ', ' #   ', '#    '], С: [' ####', '#    ', '#    ', '#    ', ' ####'] };
+      const rows = [0, 1, 2, 3, 4].map(y => '     ' + [...'РУС'].map(c => [...L[c][y]].map(z => z + z).join('')).join('  ') + '     '), strip = ':'.repeat(rows[0].length);
+      el.title = 'РУС'; el.textContent = [strip, '', ...rows, '', strip].join('\n');
+    },
     stop() { clearInterval(this.timer); this.timer = null; },
     scenes: Object.keys(SCENES), backs: Object.keys(BACK), frame, SCENES,
   };

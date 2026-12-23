@@ -103,30 +103,45 @@
   const S = {
     pipe: null, loading: null, rec: null, stream: null, chunks: [], cfg: CFG, plan,
     supported() { return !!(root.navigator && navigator.mediaDevices && navigator.mediaDevices.getUserMedia && root.MediaRecorder && (root.AudioContext || root.webkitAudioContext)); },
-    ready() { return !!this.pipe; },
+    ready() { return !!this.pipe || !!this.up; },
+    // ---- the model runs in a worker when the browser allows it (never while testing with a stand-in model) ----
+    w: null, up: false, jobs: {}, n: 0,
+    useWorker() { return !!(root.document && root.Worker && !root.RU_TF && !root.RU_NO_WORKER && !this.noWorker); },
+    ask(op, m, move) {
+      if (!this.w) {
+        this.w = new Worker(HERE + 'speech-worker.js', { type: 'module' });
+        this.w.onmessage = e => { const d = e.data; if (d.progress != null) { this.onProg && this.onProg(d.progress, d.label); return; } const j = this.jobs[d.id]; delete this.jobs[d.id]; if (j) d.err ? j[1](new Error(d.err)) : j[0](d.out); };
+        this.w.onerror = e => { if (e.preventDefault) e.preventDefault(); const js = Object.values(this.jobs); this.jobs = {}; try { this.w.terminate(); } catch (x) {} this.w = null; this.up = false; this.noWorker = true; js.forEach(j => j[1](new Error('worker'))); };
+      }
+      return new Promise((res, rej) => { const id = ++this.n; this.jobs[id] = [res, rej]; this.w.postMessage(Object.assign({ id, op, noCache: !!(navigator.serviceWorker && navigator.serviceWorker.controller) }, m)); });
+    },
+    // Is the whole model on this device already?
+    async saved() { try { const c = await caches.open('ru-models-1'); for (const f of ['decoder_model_merged_quantized', 'encoder_model_quantized']) if (!await c.match(HERE + 'models/' + MODEL + '/onnx/' + f + '.onnx')) return false; return true; } catch (e) { return false; } },
+    // Open the model ahead of time, quietly, when it is already saved
+    async warm() { if (this.ready() || this.loading || !this.useWorker() || !await this.saved()) return; this.load().catch(() => {}); },
     // onProgress(fraction 0..1, label)
     load(onProgress) {
-      if (this.pipe) return Promise.resolve(this.pipe);
+      if (onProgress) this.onProg = onProgress;
+      if (this.ready()) return Promise.resolve(this.pipe);
       if (this.loading) return this.loading;
+      if (this.useWorker()) return this.loading = this.ask('load').then(() => { this.up = true; this.loading = null; }, e => { this.loading = null; if (this.noWorker) return this.load(onProgress); throw e; });   // no worker here: run it in the page
       this.loading = (async () => {
         const T = root.RU_TF || await import(TF_URL);
         if (root.RU_TF_SETUP) root.RU_TF_SETUP(T);   // test benches point it at other model folders
         else {
           T.env.allowLocalModels = false; T.env.allowRemoteModels = true; T.env.remoteHost = HERE + 'models/'; T.env.remotePathTemplate = '{model}/';   // 'remote' here means this site's own models/ folder
           T.env.backends.onnx.wasm.wasmPaths = root.RU_ORT_WASM || HERE + 'lib/ort/';
-          if (root.navigator && navigator.serviceWorker && navigator.serviceWorker.controller) T.env.useBrowserCache = false;   // the service worker already keeps the files: no second copy
+          if (this.noCache || (root.navigator && navigator.serviceWorker && navigator.serviceWorker.controller)) T.env.useBrowserCache = false;   // the service worker already keeps the files: no second copy
         }
-        const files = {}; let have = false;
-        try { have = !!(await (await caches.open('ru-models-1')).match(HERE + 'models/' + MODEL + '/onnx/decoder_model_merged_quantized.onnx')) && !!(await (await caches.open('ru-models-1')).match(HERE + 'models/' + MODEL + '/onnx/encoder_model_quantized.onnx')); } catch (e) {}
-        this.saved = have;
-        const prog = p => { if (p.status === 'progress' && p.file) { files[p.file] = [p.loaded || 0, p.total || 0]; const v = Object.values(files), t = v.reduce((a, x) => a + x[1], 0); onProgress && onProgress(t ? v.reduce((a, x) => a + x[0], 0) / t : 0, have ? 'Opening speech recognition (already on this phone)' : 'Downloading speech recognition (once only)'); } };
+        const files = {}, have = await this.saved();
+        const prog = p => { if (p.status === 'progress' && p.file) { files[p.file] = [p.loaded || 0, p.total || 0]; const v = Object.values(files), t = v.reduce((a, x) => a + x[1], 0); this.onProg && this.onProg(t ? v.reduce((a, x) => a + x[0], 0) / t : 0, have ? 'Opening speech recognition (already on this phone)' : 'Downloading speech recognition (once only)'); } };
         this.T = T;
         const pipe = await T.pipeline('automatic-speech-recognition', MODEL, { device: root.RU_DEVICE || 'wasm', dtype: DTYPE, progress_callback: prog });
         const tk = pipe.tokenizer, id = s => tk.convert_tokens_to_ids(s);
         this.ids = { sot: id('<|startoftranscript|>'), ru: id('<|ru|>'), tr: id('<|transcribe|>'), nts: id('<|notimestamps|>'), eot: id('<|endoftext|>'), nosp: id('<|nocaptions|>') ?? id('<|nospeech|>') };
         this.ids.punct = ['.', '!', '?', '...'].map(p => tk.encode(p, { add_special_tokens: false })).filter(a => a.length === 1).map(a => a[0]);
         this.pipe = pipe;
-        onProgress && onProgress(1, 'Ready');
+        this.onProg && this.onProg(1, 'Ready');
         return pipe;
       })().catch(e => { this.loading = null; throw e; });
       return this.loading;
@@ -144,10 +159,11 @@
       rec.start();
       const t = setTimeout(() => this.stop(), maxMs);
       // Stop by itself after a pause once you've spoken. The level that counts as speech follows the room's noise.
-      let ac2 = null, iv = null;
+      let ac2 = null, iv = null, specOf = null;
       try {
         const AC = root.AudioContext || root.webkitAudioContext; ac2 = new AC(); const an = ac2.createAnalyser(); an.fftSize = 1024;
         ac2.createMediaStreamSource(this.stream).connect(an); const buf = new Float32Array(an.fftSize);
+        this.early = null; let spec = null, spokeAt = 0; specOf = () => spec && !spec.dead ? spec : null;
         let spoke = 0, quiet = 0, floor = null, waited = 0;
         opts.meter && opts.meter(an);
         const need = plain(opts.expected || '').replace(/[^а-яёa-z]/gi, '').length * 45;   // roughly the voiced time the line takes: until most of it has been said, a pause between sentences gets longer
@@ -156,13 +172,24 @@
           floor = floor == null ? r : Math.min(Math.max(floor, 0.002), r * 0.2 + floor * 0.8);
           const loud = r > Math.max(0.012, floor * 3.5);
           waited += 100; opts.level && opts.level(r, loud, spoke);
-          if (loud) { spoke += 100; quiet = 0; } else if (spoke >= 200 && (quiet += 100) >= (spoke < need ? Math.max(pause, 3000) : pause)) this.stop();
+          if (loud) { if (spec) { spec.dead = true; spec = null; } spoke += 100; quiet = 0; } else if (spoke >= 200 && (quiet += 100) >= (spoke < need ? Math.max(pause, 3000) : pause)) this.stop();
+          // Most of the line said and a short pause: check it now instead of after the full pause. If you carry on talking, that check is thrown away
+          if (opts.guess && !loud && !spec && quiet >= 500 && spoke >= Math.max(200, need) && spokeAt !== spoke && this.up && !Object.keys(this.jobs).length) {
+            spokeAt = spoke; const s0 = spec = { dead: false };
+            (async () => {
+              const got = new Promise(r => rec.addEventListener('dataavailable', () => r(), { once: true })); rec.requestData(); await got;
+              const x = await this.decode(new Blob(this.chunks, { type: rec.mimeType })); if (s0.dead || this.cancelled) return;
+              s0.samples = x; s0.job = this.recognize(x, opts.guess); const r = await s0.job;
+              if (!s0.dead && r.text && normW(r.text) === normW(opts.guess.expected || '\n')) this.stop();   // exactly right: no need to wait any longer
+            })().catch(() => { s0.job = null; });
+          }
           if (!spoke && waited >= (opts.waitMs || 6000)) this.stop();   // nobody spoke
         }, 100);
       } catch (e) {}
       await done; clearTimeout(t); clearInterval(iv); try { ac2 && ac2.close(); } catch (e) {}
       this.stream.getTracks().forEach(x => x.stop()); this.stream = null;
       if (this.cancelled) { this.chunks = []; return null; }
+      if (specOf && specOf() && specOf().job) { this.early = specOf(); return this.early.samples; }
       return this.decode(new Blob(this.chunks, { type: rec.mimeType }));
     },
     stop() { try { if (this.rec && this.rec.state !== 'inactive') this.rec.stop(); } catch (e) {} },
@@ -229,6 +256,8 @@
     },
     // samples: Float32Array at 16 kHz
     async recognize(samples, opts) {
+      if (this.early && this.early.samples === samples) { const j = this.early.job; this.early = null; try { return await j; } catch (e) {} }   // already being checked
+      if (this.useWorker()) { try { await this.load(); if (this.up) return await this.ask('recognize', { samples, opts: JSON.parse(JSON.stringify(opts || {})) }); } catch (e) { if (!this.noWorker) throw e; } }
       opts = opts || {}; const cfg = Object.assign({}, this.cfg, opts.cfg || {}), t0 = Date.now();
       await this.load();
       const exp = opts.expected ? plain(opts.expected) : '';
