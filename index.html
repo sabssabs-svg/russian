@@ -549,6 +549,7 @@
   #bar:has(#ctx > :nth-child(3)) #profTag { display: none; }
   @media (max-width: 430px) { #counter { min-width: 60px !important; font-size: 13px !important; } #modeBtn { min-width: 100px !important; } }
   #setMenu .chatRow { display: flex; align-items: center; gap: 4px; padding: 2px 12px; } #setMenu .chatRow label { flex: 1; min-width: 0; padding: 0; } #setMenu .chatRow label:hover { background: none; } #setMenu .chatRow select { flex: 1; width: 100%; min-width: 0; max-width: none; } #setMenu .chatRow .ast { margin: 0; }
+  .menu .item.off { color: var(--g7); pointer-events: none; } body.mute #setMenu label:has([data-k=sayBar]), body.mute #setMenu label:has([data-k=webSpeech]) { color: var(--g7); pointer-events: none; }
   .minis { flex-direction: column; gap: 3px; }
   #diagLog { border: 1px dashed var(--g7) !important; font-family: var(--mono) !important; }
 

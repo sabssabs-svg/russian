@@ -65,7 +65,8 @@
     ['hc', 'High contrast', false],
     ['serif', 'Serif font for Russian (PT Serif)', false],
     ['#', 'Sound'],
-    ['auto', 'Speak automatically', true],
+    ['mute', 'Mute mode: nothing asks you to speak', false],
+    ['auto', 'Play the Russian automatically', true],
     ['slow', 'Slower speech', false],
     ...(STANDALONE ? [] : [['claudeVoice', 'Claude voice (clearer, but slower to start)', false]]),
     ['webSpeech', 'Use the phone’s own speech recogniser instead (needs internet)', false],
@@ -86,6 +87,7 @@
   if (!SET.v2layers) { SET.v2layers = 1; SET.en = false; SET.ph = false; store.set('settings', SET); }   // show less at once: Cyrillic only, tap a line for the rest
   function applySettings() {
     document.body.classList.toggle('dark', !!SET.dark);
+    document.body.classList.toggle('mute', !!SET.mute);
     document.body.classList.toggle('no-tap', !SET.tapWords);
     document.body.classList.toggle('hc', !!SET.hc);
     document.body.classList.toggle('serif', !!SET.serif);
@@ -160,6 +162,10 @@
     $('setMenu').querySelectorAll('input[data-k]').forEach(i => i.addEventListener('change', () => {
       SET[i.dataset.k] = i.checked; store.set('settings', SET); applySettings();
       if (i.dataset.k === 'sayBar') SayBar.closed = !i.checked;
+      if (i.dataset.k === 'mute') {   // stop anything listening or recording, and leave the Speaking page
+        Ear.cancel(); if (state.read) state.read.shadow = false; if (Rec.on) Rec.toggle(() => {});
+        return state.mode === 'speaking' ? setMode('today') : render();
+      }
       if (['stress', 'translit', 'alphaDone', 'sayBar'].includes(i.dataset.k)) render();
     }));
   }
@@ -466,6 +472,7 @@
     const b = $('chkBtns');
     b.appendChild(btn(ICON.spk + ' Test Russian voice', 'Say a Russian phrase', () => { Diag.log('— test voice'); Voice.lastKey = ''; Voice.say('Привет! Как дела?'); }));
     b.appendChild(btn(ICON.spk + ' Test English voice', 'Checks that any sound comes out', () => { Diag.log('— test English voice'); try { speechSynthesis.cancel(); speechSynthesis.resume(); const u = new SpeechSynthesisUtterance('Testing, one, two, three.'); u.lang = 'en-AU'; u.onstart = () => Diag.log('tts start (English)'); u.onend = () => Diag.log('tts end (English)'); u.onerror = e => Diag.log('tts error (English): ' + e.error); speechSynthesis.speak(u); } catch (e) { Diag.log('tts exception: ' + e.message); } }));
+    if (SET.mute) b.insertAdjacentHTML('beforeend', '<div class="meta">Mute mode is on, so the microphone is off. Turn it off in [*] to test it.</div>');
     if (Ear.available()) { const m = btn(ICON.mic + ' Test microphone', 'Say “привет” (pree-VYET, hi)', () => { Diag.log('— test mic'); Ear.start({ state: () => fb('Listening… say “привет” (pree-VYET, “hi”). Any word will do for this test.'), partial: t => fb('… ' + t), final: a => fb('Microphone works. Heard: ' + a.join(' / '), 'good'), end: e => { if (e) fb(earMsg(e), 'bad'); } }); }); m.className = 'micb'; b.appendChild(m); }
     Diag.log('voices: ' + vs.length + ', Russian: ' + ru.length);
     actions([{ label: 'Back', on: () => setMode('today') }]);
@@ -760,9 +767,9 @@
     SR: window.SpeechRecognition || window.webkitSpeechRecognition || null,
     async init() { try { if (window.claude && claude.use) this.dict = await claude.use('dictation'); } catch (e) {} },
     blocked: false,
-    available() { return !this.blocked && !!(this.SR || this.dict || this.whisperOk()); },
+    available() { return !SET.mute && !this.blocked && !!(this.SR || this.dict || this.whisperOk()); },
     whisperOk() { return !!(window.RUSpeech && RUSpeech.supported()); },
-    useWhisper() { return this.whisperOk() && !(SET.webSpeech && (this.SR || this.dict)); },
+    useWhisper() { return !SET.mute && this.whisperOk() && !(SET.webSpeech && (this.SR || this.dict)); },
     // Offline: record, then Whisper on this device (downloads once)
     async whisper(cb) {
       const g = this.gen, off = () => { if (g === this.gen) this.on = false; };
@@ -1075,6 +1082,7 @@
     const due0 = DATA.vocab ? C.buildQueue(DATA.vocab.words.map(w => w.id), P.cards, d, state.words.newPer, P.newDone.day === d ? P.newDone.n : 0) : { due: [] };
     const ad = newToday(due0.due.length);
     const plan = LR.planCore({ newPer: ad.n, newWhy: ad.why, alphaDone: alphabetDone(), weekday: wd, dueWords: due0.due.length, gramDue: gd, weak: coachList(), short: P.short[d], levelCheckDue: LR.levelCheckDue(P, d, wd) });
+    if (SET.mute) plan.items = plan.items.map(x => (x[0] === 'speaking' ? ['practice', x[1], 'Tutor', 'Typed answers (mute mode)'] : x));
     const st = $('stage'); st.innerHTML = '';
     // A weekly nudge to keep a copy: progress lives only in this browser
     const since = P.backupAt || (P.days && P.days.length ? (P.days[0] - d) * 864e5 + Date.now() : Date.now());
@@ -1178,7 +1186,7 @@
   const WEAKMAX = { w: 10, let: 6, say: 5, tut: 3, gi: 5 };   // the worst few of each kind, so the list stays short enough to clear
   function coachList() {
     const seen = {};
-    return LR.weak(P, '', 9999).map(x => {
+    return LR.weak(P, '', 9999).filter(x => !(SET.mute && x.key.startsWith('say:'))).map(x => {
       const [kind, id] = [x.key.split(':')[0], x.key.slice(x.key.indexOf(':') + 1)];
       let label = null;
       if (kind === 'snd') { const s = soundById(id); label = s ? 'Sound: ' + s.title : null; }
@@ -1220,7 +1228,7 @@
     const mic = (w, rival) => (s.same || C.norm(w) === C.norm(rival) || !Ear.available() ? '' : `<button class="micb" data-mic="${esc(w)}" data-rival="${esc(rival)}" title="Say it">${ICON.mic}</button>`);
     c.innerHTML = `<h2>${esc(s.title)}</h2><p>${esc(s.tip)}</p>` +
       (s.pairs.length ? `<div class="meta">${s.same ? 'These pairs sound the same: tap to hear' : 'Pairs: tap each to compare'}</div><div class="row">${s.pairs.map(p => word(p[0]) + mic(p[0], p[1]) + ' / ' + word(p[1]) + mic(p[1], p[0])).join(' &nbsp; ')}</div>` : '') +
-      `<div class="meta">Say these: tap to hear, then (o) to check yourself</div><div class="row">${s.ex.map(w => word(w) + (Ear.available() ? `<button class="micb" data-mic="${esc(w)}" title="Say it">${ICON.mic}</button>` : '')).join(' ')}</div>`;
+      `<div class="meta">${Ear.available() ? 'Say these: tap to hear, then (o) to check yourself' : 'Examples: tap to hear'}</div><div class="row">${s.ex.map(w => word(w) + (Ear.available() ? `<button class="micb" data-mic="${esc(w)}" title="Say it">${ICON.mic}</button>` : '')).join(' ')}</div>`;
     c.querySelectorAll('[data-say]').forEach(b => b.addEventListener('click', () => { Voice.lastKey = ''; Voice.say(b.dataset.say, null, null, { keepStress: true }); }));
     c.querySelectorAll('[data-mic]').forEach(b => b.addEventListener('click', () => sayCheck(b.dataset.mic, null, b.dataset.rival ? [b.dataset.rival] : null)));
     const i = s.ear && DATA.ear ? DATA.ear.sets.findIndex(x => x.id === s.ear) : -1;
@@ -1295,7 +1303,8 @@
     testDraw();
   }
   function testDraw() {
-    const T = state.test, it = T.items[T.i], st = $('stage'); st.innerHTML = ''; store.set('test', T);
+    const T = state.test; if (SET.mute) T.items = T.items.filter((x, j) => j < T.i || x.type !== 'say');
+    const it = T.items[T.i], st = $('stage'); st.innerHTML = ''; store.set('test', T);
     if (!it) return testEnd();
     counter(T.kind === 'level' ? `Level ${T.lv.level} · ${T.i + 1} of 5` : `${T.i + 1} of ${T.items.length}`);
     const card = document.createElement('div'); card.className = 'card';
@@ -2185,7 +2194,7 @@ Return JSON: {"corrected": "the text corrected minimally, with stress marks (U+0
     card.innerHTML = `<div class="wpLab">Your turn</div><div>${esc(cur.hint)}</div>`;
     if (T.help || T.tries >= 2) { const wl = document.createElement('div'); wl.className = 'wlist'; cur.say.forEach(a => wl.appendChild(line(a.ru.replace(/\{(name|place|any)\}/g, '…'), a.en.replace(/\{(name|place|any)\}/g, '…')))); card.appendChild(wl); }
     const form = document.createElement('form'); form.className = 'say';
-    form.innerHTML = '<input id="tutIn" lang="ru" autocomplete="off" placeholder="Answer in Russian (type or tap the mic)…"><button type="submit">Send</button>';
+    form.innerHTML = '<input id="tutIn" lang="ru" autocomplete="off" placeholder="Answer in Russian' + (Ear.available() ? ' (type or tap the mic)' : '') + '…"><button type="submit">Send</button>';
     form.addEventListener('submit', e => { e.preventDefault(); const t = $('tutIn').value.trim(); if (t) tutorAnswer(t); });
     card.appendChild(form); st.appendChild(card);
     actions((Ear.available() ? [{ html: ICON.mic + ' Speak', cls: 'micb', on: () => Ear.start({ state: () => fb('Listening…'), partial: t => { $('tutIn').value = t; }, final: a => { $('tutIn').value = a[0]; }, end: err => { fb(''); if (!err && $('tutIn').value.trim()) tutorAnswer($('tutIn').value.trim()); else if (err) fb(earMsg(err), 'bad'); } }) }] : [])
@@ -2223,7 +2232,7 @@ Return JSON: {"corrected": "the text corrected minimally, with stress marks (U+0
       const stem = (r.missing || [])[0], ws = C.stripStress(model.ru).replace(/\{(name|place|any)\}/g, ' ').split(/\s+/).filter(Boolean);
       const w = stem ? ws.find(x => C.norm(x).startsWith(C.norm(stem))) : null;
       if (w) note += ' Try using <b lang="ru">' + esc(w.replace(/[.,!?;:«»"]/g, '')) + '</b>.';
-    } else if (T.tries >= 2) note = why + ' Here are some answers that work: pick one and say it.';
+    } else if (T.tries >= 2) note = why + ' Here are some answers that work: pick one and answer.';
     T.log.push({ note });
     render();
   }
@@ -2343,7 +2352,7 @@ Return JSON: {"corrected": "the text corrected minimally, with stress marks (U+0
       counter(''); return;
     }
     const form = document.createElement('form'); form.className = 'say';
-    form.innerHTML = '<input id="fcIn" lang="ru" autocomplete="off" placeholder="Write in Russian (or tap the mic)…"><button type="submit">Send</button>';
+    form.innerHTML = '<input id="fcIn" lang="ru" autocomplete="off" placeholder="Write in Russian' + (Ear.available() ? ' (or tap the mic)' : '') + '…"><button type="submit">Send</button>';
     const send = async t => {
       if (FreeChat.busy) return; FreeChat.busy = true; FreeChat.msgs.push({ role: 'user', content: t }); LR.log(P, 'chat:' + today(), true, today()); save(); render(); fb('…');
       try { const a = await FreeChat.reply(lvl); FreeChat.msgs.push({ role: 'assistant', content: a }); fb(''); }
@@ -2423,7 +2432,7 @@ Return JSON: {"corrected": "the text corrected minimally, with stress marks (U+0
     const highlight = i => document.querySelectorAll('#stage .reader .line').forEach((el, j) => el.classList.toggle('now', j === i));
     tools(R.phase !== 'read' ? [] : [
       btn(ICON.play + ' Read to me', 'Play the lines; each lights up as it is read', () => Voice.say(shown.map(l => l.ru), i => { highlight(i); SayBar.set(shown[i].ru, shown[i].en); })),
-      btn('Listen, repeat', 'Each line, then a pause to say it yourself', () => shadowRun(shown, 0)),
+      ...(SET.mute ? [] : [btn('Listen, repeat', 'Each line, then a pause to say it yourself', () => shadowRun(shown, 0))]),
       btn(ICON.stop + ' Stop', 'Stop', () => { R.shadow = false; Voice.stop(); })]);
     const st = $('stage'); st.innerHTML = '';
     const box = document.createElement('div'); box.className = 'notes reading';
@@ -2988,9 +2997,9 @@ Return JSON: {"corrected": "the text corrected minimally, with stress marks (U+0
   const newDay = () => { if (document.hidden || today() === shownDay) return; shownDay = today(); if (state.started && ['today', 'review', 'progress'].includes(state.mode)) render(); };
   document.addEventListener('visibilitychange', newDay); setInterval(newDay, 60000);
   const SPEAKS = ['speaking', 'practice', 'ear', 'freechat', 'listening', 'coach'];
-  function goMode(m) { Ear.cancel(); if (SPEAKS.includes(m) && Ear.useWhisper()) setTimeout(() => state.mode === m && RUSpeech.warm(), 600); if (m === 'coach') coachNeeds.tried = false; state.mode = m; saveUI(); closeMenu(); render(); }
+  function goMode(m) { if (SET.mute && m === 'speaking') m = 'today'; Ear.cancel(); if (SPEAKS.includes(m) && Ear.useWhisper()) setTimeout(() => state.mode === m && RUSpeech.warm(), 600); if (m === 'coach') coachNeeds.tried = false; state.mode = m; saveUI(); closeMenu(); render(); }
   function buildMenu() {
-    $('modeMenu').innerHTML = MODES.map(([k, n], i) => (i === 1 ? '<hr>' : '') + `<div class="item${k === state.mode ? ' sel' : ''}" data-m="${k}">${n}</div>`).join('');
+    $('modeMenu').innerHTML = MODES.map(([k, n], i) => (i === 1 ? '<hr>' : '') + (SET.mute && k === 'speaking' ? `<div class="item off" aria-disabled="true">${n} (muted)</div>` : `<div class="item${k === state.mode ? ' sel' : ''}" data-m="${k}">${n}</div>`)).join('');
     $('modeMenu').querySelectorAll('[data-m]').forEach(it => it.addEventListener('click', e => { e.stopPropagation(); setMode(it.dataset.m); }));
   }
   function closeMenu() { $('modeMenu').classList.add('hide'); }
@@ -3092,7 +3101,7 @@ Return JSON: {"corrected": "the text corrected minimally, with stress marks (U+0
     $('wordPop').addEventListener('click', e => { if (e.target.id === 'wordPop') closeWord(); });
     $('sbListen').innerHTML = ICON.spk; $('sbMic').innerHTML = ICON.mic + ' Say';
     SayBar.closed = !SET.sayBar;
-    if (!MODES.some(m => m[0] === state.mode)) state.mode = 'today';
+    if (!MODES.some(m => m[0] === state.mode) || (SET.mute && state.mode === 'speaking')) state.mode = 'today';
     buildSettings(); applySettings(); render(); clearTimeout(wd);
     if (STANDALONE && 'serviceWorker' in navigator) {
       const sw = navigator.serviceWorker, had = !!sw.controller;
