@@ -528,7 +528,8 @@
   $('sbListen').addEventListener('click', () => SayBar.ru && Voice.say(SayBar.ru));
   $('sbMic').addEventListener('click', () => SayBar.listen());
   // the page always scrolls clear of the bar, however many lines it holds
-  if (window.ResizeObserver) new ResizeObserver(() => { const h = $('sayBar').offsetHeight; if (h) document.body.style.setProperty('--sbh', h + 'px'); }).observe($('sayBar'));
+  if (window.ResizeObserver) new ResizeObserver(() => { const h = $('sayBar').offsetHeight; if (h) document.documentElement.style.setProperty('--sbh', h + 'px'); }).observe($('sayBar'));
+  if (window.ResizeObserver) new ResizeObserver(() => document.documentElement.style.setProperty('--dockh', $('dock').offsetHeight + 'px')).observe($('dock'));
   $('sbClose').addEventListener('click', () => { SayBar.closed = true; $('sayBar').classList.add('hide'); document.body.classList.remove('sb-on'); fb('Pronunciation bar hidden. Turn it back on in [*] (Floating pronunciation bar).'); SET.sayBar = false; store.set('settings', SET); buildSettings(); });
 
   /* ---------- Dictionary card (tap a word) ---------- */
@@ -2196,14 +2197,14 @@ Return JSON: {"corrected": "the text corrected minimally, with stress marks (U+0
     const form = document.createElement('form'); form.className = 'say';
     form.innerHTML = '<input id="tutIn" lang="ru" autocomplete="off" placeholder="Answer in Russian' + (Ear.available() ? ' (type or tap the mic)' : '') + '…"><button type="submit">Send</button>';
     form.addEventListener('submit', e => { e.preventDefault(); const t = $('tutIn').value.trim(); if (t) tutorAnswer(t); });
-    card.appendChild(form); st.appendChild(card);
+    st.appendChild(card);
     actions((Ear.available() ? [{ html: ICON.mic + ' Speak', cls: 'micb', on: () => Ear.start({ state: () => fb('Listening…'), partial: t => { $('tutIn').value = t; }, final: a => { $('tutIn').value = a[0]; }, end: err => { fb(''); if (!err && $('tutIn').value.trim()) tutorAnswer($('tutIn').value.trim()); else if (err) fb(earMsg(err), 'bad'); } }) }] : [])
       .concat([{ label: T.help ? 'Hide help' : 'Help', on: () => { T.help = !T.help; render(); } },
         { label: 'Skip', on: () => { T.log.push({ who: 'me', ru: cur.say[0].ru.replace(/\{(name|place|any)\}/g, '…'), en: '(skipped) ' + cur.say[0].en }); tutorNext(T, turns); } },
         { label: 'Start over', on: () => { state.tut = { i: T.i, step: 0, log: [], tries: 0, first: 0, help: false }; render(); } }]));
     counter(`${Object.keys(P.tutorDone).length} / ${I.length} done`);
     speakLast(T);
-    chat.lastChild && chat.lastChild.scrollIntoView({ block: 'nearest' });
+    $('actions').prepend(form); card.scrollIntoView({ block: 'nearest' });
   }
   function speakLast(T) { const m = T.log.filter(x => !x.note).slice(-1)[0]; if (m && m.who === 'bot' && m.speak) { m.speak = false; Voice.say(m.ru); } }
   function tutorNext(T, turns) {
@@ -2360,10 +2361,9 @@ Return JSON: {"corrected": "the text corrected minimally, with stress marks (U+0
       FreeChat.busy = false; if (state.mode === 'freechat') { render(); const last = FreeChat.msgs[FreeChat.msgs.length - 1]; if (last.role === 'assistant') Voice.say(last.content); }
     };
     form.addEventListener('submit', e => { e.preventDefault(); const t = $('fcIn').value.trim(); if (t) send(t); });
-    st.appendChild(form);
     actions((Ear.available() ? [{ html: ICON.mic + ' Speak', cls: 'micb', on: () => Ear.start({ state: () => fb('Listening…'), partial: t => { $('fcIn').value = t; }, final: a => { $('fcIn').value = a[0]; }, end: err => { fb(''); if (!err && $('fcIn').value.trim()) send($('fcIn').value.trim()); else if (err) fb(earMsg(err), 'bad'); } }) }] : [])
       .concat([{ label: 'New chat', on: () => { FreeChat.msgs = []; render(); } }]));
-    counter(''); chat.lastChild && chat.lastChild.scrollIntoView({ block: 'nearest' });
+    $('actions').prepend(form); counter(''); chat.lastChild && chat.lastChild.scrollIntoView({ block: 'nearest' });
   }
 
   /* ================= Role-play prompt: take a scenario into Claude ================= */

@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, interactive-widget=resizes-content">
 <title>Russian Practice</title>
 <link rel="icon" href="icon-192.png">
 <link rel="manifest" href="manifest.webmanifest">
@@ -569,6 +569,13 @@
   .mkd table.plan td:nth-child(3) { min-width: max-content; }
   pre.tb { font-size: min(14px, 3.3vw); } form.say input { min-width: 0; }
   @media (min-width: 1001px) { #bar { flex-wrap: nowrap; } #ctx > label { min-width: 0; flex-shrink: 1; } #ctx > label > select { min-width: 60px; flex-shrink: 1; } }
+  /* voice input stays at the bottom of the screen: the typing box, what was heard, the sound bars and the microphone together */
+  #dock { width: 100%; display: flex; flex-direction: column; align-items: center; }
+  #dock:has(#actions .micb, #actions #micBtn, #actions form) { position: fixed; left: 0; right: 0; bottom: 0; z-index: 24; background: var(--bg); border-top: 1px solid var(--ink); padding: 4px 10px calc(8px + env(safe-area-inset-bottom)); max-height: 60vh; overflow-y: auto; }
+  #dock:has(#actions .micb, #actions #micBtn, #actions form) > * { max-width: 720px; } #dock:has(.micb, form, #micBtn) #fb:empty { min-height: 0; margin: 0; }
+  body:has(#dock #actions .micb, #dock #actions #micBtn, #dock #actions form) { padding-bottom: calc(var(--dockh, 120px) + 14px) !important; }
+  html:has(#dock #actions form) { scroll-padding-bottom: calc(var(--dockh, 120px) + 14px); }
+  #actions form.say { flex: 1 1 100%; }
   /* look:end */
 </style>
 </head>
@@ -591,9 +598,11 @@
   <div id="main">
     <div id="stage"></div>
     <div id="answer" class="hide" aria-live="polite"></div>
+    <div id="dock">
     <div id="fb" aria-live="polite"></div>
     <div id="meter" class="meter"></div>
     <div id="actions" class="row"></div>
+    </div>
     <div id="kbFrame" class="hide"><div id="keyboard"></div><div id="kbGrip" class="grip" title="Drag to resize the keys (double-click to reset)"></div></div>
     <div id="legend"></div>
   </div>
