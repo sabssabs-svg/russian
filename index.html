@@ -548,6 +548,7 @@
   .sbBtns { display: grid; grid-template-columns: 1fr 44px; } .sbBtns #sbListen { order: 0; } .sbBtns #sbClose { order: 1; } .sbBtns #sbMic { order: 2; grid-column: 1 / -1; min-width: 96px; } .sbBtns button { min-width: 44px; } body.sb-on { padding-bottom: calc(var(--sbh, 125px) + 14px) !important; }
   #bar:has(#ctx > :nth-child(3)) #profTag { display: none; }
   @media (max-width: 430px) { #counter { min-width: 60px !important; font-size: 13px !important; } #modeBtn { min-width: 100px !important; } }
+  #setMenu .chatRow { display: flex; align-items: center; gap: 4px; padding: 2px 12px; } #setMenu .chatRow label { flex: 1; min-width: 0; padding: 0; } #setMenu .chatRow label:hover { background: none; } #setMenu .chatRow select { flex: 1; width: 100%; min-width: 0; max-width: none; } #setMenu .chatRow .ast { margin: 0; }
   .minis { flex-direction: column; gap: 3px; }
   #diagLog { border: 1px dashed var(--g7) !important; font-family: var(--mono) !important; }
 

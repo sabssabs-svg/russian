@@ -105,6 +105,7 @@
       `<div class="profacts">${custom ? '<button id="profRen">Rename</button>' : ''}<button id="profReset">Reset progress</button>${custom ? '<button id="profDel">Delete</button>' : ''}</div>` + SETTINGS.map(([k, label]) => k === '#' ? `<div class="head">${label}</div>` :
       `<label><input type="checkbox" data-k="${k}"${SET[k] ? ' checked' : ''}>${label}</label>`).join('') +
       '<div class="note">Tap any line to show all three layers for it and hear it. Drag the dashed corner to resize the keys.</div>' +
+      '<div class="head">Chat model</div><div id="chatSet"></div>' +
       '<label id="chkLink" style="border-top:1px solid var(--g5);margin-top:4px">Sound & microphone check</label>' +
       '<label id="xferLink">Move progress to another device</label>' +
       '<label id="credLink">Credits</label>';
@@ -2242,7 +2243,10 @@ Return JSON: {"corrected": "the text corrected minimally, with stress marks (U+0
     fits() { return this.MODELS.filter(m => m[2] === (this.f16 !== false)); },
     pick() { const u = store.get('ui', {}).fcModel, L = this.fits(); return (L.find(m => m[0] === u) || L[0])[0]; },
     small() { const L = this.fits(); return L[L.length - 1][0]; },
-    choose(id) { const u = store.get('ui', {}); u.fcModel = id; store.set('ui', u); },
+    choose(id) {
+      const u = store.get('ui', {}); u.fcModel = id; store.set('ui', u);
+      if (this.engine && this.model !== id) { const e = this.engine; this.engine = this.loading = null; try { Promise.resolve(e.unload()).catch(() => {}); } catch (x) {} }   // free the old one's memory; the next chat opens the new one
+    },
     size(id) { return this.MODELS.find(m => m[0] === (id || this.pick()))[3]; },
     // which models are saved in this browser, and removing one that is no longer used
     async files(id) { const out = []; try { for (const n of await caches.keys()) if (/^webllm\//.test(n)) { const c = await caches.open(n); for (const q of await c.keys()) if (q.url.includes('/' + id + '/')) out.push([c, q]); } } catch (e) {} return out; },
@@ -2285,6 +2289,18 @@ Return JSON: {"corrected": "the text corrected minimally, with stress marks (U+0
   function openNote(html) { const b = $('wpBody'); b.innerHTML = `<div class="notes note-pop">${html}</div>`; $('wordPop').classList.remove('hide'); b.parentElement.scrollTop = 0; $('wpClose').focus({ preventScroll: true }); }
   const aboutChat = () => { const b = btn('*', 'About the Chat model', () => openNote(FreeChat.about)); b.classList.add('ast'); b.setAttribute('aria-label', 'About the Chat model'); return b; };
   { const u = store.get('ui', {}); if (!u.fcMedium) { u.fcMedium = 1; delete u.fcModel; store.set('ui', u); } }   // Dec 2026: everyone moves to the medium model once
+  // The same choice in Settings, filled in each time the menu opens
+  async function chatSetting() {
+    const el = $('chatSet'); if (!el) return;
+    if (!FreeChat.supported()) { el.innerHTML = '<div class="note">This browser cannot run the Chat model. The Tutor works everywhere.</div>'; return; }
+    await FreeChat.checkF16(); el.innerHTML = '';
+    const row = document.createElement('div'); row.className = 'chatRow'; el.appendChild(row);
+    const l = select('', FreeChat.fits().map(m => [m[0], m[1]]), FreeChat.pick(), v => { FreeChat.choose(v); chatSetting(); if (state.mode === 'freechat') render(); }), sel = l.querySelector('select');
+    sel.setAttribute('aria-label', 'Chat model'); row.append(l, aboutChat());
+    const n = document.createElement('div'); n.className = 'note'; el.appendChild(n);
+    if (FreeChat.loading && !FreeChat.engine) { sel.disabled = true; n.textContent = 'Loading now. You can change it once it has opened.'; return; }
+    const id = FreeChat.pick(), y = await FreeChat.saved(id); n.textContent = y ? 'Saved in this browser.' : `Downloads (${FreeChat.size()}) when you start it in Chat.`;
+  }
   function renderFreeChat() {
     showKeyboard(false);
     tools([btn('&lt; Tutor', 'Back to the scripted tutor', () => setMode('practice'))]); ctx([]);
@@ -2979,7 +2995,7 @@ Return JSON: {"corrected": "the text corrected minimally, with stress marks (U+0
   }
   function closeMenu() { $('modeMenu').classList.add('hide'); }
   $('modeBtn').addEventListener('click', e => { e.stopPropagation(); $('modeMenu').classList.toggle('hide'); $('setMenu').classList.add('hide'); $('modeBtn').blur(); });
-  $('setBtn').addEventListener('click', e => { e.stopPropagation(); $('setMenu').classList.toggle('hide'); closeMenu(); $('setBtn').blur(); });
+  $('setBtn').addEventListener('click', e => { e.stopPropagation(); $('setMenu').classList.toggle('hide'); closeMenu(); chatSetting(); $('setBtn').blur(); });
   document.addEventListener('pointerdown', e => {
     if (!$('setWrap').contains(e.target)) $('setMenu').classList.add('hide');
     if (!$('modeWrap').contains(e.target)) closeMenu();
