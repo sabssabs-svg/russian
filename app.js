@@ -1445,11 +1445,12 @@
       st.forEach(([pk, f]) => {
         const run = Save.job && Save.job.pk === pk, part = f > 0 && f < 1; if (pk.auto && f < 1) more = true;
         const size = part || run ? `${Math.floor(f * 100)}% of ${mb(pk.bytes)}` : mb(pk.bytes);
-        let right = f >= 1 ? 'saved' : pk.auto ? 'arriving' : null;
+        let right = f >= 1 ? 'saved' : pk.auto ? (Save.online ? 'online' : 'arriving') : null;
         if (!right) { right = btn(run ? 'Stop' : part ? 'Rest' : 'Get', run ? 'Stop; what has arrived stays saved' : 'Download and keep on this phone', () => { if (run) { Save.job.stop = true; return; } Save.draw = n => draw(n); Save.run(pk); }); if (Save.job && !run) right.disabled = true; }
         row(f >= 1 ? '[x]' : part || run ? '[-]' : '[ ]', esc(pk.label), size, right);
       });
       row(chat ? '[x]' : '[ ]', 'Chat model', 'about 0.7 GB', chat ? 'saved' : 'in Chat');
+      list.lastChild.insertAdjacentHTML('beforeend', '<em>A small AI that runs on this phone, so you can chat freely in Russian. Only Chat needs it; the Tutor doesn’t.</em>');
       const day = t => new Date(t).toLocaleString('en-AU', { day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' });
       list.insertAdjacentHTML('beforeend', `<div class="meta dlNote">Anything not saved downloads by itself the first time you use it.${info ? `<br>${info.first ? 'First download' : 'Last update'} ${day(info.at)}: ${info.first ? mb(info.bytes) : info.files ? `${info.files} changed file${info.files > 1 ? 's' : ''}, ${info.bytes < 104858 ? 'under 0.1 MB' : mb(info.bytes)}` : 'only the app itself, nothing large'}.` : ''}</div>${err ? `<div class="note err">${esc(err)}</div>` : ''}`);
     };
@@ -2956,7 +2957,7 @@ Return JSON: {"corrected": "the text corrected minimally, with stress marks (U+0
       return;
     }
     if (justPicked) { pk.innerHTML = `<div class="pkTitle">Tap anywhere to start as <b>${esc(PROFILE)}</b></div>`; $('start').addEventListener('pointerdown', e => { e.preventDefault(); start(); }); return; }
-    pk.innerHTML = `<div class="pkTitle">Who’s practising?</div><div class="pkList">${PROFILES.map(p => `<button data-p="${esc(p)}" class="${p === PROFILE ? 'cur' : ''}">${esc(p)}</button>`).join('')}</div>
+    pk.innerHTML = `<div class="pkList" role="group" aria-label="Choose a profile">${PROFILES.map(p => `<button data-p="${esc(p)}" class="${p === PROFILE ? 'cur' : ''}">${esc(p)}</button>`).join('')}</div>
       <form id="pkNew"><input id="pkName" maxlength="20" placeholder="New profile name" autocomplete="off"><button type="submit">+ Create</button></form><div id="pkMsg" class="meta"></div>
       <div class="meta">Each profile keeps its own progress and settings. Manage profiles later in ⚙.</div>`;
     pk.querySelectorAll('[data-p]').forEach(b => b.addEventListener('click', e => {
@@ -3023,7 +3024,7 @@ Return JSON: {"corrected": "the text corrected minimally, with stress marks (U+0
       const sw = navigator.serviceWorker, had = !!sw.controller;
       // An update that arrives while the start screen is showing: load it now, so new code never runs with old lessons. Never mid-practice.
       sw.addEventListener('controllerchange', () => { if (had && $('start').style.display !== 'none' && document.activeElement !== $('pkName')) location.reload(); });
-      sw.register('sw.js').catch(() => {});
+      sw.register('sw.js').catch(() => { Save.online = true; });
       startList().catch(() => {}); sw.addEventListener('controllerchange', () => startList().catch(() => {}), { once: true });
       sw.ready.then(r => r.active && r.active.postMessage('save-dictionary')).catch(() => {});
     }
